@@ -1,0 +1,3425 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+struct VirtualActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+
+struct Action_1_t41D921A863A0E09F984628FE14B65E52C766ED69;
+struct CharacterGraphicsHolder_1_tCEB16008F90F21589556E6A6AE9E140B42E887BD;
+struct Dictionary_2_tEAA9B192A4D049BD5C220D262E216F042A429553;
+struct Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180;
+struct List_1_tA7DC301981FA030ADD3BB23C08A9AF55941523B6;
+struct List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E;
+struct List_1_tC4BA5F405B4FC309CBE3556FD2B5F0B9FFEBC7E3;
+struct List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E;
+struct List_1_t32BBA547A83EB7997887F5FD9AFC8742777DD9EF;
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D;
+struct List_1_t6EF84110665186EAAE6F996D83BB4E8381B6A3AC;
+struct List_1_t644BD4CD75FA4623BBC28EFC7822266088D2F8FF;
+struct ResourceTaker_1_t7DE2651842E3BC630FE408F0C056BC2C088959DB;
+struct ResourceTaker_1_t406CAE71A83325AD093F770A4660422C881DB72E;
+struct StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B;
+struct StateBehavior_1_t1AFC48A19B08A54E2FE76B30FB0FB3577BD8CFE4;
+struct BuildingComplexBehaviorU5BU5D_tB9D95D066C8DDBD1820CCBC73D5CA03551D3B157;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787;
+struct CurrencyTypeU5BU5D_t8178D6F9218ED2FFA9F426FB36E8911993300301;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct GroundTileComplexBehaviorU5BU5D_tCB915C799A0D1D6D00D15E91642470AE64CF074B;
+struct InteractionAnimationDataU5BU5D_t7284695F7F10C7755384019A9BDC48D837CE8D08;
+struct ResourceCarrierTypeU5BU5D_t843E8C6F6231B8A681C058EE26B59B2E90BF17CD;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct CapacityOverrideU5BU5D_t00A11AFC4464E2C296FB55AFE0D1A073C31AD27B;
+struct SlotU5BU5D_t9EA50E1C03F9D7DD9B3E11650CBC95AAE0E32F8E;
+struct AbstractHitableBehavior_tAA3A8D7684A439A21CC9A546DB23C0741CBADA41;
+struct AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712;
+struct AnimationForUnlockable_tE97F43852B3A8D7CD1E21DE120C863AB2FA51815;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct AnimatorOverrideController_tF78BD58B30BB0D767E7A96F8428EA66F2DFD5493;
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20;
+struct BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A;
+struct BaseWorldBehavior_t123E0ED43ABB93F9A2FA562CA1014EA815BC3AE0;
+struct BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23;
+struct BuildingBehavior_t14E0386FEF8304FE27335761D2C9096970A27A8B;
+struct BuildingComplexBehavior_t1677D39B62ED190C2731E5268AC2DB160487ED78;
+struct BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
+struct CharacterGraphics_t76FB754DA70BB84017CEC20FEA2EC8E79BEC32D9;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct ConstructingPointSave_t28B1DD5533143E34EDA67CB51ECBE22607559C26;
+struct ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3;
+struct ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5;
+struct ConverterCapacityUpgrade_tD339A87642A9B1A43105EA7FE0C68E461CC8FA6D;
+struct ConverterRecipeUpgrade_t1D8CE66DB00A723FAD77689B7A5C9A47B4FC3630;
+struct ConverterResourceCanvas_t8F9BCAA1E929AC6DCC523C9A5D92492A3426C950;
+struct ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65;
+struct ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct DropAnimation_t1CB0EAB8F3064529E335FAA5AB01476BE860C699;
+struct FlyingResourceAnimation_t09D489D4548984BD8BC7C717EE6D6E59B2216CDE;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246;
+struct GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521;
+struct GatheringUpgrade_t7A68B9DA797645D0D0382ACC8DCE27B79DD45DBE;
+struct HealthBehavior_t214EF92C49FC4846182574407BDF8C03D36A98C6;
+struct HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7;
+struct HelperData_t301B03386684B58216ED6CF65C53782DDA3FCCB0;
+struct HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D;
+struct HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08;
+struct HelperSave_tCBD4BCF1DCBBC315E222CE88F424986FCAFFBF95;
+struct HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC;
+struct HelperStateMachine_tA7F2987AE3D380BF4C5A7109CAA70405DEAAD27B;
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
+struct ICombatTarget_tDD6B59D71390595556FD19BFF99D94AD349AB5FD;
+struct IHitable_t93CF001DEA036F0015C2540E20A5EC452633F265;
+struct INavMeshAgent_tE3790ED97F3A097403D5EBF203CCCD2A1926D2A7;
+struct IResourceTaker_t6F07BF3C360B9E37436A439A5C405E842C15B7BD;
+struct IUnlockableComplex_t030D14B59AC932832EC96A4A363F96EDE0E46681;
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E;
+struct Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0;
+struct InteractionAnimationData_tEFDBDC858A459C98604B35192BA7A7789D5673D3;
+struct InteractionData_t0EBF389D89EC4DDFFC456E10001ECFF2FB492E63;
+struct MethodInfo_t;
+struct NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F;
+struct NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4;
+struct NavMeshPath_tC77ABF4A25FC0F0A94E8A70E304E114FE690A3A7;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1;
+struct Recipe_t6CBBAAA99A73BC22A608BA567A6C25DEFFC2E6DA;
+struct RescueAreaGate_t18BCDD519B4D88CE822976E694ECDA8160F95D1E;
+struct ResourceCanvas_t4C00821F22FFD3F1230D3441286F58FC08FDD9B7;
+struct ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882;
+struct ResourceGivingPointBehavior_t271ABB1028B0032F13E69A4F88B76287E99AF033;
+struct ResourceListSave_tF9686A4077E568F372B820A0EEA8693807664404;
+struct ResourceOptimizedHarvestStages_t0A09A681AF85A075946034E9AE107BDF5646F031;
+struct ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B;
+struct ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA;
+struct ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB;
+struct ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F;
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C;
+struct SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A;
+struct SimpleEmoteBehavior_t0EE39B979119E9CE7A76AEC3ED4DEBA7AF79AA59;
+struct SimpleFloatUpgrade_tF095DC80C7411CC409C0FC0B80BC7FAC79870987;
+struct SimpleIntUpgrade_t8F50B76CB2C305934A3ECDFA9696E75B0725A6D8;
+struct SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935;
+struct StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB;
+struct StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA;
+struct String_t;
+struct TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9;
+struct TaskHandler_t15A1B5EEE8B1AFCA1E78633719B366159E1D2AE0;
+struct ToolBehavior_t53633A742F50BED9185D8018D64AC94233A033B9;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1;
+struct UnlockableTool_tCB56812F502D60B4DCE8637BCCFD1CF898A9BCED;
+struct UpgradesTrigger_t19A1F090A8F3A660BD6B437E324CA87B2C83F4C0;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct CustomEventCallback_t20EEB844B5FD8CA93DA321319A82F4EA76B1B3F6;
+struct SimpleResourceCallback_t71C86B9EC29B7EA9E78EAF93127DB43D9681ECB9;
+
+IL2CPP_EXTERN_C RuntimeClass* ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C const RuntimeMethod* BuildingState_OnBuildingReached_m3E93C0F820419D76AABF5A788401D63D2736867B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ConverterStoringState_OnStorageReached_m9883EF80281F341E8760B31810C69318EC521029_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GatheringState_OnResourceReached_m1701B6C38821831C20AE6726699EF2B5F2318646_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ResourceTaker_1_get_RequiredResources_mB42B22B5152AE9F0BFB99C1B33E701240CAD5F5D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* StateBehavior_1_get_Target_mD310E45953979A6CED0E47A8522A59AA86D3EEFC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* StoringState_OnStorageReached_m3A86AAD9D44501CC65B6396CD473F2A6E386B180_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E  : public RuntimeObject
+{
+	CurrencyTypeU5BU5D_t8178D6F9218ED2FFA9F426FB36E8911993300301* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B  : public RuntimeObject
+{
+	HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___target;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OnFinished;
+};
+struct StateBehavior_1_t1AFC48A19B08A54E2FE76B30FB0FB3577BD8CFE4  : public RuntimeObject
+{
+	RuntimeObject* ___target;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OnFinished;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08  : public RuntimeObject
+{
+	int32_t ___maxCapacity;
+	CapacityOverrideU5BU5D_t00A11AFC4464E2C296FB55AFE0D1A073C31AD27B* ___capacityOverrides;
+	int32_t ___currentCapacity;
+	SlotU5BU5D_t9EA50E1C03F9D7DD9B3E11650CBC95AAE0E32F8E* ___currencySlots;
+	Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* ___currencySlotsLink;
+	HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___helperBehavior;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OnCapacityChanged;
+};
+struct HelperStateTimeouts_t633E0A839DF9FD80970DA5BB6CE87CFC56D2F4F1  : public RuntimeObject
+{
+};
+struct Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0  : public RuntimeObject
+{
+	InteractionData_t0EBF389D89EC4DDFFC456E10001ECFF2FB492E63* ___interactionData;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___toolHolderTransform;
+	List_1_t6EF84110665186EAAE6F996D83BB4E8381B6A3AC* ___toolOfsetData;
+	InteractionAnimationData_tEFDBDC858A459C98604B35192BA7A7789D5673D3* ___undefinedAnimationData;
+	InteractionAnimationDataU5BU5D_t7284695F7F10C7755384019A9BDC48D837CE8D08* ___animationsData;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___characterAnimator;
+	AnimatorOverrideController_tF78BD58B30BB0D767E7A96F8428EA66F2DFD5493* ___animatorOverrideController;
+	int32_t ___interactionsLayer;
+	InteractionAnimationData_tEFDBDC858A459C98604B35192BA7A7789D5673D3* ___activeAnimation;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___layerWeightTweenCase;
+	ToolBehavior_t53633A742F50BED9185D8018D64AC94233A033B9* ___activeToolBehavior;
+	CustomEventCallback_t20EEB844B5FD8CA93DA321319A82F4EA76B1B3F6* ___CustomEventInvoked;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC  : public StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B
+{
+	NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* ___navMeshAgent;
+	float ___watchdogDeadline;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682__padding[1];
+	};
+};
+struct NavStallDetector_tD1FF05AC56E7213075A1F1DBEB51D4A34C187A33 
+{
+	float ___stalledTime;
+	float ___bestRemainingDistance;
+	bool ___hasSample;
+};
+struct NavStallDetector_tD1FF05AC56E7213075A1F1DBEB51D4A34C187A33_marshaled_pinvoke
+{
+	float ___stalledTime;
+	float ___bestRemainingDistance;
+	int32_t ___hasSample;
+};
+struct NavStallDetector_tD1FF05AC56E7213075A1F1DBEB51D4A34C187A33_marshaled_com
+{
+	float ___stalledTime;
+	float ___bestRemainingDistance;
+	int32_t ___hasSample;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F__padding[12];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D16_tFB2D94E174C3DFBC336BBEE6AD92E07462831A23 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D16_tFB2D94E174C3DFBC336BBEE6AD92E07462831A23__padding[16];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D22213_tA5D691E11EB09AE9819E8A842A06B71B4E7B67E4 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D22213_tA5D691E11EB09AE9819E8A842A06B71B4E7B67E4__padding[22213];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D36_tE3135E025C70F21BBD65107243EE57F8AA699792 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D36_tE3135E025C70F21BBD65107243EE57F8AA699792__padding[36];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D40797_t029A02481618F400183C8DF36C6092022878CA8D 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D40797_t029A02481618F400183C8DF36C6092022878CA8D__padding[40797];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D44_tD483FB40E263381A07C87A97BBF2A1BD6BE3D1F9 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D44_tD483FB40E263381A07C87A97BBF2A1BD6BE3D1F9__padding[44];
+	};
+};
+#pragma pack(pop, tp)
+struct Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Center;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Extents;
+};
+struct BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140  : public HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC
+{
+	ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* ___targetConstructionPoint;
+	bool ___isBuilding;
+	int32_t ___lastHitsMade;
+};
+struct ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65  : public HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC
+{
+	ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* ___targetStorage;
+	bool ___storageReached;
+	float ___lastDeliveryTime;
+};
+struct CurrencyType_t70C4FA0B59D05BF73F8521C9BCC976DBCEBAFBC4 
+{
+	int32_t ___value__;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246  : public HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC
+{
+	ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* ___targetResource;
+	bool ___isGathering;
+	float ___lastHealth;
+};
+struct HelperTaskType_tB04FA0B26A6C3B6AC3090A3AC36C5B184E61A671 
+{
+	int32_t ___value__;
+};
+struct InteractionAnimationType_tDCFE8A0DD688581CD18E94CBA09CAC7526F8B68F 
+{
+	int32_t ___value__;
+};
+struct NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4  : public RuntimeObject
+{
+	bool ___isMoving;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___waypoints;
+	int32_t ___currentWaypointIndex;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___currentPoint;
+	bool ___hasDestination;
+	float ___lastFailureTime;
+	NavStallDetector_tD1FF05AC56E7213075A1F1DBEB51D4A34C187A33 ___stallDetector;
+	int32_t ___recoveryAttempts;
+	int32_t ___offMeshRecoveryAttempts;
+	bool ___isTransformDrivenExternally;
+	NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* ___navMeshAgent;
+	RuntimeObject* ___navMeshAgentBehaviour;
+	NavMeshPath_tC77ABF4A25FC0F0A94E8A70E304E114FE690A3A7* ___path;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___PathFinished;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___MovementStalled;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct ResourceCarrierType_t802557F444B49819047620E989DA37A969987E94 
+{
+	int32_t ___value__;
+};
+struct StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA  : public HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC
+{
+	ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* ___targetStorage;
+	bool ___storageReached;
+	float ___lastDeliveryTime;
+};
+struct ActionContext_t98B5277F8D31801B9E09CD3A60718D1F41BDD516 
+{
+	int32_t ___value__;
+};
+struct BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A  : public RuntimeObject
+{
+	int32_t ___type;
+	int32_t ___priority;
+	bool ___isActive;
+	bool ___isTaken;
+	bool ___skipIfTaken;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___targetTransform;
+	float ___offsetRadius;
+	TaskHandler_t15A1B5EEE8B1AFCA1E78633719B366159E1D2AE0* ___taskHandler;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5  : public BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A
+{
+	ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* ___constructionPointBehavior;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___raycastPositions;
+};
+struct ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947  : public BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A
+{
+	ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* ___resourceConverter;
+};
+struct GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521  : public BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A
+{
+	ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* ___resourceSource;
+};
+struct SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A  : public MulticastDelegate_t
+{
+};
+struct StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB  : public BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A
+{
+	List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ___availableResources;
+	ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* ___storageBuildingBehavior;
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23  : public Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct ResourceTaker_1_t7DE2651842E3BC630FE408F0C056BC2C088959DB  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	RuntimeObject* ___resourceCanvas;
+	ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* ___resourceTakingPoint;
+	List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ___U3CRequiredResourcesU3Ek__BackingField;
+	ResourceListSave_tF9686A4077E568F372B820A0EEA8693807664404* ___save;
+};
+struct ResourceTaker_1_t406CAE71A83325AD093F770A4660422C881DB72E  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	ResourceCanvas_t4C00821F22FFD3F1230D3441286F58FC08FDD9B7* ___resourceCanvas;
+	ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* ___resourceTakingPoint;
+	List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ___U3CRequiredResourcesU3Ek__BackingField;
+	ResourceListSave_tF9686A4077E568F372B820A0EEA8693807664404* ___save;
+};
+struct AbstractHitableBehavior_tAA3A8D7684A439A21CC9A546DB23C0741CBADA41  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___interactionAnimationType;
+	bool ___U3CIsActiveU3Ek__BackingField;
+	bool ___rotateBeforeHit;
+	bool ___hasSnappingDistance;
+	float ___snappingDistance;
+	float ___snappingSpeedMultiplier;
+};
+struct BuildingBehavior_t14E0386FEF8304FE27335761D2C9096970A27A8B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___U3CIDU3Ek__BackingField;
+	float ___maxHealth;
+	HealthBehavior_t214EF92C49FC4846182574407BDF8C03D36A98C6* ___healthBehavior;
+	bool ___enablePassiveRegeneration;
+	float ___regenerationDelay;
+	float ___regenerationPerSecond;
+	Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___targetCollider;
+	List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* ___attackPoints;
+	List_1_tA7DC301981FA030ADD3BB23C08A9AF55941523B6* ___buildingUpgrades;
+	UpgradesTrigger_t19A1F090A8F3A660BD6B437E324CA87B2C83F4C0* ___upgradesTrigger;
+	bool ___showUpgradesOnMainPage;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___openedVisuals;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___closedVisuals;
+	AnimationForUnlockable_tE97F43852B3A8D7CD1E21DE120C863AB2FA51815* ___unlockAnimation;
+	BaseWorldBehavior_t123E0ED43ABB93F9A2FA562CA1014EA815BC3AE0* ___U3CLinkedWorldBehaviorU3Ek__BackingField;
+	bool ___U3CIsDestroyedU3Ek__BackingField;
+	bool ___U3CIsOperationalU3Ek__BackingField;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___Damaged;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___Destroyed;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___Rebuilt;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___HealthNormalizedChanged;
+	Action_1_t41D921A863A0E09F984628FE14B65E52C766ED69* ___Attacked;
+	BuildingComplexBehavior_t1677D39B62ED190C2731E5268AC2DB160487ED78* ___complex;
+	ConstructingPointSave_t28B1DD5533143E34EDA67CB51ECBE22607559C26* ___buildingSave;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___fallbackTargetColliders;
+	bool ___isRuntimeInitialised;
+	bool ___isHealthInitialised;
+	bool ___isOpen;
+};
+struct CharacterGraphics_t76FB754DA70BB84017CEC20FEA2EC8E79BEC32D9  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___animator;
+	Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* ___interactionAnimations;
+	AnimatorOverrideController_tF78BD58B30BB0D767E7A96F8428EA66F2DFD5493* ___overrideAnimatorController;
+};
+struct HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___pathCorners;
+	String_t* ___id;
+	HelperData_t301B03386684B58216ED6CF65C53782DDA3FCCB0* ___helperData;
+	HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D* ___defaultGraphics;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___customRestPoint;
+	bool ___specialOpeningLogic;
+	bool ___disableObjectIfZoneIsLocked;
+	GroundTileComplexBehaviorU5BU5D_tCB915C799A0D1D6D00D15E91642470AE64CF074B* ___linkedTiles;
+	BuildingComplexBehaviorU5BU5D_tB9D95D066C8DDBD1820CCBC73D5CA03551D3B157* ___linkedBuildings;
+	AnimationClip_t00BD2F131D308A4AD2C6B0BF66644FC25FECE712* ___openingAnimation;
+	bool ___waitForExternalRelease;
+	int32_t ___availableTasks;
+	float ___tasksDistance;
+	float ___idleUnitsPerMinute;
+	int32_t ___idleDeliveredUnits;
+	float ___idleMeasureStartTime;
+	float ___maxHealth;
+	HealthBehavior_t214EF92C49FC4846182574407BDF8C03D36A98C6* ___healthBehavior;
+	float ___regenerationDelay;
+	float ___regenerationPerSecond;
+	float ___recoveryDuration;
+	float ___combatDamage;
+	float ___combatRange;
+	float ___combatCooldown;
+	float ___aggroRadius;
+	SimpleEmoteBehavior_t0EE39B979119E9CE7A76AEC3ED4DEBA7AF79AA59* ___emoteBehavior;
+	HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08* ___inventory;
+	NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* ___navMeshAgentBehaviour;
+	NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* ___navMeshAgent;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___characterRigidbody;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___characterAnimator;
+	Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___characterCollider;
+	bool ___U3CIsRecoveringU3Ek__BackingField;
+	CharacterGraphicsHolder_1_tCEB16008F90F21589556E6A6AE9E140B42E887BD* ___graphicsHolder;
+	HelperStateMachine_tA7F2987AE3D380BF4C5A7109CAA70405DEAAD27B* ___stateMachine;
+	AbstractHitableBehavior_tAA3A8D7684A439A21CC9A546DB23C0741CBADA41* ___targetHitableBehavior;
+	RuntimeObject* ___combatTarget;
+	int32_t ___actionContext;
+	float ___nextCombatAttackTime;
+	float ___defaultStoppingDistance;
+	int32_t ___resourceType;
+	HelperSave_tCBD4BCF1DCBBC315E222CE88F424986FCAFFBF95* ___helperSave;
+	bool ___isStoringResourcesActive;
+	bool ___isSnappingActive;
+	BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* ___activeTask;
+	bool ___isRunning;
+	bool ___isPresent;
+	bool ___hasRelocated;
+	float ___U3CLastTimeResourceGivenU3Ek__BackingField;
+	BaseWorldBehavior_t123E0ED43ABB93F9A2FA562CA1014EA815BC3AE0* ___U3CLinkedWorldBehaviorU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zoneRestPosition;
+	bool ___isInitialised;
+	bool ___isOpeningAreaUnlocked;
+	bool ___isOpeningCompleted;
+	bool ___isHealthInitialised;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___HelperUnlocked;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OpeningAreaUnlocked;
+	RescueAreaGate_t18BCDD519B4D88CE822976E694ECDA8160F95D1E* ___openingGate;
+};
+struct ResourcePointBehavior_t0CA9F7F1368145ADA5CA5283F127C8E120F04004  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___carrierType;
+	float ___cooldown;
+	float ___rangePadding;
+	Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___pointCollider;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___colliderLocalCenter;
+	float ___colliderLocalRadius;
+	int32_t ___carrierLayerMask;
+	bool ___hasValidRadius;
+	float ___U3CValidationRadiusSqrU3Ek__BackingField;
+};
+struct ResourceStorageBehavior_1_t75621863833DC4CB5A4CF9C00974FD7655C0C805  : public ResourceTaker_1_t406CAE71A83325AD093F770A4660422C881DB72E
+{
+	ResourceGivingPointBehavior_t271ABB1028B0032F13E69A4F88B76287E99AF033* ___resourceGivingPoint;
+	FlyingResourceAnimation_t09D489D4548984BD8BC7C717EE6D6E59B2216CDE* ___customFlyingResourceAnimation;
+	float ___U3CLastTimeResourceGivenU3Ek__BackingField;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OnResourcesChanged;
+	ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* ___displayedStorage;
+	String_t* ___U3CSaveNameU3Ek__BackingField;
+};
+struct ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3  : public AbstractHitableBehavior_tAA3A8D7684A439A21CC9A546DB23C0741CBADA41
+{
+	bool ___isHelperTaskActive;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___canvas;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___constructionIconImage;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___progressText;
+	String_t* ___textFormat;
+	float ___canvasHideDistance;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___constructionAudioClip;
+	ConstructingPointSave_t28B1DD5533143E34EDA67CB51ECBE22607559C26* ___save;
+	String_t* ___saveOwnerId;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OnConstructed;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OnGotHit;
+	bool ___U3CDistanceToggleActivatedU3Ek__BackingField;
+	bool ___U3CIsDistanceToggleInCloseModeU3Ek__BackingField;
+	RuntimeObject* ___U3CUnlocableComplexU3Ek__BackingField;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___canvasAppearCase;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___canvasDefaultScale;
+	ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5* ___constructionTask;
+	BaseWorldBehavior_t123E0ED43ABB93F9A2FA562CA1014EA815BC3AE0* ___U3CLinkedWorldBehaviorU3Ek__BackingField;
+	UnlockableTool_tCB56812F502D60B4DCE8637BCCFD1CF898A9BCED* ___unlockableTool;
+	BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ___boxCollider;
+};
+struct HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D  : public CharacterGraphics_t76FB754DA70BB84017CEC20FEA2EC8E79BEC32D9
+{
+	HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___helperBehavior;
+};
+struct ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882  : public BuildingBehavior_t14E0386FEF8304FE27335761D2C9096970A27A8B
+{
+	Recipe_t6CBBAAA99A73BC22A608BA567A6C25DEFFC2E6DA* ___recipe;
+	ConverterRecipeUpgrade_t1D8CE66DB00A723FAD77689B7A5C9A47B4FC3630* ___U3CRecipeUpgradeU3Ek__BackingField;
+	int32_t ___inputStorageCapacity;
+	int32_t ___outputStorageCapacity;
+	float ___conversionDuration;
+	ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20* ___inStorage;
+	SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935* ___outStorage;
+	bool ___isHelperTaskActive;
+	ConverterCapacityUpgrade_tD339A87642A9B1A43105EA7FE0C68E461CC8FA6D* ___U3CStorageCapacityUpgradeU3Ek__BackingField;
+	SimpleFloatUpgrade_tF095DC80C7411CC409C0FC0B80BC7FAC79870987* ___U3CConversionDurationUpgradeU3Ek__BackingField;
+	ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947* ___storingTask;
+	ConverterResourceCanvas_t8F9BCAA1E929AC6DCC523C9A5D92492A3426C950* ___inStorageResourceCanvas;
+	ConverterResourceCanvas_t8F9BCAA1E929AC6DCC523C9A5D92492A3426C950* ___outStorageResourceCanvas;
+	bool ___isConversionActive;
+	bool ___shouldResetConversion;
+};
+struct ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B  : public AbstractHitableBehavior_tAA3A8D7684A439A21CC9A546DB23C0741CBADA41
+{
+	int32_t ___hittableId;
+	bool ___restrictMultipleHit;
+	int32_t ___hitsToDestroy;
+	float ___respawnDuration;
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___hitParticle;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___hitAudioClip;
+	bool ___bounceOnHit;
+	bool ___tiltOnHit;
+	float ___tiltMultiplier;
+	bool ___isHelperTaskActive;
+	int32_t ___helperTaskType;
+	int32_t ___helperTaskPriority;
+	float ___U3CDamagePerHitU3Ek__BackingField;
+	float ___U3CHealthU3Ek__BackingField;
+	List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* ___drop;
+	ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* ___U3CDropU3Ek__BackingField;
+	int32_t ___dropRate;
+	DropAnimation_t1CB0EAB8F3064529E335FAA5AB01476BE860C699* ___dropAnimation;
+	float ___toolMessageSpawnHeight;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___visualsParent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___optimizedHarvestStagesPrefab;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___defaultVisualsObject;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___defaultScale;
+	List_1_t32BBA547A83EB7997887F5FD9AFC8742777DD9EF* ___harvestStages;
+	float ___lastTimeGotHit;
+	GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521* ___geatheringTask;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___rotatingTransform;
+	GatheringUpgrade_t7A68B9DA797645D0D0382ACC8DCE27B79DD45DBE* ___upgrade;
+	UnlockableTool_tCB56812F502D60B4DCE8637BCCFD1CF898A9BCED* ___unlockableTool;
+	ResourceOptimizedHarvestStages_t0A09A681AF85A075946034E9AE107BDF5646F031* ___optimizedHarvestStages;
+	BaseWorldBehavior_t123E0ED43ABB93F9A2FA562CA1014EA815BC3AE0* ___U3CLinkedWorldBehaviorU3Ek__BackingField;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___respawnCase;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___hitCase;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___tiltCase;
+};
+struct ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA  : public BuildingBehavior_t14E0386FEF8304FE27335761D2C9096970A27A8B
+{
+	List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ___storedResources;
+	int32_t ___capacity;
+	SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935* ___storage;
+	bool ___isHelperTaskActive;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___emptyStorageIndicator;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___emptyStorageIndicatorText;
+	StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB* ___storeResourcesTask;
+	SimpleIntUpgrade_t8F50B76CB2C305934A3ECDFA9696E75B0725A6D8* ___U3CStorageCapacityUpgradeU3Ek__BackingField;
+};
+struct ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB  : public ResourcePointBehavior_t0CA9F7F1368145ADA5CA5283F127C8E120F04004
+{
+	RuntimeObject* ___U3CResourceTakerU3Ek__BackingField;
+	Dictionary_2_tEAA9B192A4D049BD5C220D262E216F042A429553* ___resourceGivers;
+	List_1_tC4BA5F405B4FC309CBE3556FD2B5F0B9FFEBC7E3* ___iterationBuffer;
+	List_1_tC4BA5F405B4FC309CBE3556FD2B5F0B9FFEBC7E3* ___removalBuffer;
+	List_1_t644BD4CD75FA4623BBC28EFC7822266088D2F8FF* ___availableRequiredResources;
+	bool ___overrideResourceDestination;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___resourceDestinationPoint;
+};
+struct ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20  : public ResourceStorageBehavior_1_t75621863833DC4CB5A4CF9C00974FD7655C0C805
+{
+	ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* ___maxCapacity;
+};
+struct SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935  : public ResourceStorageBehavior_1_t75621863833DC4CB5A4CF9C00974FD7655C0C805
+{
+	int32_t ___U3CCapacityU3Ek__BackingField;
+	List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ___U3CStoredResourceTypesU3Ek__BackingField;
+	bool ___usedAsSingleResourceStorage;
+	List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* ___maxCapacityListForCaseOfSingleResourceStorage;
+	SimpleResourceCallback_t71C86B9EC29B7EA9E78EAF93127DB43D9681ECB9* ___OnResourceAdded;
+};
+struct List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E_StaticFields
+{
+	CurrencyTypeU5BU5D_t8178D6F9218ED2FFA9F426FB36E8911993300301* ___s_emptyArray;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D44_tD483FB40E263381A07C87A97BBF2A1BD6BE3D1F9 ___1A2CB1C1AEB243F66AFCD2F521EB58753D44871DA4A4CEAC3D85188EC93489B6;
+	__StaticArrayInitTypeSizeU3D36_tE3135E025C70F21BBD65107243EE57F8AA699792 ___205E1BB634ABE41B9D85636B3588BC11BE352AA40A7F0934CA6F862294C0D5D4;
+	__StaticArrayInitTypeSizeU3D16_tFB2D94E174C3DFBC336BBEE6AD92E07462831A23 ___29D6064BCB92E7BA401B6462BD41CD058E2F8D265F66A46233437CFAB1276715;
+	__StaticArrayInitTypeSizeU3D12_t1BDD2193C3F925556BCD5FF35C0AC52DDB0CAB8F ___5BBE037317DBFCD94AE87BE51FA231B04EB9EAC35DE92834D411ED5DF8E065C7;
+	__StaticArrayInitTypeSizeU3D40797_t029A02481618F400183C8DF36C6092022878CA8D ___D511DE6C775212E187D76820F880AB2ABBA8C424211B2E605E1769642C8719F0;
+	__StaticArrayInitTypeSizeU3D22213_tA5D691E11EB09AE9819E8A842A06B71B4E7B67E4 ___FEA16B54C8810441DC02E0CB55516766895A155D7A887FAACB1282708957C8EB;
+};
+struct Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0_StaticFields
+{
+	int32_t ___ANIMATOR_BOOL_INTERACTION_HASH;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
+{
+	float ___Epsilon;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4_StaticFields
+{
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___DEFAULT_WAYPOINTS_ARRAY;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7_StaticFields
+{
+	int32_t ___MOVEMENT_MULTIPLIER_HASH;
+	int32_t ___WAITING_HASH;
+	int32_t ___SITTING_HASH;
+};
+struct ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B_StaticFields
+{
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___OnFirstTimeHit;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 m_Items[1];
+
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateBehavior_1_InvokeOnFinished_m7236E2B6F4922501A5E1E79250FA737B2D3F307D_gshared (StateBehavior_1_t1AFC48A19B08A54E2FE76B30FB0FB3577BD8CFE4* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* ResourceTaker_1_get_ResourceTakingPoint_mE5DFD0E547F19D47680D906CA2EF046219A7E98F_gshared_inline (ResourceTaker_1_t7DE2651842E3BC630FE408F0C056BC2C088959DB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ResourceTaker_1_get_RequiredResources_mF4078CAFC6E35279E8B5B3279A088285EC978BD1_gshared_inline (ResourceTaker_1_t7DE2651842E3BC630FE408F0C056BC2C088959DB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* StateBehavior_1_get_Target_m407D300543950A97F0251436A154952ECF130313_gshared_inline (StateBehavior_1_t1AFC48A19B08A54E2FE76B30FB0FB3577BD8CFE4* __this, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HelperStateBehavior__ctor_m1263879ED89704FC14EE65D2232B372ECF7541E8 (HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC* __this, HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___0_helperBehavior, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0 (NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HelperBehavior_StopSnapping_mD7BDD72CCDF897153B5CB3EDF9243E650CDFA813 (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) ;
+inline void StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723 (StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B* __this, const RuntimeMethod* method)
+{
+	((  void (*) (StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*, const RuntimeMethod*))StateBehavior_1_InvokeOnFinished_m7236E2B6F4922501A5E1E79250FA737B2D3F307D_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* GatheringTask_get_ResourceSource_m1CB1A96E1760E2E2DDA729599F4A56665B144314_inline (GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ResourceSourceBehavior_get_Health_m834B4F994655211ED650EF12696E89C908D2A34D_inline (ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HelperBehavior_SetTargetHitableObject_m4291DFE32BEB84BAEA4D3BC779F5B7176BED28D5 (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, AbstractHitableBehavior_tAA3A8D7684A439A21CC9A546DB23C0741CBADA41* ___0_hitableBehavior, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float BaseTask_get_OffsetRadius_m3F0987A22FCF0F5A64CB36351A1372D4CA8CD24E_inline (BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshAgentBehaviour_MoveToTarget_m303AE31C160925E6A3A83B29D53E736572E0AD4C (NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_targetPosition, float ___1_desiredDistance, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6 (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshAgentBehaviour_add_PathFinished_mC1B834FF674CDB6540BAD2E96BD01B5BB619B519 (NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501 (HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D* HelperBehavior_get_Graphics_m84B3C88E257D771B56496B1BB92D40933B0D9995 (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* CharacterGraphics_get_InteractionAnimations_mB3EA4E1E428E8A63C645BFA21D536306D9B32A16_inline (CharacterGraphics_t76FB754DA70BB84017CEC20FEA2EC8E79BEC32D9* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline (NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HelperBehavior_SnapToHittable_m1679A44964F3FC172FC8406F38B0309672795185 (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, RuntimeObject* ___0_hitableTarget, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Interaction_Disable_m40730C4406227ED0D7A868893E6DE6CBBED7B6B7 (Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HelperBehavior_UnlinkActiveTask_m2D8F14083B8124DD363B3DEC0556ACC00BAA04C2 (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* StoreResourcesTask_get_StorageBuildingBehavior_m526E7A0D6E4593C2D33D481EC97107A2601679CD_inline (StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935* ResourceStorageBuildingBehavior_get_Storage_mDCC343457658582BD5AC6DEBB921AD873E2601FA_inline (ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* __this, const RuntimeMethod* method) ;
+inline ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_inline (ResourceTaker_1_t406CAE71A83325AD093F770A4660422C881DB72E* __this, const RuntimeMethod* method)
+{
+	return ((  ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* (*) (ResourceTaker_1_t406CAE71A83325AD093F770A4660422C881DB72E*, const RuntimeMethod*))ResourceTaker_1_get_ResourceTakingPoint_mE5DFD0E547F19D47680D906CA2EF046219A7E98F_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StoringState_MoveToTakingPoint_mB759524A154A150289C4947DC47421E07525A66F (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_takingPointPosition, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Random_get_insideUnitSphere_mA488D6859560B73565B8D890ED6B39DB4091C54F (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshAgentBehaviour_TrySnapToNavMesh_m2EC22B759718F332F33DA45B9CF1FF6E91F88056 (NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_point, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshAgentBehaviour_SetWaypoints_m4BC339EC82D6CD8FFA305011E29F73F158C37374 (NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* __this, Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___0_positions, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BaseTask_get_IsActive_m7714B8B535668153DBDF1A3F51320910888FD624_inline (BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BuildingBehavior_get_IsOperational_mCD29457BA7845BB05296AF5738953DF18129895E_inline (BuildingBehavior_t14E0386FEF8304FE27335761D2C9096970A27A8B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ResourceStorageBuildingBehavior_get_IsFull_mBE2AE727063D817EA439E36EB6B91BB455EC5298 (ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08* HelperBehavior_get_Inventory_m1CA7B5DADEE6CF7B9C12D72893E85D5FDE00C268_inline (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ResourceStorageBuildingBehavior_get_StoredResources_mCE15585FDCD0E0FA584530EC76E10B161725E2B0_inline (ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HelperInventory_HasResource_m3FF5C997FEFF392521930A4E1F8C217ACDE8A66A (HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08* __this, List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ___0_currencyTypes, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* ConverterStoringTask_get_ResourceConverter_m5F280B9A5F718AE6E8193F2BC40BC7E4DAFD1EF6_inline (ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20* ResourceConverterBuildingBehavior_get_InStorage_mCB3979B49D3E8E907D69FE9B88B9023F5BE59079_inline (ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConverterStoringState_MoveToTakingPoint_m332367ACCDD45139582A0D8C3E59F081646FF9F4 (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_takingPointPosition, const RuntimeMethod* method) ;
+inline List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ResourceTaker_1_get_RequiredResources_mB42B22B5152AE9F0BFB99C1B33E701240CAD5F5D_inline (ResourceTaker_1_t406CAE71A83325AD093F770A4660422C881DB72E* __this, const RuntimeMethod* method)
+{
+	return ((  List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* (*) (ResourceTaker_1_t406CAE71A83325AD093F770A4660422C881DB72E*, const RuntimeMethod*))ResourceTaker_1_get_RequiredResources_mF4078CAFC6E35279E8B5B3279A088285EC978BD1_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* ConstructionTask_get_ConstructionPointBehavior_m2B57930062B8B0B7C52509A18BF09D8C287575A7_inline (ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ConstructionPointBehavior_get_HitsMade_m77DB39EE00680227DA8496EF68955E8D97C567FA (ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BuildingState_MoveToApproachPosition_m51BF4AD0B7FC235234C34ADAC2CDC5FFF01814BE (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ConstructionPointBehavior_get_BoxCollider_m687CB2847EFD8B2F1320158EE654D97219A09B9B_inline (ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Collider_ClosestPoint_mFFF9B6F6CF9F18B22B325835A3E2E78A1C03BFCB (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 CoreExtensions_SetY_mAD1768992419E2D23A633FB5213E02DB54E23FCC (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 Collider_get_bounds_mCC32F749590E9A85C7930E5355661367F78E4CB4 (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConstructionPointBehavior_get_IsBuilt_m7C4597CE198DC2897754F35FE0AE2F918D5FFA34 (ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mDB2CCA75B8E1AB98104F2A6E1A1EA57D0D1298D7_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_value, const RuntimeMethod* method) ;
+inline HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* StateBehavior_1_get_Target_mD310E45953979A6CED0E47A8522A59AA86D3EEFC_inline (StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B* __this, const RuntimeMethod* method)
+{
+	return ((  HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* (*) (StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*, const RuntimeMethod*))StateBehavior_1_get_Target_m407D300543950A97F0251436A154952ECF130313_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_LookRotation_m489E6A5E916949FFE91C0B11A60C6016D996C1E0 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_upwards, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 50507
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float GatheringState_get_MaxDuration_m955A0075EA6B3B9ED763C15704A93E113E816B83 (GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:616>
+		return (15.0f);
+	}
+}
+// Method Definition Index: 50508
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GatheringState__ctor_m88E18142108DA9FD9AA00A3E43D3C9F7593752E0 (GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246* __this, HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___0_helperBehavior, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:618>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_0 = ___0_helperBehavior;
+		HelperStateBehavior__ctor_m1263879ED89704FC14EE65D2232B372ECF7541E8(__this, L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:621>
+		return;
+	}
+}
+// Method Definition Index: 50509
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GatheringState_OnEnter_m185506697695E54BCF4AA29C6596236DC482996A (GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GatheringState_OnResourceReached_m1701B6C38821831C20AE6726699EF2B5F2318646_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521* V_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:625>
+		__this->___isGathering = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:627>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:628>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_1 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_1);
+		HelperBehavior_StopSnapping_mD7BDD72CCDF897153B5CB3EDF9243E650CDFA813(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:630>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_3;
+		L_3 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_2, NULL);
+		V_0 = ((GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521*)IsInstSealed((RuntimeObject*)L_3, GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521_il2cpp_TypeInfo_var));
+		GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521* L_4 = V_0;
+		if (L_4)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:632>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:634>
+		return;
+	}
+
+IL_0038:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:637>
+		GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521* L_5 = V_0;
+		NullCheck(L_5);
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_6;
+		L_6 = GatheringTask_get_ResourceSource_m1CB1A96E1760E2E2DDA729599F4A56665B144314_inline(L_5, NULL);
+		__this->___targetResource = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___targetResource), (void*)L_6);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:638>
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_7 = __this->___targetResource;
+		NullCheck(L_7);
+		float L_8;
+		L_8 = ResourceSourceBehavior_get_Health_m834B4F994655211ED650EF12696E89C908D2A34D_inline(L_7, NULL);
+		__this->___lastHealth = L_8;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:640>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_9 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_10 = __this->___targetResource;
+		NullCheck(L_9);
+		HelperBehavior_SetTargetHitableObject_m4291DFE32BEB84BAEA4D3BC779F5B7176BED28D5(L_9, L_10, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:642>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_11 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_12 = __this->___targetResource;
+		NullCheck(L_12);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13;
+		L_13 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_12, NULL);
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_13, NULL);
+		GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521* L_15 = V_0;
+		NullCheck(L_15);
+		float L_16;
+		L_16 = BaseTask_get_OffsetRadius_m3F0987A22FCF0F5A64CB36351A1372D4CA8CD24E_inline(L_15, NULL);
+		NullCheck(L_11);
+		bool L_17;
+		L_17 = NavMeshAgentBehaviour_MoveToTarget_m303AE31C160925E6A3A83B29D53E736572E0AD4C(L_11, L_14, L_16, NULL);
+		if (L_17)
+		{
+			goto IL_0090;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:644>
+		VirtualActionInvoker0::Invoke(16, __this);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:646>
+		return;
+	}
+
+IL_0090:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:649>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_18 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_19 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_19, __this, (intptr_t)((void*)GatheringState_OnResourceReached_m1701B6C38821831C20AE6726699EF2B5F2318646_RuntimeMethod_var), NULL);
+		NullCheck(L_18);
+		NavMeshAgentBehaviour_add_PathFinished_mC1B834FF674CDB6540BAD2E96BD01B5BB619B519(L_18, L_19, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:650>
+		return;
+	}
+}
+// Method Definition Index: 50510
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GatheringState_OnResourceReached_m1701B6C38821831C20AE6726699EF2B5F2318646 (GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:654>
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_0 = __this->___targetResource;
+		NullCheck(L_0);
+		float L_1;
+		L_1 = ResourceSourceBehavior_get_Health_m834B4F994655211ED650EF12696E89C908D2A34D_inline(L_0, NULL);
+		if ((!(((float)L_1) > ((float)(0.0f)))))
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_2, NULL);
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_5 = __this->___targetResource;
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_5, NULL);
+		NullCheck(L_6);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_6, NULL);
+		float L_8;
+		L_8 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_4, L_7, NULL);
+		if ((!(((float)L_8) <= ((float)(2.0f)))))
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:656>
+		__this->___isGathering = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:658>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_9 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_9);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_9, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:660>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:662>
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_10 = __this->___targetResource;
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_11 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_11);
+		HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D* L_12;
+		L_12 = HelperBehavior_get_Graphics_m84B3C88E257D771B56496B1BB92D40933B0D9995(L_11, NULL);
+		NullCheck(L_12);
+		Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* L_13;
+		L_13 = CharacterGraphics_get_InteractionAnimations_mB3EA4E1E428E8A63C645BFA21D536306D9B32A16_inline(L_12, NULL);
+		NullCheck(L_10);
+		VirtualActionInvoker1< Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* >::Invoke(21, L_10, L_13);
+		return;
+	}
+
+IL_0072:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:666>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:668>
+		return;
+	}
+}
+// Method Definition Index: 50511
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GatheringState_OnTick_mA0D3A1FBC71434A8DFEAB27D725BB1BD25B83DF0 (GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:672>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:673>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:675>
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_2 = __this->___targetResource;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_4 = __this->___targetResource;
+		NullCheck(L_4);
+		float L_5;
+		L_5 = ResourceSourceBehavior_get_Health_m834B4F994655211ED650EF12696E89C908D2A34D_inline(L_4, NULL);
+		if ((!(((float)L_5) <= ((float)(0.0f)))))
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:677>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:679>
+		return;
+	}
+
+IL_003a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:682>
+		bool L_6 = __this->___isGathering;
+		if (L_6)
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_7 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_7, NULL);
+		if (L_8)
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:684>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:686>
+		return;
+	}
+
+IL_0056:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:689>
+		bool L_9 = __this->___isGathering;
+		if (!L_9)
+		{
+			goto IL_0099;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:691>
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_10 = __this->___targetResource;
+		NullCheck(L_10);
+		float L_11;
+		L_11 = ResourceSourceBehavior_get_Health_m834B4F994655211ED650EF12696E89C908D2A34D_inline(L_10, NULL);
+		float L_12 = __this->___lastHealth;
+		if ((!(((float)L_11) < ((float)L_12))))
+		{
+			goto IL_0088;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:693>
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_13 = __this->___targetResource;
+		NullCheck(L_13);
+		float L_14;
+		L_14 = ResourceSourceBehavior_get_Health_m834B4F994655211ED650EF12696E89C908D2A34D_inline(L_13, NULL);
+		__this->___lastHealth = L_14;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:695>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_0088:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:698>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_15 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_16 = __this->___targetResource;
+		NullCheck(L_15);
+		HelperBehavior_SnapToHittable_m1679A44964F3FC172FC8406F38B0309672795185(L_15, L_16, NULL);
+	}
+
+IL_0099:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:700>
+		return;
+	}
+}
+// Method Definition Index: 50512
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GatheringState_OnExit_m2E5C2A7896EC55E979B783543E8B0CD603A3FF2F (GatheringState_t4577B1A8DE6B7B7DC4F15B7D22679F0E8868D246* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:704>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_0 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_0);
+		HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D* L_1;
+		L_1 = HelperBehavior_get_Graphics_m84B3C88E257D771B56496B1BB92D40933B0D9995(L_0, NULL);
+		NullCheck(L_1);
+		Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* L_2;
+		L_2 = CharacterGraphics_get_InteractionAnimations_mB3EA4E1E428E8A63C645BFA21D536306D9B32A16_inline(L_1, NULL);
+		NullCheck(L_2);
+		Interaction_Disable_m40730C4406227ED0D7A868893E6DE6CBBED7B6B7(L_2, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:706>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_3 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_3);
+		HelperBehavior_StopSnapping_mD7BDD72CCDF897153B5CB3EDF9243E650CDFA813(L_3, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:708>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_4 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_4);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_4, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:710>
+		__this->___isGathering = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:712>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_5 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_5);
+		HelperBehavior_UnlinkActiveTask_m2D8F14083B8124DD363B3DEC0556ACC00BAA04C2(L_5, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:713>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 50513
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float StoringState_get_MaxDuration_m01BC4F87720AB604191CC32B11D1800B21EA6952 (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:723>
+		return (15.0f);
+	}
+}
+// Method Definition Index: 50514
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoringState__ctor_mFAC0E0A296C18620AE8CEF700185B9C5FEF7C5F1 (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___0_helperBehavior, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:725>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_0 = ___0_helperBehavior;
+		HelperStateBehavior__ctor_m1263879ED89704FC14EE65D2232B372ECF7541E8(__this, L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:728>
+		return;
+	}
+}
+// Method Definition Index: 50515
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoringState_OnEnter_m84BCC6A4B068FD799F7AA6EF729EC1333A82746C (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StoringState_OnStorageReached_m3A86AAD9D44501CC65B6396CD473F2A6E386B180_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB* V_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:732>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:733>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_1 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_1);
+		HelperBehavior_StopSnapping_mD7BDD72CCDF897153B5CB3EDF9243E650CDFA813(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:735>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_3;
+		L_3 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_2, NULL);
+		V_0 = ((StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB*)IsInstSealed((RuntimeObject*)L_3, StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB_il2cpp_TypeInfo_var));
+		StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB* L_4 = V_0;
+		if (L_4)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:737>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:739>
+		return;
+	}
+
+IL_0031:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:742>
+		StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB* L_5 = V_0;
+		NullCheck(L_5);
+		ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* L_6;
+		L_6 = StoreResourcesTask_get_StorageBuildingBehavior_m526E7A0D6E4593C2D33D481EC97107A2601679CD_inline(L_5, NULL);
+		__this->___targetStorage = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___targetStorage), (void*)L_6);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:744>
+		__this->___storageReached = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:745>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_7 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_7);
+		float L_8;
+		L_8 = HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline(L_7, NULL);
+		__this->___lastDeliveryTime = L_8;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:747>
+		ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* L_9 = __this->___targetStorage;
+		NullCheck(L_9);
+		SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935* L_10;
+		L_10 = ResourceStorageBuildingBehavior_get_Storage_mDCC343457658582BD5AC6DEBB921AD873E2601FA_inline(L_9, NULL);
+		NullCheck(L_10);
+		ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* L_11;
+		L_11 = ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_inline(L_10, ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_RuntimeMethod_var);
+		NullCheck(L_11);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_11, NULL);
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
+		bool L_14;
+		L_14 = StoringState_MoveToTakingPoint_mB759524A154A150289C4947DC47421E07525A66F(__this, L_13, NULL);
+		if (L_14)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:749>
+		VirtualActionInvoker0::Invoke(16, __this);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:751>
+		return;
+	}
+
+IL_007e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:754>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_15 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_16 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_16, __this, (intptr_t)((void*)StoringState_OnStorageReached_m3A86AAD9D44501CC65B6396CD473F2A6E386B180_RuntimeMethod_var), NULL);
+		NullCheck(L_15);
+		NavMeshAgentBehaviour_add_PathFinished_mC1B834FF674CDB6540BAD2E96BD01B5BB619B519(L_15, L_16, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:755>
+		return;
+	}
+}
+// Method Definition Index: 50516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StoringState_MoveToTakingPoint_mB759524A154A150289C4947DC47421E07525A66F (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_takingPointPosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:759>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Random_get_insideUnitSphere_mA488D6859560B73565B8D890ED6B39DB4091C54F(NULL);
+		V_0 = L_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:760>
+		(&V_0)->___y = (0.0f);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:762>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_1 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_takingPointPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2, L_3, NULL);
+		NullCheck(L_1);
+		bool L_5;
+		L_5 = NavMeshAgentBehaviour_TrySnapToNavMesh_m2EC22B759718F332F33DA45B9CF1FF6E91F88056(L_1, L_4, (&V_1), NULL);
+		if (!L_5)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:763>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_6 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_7 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)1);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_8 = L_7;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_1;
+		NullCheck(L_8);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(0), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_9);
+		NullCheck(L_6);
+		bool L_10;
+		L_10 = NavMeshAgentBehaviour_SetWaypoints_m4BC339EC82D6CD8FFA305011E29F73F158C37374(L_6, L_8, NULL);
+		return L_10;
+	}
+
+IL_0042:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:765>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_11 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_12 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)1);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_13 = L_12;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = ___0_takingPointPosition;
+		NullCheck(L_13);
+		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(0), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_14);
+		NullCheck(L_11);
+		bool L_15;
+		L_15 = NavMeshAgentBehaviour_SetWaypoints_m4BC339EC82D6CD8FFA305011E29F73F158C37374(L_11, L_13, NULL);
+		return L_15;
+	}
+}
+// Method Definition Index: 50517
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoringState_OnStorageReached_m3A86AAD9D44501CC65B6396CD473F2A6E386B180 (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:770>
+		__this->___storageReached = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:772>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:773>
+		return;
+	}
+}
+// Method Definition Index: 50518
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoringState_OnTick_mCCC07B8D3A06A27E30AE7042B4B0E8629630EAFA (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:777>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:778>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:780>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_3;
+		L_3 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_4 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_4);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_5;
+		L_5 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_4, NULL);
+		NullCheck(L_5);
+		bool L_6;
+		L_6 = BaseTask_get_IsActive_m7714B8B535668153DBDF1A3F51320910888FD624_inline(L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* L_7 = __this->___targetStorage;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = BuildingBehavior_get_IsOperational_mCD29457BA7845BB05296AF5738953DF18129895E_inline(L_7, NULL);
+		if (L_8)
+		{
+			goto IL_0046;
+		}
+	}
+
+IL_003f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:782>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:783>
+		return;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:786>
+		ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* L_9 = __this->___targetStorage;
+		NullCheck(L_9);
+		bool L_10;
+		L_10 = ResourceStorageBuildingBehavior_get_IsFull_mBE2AE727063D817EA439E36EB6B91BB455EC5298(L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:788>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:790>
+		return;
+	}
+
+IL_005a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:793>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_11 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_11);
+		HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08* L_12;
+		L_12 = HelperBehavior_get_Inventory_m1CA7B5DADEE6CF7B9C12D72893E85D5FDE00C268_inline(L_11, NULL);
+		ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* L_13 = __this->___targetStorage;
+		NullCheck(L_13);
+		List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* L_14;
+		L_14 = ResourceStorageBuildingBehavior_get_StoredResources_mCE15585FDCD0E0FA584530EC76E10B161725E2B0_inline(L_13, NULL);
+		NullCheck(L_12);
+		bool L_15;
+		L_15 = HelperInventory_HasResource_m3FF5C997FEFF392521930A4E1F8C217ACDE8A66A(L_12, L_14, NULL);
+		if (L_15)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:795>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:797>
+		return;
+	}
+
+IL_007e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:800>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_16 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_16);
+		float L_17;
+		L_17 = HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline(L_16, NULL);
+		float L_18 = __this->___lastDeliveryTime;
+		if ((!(((float)L_17) > ((float)L_18))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:802>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_19 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_19);
+		float L_20;
+		L_20 = HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline(L_19, NULL);
+		__this->___lastDeliveryTime = L_20;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:804>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:807>
+		bool L_21 = __this->___storageReached;
+		if (L_21)
+		{
+			goto IL_00c3;
+		}
+	}
+	{
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_22 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_22);
+		bool L_23;
+		L_23 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_22, NULL);
+		if (L_23)
+		{
+			goto IL_00c3;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:809>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+	}
+
+IL_00c3:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:811>
+		return;
+	}
+}
+// Method Definition Index: 50519
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StoringState_OnExit_m1B6F357540A44EBDCBD7B93BBB37D8DD0587A712 (StoringState_t6820A2D99263E293D228C2AE9263DFC2474B1EDA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:815>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:817>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_1 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_1);
+		HelperBehavior_UnlinkActiveTask_m2D8F14083B8124DD363B3DEC0556ACC00BAA04C2(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:818>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 50520
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ConverterStoringState_get_MaxDuration_m12968495749A7F1B7D3A65B0B0842638CA9D52EA (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:828>
+		return (15.0f);
+	}
+}
+// Method Definition Index: 50521
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConverterStoringState__ctor_m81A74C5762FEB5C86926A2340958BA6391DE1479 (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___0_helperBehavior, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:830>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_0 = ___0_helperBehavior;
+		HelperStateBehavior__ctor_m1263879ED89704FC14EE65D2232B372ECF7541E8(__this, L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:833>
+		return;
+	}
+}
+// Method Definition Index: 50522
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConverterStoringState_OnEnter_mF3E76D897E1A2F48CF8A6821CCB5434499885C23 (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConverterStoringState_OnStorageReached_m9883EF80281F341E8760B31810C69318EC521029_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947* V_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:837>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:838>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_1 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_1);
+		HelperBehavior_StopSnapping_mD7BDD72CCDF897153B5CB3EDF9243E650CDFA813(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:840>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_3;
+		L_3 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_2, NULL);
+		V_0 = ((ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947*)IsInstSealed((RuntimeObject*)L_3, ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947_il2cpp_TypeInfo_var));
+		ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947* L_4 = V_0;
+		if (L_4)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:842>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:844>
+		return;
+	}
+
+IL_0031:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:847>
+		ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947* L_5 = V_0;
+		NullCheck(L_5);
+		ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* L_6;
+		L_6 = ConverterStoringTask_get_ResourceConverter_m5F280B9A5F718AE6E8193F2BC40BC7E4DAFD1EF6_inline(L_5, NULL);
+		__this->___targetStorage = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___targetStorage), (void*)L_6);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:849>
+		__this->___storageReached = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:850>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_7 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_7);
+		float L_8;
+		L_8 = HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline(L_7, NULL);
+		__this->___lastDeliveryTime = L_8;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:852>
+		ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* L_9 = __this->___targetStorage;
+		NullCheck(L_9);
+		ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20* L_10;
+		L_10 = ResourceConverterBuildingBehavior_get_InStorage_mCB3979B49D3E8E907D69FE9B88B9023F5BE59079_inline(L_9, NULL);
+		NullCheck(L_10);
+		ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* L_11;
+		L_11 = ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_inline(L_10, ResourceTaker_1_get_ResourceTakingPoint_mA31A662DCB6B22A0AEBAD280E9102819020959AE_RuntimeMethod_var);
+		NullCheck(L_11);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_11, NULL);
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
+		bool L_14;
+		L_14 = ConverterStoringState_MoveToTakingPoint_m332367ACCDD45139582A0D8C3E59F081646FF9F4(__this, L_13, NULL);
+		if (L_14)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:854>
+		VirtualActionInvoker0::Invoke(16, __this);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:856>
+		return;
+	}
+
+IL_007e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:859>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_15 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_16 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_16, __this, (intptr_t)((void*)ConverterStoringState_OnStorageReached_m9883EF80281F341E8760B31810C69318EC521029_RuntimeMethod_var), NULL);
+		NullCheck(L_15);
+		NavMeshAgentBehaviour_add_PathFinished_mC1B834FF674CDB6540BAD2E96BD01B5BB619B519(L_15, L_16, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:860>
+		return;
+	}
+}
+// Method Definition Index: 50523
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConverterStoringState_MoveToTakingPoint_m332367ACCDD45139582A0D8C3E59F081646FF9F4 (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_takingPointPosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:864>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Random_get_insideUnitSphere_mA488D6859560B73565B8D890ED6B39DB4091C54F(NULL);
+		V_0 = L_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:865>
+		(&V_0)->___y = (0.0f);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:867>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_1 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_takingPointPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2, L_3, NULL);
+		NullCheck(L_1);
+		bool L_5;
+		L_5 = NavMeshAgentBehaviour_TrySnapToNavMesh_m2EC22B759718F332F33DA45B9CF1FF6E91F88056(L_1, L_4, (&V_1), NULL);
+		if (!L_5)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:868>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_6 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_7 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)1);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_8 = L_7;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_1;
+		NullCheck(L_8);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(0), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_9);
+		NullCheck(L_6);
+		bool L_10;
+		L_10 = NavMeshAgentBehaviour_SetWaypoints_m4BC339EC82D6CD8FFA305011E29F73F158C37374(L_6, L_8, NULL);
+		return L_10;
+	}
+
+IL_0042:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:870>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_11 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_12 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)1);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_13 = L_12;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = ___0_takingPointPosition;
+		NullCheck(L_13);
+		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(0), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_14);
+		NullCheck(L_11);
+		bool L_15;
+		L_15 = NavMeshAgentBehaviour_SetWaypoints_m4BC339EC82D6CD8FFA305011E29F73F158C37374(L_11, L_13, NULL);
+		return L_15;
+	}
+}
+// Method Definition Index: 50524
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConverterStoringState_OnStorageReached_m9883EF80281F341E8760B31810C69318EC521029 (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:875>
+		__this->___storageReached = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:877>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:878>
+		return;
+	}
+}
+// Method Definition Index: 50525
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConverterStoringState_OnTick_m5776473EDFB8A687F417A0AE1EEA9A718071F002 (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ResourceTaker_1_get_RequiredResources_mB42B22B5152AE9F0BFB99C1B33E701240CAD5F5D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:882>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:883>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:885>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_3;
+		L_3 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_4 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_4);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_5;
+		L_5 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_4, NULL);
+		NullCheck(L_5);
+		bool L_6;
+		L_6 = BaseTask_get_IsActive_m7714B8B535668153DBDF1A3F51320910888FD624_inline(L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* L_7 = __this->___targetStorage;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = BuildingBehavior_get_IsOperational_mCD29457BA7845BB05296AF5738953DF18129895E_inline(L_7, NULL);
+		if (L_8)
+		{
+			goto IL_0046;
+		}
+	}
+
+IL_003f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:887>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:888>
+		return;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:891>
+		ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* L_9 = __this->___targetStorage;
+		NullCheck(L_9);
+		ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20* L_10;
+		L_10 = ResourceConverterBuildingBehavior_get_InStorage_mCB3979B49D3E8E907D69FE9B88B9023F5BE59079_inline(L_9, NULL);
+		NullCheck(L_10);
+		bool L_11;
+		L_11 = VirtualFuncInvoker0< bool >::Invoke(28, L_10);
+		if (!L_11)
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:893>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:895>
+		return;
+	}
+
+IL_005f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:898>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_12 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_12);
+		HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08* L_13;
+		L_13 = HelperBehavior_get_Inventory_m1CA7B5DADEE6CF7B9C12D72893E85D5FDE00C268_inline(L_12, NULL);
+		ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* L_14 = __this->___targetStorage;
+		NullCheck(L_14);
+		ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20* L_15;
+		L_15 = ResourceConverterBuildingBehavior_get_InStorage_mCB3979B49D3E8E907D69FE9B88B9023F5BE59079_inline(L_14, NULL);
+		NullCheck(L_15);
+		List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* L_16;
+		L_16 = ResourceTaker_1_get_RequiredResources_mB42B22B5152AE9F0BFB99C1B33E701240CAD5F5D_inline(L_15, ResourceTaker_1_get_RequiredResources_mB42B22B5152AE9F0BFB99C1B33E701240CAD5F5D_RuntimeMethod_var);
+		NullCheck(L_13);
+		bool L_17;
+		L_17 = HelperInventory_HasResource_m3FF5C997FEFF392521930A4E1F8C217ACDE8A66A(L_13, L_16, NULL);
+		if (L_17)
+		{
+			goto IL_0088;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:900>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:902>
+		return;
+	}
+
+IL_0088:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:905>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_18 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_18);
+		float L_19;
+		L_19 = HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline(L_18, NULL);
+		float L_20 = __this->___lastDeliveryTime;
+		if ((!(((float)L_19) > ((float)L_20))))
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:907>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_21 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_21);
+		float L_22;
+		L_22 = HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline(L_21, NULL);
+		__this->___lastDeliveryTime = L_22;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:909>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_00b2:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:912>
+		bool L_23 = __this->___storageReached;
+		if (L_23)
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_24 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_24);
+		bool L_25;
+		L_25 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_24, NULL);
+		if (L_25)
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:914>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:916>
+		return;
+	}
+}
+// Method Definition Index: 50526
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConverterStoringState_OnExit_m7139D746F6422934C5540701A5A214981F1120C5 (ConverterStoringState_t5DA11985F4C9CE24869AA22B917E3324F74FBB65* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:920>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:922>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_1 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_1);
+		HelperBehavior_UnlinkActiveTask_m2D8F14083B8124DD363B3DEC0556ACC00BAA04C2(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:923>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 50527
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BuildingState_get_MaxDuration_mC1264672B3095442077514DC8E75CB40D458E27F (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:934>
+		return (20.0f);
+	}
+}
+// Method Definition Index: 50528
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildingState__ctor_mC3738454186810A33A80AD9700637AC3202D5380 (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* ___0_helperBehavior, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:936>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_0 = ___0_helperBehavior;
+		HelperStateBehavior__ctor_m1263879ED89704FC14EE65D2232B372ECF7541E8(__this, L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:939>
+		return;
+	}
+}
+// Method Definition Index: 50529
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildingState_OnEnter_m6D833C4A8F895EBE28204E9BE0DB5ED73CF3B332 (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BuildingState_OnBuildingReached_m3E93C0F820419D76AABF5A788401D63D2736867B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5* V_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:943>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:944>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_1 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_1);
+		HelperBehavior_StopSnapping_mD7BDD72CCDF897153B5CB3EDF9243E650CDFA813(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:946>
+		__this->___isBuilding = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:948>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_3;
+		L_3 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_2, NULL);
+		V_0 = ((ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5*)IsInstSealed((RuntimeObject*)L_3, ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5_il2cpp_TypeInfo_var));
+		ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5* L_4 = V_0;
+		if (L_4)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:950>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:952>
+		return;
+	}
+
+IL_0038:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:955>
+		ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5* L_5 = V_0;
+		NullCheck(L_5);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_6;
+		L_6 = ConstructionTask_get_ConstructionPointBehavior_m2B57930062B8B0B7C52509A18BF09D8C287575A7_inline(L_5, NULL);
+		__this->___targetConstructionPoint = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___targetConstructionPoint), (void*)L_6);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:956>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_7 = __this->___targetConstructionPoint;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = ConstructionPointBehavior_get_HitsMade_m77DB39EE00680227DA8496EF68955E8D97C567FA(L_7, NULL);
+		__this->___lastHitsMade = L_8;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:958>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_9 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_10 = __this->___targetConstructionPoint;
+		NullCheck(L_9);
+		HelperBehavior_SetTargetHitableObject_m4291DFE32BEB84BAEA4D3BC779F5B7176BED28D5(L_9, L_10, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:960>
+		bool L_11;
+		L_11 = BuildingState_MoveToApproachPosition_m51BF4AD0B7FC235234C34ADAC2CDC5FFF01814BE(__this, NULL);
+		if (L_11)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:962>
+		VirtualActionInvoker0::Invoke(16, __this);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:964>
+		return;
+	}
+
+IL_0075:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:967>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_12 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_13 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_13, __this, (intptr_t)((void*)BuildingState_OnBuildingReached_m3E93C0F820419D76AABF5A788401D63D2736867B_RuntimeMethod_var), NULL);
+		NullCheck(L_12);
+		NavMeshAgentBehaviour_add_PathFinished_mC1B834FF674CDB6540BAD2E96BD01B5BB619B519(L_12, L_13, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:968>
+		return;
+	}
+}
+// Method Definition Index: 50530
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BuildingState_MoveToApproachPosition_m51BF4AD0B7FC235234C34ADAC2CDC5FFF01814BE (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	float V_6 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:972>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_0 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:974>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___targetConstructionPoint;
+		NullCheck(L_3);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_4;
+		L_4 = ConstructionPointBehavior_get_BoxCollider_m687CB2847EFD8B2F1320158EE654D97219A09B9B_inline(L_3, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = V_0;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Collider_ClosestPoint_mFFF9B6F6CF9F18B22B325835A3E2E78A1C03BFCB(L_4, L_5, NULL);
+		V_1 = L_6;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:976>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_7, L_8, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = CoreExtensions_SetY_mAD1768992419E2D23A633FB5213E02DB54E23FCC(L_9, (0.0f), NULL);
+		V_7 = L_10;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_7), NULL);
+		V_2 = L_11;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:977>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		bool L_14;
+		L_14 = Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline(L_12, L_13, NULL);
+		if (!L_14)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:978>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_0;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_16 = __this->___targetConstructionPoint;
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_16, NULL);
+		NullCheck(L_17);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_17, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_15, L_18, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = CoreExtensions_SetY_mAD1768992419E2D23A633FB5213E02DB54E23FCC(L_19, (0.0f), NULL);
+		V_7 = L_20;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_7), NULL);
+		V_2 = L_21;
+	}
+
+IL_0075:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:979>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		bool L_24;
+		L_24 = Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline(L_22, L_23, NULL);
+		if (!L_24)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:980>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_25 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_25);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
+		L_26 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_25, NULL);
+		NullCheck(L_26);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_26, NULL);
+		V_2 = L_27;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:982>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_0;
+		float L_30 = L_29.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
+		L_31 = CoreExtensions_SetY_mAD1768992419E2D23A633FB5213E02DB54E23FCC(L_28, L_30, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_32, (0.5f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+		L_34 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_31, L_33, NULL);
+		V_3 = L_34;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:984>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_35 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = V_3;
+		NullCheck(L_35);
+		bool L_37;
+		L_37 = NavMeshAgentBehaviour_TrySnapToNavMesh_m2EC22B759718F332F33DA45B9CF1FF6E91F88056(L_35, L_36, (&V_4), NULL);
+		if (!L_37)
+		{
+			goto IL_00de;
+		}
+	}
+	{
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_38 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_39 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)1);
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_40 = L_39;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = V_4;
+		NullCheck(L_40);
+		(L_40)->SetAt(static_cast<il2cpp_array_size_t>(0), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_41);
+		NullCheck(L_38);
+		bool L_42;
+		L_42 = NavMeshAgentBehaviour_SetWaypoints_m4BC339EC82D6CD8FFA305011E29F73F158C37374(L_38, L_40, NULL);
+		if (!L_42)
+		{
+			goto IL_00de;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:985>
+		return (bool)1;
+	}
+
+IL_00de:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:987>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_43 = __this->___targetConstructionPoint;
+		NullCheck(L_43);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_44;
+		L_44 = ConstructionPointBehavior_get_BoxCollider_m687CB2847EFD8B2F1320158EE654D97219A09B9B_inline(L_43, NULL);
+		NullCheck(L_44);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_45;
+		L_45 = Collider_get_bounds_mCC32F749590E9A85C7930E5355661367F78E4CB4(L_44, NULL);
+		V_8 = L_45;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46;
+		L_46 = Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline((&V_8), NULL);
+		V_5 = L_46;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:988>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = V_5;
+		float L_48 = L_47.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49 = V_5;
+		float L_50 = L_49.___z;
+		float L_51;
+		L_51 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_48, L_50, NULL);
+		V_6 = ((float)il2cpp_codegen_add(L_51, (0.5f)));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:990>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_52 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_53 = __this->___targetConstructionPoint;
+		NullCheck(L_53);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54;
+		L_54 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_53, NULL);
+		NullCheck(L_54);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55;
+		L_55 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_54, NULL);
+		float L_56 = V_6;
+		NullCheck(L_52);
+		bool L_57;
+		L_57 = NavMeshAgentBehaviour_MoveToTarget_m303AE31C160925E6A3A83B29D53E736572E0AD4C(L_52, L_55, L_56, NULL);
+		return L_57;
+	}
+}
+// Method Definition Index: 50531
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildingState_OnBuildingReached_m3E93C0F820419D76AABF5A788401D63D2736867B (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:995>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___targetConstructionPoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_00a2;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:997>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___targetConstructionPoint;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = ConstructionPointBehavior_get_IsBuilt_m7C4597CE198DC2897754F35FE0AE2F918D5FFA34(L_2, NULL);
+		if (L_3)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:999>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = __this->___targetConstructionPoint;
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_5 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_5);
+		HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D* L_6;
+		L_6 = HelperBehavior_get_Graphics_m84B3C88E257D771B56496B1BB92D40933B0D9995(L_5, NULL);
+		NullCheck(L_6);
+		Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* L_7;
+		L_7 = CharacterGraphics_get_InteractionAnimations_mB3EA4E1E428E8A63C645BFA21D536306D9B32A16_inline(L_6, NULL);
+		NullCheck(L_4);
+		VirtualActionInvoker1< Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* >::Invoke(21, L_4, L_7);
+	}
+
+IL_0039:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1002>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_8 = __this->___targetConstructionPoint;
+		NullCheck(L_8);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_8, NULL);
+		NullCheck(L_9);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_9, NULL);
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_11 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_11);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_11, NULL);
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_10, L_13, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = CoreExtensions_SetY_mAD1768992419E2D23A633FB5213E02DB54E23FCC(L_14, (0.0f), NULL);
+		V_1 = L_15;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_1), NULL);
+		V_0 = L_16;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1004>
+		float L_17;
+		L_17 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_0), NULL);
+		float L_18 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___Epsilon;
+		if ((!(((float)L_17) > ((float)L_18))))
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1005>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_19 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_19);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
+		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_19, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_0;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_22;
+		L_22 = Quaternion_LookRotation_mDB2CCA75B8E1AB98104F2A6E1A1EA57D0D1298D7_inline(L_21, NULL);
+		NullCheck(L_20);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_20, L_22, NULL);
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1007>
+		__this->___isBuilding = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1009>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_00a2:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1011>
+		return;
+	}
+}
+// Method Definition Index: 50532
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildingState_OnTick_m298337665CD9280A7A67F64C7E35181BB25A226D (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateBehavior_1_get_Target_mD310E45953979A6CED0E47A8522A59AA86D3EEFC_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1015>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1016>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1018>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2;
+		L_2 = StateBehavior_1_get_Target_mD310E45953979A6CED0E47A8522A59AA86D3EEFC_inline(__this, StateBehavior_1_get_Target_mD310E45953979A6CED0E47A8522A59AA86D3EEFC_RuntimeMethod_var);
+		NullCheck(L_2);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_3;
+		L_3 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_4;
+		L_4 = StateBehavior_1_get_Target_mD310E45953979A6CED0E47A8522A59AA86D3EEFC_inline(__this, StateBehavior_1_get_Target_mD310E45953979A6CED0E47A8522A59AA86D3EEFC_RuntimeMethod_var);
+		NullCheck(L_4);
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_5;
+		L_5 = HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline(L_4, NULL);
+		NullCheck(L_5);
+		bool L_6;
+		L_6 = BaseTask_get_IsActive_m7714B8B535668153DBDF1A3F51320910888FD624_inline(L_5, NULL);
+		if (L_6)
+		{
+			goto IL_0039;
+		}
+	}
+
+IL_0032:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1020>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1022>
+		return;
+	}
+
+IL_0039:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1025>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_7 = __this->___targetConstructionPoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_8)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_9 = __this->___targetConstructionPoint;
+		NullCheck(L_9);
+		bool L_10;
+		L_10 = ConstructionPointBehavior_get_IsBuilt_m7C4597CE198DC2897754F35FE0AE2F918D5FFA34(L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1027>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1029>
+		return;
+	}
+
+IL_005b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1032>
+		bool L_11 = __this->___isBuilding;
+		if (L_11)
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_12 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_12);
+		bool L_13;
+		L_13 = NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline(L_12, NULL);
+		if (L_13)
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1034>
+		StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723(__this, StateBehavior_1_InvokeOnFinished_m0D10968CFA8AE99E3A24327D0FF52C120EA2C723_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1036>
+		return;
+	}
+
+IL_0077:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1039>
+		bool L_14 = __this->___isBuilding;
+		if (!L_14)
+		{
+			goto IL_00c8;
+		}
+	}
+	{
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_15 = __this->___targetConstructionPoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_16;
+		L_16 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_16)
+		{
+			goto IL_00c8;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1041>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_17 = __this->___targetConstructionPoint;
+		NullCheck(L_17);
+		int32_t L_18;
+		L_18 = ConstructionPointBehavior_get_HitsMade_m77DB39EE00680227DA8496EF68955E8D97C567FA(L_17, NULL);
+		int32_t L_19 = __this->___lastHitsMade;
+		if ((((int32_t)L_18) <= ((int32_t)L_19)))
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1043>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_20 = __this->___targetConstructionPoint;
+		NullCheck(L_20);
+		int32_t L_21;
+		L_21 = ConstructionPointBehavior_get_HitsMade_m77DB39EE00680227DA8496EF68955E8D97C567FA(L_20, NULL);
+		__this->___lastHitsMade = L_21;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1045>
+		HelperStateBehavior_KeepAlive_mC542821DF6B65E3D4D919B3CB9917944039E2501(__this, NULL);
+	}
+
+IL_00b7:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1048>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_22 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_23 = __this->___targetConstructionPoint;
+		NullCheck(L_22);
+		HelperBehavior_SnapToHittable_m1679A44964F3FC172FC8406F38B0309672795185(L_22, L_23, NULL);
+	}
+
+IL_00c8:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1050>
+		return;
+	}
+}
+// Method Definition Index: 50533
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BuildingState_OnExit_m8B636B2EDC6E90F741F7C9C6008922C7DC970125 (BuildingState_t2F8D5921E3503D746BBC437D8BA1EFE8022C2140* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1054>
+		NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* L_0 = ((HelperStateBehavior_t327D98972494E3B188A8D9E5E06EA5B709364CCC*)__this)->___navMeshAgent;
+		NullCheck(L_0);
+		NavMeshAgentBehaviour_Stop_m7D3378047473D5719DB905C206858E9778046DA0(L_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1056>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_1 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_1);
+		HelperBehavior_StopSnapping_mD7BDD72CCDF897153B5CB3EDF9243E650CDFA813(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1058>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_2 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_2);
+		HelperGraphics_t5A7825C04565286FEFFD7F72A544D7FCA54BE14D* L_3;
+		L_3 = HelperBehavior_get_Graphics_m84B3C88E257D771B56496B1BB92D40933B0D9995(L_2, NULL);
+		NullCheck(L_3);
+		Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* L_4;
+		L_4 = CharacterGraphics_get_InteractionAnimations_mB3EA4E1E428E8A63C645BFA21D536306D9B32A16_inline(L_3, NULL);
+		NullCheck(L_4);
+		Interaction_Disable_m40730C4406227ED0D7A868893E6DE6CBBED7B6B7(L_4, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1060>
+		HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* L_5 = ((StateBehavior_1_t28904073BAF50F9D1AA5DC71D16141E205FEAD0B*)__this)->___target;
+		NullCheck(L_5);
+		HelperBehavior_UnlinkActiveTask_m2D8F14083B8124DD363B3DEC0556ACC00BAA04C2(L_5, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1062>
+		__this->___isBuilding = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperStateMachine.cs:1063>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 44457
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* HelperBehavior_get_ActiveTask_m5B033BC150904DFAC8057D481909CA087BB50625_inline (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperBehavior.cs:183>
+		BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* L_0 = __this->___activeTask;
+		return L_0;
+	}
+}
+// Method Definition Index: 44413
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* GatheringTask_get_ResourceSource_m1CB1A96E1760E2E2DDA729599F4A56665B144314_inline (GatheringTask_tB23F29B0E3DACCF6C9552A485FC9B17FC33E8521* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/GatheringTask.cs:9>
+		ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* L_0 = __this->___resourceSource;
+		return L_0;
+	}
+}
+// Method Definition Index: 46839
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ResourceSourceBehavior_get_Health_m834B4F994655211ED650EF12696E89C908D2A34D_inline (ResourceSourceBehavior_t33B0184596AC64C414B845B70E1A3BE4E1C1778B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Drop/ResourceSourceBehavior.cs:57>
+		float L_0 = __this->___U3CHealthU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 44365
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float BaseTask_get_OffsetRadius_m3F0987A22FCF0F5A64CB36351A1372D4CA8CD24E_inline (BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/BaseTask.cs:25>
+		float L_0 = __this->___offsetRadius;
+		return L_0;
+	}
+}
+// Method Definition Index: 52875
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		V_2 = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		float L_12 = V_0;
+		float L_13 = V_0;
+		float L_14 = V_1;
+		float L_15 = V_1;
+		float L_16 = V_2;
+		float L_17 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_18;
+		L_18 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_12, L_13)), ((float)il2cpp_codegen_multiply(L_14, L_15)))), ((float)il2cpp_codegen_multiply(L_16, L_17))))));
+		V_3 = ((float)L_18);
+		goto IL_0040;
+	}
+
+IL_0040:
+	{
+		float L_19 = V_3;
+		return L_19;
+	}
+}
+// Method Definition Index: 48661
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* CharacterGraphics_get_InteractionAnimations_mB3EA4E1E428E8A63C645BFA21D536306D9B32A16_inline (CharacterGraphics_t76FB754DA70BB84017CEC20FEA2EC8E79BEC32D9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Player/CharacterGraphics.cs:13>
+		Interaction_tAA8B673D00C714900E39A9E10D654C30734F89F0* L_0 = __this->___interactionAnimations;
+		return L_0;
+	}
+}
+// Method Definition Index: 44616
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshAgentBehaviour_get_IsMoving_mAC08A1171E8CC2FD8EC100F940860F6193BDA6FE_inline (NavMeshAgentBehaviour_tD06AFA5A123523AFB63AB952100FB6F6725296A4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/NavMeshAgentBehaviour.cs:19>
+		bool L_0 = __this->___isMoving;
+		return L_0;
+	}
+}
+// Method Definition Index: 46427
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* StoreResourcesTask_get_StorageBuildingBehavior_m526E7A0D6E4593C2D33D481EC97107A2601679CD_inline (StoreResourcesTask_tE153CC8121590BA7B21F6776DD04AB16B86E21AB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/StoreResourcesTask.cs:11>
+		ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* L_0 = __this->___storageBuildingBehavior;
+		return L_0;
+	}
+}
+// Method Definition Index: 44462
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float HelperBehavior_get_LastTimeResourceGiven_m37AEFCA3CC9E00E2C21353976D58271F593AECEB_inline (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperBehavior.cs:198>
+		float L_0 = __this->___U3CLastTimeResourceGivenU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 46227
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935* ResourceStorageBuildingBehavior_get_Storage_mDCC343457658582BD5AC6DEBB921AD873E2601FA_inline (ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/ResourceStorageBuildingBehavior.cs:18>
+		SimpleResourceStorageBehavior_tCCB9B861F49F3288F0769660C8ACC3A7C73CA935* L_0 = __this->___storage;
+		return L_0;
+	}
+}
+// Method Definition Index: 52893
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 44363
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BaseTask_get_IsActive_m7714B8B535668153DBDF1A3F51320910888FD624_inline (BaseTask_t506A448145D9BC518777F7620EC81045DE8CE32A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/BaseTask.cs:15>
+		bool L_0 = __this->___isActive;
+		return L_0;
+	}
+}
+// Method Definition Index: 45790
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BuildingBehavior_get_IsOperational_mCD29457BA7845BB05296AF5738953DF18129895E_inline (BuildingBehavior_t14E0386FEF8304FE27335761D2C9096970A27A8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/BuildingBehavior.cs:56>
+		bool L_0 = __this->___U3CIsOperationalU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 44440
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08* HelperBehavior_get_Inventory_m1CA7B5DADEE6CF7B9C12D72893E85D5FDE00C268_inline (HelperBehavior_t94459304DE4CA001861E3557B9B051F9B928AFD7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/AI/Bot/HelperBehavior.cs:131>
+		HelperInventory_t78BC2283F4571FCCEA4465AD7064B4D4C69DAA08* L_0 = __this->___inventory;
+		return L_0;
+	}
+}
+// Method Definition Index: 46226
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ResourceStorageBuildingBehavior_get_StoredResources_mCE15585FDCD0E0FA584530EC76E10B161725E2B0_inline (ResourceStorageBuildingBehavior_tD7649108DC6471C199587FB44DFFE0C2D0586FFA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/ResourceStorageBuildingBehavior.cs:12>
+		List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* L_0 = __this->___storedResources;
+		return L_0;
+	}
+}
+// Method Definition Index: 46051
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* ConverterStoringTask_get_ResourceConverter_m5F280B9A5F718AE6E8193F2BC40BC7E4DAFD1EF6_inline (ConverterStoringTask_t2612260CDB69BAA73611220453D3E92FE9C59947* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/ConverterStoringTask.cs:8>
+		ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* L_0 = __this->___resourceConverter;
+		return L_0;
+	}
+}
+// Method Definition Index: 45872
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20* ResourceConverterBuildingBehavior_get_InStorage_mCB3979B49D3E8E907D69FE9B88B9023F5BE59079_inline (ResourceConverterBuildingBehavior_tD0E268ED22E045F2BEAFCEA5E71A3F71E5649882* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/Converter/ResourceConverterBuildingBehavior.cs:26>
+		ComplexResourceStorageBehavior_t3C2142EB2B64844E4961AC3CDD2B76CBD6634F20* L_0 = __this->___inStorage;
+		return L_0;
+	}
+}
+// Method Definition Index: 46042
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* ConstructionTask_get_ConstructionPointBehavior_m2B57930062B8B0B7C52509A18BF09D8C287575A7_inline (ConstructionTask_t0774508388597C8C3A8269A26B43C0112EB5ADD5* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/ConstructionTask.cs:10>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPointBehavior;
+		return L_0;
+	}
+}
+// Method Definition Index: 46021
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ConstructionPointBehavior_get_BoxCollider_m687CB2847EFD8B2F1320158EE654D97219A09B9B_inline (ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/ConstructionPointBehavior.cs:63>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = __this->___boxCollider;
+		return L_0;
+	}
+}
+// Method Definition Index: 52894
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 52869
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 52884
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 52899
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	bool V_4 = false;
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		V_2 = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		float L_12 = V_0;
+		float L_13 = V_0;
+		float L_14 = V_1;
+		float L_15 = V_1;
+		float L_16 = V_2;
+		float L_17 = V_2;
+		V_3 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_12, L_13)), ((float)il2cpp_codegen_multiply(L_14, L_15)))), ((float)il2cpp_codegen_multiply(L_16, L_17))));
+		float L_18 = V_3;
+		V_4 = (bool)((((float)L_18) < ((float)(9.99999944E-11f)))? 1 : 0);
+		goto IL_0043;
+	}
+
+IL_0043:
+	{
+		bool L_19 = V_4;
+		return L_19;
+	}
+}
+// Method Definition Index: 52896
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 51347
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Extents;
+		return L_0;
+	}
+}
+// Method Definition Index: 52969
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float G_B3_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		G_B3_0 = L_2;
+		goto IL_0009;
+	}
+
+IL_0008:
+	{
+		float L_3 = ___0_a;
+		G_B3_0 = L_3;
+	}
+
+IL_0009:
+	{
+		V_0 = G_B3_0;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		float L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 52879
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
+	}
+}
+// Method Definition Index: 52921
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mDB2CCA75B8E1AB98104F2A6E1A1EA57D0D1298D7_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		V_0 = L_0;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1;
+		L_1 = Quaternion_Internal_LookRotation_m489E6A5E916949FFE91C0B11A60C6016D996C1E0((&___0_forward), (&V_0), NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 47634
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* ResourceTaker_1_get_ResourceTakingPoint_mE5DFD0E547F19D47680D906CA2EF046219A7E98F_gshared_inline (ResourceTaker_1_t7DE2651842E3BC630FE408F0C056BC2C088959DB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Ground/ResourceTaker.cs:16>
+		ResourceTakingPointBehavior_tDDF73300ED2681D787172C655B218E2E9EAF29CB* L_0 = __this->___resourceTakingPoint;
+		return L_0;
+	}
+}
+// Method Definition Index: 47636
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* ResourceTaker_1_get_RequiredResources_mF4078CAFC6E35279E8B5B3279A088285EC978BD1_gshared_inline (ResourceTaker_1_t7DE2651842E3BC630FE408F0C056BC2C088959DB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Ground/ResourceTaker.cs:23>
+		List_1_t1B716E3608C05957BC1CE65BDE87DE2F9A33639E* L_0 = __this->___U3CRequiredResourcesU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 48991
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* StateBehavior_1_get_Target_m407D300543950A97F0251436A154952ECF130313_gshared_inline (StateBehavior_1_t1AFC48A19B08A54E2FE76B30FB0FB3577BD8CFE4* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/StateBehavior.cs:8>
+		RuntimeObject* L_0 = __this->___target;
+		return L_0;
+	}
+}
+// Method Definition Index: 52867
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		V_0 = L_1;
+		float L_2 = V_0;
+		if ((((float)L_2) > ((float)(9.99999975E-06f))))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		G_B3_0 = L_3;
+		goto IL_004d;
+	}
+
+IL_0017:
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_value;
+		float L_5 = L_4->___x;
+		float L_6 = V_0;
+		(&V_1)->___x = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = ___0_value;
+		float L_8 = L_7->___y;
+		float L_9 = V_0;
+		(&V_1)->___y = ((float)(L_8/L_9));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___0_value;
+		float L_11 = L_10->___z;
+		float L_12 = V_0;
+		(&V_1)->___z = ((float)(L_11/L_12));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		G_B3_0 = L_13;
+	}
+
+IL_004d:
+	{
+		V_2 = G_B3_0;
+		goto IL_0050;
+	}
+
+IL_0050:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_2;
+		return L_14;
+	}
+}
+// Method Definition Index: 52888
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 52877
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_6;
+		L_6 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))))));
+		return ((float)L_6);
+	}
+}
