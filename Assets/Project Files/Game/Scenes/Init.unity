@@ -13,7 +13,7 @@ OcclusionCullingSettings:
 --- !u!104 &2
 RenderSettings:
   m_ObjectHideFlags: 0
-  serializedVersion: 9
+  serializedVersion: 10
   m_Fog: 0
   m_FogColor: {r: 0.53459114, g: 0.83950037, b: 1, a: 1}
   m_FogMode: 1
@@ -42,8 +42,8 @@ RenderSettings:
 --- !u!157 &3
 LightmapSettings:
   m_ObjectHideFlags: 0
-  serializedVersion: 12
-  m_GIWorkflowMode: 1
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
   m_GISettings:
     serializedVersion: 2
     m_BounceScale: 1
@@ -66,9 +66,6 @@ LightmapSettings:
     m_LightmapParameters: {fileID: 0}
     m_LightmapsBakeMode: 1
     m_TextureCompression: 1
-    m_FinalGather: 0
-    m_FinalGatherFiltering: 1
-    m_FinalGatherRayCount: 256
     m_ReflectionCompression: 2
     m_MixedBakeMode: 2
     m_BakeBackend: 1
@@ -234,6 +231,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: Initializer
       objectReference: {fileID: 0}
+    - target: {fileID: 5444346140921587733, guid: d10ab2178ab6ad54c9c243f98e858184,
+        type: 3}
+      propertyPath: umpDebugMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5444346140921587733, guid: d10ab2178ab6ad54c9c243f98e858184,
+        type: 3}
+      propertyPath: umpDebugGeography
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6912779677322656958, guid: d10ab2178ab6ad54c9c243f98e858184, type: 3}
     m_RemovedGameObjects: []
@@ -320,6 +327,38 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Loading Graphics
+      objectReference: {fileID: 0}
+    - target: {fileID: 2083811257381067676, guid: 3e955f326975d1e42a7c038370e693db,
+        type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee,
+        type: 2}
+    - target: {fileID: 2083811257381067676, guid: 3e955f326975d1e42a7c038370e693db,
+        type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 2083811257381067676, guid: 3e955f326975d1e42a7c038370e693db,
+        type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
+    - target: {fileID: 6330553996242353092, guid: 3e955f326975d1e42a7c038370e693db,
+        type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee,
+        type: 2}
+    - target: {fileID: 6330553996242353092, guid: 3e955f326975d1e42a7c038370e693db,
+        type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 6330553996242353092, guid: 3e955f326975d1e42a7c038370e693db,
+        type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

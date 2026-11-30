@@ -12,8 +12,8 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: Survivel Island
-  productName: Survivel Island
+  companyName: OHM interactive
+  productName: 'Survival Island: Adventure'
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.12156863, g: 0.12156863, b: 0.1254902, a: 1}
@@ -144,7 +144,7 @@ PlayerSettings:
   loadStoreDebugModeEnabled: 0
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
-  bundleVersion: 1.0.0
+  bundleVersion: 1.0
   preloadedAssets:
   - {fileID: -944628639613478452, guid: 3e66fc8a63b337d478bdc80319233401, type: 3}
   - {fileID: 11400000, guid: ce10a941858183b4490f5d437afa5066, type: 2}
@@ -169,7 +169,7 @@ PlayerSettings:
   androidMaxAspectRatio: 2.4
   androidMinAspectRatio: 1
   applicationIdentifier:
-    Android: com.SurvivelIsland.SurvivelIsland
+    Android: com.ohminteractive.survivalisland
     Standalone: com.Default-Company.Survival-Island
     iPhone: com.DefaultCompany.test-island
   buildNumber:
@@ -177,7 +177,7 @@ PlayerSettings:
     VisionOS: 0
     iPhone: 0
     tvOS: 0
-  overrideDefaultApplicationIdentifier: 0
+  overrideDefaultApplicationIdentifier: 1
   AndroidBundleVersionCode: 1
   AndroidMinSdkVersion: 25
   AndroidTargetSdkVersion: 0
@@ -262,20 +262,20 @@ PlayerSettings:
   clonedFromGUID: 87ce742c61646b144878a55f2521d388
   templatePackageId: 
   templateDefaultScene: 
-  useCustomMainManifest: 1
+  useCustomMainManifest: 0
   useCustomLauncherManifest: 0
-  useCustomMainGradleTemplate: 0
+  useCustomMainGradleTemplate: 1
   useCustomLauncherGradleManifest: 0
   useCustomBaseGradleTemplate: 0
-  useCustomGradlePropertiesTemplate: 0
-  useCustomGradleSettingsTemplate: 0
+  useCustomGradlePropertiesTemplate: 1
+  useCustomGradleSettingsTemplate: 1
   useCustomProguardFile: 0
   AndroidTargetArchitectures: 2
   AndroidAllowedArchitectures: -13
   AndroidSplashScreenScale: 0
   androidSplashScreen: {fileID: 0}
-  AndroidKeystoreName: 
-  AndroidKeyaliasName: 
+  AndroidKeystoreName: '{inproject}: Keystore/user.keystore'
+  AndroidKeyaliasName: key
   AndroidEnableArmv9SecurityFeatures: 0
   AndroidEnableArm64MTE: 0
   AndroidBuildApkPerCpuArchitecture: 0
@@ -287,7 +287,7 @@ PlayerSettings:
   AndroidEnableTango: 0
   androidEnableBanner: 1
   androidUseLowAccuracyLocation: 0
-  androidUseCustomKeystore: 0
+  androidUseCustomKeystore: 1
   m_AndroidBanners:
   - width: 320
     height: 180
@@ -802,7 +802,7 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Android: UNITY_POST_PROCESSING_STACK_V2;MODULE_INPUT_SYSTEM;MODULE_TMP;MODULE_ADS;MODULE_HAPTIC;MODULE_CURVE;MODULE_LEVELPLAY;LEVELPLAY_DEPENDENCIES_INSTALLED;URP_COMPATIBILITY_MODE;UNITY_MCP_READY;UNITY_MCP_DEPS_3
+    Android: UNITY_POST_PROCESSING_STACK_V2;MODULE_INPUT_SYSTEM;MODULE_TMP;MODULE_ADS;MODULE_HAPTIC;MODULE_CURVE;MODULE_LEVELPLAY;LEVELPLAY_DEPENDENCIES_INSTALLED;URP_COMPATIBILITY_MODE;MODULE_ADMOB;UNITY_MCP_READY;UNITY_MCP_DEPS_3
     EmbeddedLinux: UNITY_POST_PROCESSING_STACK_V2;UNITY_MCP_READY;UNITY_MCP_DEPS_3
     GameCoreScarlett: UNITY_POST_PROCESSING_STACK_V2;UNITY_MCP_READY;UNITY_MCP_DEPS_3
     GameCoreXboxOne: UNITY_POST_PROCESSING_STACK_V2;UNITY_MCP_READY;UNITY_MCP_DEPS_3

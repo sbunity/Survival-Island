@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Ads Settings
   m_EditorClassIdentifier: 
   activeProvider: LevelPlay
-  debugMode: 1
+  debugMode: 0
   testDevices:
   - 91687A6357C9E0169C1471C98D0237EB
   loadAdsOnStart: 1
@@ -31,7 +31,7 @@ MonoBehaviour:
   - rid: 4891284891244077057
   - rid: 4891284891244077058
   - rid: 4891284891244077059
-  privacyLink: https://wmelongames.com/privacy
+  privacyLink: https://openhorizonsmedia.co/privacy-survival-island
   termsOfUseLink: 
   references:
     version: 2
@@ -43,15 +43,15 @@ MonoBehaviour:
     - rid: 4891284891244077057
       type: {class: AdMobContainer, ns: Watermelon, asm: Assembly-CSharp}
       data:
-        androidAppId: ca-app-pub-3940256099942544~3347511713
+        androidAppId: ca-app-pub-1118450594881257~3915067886
         iosAppId: ca-app-pub-3940256099942544~3347511713
-        androidBannerID: ca-app-pub-3940256099942544/6300978111
+        androidBannerID: ca-app-pub-1118450594881257/7963938192
         iOSBannerID: ca-app-pub-3940256099942544/2934735716
-        androidInterstitialID: ca-app-pub-3940256099942544/1033173712
+        androidInterstitialID: ca-app-pub-1118450594881257/2143655362
         iOSInterstitialID: ca-app-pub-3940256099942544/4411468910
-        androidRewardedVideoID: ca-app-pub-3940256099942544/5224354917
+        androidRewardedVideoID: ca-app-pub-1118450594881257/5202043489
         iOSRewardedVideoID: ca-app-pub-3940256099942544/1712485313
-        useAppOpenAd: 1
+        useAppOpenAd: 0
         androidAppOpenAdID: ca-app-pub-3940256099942544/9257395921
         iOSAppOpenAdID: ca-app-pub-3940256099942544/5575463023
         appOpenAdExpirationHoursTime: 4

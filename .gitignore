@@ -108,3 +108,8 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Android release signing keystore — never commit a real signing key
+/Keystore/
+*.keystore
+*.jks
