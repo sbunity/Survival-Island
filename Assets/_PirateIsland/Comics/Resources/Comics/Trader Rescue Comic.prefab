@@ -675,7 +675,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 4
-  m_AspectRatio: 1.7964913
+  m_AspectRatio: 1.8028169
 --- !u!1 &1303495410352207044
 GameObject:
   m_ObjectHideFlags: 0
@@ -1110,6 +1110,7 @@ GameObject:
   - component: {fileID: 7761343386423310574}
   - component: {fileID: 4739188329837940201}
   - component: {fileID: 9115160817084139665}
+  - component: {fileID: 6106138343051271090}
   m_Layer: 0
   m_Name: Panel t10
   m_TagString: Untagged
@@ -1170,6 +1171,27 @@ MonoBehaviour:
   hiddenScale: 0.94
   artStartScale: 1.06
   artSettleDuration: 6
+--- !u!114 &6106138343051271090
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3019072217687950279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: 5275abf9b990a8f48a05cc48dbdc992f, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.59310347
+      y: 0.0543131
+      width: 0.40689656
+      height: 0.62619805
 --- !u!1 &3220153654696871261
 GameObject:
   m_ObjectHideFlags: 0
@@ -1702,7 +1724,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 4
-  m_AspectRatio: 0.92743224
+  m_AspectRatio: 0.92651755
 --- !u!1 &5200752790214392927
 GameObject:
   m_ObjectHideFlags: 0
@@ -1789,6 +1811,7 @@ GameObject:
   - component: {fileID: 8226566324159374695}
   - component: {fileID: 5991987980824877203}
   - component: {fileID: 8098713764507231476}
+  - component: {fileID: 3424791289436237800}
   m_Layer: 0
   m_Name: Panel t09
   m_TagString: Untagged
@@ -1851,6 +1874,27 @@ MonoBehaviour:
   hiddenScale: 0.94
   artStartScale: 1.06
   artSettleDuration: 6
+--- !u!114 &3424791289436237800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5289846154162107055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: 9da13beffb223e740a8458df778a4a53, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.13541667
+      y: 0
+      width: 0.40104166
+      height: 0.8967136
 --- !u!1 &6901127062111829312
 GameObject:
   m_ObjectHideFlags: 0
@@ -1861,6 +1905,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8969750412547493301}
   - component: {fileID: 408358005979513401}
+  - component: {fileID: 913815435286289202}
   m_Layer: 0
   m_Name: Trader Rescue Comic
   m_TagString: Untagged
@@ -1914,6 +1959,21 @@ MonoBehaviour:
   holdAfterPage: 0.8
   pageTransitionDuration: 0.45
   pageTransitionOffset: 400
+--- !u!114 &913815435286289202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6901127062111829312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 985ae96db04f8f74f86e25cb7c84b3d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicSkinSet
+  baseSkin: 38ef8571-0e7d-4926-88db-fcb5a8892adb
+  allowedSkins:
+  - 290f3b81-10cd-4681-9d75-a93871a9bc58
 --- !u!1 &6903358583211981913
 GameObject:
   m_ObjectHideFlags: 0
@@ -2315,6 +2375,7 @@ GameObject:
   - component: {fileID: 6025048822211438847}
   - component: {fileID: 6627662310376583438}
   - component: {fileID: 2068993703397818934}
+  - component: {fileID: 3677305546943110607}
   m_Layer: 0
   m_Name: Panel t12
   m_TagString: Untagged
@@ -2379,6 +2440,27 @@ MonoBehaviour:
   hiddenScale: 0.94
   artStartScale: 1.06
   artSettleDuration: 6
+--- !u!114 &3677305546943110607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8353994813806042252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: 5ea88ad32664f004cb911cd221d323fd, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.078125
+      y: 0.17370892
+      width: 0.26302084
+      height: 0.5399061
 --- !u!1 &8424665416395846786
 GameObject:
   m_ObjectHideFlags: 0
@@ -2603,7 +2685,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 4
-  m_AspectRatio: 0.92743224
+  m_AspectRatio: 0.92651755
 --- !u!1 &8927700131283344202
 GameObject:
   m_ObjectHideFlags: 0
@@ -2768,7 +2850,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.AspectRatioFitter
   m_AspectMode: 4
-  m_AspectRatio: 1.7964913
+  m_AspectRatio: 1.8028169
 --- !u!1001 &107321098823113533
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2780,7 +2862,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -2806,6 +2888,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -2925,15 +3012,46 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 1411330771115107991}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8613899991021044051}
   m_SourcePrefab: {fileID: 100100000, guid: f637ea3ece743c0469eb2ec70fb637d3, type: 3}
+--- !u!1 &2870146289840132398 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+    type: 3}
+  m_PrefabInstance: {fileID: 107321098823113533}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8613899991021044051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2870146289840132398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: 73dc03936cd147847922d9deaf7f21b9, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.18965517
+      y: 0.0127795525
+      width: 0.72068965
+      height: 0.8434505
 --- !u!114 &5652876910416952637 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
     type: 3}
   m_PrefabInstance: {fileID: 107321098823113533}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 2870146289840132398}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64a472e194582e6439fc4331384b3e38, type: 3}
@@ -3122,7 +3240,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -3148,6 +3266,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -3267,15 +3390,46 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 3769210334236241102}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1676856724794767713}
   m_SourcePrefab: {fileID: 100100000, guid: f637ea3ece743c0469eb2ec70fb637d3, type: 3}
+--- !u!1 &2409481856404862438 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+    type: 3}
+  m_PrefabInstance: {fileID: 565689781524152309}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1676856724794767713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2409481856404862438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: b118e3daaad6f244e977ffabb13ee28e, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.38275862
+      y: 0
+      width: 0.6172414
+      height: 0.90415335
 --- !u!114 &5248929676066937333 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
     type: 3}
   m_PrefabInstance: {fileID: 565689781524152309}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 2409481856404862438}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64a472e194582e6439fc4331384b3e38, type: 3}
@@ -3298,7 +3452,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -3448,15 +3602,46 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 7529209527053898805}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3270536159623058571}
   m_SourcePrefab: {fileID: 100100000, guid: f637ea3ece743c0469eb2ec70fb637d3, type: 3}
+--- !u!1 &3437156710305739634 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+    type: 3}
+  m_PrefabInstance: {fileID: 656033447047706977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3270536159623058571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3437156710305739634}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: feeaf1d561e3d1546aafc1dce3396908, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.1171875
+      y: 0.18779343
+      width: 0.28385416
+      height: 0.62441313
 --- !u!114 &5049934382570463073 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
     type: 3}
   m_PrefabInstance: {fileID: 656033447047706977}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 3437156710305739634}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64a472e194582e6439fc4331384b3e38, type: 3}
@@ -3675,7 +3860,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -3701,6 +3886,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -4660,7 +4850,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -4810,8 +5000,39 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 5370516132317913729}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7154163614901760276}
   m_SourcePrefab: {fileID: 100100000, guid: f637ea3ece743c0469eb2ec70fb637d3, type: 3}
+--- !u!1 &2278772693673379596 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+    type: 3}
+  m_PrefabInstance: {fileID: 4122582090091924767}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7154163614901760276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2278772693673379596}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: 6ea82a9287cb0e5428d36e12040822f3, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.114583336
+      y: 0.16431925
+      width: 0.37760416
+      height: 0.58685446
 --- !u!224 &6123268446758068442 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7911807102770638277, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -4824,7 +5045,7 @@ MonoBehaviour:
     type: 3}
   m_PrefabInstance: {fileID: 4122582090091924767}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 2278772693673379596}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64a472e194582e6439fc4331384b3e38, type: 3}
@@ -5666,7 +5887,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -5825,7 +6046,11 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 1380232311301884466}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 111702687487825467}
   m_SourcePrefab: {fileID: 100100000, guid: f637ea3ece743c0469eb2ec70fb637d3, type: 3}
 --- !u!114 &427267877207372771 stripped
 MonoBehaviour:
@@ -5833,7 +6058,7 @@ MonoBehaviour:
     type: 3}
   m_PrefabInstance: {fileID: 5396367609149527523}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 7803109362441527280}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64a472e194582e6439fc4331384b3e38, type: 3}
@@ -5845,6 +6070,33 @@ RectTransform:
     type: 3}
   m_PrefabInstance: {fileID: 5396367609149527523}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7803109362441527280 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+    type: 3}
+  m_PrefabInstance: {fileID: 5396367609149527523}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &111702687487825467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7803109362441527280}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: 0a41012ba4d05594a9e21d0e1ae48a81, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.104166664
+      y: 0.09389672
+      width: 0.2578125
+      height: 0.58685446
 --- !u!1001 &5732157536833841689
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6188,7 +6440,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -6214,6 +6466,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -6333,7 +6590,11 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 5449896772728242999}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4276796656544644148}
   m_SourcePrefab: {fileID: 100100000, guid: f637ea3ece743c0469eb2ec70fb637d3, type: 3}
 --- !u!114 &1890662046652374747 stripped
 MonoBehaviour:
@@ -6341,7 +6602,7 @@ MonoBehaviour:
     type: 3}
   m_PrefabInstance: {fileID: 6139164389421250779}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 8330313906865861320}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64a472e194582e6439fc4331384b3e38, type: 3}
@@ -6353,6 +6614,33 @@ RectTransform:
     type: 3}
   m_PrefabInstance: {fileID: 6139164389421250779}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &8330313906865861320 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+    type: 3}
+  m_PrefabInstance: {fileID: 6139164389421250779}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4276796656544644148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8330313906865861320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: d473bd22654023747bb5eff9225afc68, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.31034482
+      y: 0.009584664
+      width: 0.6896552
+      height: 0.8115016
 --- !u!1001 &6698640775877953625
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6535,7 +6823,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -6694,7 +6982,11 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 8897220804884974335}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7727742840630684857}
   m_SourcePrefab: {fileID: 100100000, guid: f637ea3ece743c0469eb2ec70fb637d3, type: 3}
 --- !u!224 &889559595238842892 stripped
 RectTransform:
@@ -6708,12 +7000,39 @@ MonoBehaviour:
     type: 3}
   m_PrefabInstance: {fileID: 7031309897141456841}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 5133455110770001370}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 64a472e194582e6439fc4331384b3e38, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicPanel
+--- !u!1 &5133455110770001370 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
+    type: 3}
+  m_PrefabInstance: {fileID: 7031309897141456841}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7727742840630684857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5133455110770001370}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7075bd55928996d4c8efb4860e25eaf9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.ComicHeroSlot
+  patches:
+  - skinId: 290f3b81-10cd-4681-9d75-a93871a9bc58
+    sprite: {fileID: 21300000, guid: 010832f43069a614d919b1aa25e71239, type: 3}
+    area:
+      serializedVersion: 2
+      x: 0.38802084
+      y: 0
+      width: 0.2890625
+      height: 0.7183099
 --- !u!1001 &7169851278977635191
 PrefabInstance:
   m_ObjectHideFlags: 0

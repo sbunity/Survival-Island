@@ -51,6 +51,7 @@ namespace Watermelon
             MovementLock.Acquire();
 
             comic = Instantiate(comicPrefab, comicHolder);
+            ApplyHeroSkin(comic);
 
             fadeTween.KillActive();
             canvasGroup.alpha = 0f;
@@ -68,6 +69,7 @@ namespace Watermelon
             fadeTween = canvasGroup.DOFade(0f, FadeDuration, unscaledTime: true).OnComplete(() =>
             {
                 ReleasePage();
+                UnloadComicAssets();
                 NotifyClosed();
             });
         }
@@ -95,6 +97,8 @@ namespace Watermelon
 
         private void ReleasePage()
         {
+            comicPrefab = null;
+
             if (comic != null)
             {
                 Destroy(comic.gameObject);
@@ -106,6 +110,28 @@ namespace Watermelon
 
             holdsMovementLock = false;
             MovementLock.Release();
+        }
+
+        private static void UnloadComicAssets()
+        {
+            Tween.NextFrame(() => Resources.UnloadUnusedAssets());
+        }
+
+        private static void ApplyHeroSkin(ComicPlayer comic)
+        {
+            if (comic.TryGetComponent(out ComicSkinSet skinSet))
+                skinSet.Apply(GetSelectedHeroSkin());
+        }
+
+        private static string GetSelectedHeroSkin()
+        {
+            var skinController = SkinController.Instance;
+            if (skinController == null)
+                return null;
+
+            var skin = skinController.GetSelectedSkin<PlayerSkinsDatabase>();
+
+            return skin?.ID;
         }
     }
 }

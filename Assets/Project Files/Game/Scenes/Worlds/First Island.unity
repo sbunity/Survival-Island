@@ -23912,8 +23912,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7840a1c9e346fd49ba14c42dd184f0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.RescueComicTrigger
-  comicPrefab: {fileID: 5860318446895802344, guid: 74f45eca6911c8647b5228e02773d5c6,
-    type: 3}
+  comic:
+    guid: 74f45eca6911c8647b5228e02773d5c6
+    resourcePath: Comics/Helper Bridge Comic
   delay: 1.5
   rescueTarget: {fileID: 1862239977}
 --- !u!4 &393658751
@@ -30433,8 +30434,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e9876021755dd6a4db796ec7eae2f79f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.MissionComicTrigger
-  comicPrefab: {fileID: 408358005979513401, guid: 2055109e64cf68649bd6798af4b79d92,
-    type: 3}
+  comic:
+    guid: 2055109e64cf68649bd6798af4b79d92
+    resourcePath: Comics/Base Raid Comic
   delay: 1.5
   mission: {fileID: 725824178}
 --- !u!4 &430145025
@@ -40142,8 +40144,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e9876021755dd6a4db796ec7eae2f79f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.MissionComicTrigger
-  comicPrefab: {fileID: 408358005979513401, guid: 08783aae8cab3b045bdff625292a3815,
-    type: 3}
+  comic:
+    guid: 08783aae8cab3b045bdff625292a3815
+    resourcePath: Comics/Iron Mine Comic
   delay: 1.5
   mission: {fileID: 7540371}
 --- !u!4 &649671727
@@ -52455,8 +52458,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7840a1c9e346fd49ba14c42dd184f0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.RescueComicTrigger
-  comicPrefab: {fileID: 8747750782505348599, guid: cadb3ff03ab9af844998e3f6dd9394d9,
-    type: 3}
+  comic:
+    guid: cadb3ff03ab9af844998e3f6dd9394d9
+    resourcePath: Comics/Helper Rescue Comic
   delay: 1.5
   rescueTarget: {fileID: 1327118833}
 --- !u!1001 &908592241
@@ -107140,8 +107144,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e9876021755dd6a4db796ec7eae2f79f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.MissionComicTrigger
-  comicPrefab: {fileID: 408358005979513401, guid: c60098e18e705ed4d8321bcc483ff422,
-    type: 3}
+  comic:
+    guid: c60098e18e705ed4d8321bcc483ff422
+    resourcePath: Comics/Boss Defeat Comic
   delay: 1.5
   mission: {fileID: 118880452}
 --- !u!4 &1649572012
@@ -126524,8 +126529,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7840a1c9e346fd49ba14c42dd184f0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.RescueComicTrigger
-  comicPrefab: {fileID: 408358005979513401, guid: 342aa616446743f40b811cd2ca4ef9e3,
-    type: 3}
+  comic:
+    guid: 342aa616446743f40b811cd2ca4ef9e3
+    resourcePath: Comics/Trader Rescue Comic
   delay: 1.5
   rescueTarget: {fileID: 773305257}
 --- !u!1 &1914649783

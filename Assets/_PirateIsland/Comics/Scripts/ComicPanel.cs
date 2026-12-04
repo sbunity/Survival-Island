@@ -26,6 +26,7 @@ namespace Watermelon
         private SimpleCallback completedCallback;
 
         public IReadOnlyList<ComicBubble> Bubbles => bubbles;
+        public RectTransform ArtRectTransform => artRectTransform;
 
         public void Prepare()
         {

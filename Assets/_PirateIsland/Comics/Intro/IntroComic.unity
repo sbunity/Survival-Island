@@ -940,7 +940,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1195,7 +1195,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -1221,6 +1221,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -1577,7 +1582,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -3853,7 +3858,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -3922,7 +3927,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.96092504
+      value: 0.96166134
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -4331,7 +4336,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.96092504
+      value: 0.96166134
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -4582,7 +4587,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -5199,7 +5204,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -5389,7 +5394,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.9641944
+      value: 1.9692308
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -5735,7 +5740,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -5761,6 +5766,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -5911,7 +5921,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -5937,6 +5947,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -6214,7 +6229,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.608377
+      value: 1.6134454
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -6404,7 +6419,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 0.92743224
+      value: 0.92651755
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
@@ -6430,6 +6445,11 @@ PrefabInstance:
     - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4755721409389089665, guid: f637ea3ece743c0469eb2ec70fb637d3,
+        type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -6730,7 +6750,7 @@ PrefabInstance:
     - target: {fileID: 2338608844461460560, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
       propertyPath: m_AspectRatio
-      value: 1.7964913
+      value: 1.8028169
       objectReference: {fileID: 0}
     - target: {fileID: 2785908617437645331, guid: f637ea3ece743c0469eb2ec70fb637d3,
         type: 3}
