@@ -117788,41 +117788,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Shipwreck Loot
       objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: uniqueSaveID
-      value: ddd15cc5-8d2d-4082-b045-fbdb4ba795fd
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[0].amount
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[1].amount
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[2].amount
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[1].currency
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[2].currency
-      value: 3
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -142713,8 +142678,8 @@ MonoBehaviour:
   navMeshSurface: {fileID: 438512383339899028}
   subWorldHandler:
     subworlds:
-    - {fileID: 18863360}
     - {fileID: 1820117116}
+    - {fileID: 18863360}
   diggingSpawnSettings:
     spawnDelay:
       firstValue: 0
