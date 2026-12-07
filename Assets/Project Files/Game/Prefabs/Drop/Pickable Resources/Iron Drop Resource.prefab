@@ -110,13 +110,14 @@ Animation:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4062052562369951723}
   m_Enabled: 1
-  serializedVersion: 3
+  serializedVersion: 4
   m_Animation: {fileID: 7400000, guid: 329531cd9dd8008478d8a4bd5d51f1a8, type: 2}
   m_Animations:
   - {fileID: 7400000, guid: 329531cd9dd8008478d8a4bd5d51f1a8, type: 2}
   m_WrapMode: 0
   m_PlayAutomatically: 1
   m_AnimatePhysics: 0
+  m_UpdateMode: 0
   m_CullingType: 0
 --- !u!1001 &5811839640341702605
 PrefabInstance:
@@ -178,9 +179,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: cc2a47ebcb73ac74699ec042a97c9aec,
         type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 548154e82a642ab4c82d844282ec883c, type: 2}
+      objectReference: {fileID: 2100000, guid: 196d205e5fac76a41a3c465ecb7027e1, type: 2}
+    - target: {fileID: -5754084199372789682, guid: cc2a47ebcb73ac74699ec042a97c9aec,
+        type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: fe7bf3c03783b8941baa3e79f585949e, type: 2}
     - target: {fileID: 919132149155446097, guid: cc2a47ebcb73ac74699ec042a97c9aec,
         type: 3}
       propertyPath: m_Name
