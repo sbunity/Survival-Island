@@ -18,7 +18,8 @@ TEMPLATE_PATH = TOOL_ROOT / "brief_template.md"
 CODEX_CANVASES = ((1536, 1024), (1024, 1536), (1254, 1254))
 REFERENCE_FILES = ("turnaround.png", "closeup.png")
 DESCRIPTION_FILE = "description.md"
-BLOCK = 4
+PATCH_GRID = 24
+PATCH_BORDER = 8
 
 
 class Job:
@@ -304,13 +305,17 @@ def build_mask(base, edit, roi, threshold):
     return dilate(changed, 6)
 
 
-def patch_rect(alpha, width, height, margin):
+def snap_to_grid(low, high, size):
+    start = (low - PATCH_BORDER) // PATCH_GRID * PATCH_GRID
+    end = -(-(high + PATCH_BORDER) // PATCH_GRID) * PATCH_GRID
+    return max(0, start), min(size, end)
+
+
+def patch_rect(alpha, width, height):
     ys, xs = np.nonzero(alpha > 0)
-    x0 = max(0, (xs.min() - margin) // BLOCK * BLOCK)
-    y0 = max(0, (ys.min() - margin) // BLOCK * BLOCK)
-    x1 = min(width, -(-(xs.max() + 1 + margin) // BLOCK) * BLOCK)
-    y1 = min(height, -(-(ys.max() + 1 + margin) // BLOCK) * BLOCK)
-    return int(x0), int(y0), int(x1), int(y1)
+    left, right = snap_to_grid(xs.min(), xs.max() + 1, width)
+    bottom, top = snap_to_grid(height - ys.max() - 1, height - ys.min(), height)
+    return int(left), int(height - top), int(right), int(height - bottom)
 
 
 def thumbnail(pixels, width, rect=None, color=(255, 40, 40)):
@@ -357,7 +362,7 @@ def composite(job, args):
 
         alpha = feather(mask, args.feather)
         blended = base * (1.0 - alpha[..., None]) + edit * alpha[..., None]
-        x0, y0, x1, y1 = patch_rect(alpha, width, height, args.margin)
+        x0, y0, x1, y1 = patch_rect(alpha, width, height)
 
         patch = np.clip(np.rint(blended[y0:y1, x0:x1]), 0, 255).astype(np.uint8)
         Image.fromarray(patch).save(job.path("patches", panel))
@@ -429,10 +434,9 @@ def main():
     draw_command.add_argument("--codex", default=None)
     draw_command.add_argument("--force", action="store_true")
 
-    composite_command = add("composite", composite, "Blend Codex output into the panel and cut 4px-aligned patches")
+    composite_command = add("composite", composite, "Blend Codex output into the panel and cut grid-aligned patches")
     composite_command.add_argument("--threshold", type=float, default=18.0)
     composite_command.add_argument("--feather", type=int, default=6)
-    composite_command.add_argument("--margin", type=int, default=4)
     composite_command.add_argument("--roi-margin", type=float, default=0.12)
     composite_command.add_argument("--align-radius", type=int, default=16)
 

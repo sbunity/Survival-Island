@@ -156,7 +156,26 @@ namespace Watermelon
                 Vector2 actualSize = patch.Sprite.rect.size;
                 if (Mathf.Abs(expectedSize.x - actualSize.x) > PixelTolerance || Mathf.Abs(expectedSize.y - actualSize.y) > PixelTolerance)
                     issues.Add(Warning($"{slotName}: patch for {skinName} is {actualSize.x}x{actualSize.y} px, but its area covers {expectedSize.x:0}x{expectedSize.y:0} px of the art, so it will be stretched.", slot));
+
+                if (!IsOnPatchGrid(area, art))
+                    issues.Add(Warning($"{slotName}: patch for {skinName} is not aligned to the {ComicArtPostprocessor.PatchGrid} px grid, so its border will be visible after compression. Run the composite step again.", slot));
+
+                if (ComicArtPostprocessor.GetFormat(AssetDatabase.GetAssetPath(patch.Sprite)) != ComicArtPostprocessor.GetFormat(AssetDatabase.GetAssetPath(art)))
+                    issues.Add(Warning($"{slotName}: patch for {skinName} is compressed differently from its panel. Reimport the patch.", slot));
             }
+        }
+
+        private static bool IsOnPatchGrid(Rect area, Sprite art)
+        {
+            return IsOnPatchGrid(area.xMin, art.rect.width) && IsOnPatchGrid(area.xMax, art.rect.width)
+                && IsOnPatchGrid(area.yMin, art.rect.height) && IsOnPatchGrid(area.yMax, art.rect.height);
+        }
+
+        private static bool IsOnPatchGrid(float edge, float artSize)
+        {
+            int pixel = Mathf.RoundToInt(edge * artSize);
+
+            return pixel % ComicArtPostprocessor.PatchGrid == 0 || pixel == Mathf.RoundToInt(artSize);
         }
 
         private static void ValidateArtAspect(GameObject comic, List<ComicIssue> issues)

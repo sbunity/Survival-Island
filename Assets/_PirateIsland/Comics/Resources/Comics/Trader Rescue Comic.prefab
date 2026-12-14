@@ -1188,10 +1188,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 5275abf9b990a8f48a05cc48dbdc992f, type: 3}
     area:
       serializedVersion: 2
-      x: 0.59310347
-      y: 0.0543131
-      width: 0.40689656
-      height: 0.62619805
+      x: 0.57931036
+      y: 0.038338657
+      width: 0.42068964
+      height: 0.6517572
 --- !u!1 &3220153654696871261
 GameObject:
   m_ObjectHideFlags: 0
@@ -1891,10 +1891,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 9da13beffb223e740a8458df778a4a53, type: 3}
     area:
       serializedVersion: 2
-      x: 0.13541667
+      x: 0.125
       y: 0
-      width: 0.40104166
-      height: 0.8967136
+      width: 0.421875
+      height: 0.90140843
 --- !u!1 &6901127062111829312
 GameObject:
   m_ObjectHideFlags: 0
@@ -2457,10 +2457,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 5ea88ad32664f004cb911cd221d323fd, type: 3}
     area:
       serializedVersion: 2
-      x: 0.078125
-      y: 0.17370892
-      width: 0.26302084
-      height: 0.5399061
+      x: 0.0625
+      y: 0.16901408
+      width: 0.28125
+      height: 0.5633803
 --- !u!1 &8424665416395846786
 GameObject:
   m_ObjectHideFlags: 0
@@ -3041,10 +3041,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 73dc03936cd147847922d9deaf7f21b9, type: 3}
     area:
       serializedVersion: 2
-      x: 0.18965517
-      y: 0.0127795525
-      width: 0.72068965
-      height: 0.8434505
+      x: 0.18620689
+      y: 0
+      width: 0.7241379
+      height: 0.8626198
 --- !u!114 &5652876910416952637 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -3419,10 +3419,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: b118e3daaad6f244e977ffabb13ee28e, type: 3}
     area:
       serializedVersion: 2
-      x: 0.38275862
+      x: 0.37241378
       y: 0
-      width: 0.6172414
-      height: 0.90415335
+      width: 0.6275862
+      height: 0.9201278
 --- !u!114 &5248929676066937333 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -3631,10 +3631,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: feeaf1d561e3d1546aafc1dce3396908, type: 3}
     area:
       serializedVersion: 2
-      x: 0.1171875
-      y: 0.18779343
-      width: 0.28385416
-      height: 0.62441313
+      x: 0.109375
+      y: 0.16901408
+      width: 0.296875
+      height: 0.64788735
 --- !u!114 &5049934382570463073 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -5029,10 +5029,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 6ea82a9287cb0e5428d36e12040822f3, type: 3}
     area:
       serializedVersion: 2
-      x: 0.114583336
-      y: 0.16431925
-      width: 0.37760416
-      height: 0.58685446
+      x: 0.109375
+      y: 0.14084508
+      width: 0.390625
+      height: 0.6197183
 --- !u!224 &6123268446758068442 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7911807102770638277, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -6093,10 +6093,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 0a41012ba4d05594a9e21d0e1ae48a81, type: 3}
     area:
       serializedVersion: 2
-      x: 0.104166664
-      y: 0.09389672
-      width: 0.2578125
-      height: 0.58685446
+      x: 0.09375
+      y: 0.08450704
+      width: 0.28125
+      height: 0.6197183
 --- !u!1001 &5732157536833841689
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6637,10 +6637,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: d473bd22654023747bb5eff9225afc68, type: 3}
     area:
       serializedVersion: 2
-      x: 0.31034482
-      y: 0.009584664
-      width: 0.6896552
-      height: 0.8115016
+      x: 0.28965518
+      y: 0
+      width: 0.71034485
+      height: 0.82428116
 --- !u!1001 &6698640775877953625
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7029,10 +7029,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 010832f43069a614d919b1aa25e71239, type: 3}
     area:
       serializedVersion: 2
-      x: 0.38802084
+      x: 0.375
       y: 0
-      width: 0.2890625
-      height: 0.7183099
+      width: 0.3125
+      height: 0.73239434
 --- !u!1001 &7169851278977635191
 PrefabInstance:
   m_ObjectHideFlags: 0

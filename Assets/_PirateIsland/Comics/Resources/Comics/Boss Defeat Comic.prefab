@@ -1439,10 +1439,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: ee6f986a51252034f97803c35237a236, type: 3}
     area:
       serializedVersion: 2
-      x: 0.34827587
-      y: 0.095846646
-      width: 0.65172416
-      height: 0.74121404
+      x: 0.33103448
+      y: 0.076677315
+      width: 0.6689655
+      height: 0.76677316
 --- !u!114 &5652876910416952637 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -1651,10 +1651,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: db302b4ef0edccc42941f292cfc50942, type: 3}
     area:
       serializedVersion: 2
-      x: 0.010344828
-      y: 0.06709265
-      width: 0.7482759
-      height: 0.76038337
+      x: 0.12413793
+      y: 0.057507988
+      width: 0.6413793
+      height: 0.7859425
 --- !u!114 &5248929676066937333 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -1873,9 +1873,9 @@ MonoBehaviour:
     area:
       serializedVersion: 2
       x: 0.03125
-      y: 0.10798122
-      width: 0.31510416
-      height: 0.7183099
+      y: 0.08450704
+      width: 0.328125
+      height: 0.7605634
 --- !u!114 &5049934382570463073 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -2084,10 +2084,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 3bd57d52f7beb8743bca821845268bb3, type: 3}
     area:
       serializedVersion: 2
-      x: 0.12413793
+      x: 0.22758621
       y: 0
-      width: 0.87586206
-      height: 0.90415335
+      width: 0.6827586
+      height: 0.8434505
 --- !u!114 &6709368195696223279 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5696572359279470080, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -2647,10 +2647,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: daced8ba2d8d2a345bd6517e5b7780d7, type: 3}
     area:
       serializedVersion: 2
-      x: 0.33333334
-      y: 0.3286385
-      width: 0.3125
-      height: 0.5633803
+      x: 0.328125
+      y: 0.30985916
+      width: 0.328125
+      height: 0.5915493
 --- !u!224 &6123268446758068442 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7911807102770638277, guid: f637ea3ece743c0469eb2ec70fb637d3,
@@ -3214,10 +3214,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 0d751341ecf65724aa34546863147944, type: 3}
     area:
       serializedVersion: 2
-      x: 0.14322917
-      y: 0.20187794
-      width: 0.33333334
-      height: 0.5539906
+      x: 0.1875
+      y: 0.1971831
+      width: 0.296875
+      height: 0.5633803
 --- !u!1001 &6139164389421250779
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3426,10 +3426,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: 2f1844d1dd43ca043aa10565a296c573, type: 3}
     area:
       serializedVersion: 2
-      x: 0.0034482758
-      y: 0.0543131
-      width: 0.46206897
-      height: 0.5910543
+      x: 0
+      y: 0.038338657
+      width: 0.47586206
+      height: 0.6134185
 --- !u!1001 &6447877726657650978
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4013,10 +4013,10 @@ MonoBehaviour:
     sprite: {fileID: 21300000, guid: d48140c8ba0ac9a4584ef5e51d0ff00b, type: 3}
     area:
       serializedVersion: 2
-      x: 0.31510416
-      y: 0.33333334
-      width: 0.296875
-      height: 0.53051645
+      x: 0.34375
+      y: 0.30985916
+      width: 0.28125
+      height: 0.5633803
 --- !u!1001 &7251785047527566595
 PrefabInstance:
   m_ObjectHideFlags: 0
