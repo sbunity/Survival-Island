@@ -36,7 +36,7 @@ namespace Watermelon
 
         public static IAPItem GetIAPItem(string productID)
         {
-            if (string.IsNullOrEmpty(productID)) return null;
+            if (productsIDToProductLink == null || string.IsNullOrEmpty(productID)) return null;
 
             productsIDToProductLink.TryGetValue(productID, out IAPItem item);
             return item;
@@ -44,6 +44,8 @@ namespace Watermelon
 
         public static IAPItem GetIAPItem(ProductKeyType productKeyType)
         {
+            if (productsTypeToProductLink == null) return null;
+
             productsTypeToProductLink.TryGetValue(productKeyType, out IAPItem item);
             return item;
         }
@@ -76,9 +78,9 @@ namespace Watermelon
 
         public static ProductData GetProductData(ProductKeyType productKeyType)
         {
-            if (!isInitialized) return new ProductData();
+            if (settings == null) return null;
 
-            ProductData product = wrapper.GetProductData(productKeyType);
+            ProductData product = isInitialized ? wrapper.GetProductData(productKeyType) : GetDefaultProductData(productKeyType);
 
             if (product == null)
             {
@@ -86,6 +88,13 @@ namespace Watermelon
             }
 
             return product;
+        }
+
+        private static ProductData GetDefaultProductData(ProductKeyType productKeyType)
+        {
+            IAPItem item = GetIAPItem(productKeyType);
+
+            return item != null ? new ProductData(item) : null;
         }
 
         public static bool IsSubscribed(ProductKeyType productKeyType)
@@ -109,13 +118,7 @@ namespace Watermelon
         {
             ProductData product = GetProductData(productKeyType);
 
-            if (product == null)
-            {
-                Debug.LogWarning($"[IAP Manager]: Product of type '{productKeyType}' was not found in IAP Settings. Please ensure it is added to the products list.");
-                return string.Empty;
-            }
-
-            return $"{product.ISOCurrencyCode} {product.Price}";
+            return product != null ? product.GetLocalPrice() : string.Empty;
         }
 
         public static bool IsPayableUser() => save != null && save.FirstPurchase;

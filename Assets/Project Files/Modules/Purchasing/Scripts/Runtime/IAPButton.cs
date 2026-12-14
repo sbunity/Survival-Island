@@ -50,22 +50,7 @@ namespace Watermelon
 
                 backImage.sprite = activeBackSprite;
 
-                if (product.Price != 0.01m)
-                {
-                    priceText.text = product.GetLocalPrice();
-                }
-                else
-                {
-                    IAPItem iapItem = IAPManager.GetIAPItem(key);
-                    if(iapItem != null)
-                    {
-                        priceText.text = $"USD {iapItem.DefaultUSDPrice}";
-                    }
-                    else
-                    {
-                        priceText.text = product.GetLocalPrice();
-                    }
-                }
+                priceText.text = product.GetLocalPrice();
             }
             else
             {

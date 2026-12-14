@@ -6,6 +6,9 @@ namespace Watermelon
 {
     public class ProductData
     {
+        private const string DEFAULT_CURRENCY_CODE = "USD";
+        private const decimal FAKE_STORE_PRICE = 0.01m;
+
         public ProductType ProductType { get; }
 
         public decimal Price { get; }
@@ -17,40 +20,37 @@ namespace Watermelon
         public Product Product { get; }
 #endif
 
-        public ProductData()
+        public ProductData(IAPItem item)
         {
-            Price = 0.00m;
-            ISOCurrencyCode = "USD";
+            ProductType = item.ProductType;
+
+            Price = (decimal)item.DefaultUSDPrice;
+            ISOCurrencyCode = DEFAULT_CURRENCY_CODE;
 
             IsSubscribed = false;
         }
 
-        public ProductData(ProductType productType)
+#if MODULE_IAP
+        public ProductData(IAPItem item, Product product) : this(item)
         {
-            ProductType = productType;
+            if (product == null) return;
 
-            Price = 0.00m;
-            ISOCurrencyCode = "USD";
+            Product = product;
 
-            IsSubscribed = false;
+            ProductType = (ProductType)product.definition.type;
+
+            if (product.metadata.localizedPrice > FAKE_STORE_PRICE)
+            {
+                Price = product.metadata.localizedPrice;
+                ISOCurrencyCode = product.metadata.isoCurrencyCode;
+            }
         }
+#endif
 
         public string GetLocalPrice()
         {
             return string.Format("{0} {1}", ISOCurrencyCode, Price);
         }
-
-#if MODULE_IAP
-        public ProductData(Product product)
-        {
-            Product = product;
-
-            ProductType = (ProductType)product.definition.type;
-
-            Price = product.metadata.localizedPrice;
-            ISOCurrencyCode = product.metadata.isoCurrencyCode;
-        }
-#endif
     }
 }
 

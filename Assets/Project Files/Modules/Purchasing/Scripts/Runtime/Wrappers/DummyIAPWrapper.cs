@@ -41,7 +41,7 @@ namespace Watermelon
             IAPItem iapItem = IAPManager.GetIAPItem(productKeyType);
             if (iapItem != null)
             {
-                return new ProductData(iapItem.ProductType);
+                return new ProductData(iapItem);
             }
 
             return null;
