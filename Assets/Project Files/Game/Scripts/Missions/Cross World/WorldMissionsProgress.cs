@@ -62,7 +62,7 @@ namespace Watermelon
 
         private static WorldMissionsProgressSave GetSave(string worldID)
         {
-            return SaveController.GetSaveObject<WorldMissionsProgressSave>(string.Format(SAVE_FORMAT, worldID));
+            return PlaythroughSave.Get<WorldMissionsProgressSave>(string.Format(SAVE_FORMAT, worldID));
         }
     }
 }

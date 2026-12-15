@@ -35,7 +35,7 @@ namespace Watermelon
         {
             worldController = this;
 
-            worldGlobalSave = SaveController.GetSaveObject<WorldGlobalSave>("worldGlobal");
+            worldGlobalSave = PlaythroughSave.Get<WorldGlobalSave>("worldGlobal");
 
             var worlds = database.Worlds;
             if (!worlds.IsNullOrEmpty())
@@ -252,18 +252,6 @@ namespace Watermelon
             worldData.Unlock();
 
             OnWorldUnlocked?.Invoke(worldData);
-        }
-
-        public static void ResetWorldUnlocks()
-        {
-            var worlds = worldController.database.Worlds;
-            if (worlds.IsNullOrEmpty())
-                return;
-
-            foreach (WorldData worldData in worlds)
-            {
-                worldData?.Lock();
-            }
         }
 
         #endregion

@@ -1,23 +1,21 @@
-using UnityEngine;
-
 namespace Watermelon
 {
     public static class IntroComicSave
     {
-        private const string WATCHED_KEY = "IntroComicCutsceneWatched";
+        private const string SAVE_KEY = "introComicWatched";
 
-        public static bool IsWatched => PlayerPrefs.GetInt(WATCHED_KEY, 0) == 1;
+        public static bool IsWatched => GetSave().Value;
 
         public static void MarkWatched()
         {
-            PlayerPrefs.SetInt(WATCHED_KEY, 1);
-            PlayerPrefs.Save();
+            GetSave().Value = true;
+
+            SaveController.MarkAsSaveIsRequired();
         }
 
-        public static void Reset()
+        private static SimpleBoolSave GetSave()
         {
-            PlayerPrefs.SetInt(WATCHED_KEY, 0);
-            PlayerPrefs.Save();
+            return PlaythroughSave.Get<SimpleBoolSave>(SAVE_KEY);
         }
     }
 }

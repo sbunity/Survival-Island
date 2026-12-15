@@ -32,7 +32,7 @@ namespace Watermelon
 
         public void Initialise()
         {
-            unlockSave = SaveController.GetSaveObject<WorldUnlockSave>(string.Format(UNLOCK_SAVE_FORMAT, id));
+            unlockSave = PlaythroughSave.Get<WorldUnlockSave>(string.Format(UNLOCK_SAVE_FORMAT, id));
         }
 
         public void Unlock()
@@ -48,16 +48,6 @@ namespace Watermelon
                 return;
 
             unlockSave.IsUnlocked = true;
-
-            SaveController.MarkAsSaveIsRequired();
-        }
-
-        public void Lock()
-        {
-            if (unlockSave == null || !unlockSave.IsUnlocked)
-                return;
-
-            unlockSave.IsUnlocked = false;
 
             SaveController.MarkAsSaveIsRequired();
         }

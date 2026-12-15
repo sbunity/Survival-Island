@@ -33,7 +33,7 @@ namespace Watermelon
                         SaveManager saveManager = new SaveManager(wrapper);
                         saveManager.Init(SaveController.DEFAULT_FILE_NAME, null, () =>
                         {
-                            var file = saveManager.GetFile(SaveController.DEFAULT_FILE_NAME);
+                            var file = saveManager.GetFile(PlaythroughSave.FILE_NAME);
                             file.GetSaveObject<WorldGlobalSave>("worldGlobal").worldID = worldData.ID;
                             file.MarkAsDirty();
 

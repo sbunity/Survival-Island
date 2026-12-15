@@ -24,7 +24,7 @@ namespace Watermelon
         {
             Instance = this;
 
-            save = SaveController.GetSaveObject<SkinControllerSave>("Skin Controller Save");
+            save = PlaythroughSave.Get<SkinControllerSave>("Skin Controller Save");
 
             selectedSkins = new Dictionary<AbstractSkinDatabase, ISkinData>();
 

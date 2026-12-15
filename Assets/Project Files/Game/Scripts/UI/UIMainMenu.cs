@@ -90,26 +90,22 @@ namespace Watermelon
 
         public void OnNewGameConfirmedButtonClicked()
         {
+#if MODULE_HAPTIC
+            Haptic.Play(Haptic.HAPTIC_LIGHT);
+#endif
+
+            AudioController.PlaySound(AudioController.GetClip("button_sound"));
+
             newGameConfirmationPopUp.SetActive(false);
 
-            WorldsDatabase worldsDatabase = WorldController.Database;
-            foreach(WorldData worldData in worldsDatabase.Worlds)
-            {
-                SaveController.DeleteFile(worldData.ID);
-            }
-
-            WorldController.ResetWorldUnlocks();
+            PlaythroughSave.StartOver(WorldController.Database);
 
             Overlay.Show(0.3f, () =>
             {
-                IntroComicSave.Reset();
-
                 SceneManager.LoadScene(IntroCutsceneEnabled ? IntroComicSceneName : "Game");
 
                 Overlay.Hide(0.3f, null);
             });
-
-            OnPlayButtonClicked();
         }
 
         public void OnNewGameCanceledButtonClicked()

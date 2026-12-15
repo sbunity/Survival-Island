@@ -35,7 +35,7 @@ namespace Watermelon
 
                 var hash = string.Format(SAVE_IDENTIFIER, upgrade.GlobalUpgradeType.ToString());
 
-                UpgradeSavableObject save = SaveController.GetSaveObject<UpgradeSavableObject>(hash);
+                UpgradeSavableObject save = PlaythroughSave.Get<UpgradeSavableObject>(hash);
 
                 upgrade.SetSave(save);
 

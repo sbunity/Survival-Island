@@ -38,10 +38,6 @@ namespace Watermelon
                 currency.Init();
             }
 
-#if MODULE_REMOTE_CONFIG
-            CurrencyRemoteConfigData remoteConfigData = RemoteConfigController.TryGetConfig<CurrencyRemoteConfigData>("currencies");
-#endif
-
             currenciesLink = new Dictionary<CurrencyType, int>();
             for (int i = 0; i < currencies.Length; i++)
             {
@@ -53,8 +49,22 @@ namespace Watermelon
                 {
                     Debug.LogError(string.Format("[CurrencyController]: Currency with type {0} added to database twice!", currencies[i].CurrencyType));
                 }
+            }
 
-                Currency.Save save = SaveController.GetSaveObject<Currency.Save>("currency" + ":" + (int)currencies[i].CurrencyType);
+            BindSaves();
+
+            PlaythroughSave.Restarted += BindSaves;
+        }
+
+        private void BindSaves()
+        {
+#if MODULE_REMOTE_CONFIG
+            CurrencyRemoteConfigData remoteConfigData = RemoteConfigController.TryGetConfig<CurrencyRemoteConfigData>("currencies");
+#endif
+
+            for (int i = 0; i < currencies.Length; i++)
+            {
+                Currency.Save save = PlaythroughSave.Get<Currency.Save>("currency" + ":" + (int)currencies[i].CurrencyType);
                 if (save.Amount == -1)
                 {
                     int defaultAmount = currencies[i].DefaultAmount;
@@ -79,6 +89,8 @@ namespace Watermelon
 
         public void Unload()
         {
+            PlaythroughSave.Restarted -= BindSaves;
+
             instance = null;
         }
 

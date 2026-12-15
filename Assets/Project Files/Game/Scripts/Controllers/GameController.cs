@@ -76,7 +76,7 @@ namespace Watermelon
 
             navigationHelper.Initialise();
 
-            SaveController.GetSaveObject<TimeSave>().BeginSession();
+            IdleClock.GetTimeSave().BeginSession();
         }
 
         private void Start()

@@ -25,7 +25,7 @@ namespace Watermelon
 
         private static MissionProgressSave GetSave()
         {
-            return SaveController.GetSaveObject<MissionProgressSave>(SAVE_KEY);
+            return PlaythroughSave.Get<MissionProgressSave>(SAVE_KEY);
         }
     }
 }
