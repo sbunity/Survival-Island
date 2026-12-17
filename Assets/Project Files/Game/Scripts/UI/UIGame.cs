@@ -260,6 +260,8 @@ namespace Watermelon
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
 
+            GameTelemetry.StoreOpened(GameTelemetry.STORE_SOURCE_HUD);
+
             UIStore.OpenAsOverlay();
         }
 
@@ -270,6 +272,8 @@ namespace Watermelon
 #endif
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
+
+            GameTelemetry.SkinsPageOpened();
 
             UIController.ShowPage<UIPlayerSkins>();
         }

@@ -135,6 +135,8 @@ namespace Watermelon
 
                 RestoreEnergyPoints(newPoints);
 
+                GameTelemetry.FoodConsumed(currency.CurrencyType, newPoints);
+
                 if (foodConsumedText == null)
                 {
                     lastDisplayedFoodPoints = newPoints;
@@ -195,8 +197,12 @@ namespace Watermelon
                 return;
 
             bool wasFullEnergyPointsBefore = EnergyPoints >= Data.MaxEnergyPoints * FULL_ENERGY_THRESHOLD;
+            bool hadEnergyBefore = EnergyPoints > 0;
 
             EnergyPoints -= pointsAmount;
+
+            if (hadEnergyBefore && EnergyPoints <= 0)
+                GameTelemetry.EnergyDepleted();
 
             // restoring players ability to consume energy items
             if (wasFullEnergyPointsBefore)

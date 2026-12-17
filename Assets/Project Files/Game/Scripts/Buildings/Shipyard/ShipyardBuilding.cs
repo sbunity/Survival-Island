@@ -171,6 +171,8 @@ namespace Watermelon
 
             if (!wasAlreadyCompleted)
             {
+                GameTelemetry.ShipStageCompleted(stage);
+
 #if MODULE_HAPTIC
                 Haptic.Play(Haptic.HAPTIC_MEDIUM);
 #endif

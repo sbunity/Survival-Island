@@ -77,6 +77,8 @@ namespace Watermelon
             navigationHelper.Initialise();
 
             IdleClock.GetTimeSave().BeginSession();
+
+            GameTelemetry.Initialise();
         }
 
         private void Start()
@@ -113,6 +115,8 @@ namespace Watermelon
 
         private void OnDestroy()
         {
+            GameTelemetry.Unload();
+
             Data.Unload();
             
             NavigationHelper.Unload();

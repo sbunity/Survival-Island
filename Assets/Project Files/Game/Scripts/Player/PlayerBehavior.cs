@@ -523,6 +523,8 @@ namespace Watermelon
                 {
                     isRunning = true;
 
+                    GameTelemetry.PlayerMoved();
+
                     playerAnimator.SetBool(RUN_HASH, true);
 
                     speed = 0;
@@ -727,6 +729,8 @@ namespace Watermelon
             if (Health.IsDepleted)
             {
                 IsDead = true;
+
+                GameTelemetry.PlayerDied(source, IsSwimming);
 
                 StopHittingAnimation();
                 hitableObjectsInRange.Clear();

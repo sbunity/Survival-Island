@@ -94,6 +94,8 @@ namespace Watermelon
 
         public void UnloadWorld(SimpleCallback onWorldUnloaded)
         {
+            GameTelemetry.WorldUnloading();
+
             IdleProduction.CaptureLiveWorld(WorldBehavior);
 
             NavMeshController.Reset();
@@ -144,8 +146,12 @@ namespace Watermelon
         {
             CurrentWorld = worldData;
 
-            IdleProduction.Simulate(worldData.ID);
+            GameTelemetry.WorldLoadStarted();
+
+            var idleReport = IdleProduction.Simulate(worldData.ID);
             IdleProduction.BeginLiveWorld(worldData.ID);
+
+            GameTelemetry.IdleIncomeReceived(idleReport);
 
             WorldItemCollector.Initialise();
 
@@ -186,6 +192,8 @@ namespace Watermelon
                 MissionsController.ActivateNextMission();
 
                 WorldBehavior.OnWorldNavMeshRecalculated();
+
+                GameTelemetry.WorldLoaded(CurrentWorld);
 
                 OnWorldLoaded?.Invoke();
             });
@@ -252,6 +260,8 @@ namespace Watermelon
             worldData.Unlock();
 
             OnWorldUnlocked?.Invoke(worldData);
+
+            GameTelemetry.WorldUnlocked(worldData);
         }
 
         #endregion

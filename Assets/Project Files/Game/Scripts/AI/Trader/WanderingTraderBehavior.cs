@@ -263,7 +263,7 @@ namespace Watermelon
                     {
                         traderSave.VisitTimeLeft -= Time.deltaTime;
                         if (traderSave.VisitTimeLeft <= 0f)
-                            StartSailingToIsland();
+                            StartSailingToIsland(false);
                     }
                     break;
 
@@ -298,6 +298,8 @@ namespace Watermelon
 
             EnsureOffersGenerated();
 
+            GameTelemetry.TraderArrived();
+
             tradeButton.Activate();
             RefreshTradeAvailability();
 
@@ -306,8 +308,10 @@ namespace Watermelon
             Save();
         }
 
-        private void StartSailingToIsland()
+        private void StartSailingToIsland(bool isLeavingEarly)
         {
+            GameTelemetry.TraderLeft(isLeavingEarly);
+
             CurrentPhase = Phase.SailingOut;
             SetSitting(false);
             BuildPathToIsland();
@@ -406,6 +410,8 @@ namespace Watermelon
             rescueState = RescueState.RunningToPlayer;
 
             UpdatePresence();
+
+            GameTelemetry.TraderRescued();
 
             Rescued?.Invoke();
 
@@ -708,6 +714,8 @@ namespace Watermelon
             traderSave.OfferRemaining[activeIndex]--;
             Save();
 
+            GameTelemetry.TraderTraded(offer);
+
             OffersChanged?.Invoke();
 
             TryLeaveEarly();
@@ -726,7 +734,7 @@ namespace Watermelon
             if (!AreAllOffersExhausted() || !minigameSlot.IsSettled)
                 return;
 
-            StartSailingToIsland();
+            StartSailingToIsland(true);
         }
 
         private bool IsMinigameSessionActive => minigameSlot.IsBusy || minigameLauncher.IsRunning;
@@ -800,6 +808,8 @@ namespace Watermelon
             page.SetTrader(this);
 
             UIController.ShowPage<UITrader>();
+
+            GameTelemetry.TraderWindowOpened(ActiveOfferCount, minigameSlot != null && minigameSlot.HasGame);
         }
 
         private void OnDestroy()

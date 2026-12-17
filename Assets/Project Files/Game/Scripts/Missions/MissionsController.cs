@@ -106,7 +106,7 @@ namespace Watermelon
             return false;
         }
 
-        public static void CompleteMission()
+        public static void CompleteMission(MissionClaimMethod claimMethod)
         {
             completeTweenCase.KillActive();
 
@@ -114,6 +114,8 @@ namespace Watermelon
             {
                 if (activeMission.MissionStage == Mission.Stage.Finished)
                 {
+                    GameTelemetry.MissionRewardClaimed(activeMission, claimMethod);
+
                     activeMission.ApplyReward(1.0f);
 
                     missionUIPanel.OnRewardClaimed();
@@ -138,9 +140,17 @@ namespace Watermelon
             {
                 completeTweenCase = Tween.DelayedCall(duration, () =>
                 {
-                    CompleteMission();
+                    CompleteMission(MissionClaimMethod.Timer);
                 });
             }
+        }
+
+        public static int IndexOf(Mission mission)
+        {
+            if (mission == null || missions == null)
+                return -1;
+
+            return System.Array.IndexOf(missions, mission);
         }
 
         public static int GetLastCompletedMissionIndex()
@@ -197,6 +207,8 @@ namespace Watermelon
                 activeMission = null;
 
                 WorldMissionsProgress.SetMissionsCompleted(WorldController.CurrentWorld.ID, true);
+
+                GameTelemetry.IslandMissionsFinished(missions.Length);
 
                 RefreshCrossWorldHint();
             }

@@ -19,6 +19,13 @@ namespace Watermelon
             Init();
         }
 
+        public override void Purchase()
+        {
+            GameTelemetry.TileUnlocked(Cost);
+
+            base.Purchase();
+        }
+
         public void OnToggleValueChanged(bool enabled)
         {
             if (unlockable == null) return;

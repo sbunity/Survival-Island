@@ -50,6 +50,13 @@ namespace Watermelon
             return IsRewardPoolAvailable(RewardPool);
         }
 
+        public override string GetDifficultyTitle(int seed)
+        {
+            var difficulty = MinigameDifficultyPicker.Pick(difficulties, seed);
+
+            return difficulty != null ? difficulty.Title : base.GetDifficultyTitle(seed);
+        }
+
         public override Resource[] RollReward(int seed)
         {
             if (!ResourceUnlocks.TryPickUnlocked(RewardPool, out CurrencyType currency))

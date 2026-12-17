@@ -15,6 +15,7 @@ namespace Watermelon
         [SerializeField] Button adsButton;
 
         private ChestBehavior chestBehavior;
+        private ChestBehavior.UnlockType unlockType;
 
         private Canvas canvas;
         private CanvasGroup canvasGroup;
@@ -40,6 +41,7 @@ namespace Watermelon
         public void Initialise(ChestBehavior chestBehavior, ChestBehavior.UnlockType unlockType)
         {
             this.chestBehavior = chestBehavior;
+            this.unlockType = unlockType;
 
             CacheComponents();
 
@@ -68,6 +70,8 @@ namespace Watermelon
 
         public void Activate()
         {
+            GameTelemetry.ChestOfferShown(chestBehavior, unlockType);
+
             canvas.enabled = true;
 
             stateTweenCase.KillActive();
@@ -104,7 +108,7 @@ namespace Watermelon
 
                     Disable();
                 }
-            });
+            }, GameTelemetry.PLACEMENT_CHEST);
 #else
             Debug.LogWarning("Ads module is missing - granting the reward without an ad!");
 
@@ -123,7 +127,7 @@ namespace Watermelon
             CurrencyAmount price = chestBehavior.UnlockPrice;
             if (price.EnoughMoneyOnBalance())
             {
-                price.SubstractFromBalance();
+                price.SubstractFromBalance(GameTelemetry.SINK_CHEST);
 
                 chestBehavior.UnlockChest();
 

@@ -61,6 +61,9 @@ namespace Watermelon
             {
                 if (unlockableTool.ToolType == toolType)
                 {
+                    if (!unlockableTool.IsUnlocked)
+                        GameTelemetry.ToolUnlocked(toolType);
+
                     unlockableTool.Unlock();
 
                     return;

@@ -238,6 +238,8 @@ namespace Watermelon
 
             chestSave.IsOpened = true;
 
+            GameTelemetry.ChestOpened(unlockType, isManuallyPlacedInWorld, drop);
+
             animatorRef.Play(OPEN_HASH, -1);
 
             for (int j = 0; j < drop.Length; j++)

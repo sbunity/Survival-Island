@@ -67,6 +67,11 @@ namespace Watermelon
             return reward;
         }
 
+        public virtual string GetDifficultyTitle(int seed)
+        {
+            return string.Empty;
+        }
+
         public virtual float RollWinMultiplier(int seed)
         {
             return winMultiplier;

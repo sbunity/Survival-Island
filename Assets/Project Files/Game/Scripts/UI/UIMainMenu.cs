@@ -44,6 +44,8 @@ namespace Watermelon
 
         protected override void OnShow()
         {
+            GameTelemetry.AppLoaded();
+
             NotifyOpened();
         }
 
@@ -63,6 +65,8 @@ namespace Watermelon
 #endif
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
+
+            GameTelemetry.MenuPlayClicked(IntroCutsceneEnabled && !IntroComicSave.IsWatched);
 
             Overlay.Show(0.3f, () =>
             {
@@ -98,6 +102,8 @@ namespace Watermelon
 
             newGameConfirmationPopUp.SetActive(false);
 
+            GameTelemetry.NewGameStarted();
+
             PlaythroughSave.StartOver(WorldController.Database);
 
             Overlay.Show(0.3f, () =>
@@ -126,6 +132,8 @@ namespace Watermelon
 #endif
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
+
+            GameTelemetry.GameQuit(GameTelemetry.QUIT_SOURCE_MENU);
 
 #if UNITY_EDITOR
             UnityEditor.EditorApplication.isPlaying = false;

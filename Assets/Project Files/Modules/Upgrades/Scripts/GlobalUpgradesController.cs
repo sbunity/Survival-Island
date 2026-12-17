@@ -88,6 +88,8 @@ namespace Watermelon
             instance.uiUpgrades.RegisterUpgrades(instance.globalSimpleUpgrades);
 
             UIController.ShowPage<UIUpgrades>();
+
+            GameTelemetry.UpgradesMenuOpened(GameTelemetry.UPGRADES_SOURCE_MAIN, instance.activeUpgrades.Count + instance.globalSimpleUpgrades.Count);
         }
 
         public static void OpenUpgradesPage(List<IUpgrade> upgradesToOpen)
@@ -96,6 +98,8 @@ namespace Watermelon
             instance.uiUpgrades.RegisterUpgrades(upgradesToOpen);
 
             UIController.ShowPage<UIUpgrades>();
+
+            GameTelemetry.UpgradesMenuOpened(GameTelemetry.UPGRADES_SOURCE_BUILDING, upgradesToOpen != null ? upgradesToOpen.Count : 0);
         }
     }
 }

@@ -157,6 +157,8 @@ namespace Watermelon
 
             if (!skin.IsUnlocked)
             {
+                GameTelemetry.StoreOpened(GameTelemetry.STORE_SOURCE_SKINS);
+
                 UIController.HidePage(this, UIStore.OpenAsOverlay);
                 return;
             }

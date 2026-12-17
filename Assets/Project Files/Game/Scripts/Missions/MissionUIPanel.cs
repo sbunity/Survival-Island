@@ -117,6 +117,8 @@ namespace Watermelon
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
 
+            GameTelemetry.MissionPanelClicked(activeMission);
+
             if (activeMission.MissionStage == Mission.Stage.Active)
             {
                 activeMission.DoCameraPreview();
@@ -128,7 +130,7 @@ namespace Watermelon
             }
             else if (activeMission.MissionStage == Mission.Stage.Finished && activeMission.RewardType == MissionRewardType.Resources)
             {
-                MissionsController.CompleteMission();
+                MissionsController.CompleteMission(MissionClaimMethod.Panel);
 
 #if MODULE_HAPTIC
                 Haptic.Play(Haptic.HAPTIC_MEDIUM);

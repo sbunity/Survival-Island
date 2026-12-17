@@ -8,5 +8,6 @@ namespace Watermelon
         public float LocalizedPrice;
         public string StoreSpecificId;
         public string IsoCurrencyCode;
+        public bool IsFirstPurchase;
     }
 }

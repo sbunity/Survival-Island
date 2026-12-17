@@ -203,9 +203,11 @@ namespace Watermelon
                 {
                     AudioController.PlaySound(AudioController.GetClip("button_sound"));
 
-                    CurrencyController.Substract(price.currency, price.amount);
+                    CurrencyController.Substract(price.currency, price.amount, GameTelemetry.SINK_UPGRADE);
 
                     upgrade.UpgradeStage();
+                    GameTelemetry.UpgradePurchased(upgrade, price, false);
+
                     Redraw();
                 }
             }
@@ -223,10 +225,12 @@ namespace Watermelon
                     if (reward)
                     {
                         upgrade.UpgradeStage();
+                        GameTelemetry.UpgradePurchased(upgrade, default, true);
                     }
-                });
+                }, GameTelemetry.PLACEMENT_UPGRADE);
 #else
                 upgrade.UpgradeStage();
+                GameTelemetry.UpgradePurchased(upgrade, default, true);
 
                 Debug.LogWarning("Ads module is missing - granting the upgrade without an ad!");
 #endif

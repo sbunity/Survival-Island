@@ -112,7 +112,11 @@ namespace Watermelon
             }
 
             if (!stakeRule.CanStart(out blockReason))
+            {
+                GameTelemetry.MinigameBlocked(definition, blockReason);
+
                 return false;
+            }
 
             stakeRule.Charge();
 
@@ -120,6 +124,8 @@ namespace Watermelon
             save.MinigameState = (int)MinigameSlotState.Lost;
 
             context = new MinigameContext(save.MinigameSeed, stakeRule.Stake, stakeRule.Prize);
+
+            GameTelemetry.MinigameStarted(definition, stakeRule, save.MinigameSeed);
 
             SaveController.MarkAsSaveIsRequired();
 
@@ -132,6 +138,8 @@ namespace Watermelon
                 return;
 
             IsBusy = false;
+
+            GameTelemetry.MinigameFinished(definition, stakeRule, result);
 
             stakeRule.Payout(result);
 

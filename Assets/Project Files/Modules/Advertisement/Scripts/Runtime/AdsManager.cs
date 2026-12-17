@@ -35,6 +35,9 @@ namespace Watermelon
         private static bool isFirstAdLoaded = false;
         private static bool waitingForRewardVideoCallback;
 
+        private static string rewardedVideoPlacement;
+        private static bool isRewardedVideoRequested;
+
         private static bool isBannerActive = true;
         public static bool IsBannerActive => isBannerActive;
 
@@ -443,8 +446,18 @@ namespace Watermelon
 
         public static void ShowRewardBasedVideo(AdProviderHandler.AdvertisementCallback callback, string analyticsEvent = "Default", bool showErrorMessage = true)
         {
+            if (string.IsNullOrEmpty(analyticsEvent))
+                analyticsEvent = "Default";
+
             rewardedVideoCallback = callback;
             waitingForRewardVideoCallback = true;
+
+            rewardedVideoPlacement = analyticsEvent;
+            isRewardedVideoRequested = false;
+
+#if MODULE_ANALYTICS
+            Analytics.TrackEvent(AdsAnalytics.RVClicked, new AdsAnalytics.AnalyticsRVData(analyticsEvent));
+#endif
 
             if (instance == null)
             {
@@ -463,12 +476,7 @@ namespace Watermelon
                 return;
             }
 
-            if (string.IsNullOrEmpty(analyticsEvent))
-                analyticsEvent = "Default";
-
-#if MODULE_ANALYTICS
-            Analytics.TrackEvent(AdsAnalytics.RVClicked, new AdsAnalytics.AnalyticsRVData(analyticsEvent));
-#endif
+            isRewardedVideoRequested = true;
 
             delayTweenCase.KillActive();
 
@@ -494,12 +502,29 @@ namespace Watermelon
         {
             if (rewardedVideoCallback != null && waitingForRewardVideoCallback)
             {
+#if MODULE_ANALYTICS
+                string analyticsResult = result ? AdsAnalytics.ResultRewarded : isRewardedVideoRequested ? AdsAnalytics.ResultFailed : AdsAnalytics.ResultNotAvailable;
+                Analytics.TrackEvent(AdsAnalytics.RVResult, new AdsAnalytics.AnalyticsRVResultData(rewardedVideoPlacement, analyticsResult));
+#endif
+
                 CallEventInMainThread(() => rewardedVideoCallback.Invoke(result));
 
                 waitingForRewardVideoCallback = false;
 
                 LogManager.Log("[AdsManager]: Reward received: " + result, LogCategory.Services);
             }
+        }
+        #endregion
+
+        #region Impressions
+        public static void OnAdImpression(AdImpressionData impressionData)
+        {
+            if (impressionData == null)
+                return;
+
+#if MODULE_ANALYTICS
+            CallEventInMainThread(() => Analytics.TrackEvent(AdsAnalytics.AdImpression, impressionData));
+#endif
         }
         #endregion
 

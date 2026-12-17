@@ -109,6 +109,8 @@ namespace Watermelon
 
             save.CurrentHealth = healthBehavior.CurrentHealth;
             SaveController.MarkAsSaveIsRequired();
+
+            GameTelemetry.BossDamaged();
         }
 
         protected override void OnDeathStarted()
@@ -126,6 +128,8 @@ namespace Watermelon
                 save.IsDead = true;
                 SaveController.MarkAsSaveIsRequired();
             }
+
+            GameTelemetry.BossDefeated();
 
             Defeated?.Invoke();
         }
@@ -148,7 +152,12 @@ namespace Watermelon
             var releaseSqr = (leashRadius * 0.5f) * (leashRadius * 0.5f);
 
             if (distanceSqr > leashSqr)
+            {
+                if (!isReturningHome)
+                    GameTelemetry.BossFightAbandoned();
+
                 isReturningHome = true;
+            }
             else if (isReturningHome && distanceSqr < releaseSqr)
                 isReturningHome = false;
 

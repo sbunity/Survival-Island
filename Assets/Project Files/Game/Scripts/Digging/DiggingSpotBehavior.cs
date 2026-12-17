@@ -67,7 +67,11 @@ namespace Watermelon
 
         public void GetHit(Vector3 hitSourcePosition, bool param = true, IHitter resourcePicked = null)
         {
-            if(chestPrefab != null && Random.value < chestSpawnChance)
+            var isChestSpawned = chestPrefab != null && Random.value < chestSpawnChance;
+
+            GameTelemetry.DigSpotDug(isChestSpawned);
+
+            if(isChestSpawned)
             {
                 ChestSave chestSave = linkedSpawnPoint.LinkedWorldBehavior.WorldSave.GetSaveObject<ChestSave>("digging_chest");
                 chestSave.IsOpened = false;

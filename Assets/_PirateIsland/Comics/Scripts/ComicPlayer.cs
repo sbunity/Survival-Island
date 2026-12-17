@@ -59,6 +59,8 @@ namespace Watermelon
             isPlaying = true;
             finishedCallback = onFinished;
 
+            GameTelemetry.ComicStarted(gameObject);
+
             pageIndex = -1;
             nextButton.interactable = true;
             skipButton.interactable = true;
@@ -68,7 +70,7 @@ namespace Watermelon
 
         public void Skip()
         {
-            Finish();
+            Finish(true);
         }
 
         private void ShowNextPage()
@@ -78,7 +80,7 @@ namespace Watermelon
             pageIndex++;
             if (pageIndex >= pages.Count)
             {
-                Finish();
+                Finish(false);
 
                 return;
             }
@@ -170,11 +172,13 @@ namespace Watermelon
             }
         }
 
-        private void Finish()
+        private void Finish(bool isSkipped)
         {
             if (!isPlaying) return;
 
             isPlaying = false;
+
+            GameTelemetry.ComicFinished(gameObject, isSkipped, pageIndex, pages.Count);
             step = Step.None;
 
             holdTweenCase.KillActive();

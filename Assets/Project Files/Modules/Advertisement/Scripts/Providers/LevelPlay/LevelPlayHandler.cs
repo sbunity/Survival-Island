@@ -13,6 +13,9 @@ namespace Watermelon
     [UnityEngine.Scripting.Preserve]
     public class LevelPlayHandler : AdProviderHandler
     {
+        private const string IMPRESSION_PLATFORM = "ironSource";
+        private const string IMPRESSION_CURRENCY = "USD";
+
         public override string ProviderName => "LevelPlay";
 
         private LevelPlayContainer Container => adsSettings.GetContainer<LevelPlayContainer>();
@@ -33,6 +36,7 @@ namespace Watermelon
 
             LevelPlay.OnInitSuccess += OnInitSucces;
             LevelPlay.OnInitFailed += OnInitFailed;
+            LevelPlay.OnImpressionDataReady += OnImpressionDataReady;
 
             UMPTaskBehavior umpProvider = ConsentData.GetProvider<UMPTaskBehavior>();
             if (umpProvider != null)
@@ -57,6 +61,21 @@ namespace Watermelon
             Debug.LogError($"[AdsManager]: LevelPlay failed to initialized! Error: #{error.ErrorCode} {error.ErrorMessage}");
 
             loadingTask?.SetResult(false);
+        }
+
+        private void OnImpressionDataReady(LevelPlayImpressionData impressionData)
+        {
+            if (impressionData == null)
+                return;
+
+            AdsManager.OnAdImpression(new AdImpressionData(
+                IMPRESSION_PLATFORM,
+                impressionData.AdNetwork,
+                impressionData.AdFormat,
+                impressionData.MediationAdUnitName,
+                impressionData.Placement,
+                impressionData.Revenue ?? 0d,
+                IMPRESSION_CURRENCY));
         }
 
         private void OnInitSucces(LevelPlayConfiguration configuration)

@@ -19,16 +19,20 @@ namespace Watermelon
             return passengers;
         }
 
-        public void CommitTravel(string destinationWorldId)
+        public int CommitTravel(string destinationWorldId)
         {
             if (string.IsNullOrEmpty(destinationWorldId))
-                return;
+                return 0;
 
             Collect();
+
+            var relocatedCount = boardingHelpers.Count;
 
             foreach (var helper in boardingHelpers)
             {
                 HelperRoster.Move(helper.HelperData, destinationWorldId, true);
+
+                GameTelemetry.HelperRelocated(helper.HelperData, destinationWorldId);
 
                 helper.MarkAsRelocated();
             }
@@ -37,6 +41,8 @@ namespace Watermelon
             passengers.Clear();
 
             isCollected = false;
+
+            return relocatedCount;
         }
 
         private void Collect()

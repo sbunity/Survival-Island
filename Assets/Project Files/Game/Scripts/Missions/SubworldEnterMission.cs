@@ -45,7 +45,7 @@ namespace Watermelon
         {
             isDirty = true;
             FinishMission();
-            MissionsController.CompleteMission();
+            MissionsController.CompleteMission(MissionClaimMethod.Instant);
         }
 
         public override float GetProgress()
