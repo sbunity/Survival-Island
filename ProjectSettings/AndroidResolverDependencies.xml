@@ -6,9 +6,9 @@
     <package>com.android.installreferrer:installreferrer:2.1</package>
     <package>com.appsflyer:af-android-plugin-bridge:7.0.13</package>
     <package>com.appsflyer:unity-wrapper:7.0.16</package>
+    <package>com.google.android.gms:play-services-ads:25.5.0</package>
     <package>com.google.android.gms:play-services-ads-identifier:18.1.0</package>
     <package>com.google.android.gms:play-services-ads-identifier:18.3.0</package>
-    <package>com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.6.0</package>
     <package>com.google.android.ump:user-messaging-platform:4.0.0</package>
     <package>com.unity3d.ads-mediation:admob-adapter:5.19.0</package>
     <package>com.unity3d.ads-mediation:applovin-adapter:5.11.0</package>

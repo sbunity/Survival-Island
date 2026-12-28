@@ -67,6 +67,7 @@ namespace Watermelon
 
             LevelPlay.OnInitSuccess -= OnInitSucces;
             LevelPlay.OnInitFailed -= OnInitFailed;
+            LevelPlay.OnImpressionDataReady -= OnImpressionDataReady;
 
             loadingTask?.TrySetResult(false);
         }
