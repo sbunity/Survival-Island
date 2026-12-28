@@ -70,7 +70,7 @@ namespace Watermelon
 
         private void ClosePanelButton()
         {
-            MissionsController.CompleteMission();
+            MissionsController.CompleteMission(MissionClaimMethod.Popup);
         }
 
         [System.Serializable]

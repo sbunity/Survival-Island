@@ -13,7 +13,7 @@ namespace Watermelon
 
         private static HelperRosterSave GetSave()
         {
-            return SaveController.GetSaveObject<HelperRosterSave>(SAVE_KEY);
+            return PlaythroughSave.Get<HelperRosterSave>(SAVE_KEY);
         }
 
         public static string GetWorldId(HelperData helperData)

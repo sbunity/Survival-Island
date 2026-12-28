@@ -10,6 +10,8 @@ namespace Watermelon
 
         [System.NonSerialized] private HashSet<string> lookup;
 
+        public int Count => completedMissionIds?.Count ?? 0;
+
         public bool Contains(string missionId)
         {
             EnsureLookup();

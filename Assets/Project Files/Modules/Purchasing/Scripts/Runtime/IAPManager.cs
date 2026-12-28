@@ -10,10 +10,10 @@ namespace Watermelon
     public class IAPManager : MonoBehaviour
     {
         // IAP
-        public const string ANALYTICS_IAP_CLICKED = "iap_clicked";
-        public const string ANALYTICS_IAP_PURCHASED = "iap_purchased";
+        public const string ANALYTICS_IAP_CLICKED = "iap_click";
+        public const string ANALYTICS_IAP_PURCHASED = "iap_purchase";
         public const string ANALYTICS_IAP_FAILED = "iap_failed";
-        public const string ANALYTICS_IAP_FIRST_PURCHASE = "iap_first_purchase";
+        public const string ANALYTICS_IAP_RESTORE = "iap_restore";
 
         private static IAPManager instance;
 
@@ -36,7 +36,7 @@ namespace Watermelon
 
         public static IAPItem GetIAPItem(string productID)
         {
-            if (string.IsNullOrEmpty(productID)) return null;
+            if (productsIDToProductLink == null || string.IsNullOrEmpty(productID)) return null;
 
             productsIDToProductLink.TryGetValue(productID, out IAPItem item);
             return item;
@@ -44,12 +44,18 @@ namespace Watermelon
 
         public static IAPItem GetIAPItem(ProductKeyType productKeyType)
         {
+            if (productsTypeToProductLink == null) return null;
+
             productsTypeToProductLink.TryGetValue(productKeyType, out IAPItem item);
             return item;
         }
 
         public static void RestorePurchases()
         {
+#if MODULE_ANALYTICS
+            Analytics.TrackEvent(ANALYTICS_IAP_RESTORE);
+#endif
+
             if (!isInitialized) return;
 
             wrapper.RestorePurchases();
@@ -65,6 +71,10 @@ namespace Watermelon
 
         public static void BuyProduct(ProductKeyType productKeyType)
         {
+#if MODULE_ANALYTICS
+            Analytics.TrackEvent(ANALYTICS_IAP_CLICKED, new AnalyticsIAPData { Item = GetIAPItem(productKeyType) });
+#endif
+
             if (!isInitialized)
             {
                 Debug.LogWarning("[IAP Manager]: The module is not initialized!");
@@ -76,9 +86,9 @@ namespace Watermelon
 
         public static ProductData GetProductData(ProductKeyType productKeyType)
         {
-            if (!isInitialized) return new ProductData();
+            if (settings == null) return null;
 
-            ProductData product = wrapper.GetProductData(productKeyType);
+            ProductData product = isInitialized ? wrapper.GetProductData(productKeyType) : GetDefaultProductData(productKeyType);
 
             if (product == null)
             {
@@ -86,6 +96,13 @@ namespace Watermelon
             }
 
             return product;
+        }
+
+        private static ProductData GetDefaultProductData(ProductKeyType productKeyType)
+        {
+            IAPItem item = GetIAPItem(productKeyType);
+
+            return item != null ? new ProductData(item) : null;
         }
 
         public static bool IsSubscribed(ProductKeyType productKeyType)
@@ -109,13 +126,7 @@ namespace Watermelon
         {
             ProductData product = GetProductData(productKeyType);
 
-            if (product == null)
-            {
-                Debug.LogWarning($"[IAP Manager]: Product of type '{productKeyType}' was not found in IAP Settings. Please ensure it is added to the products list.");
-                return string.Empty;
-            }
-
-            return $"{product.ISOCurrencyCode} {product.Price}";
+            return product != null ? product.GetLocalPrice() : string.Empty;
         }
 
         public static bool IsPayableUser() => save != null && save.FirstPurchase;
@@ -208,14 +219,23 @@ namespace Watermelon
 
         public static void OnPurchaseCompleted(IAPItem item)
         {
-            if (!save.FirstPurchase)
-            {
-#if MODULE_ANALYTICS
-                Analytics.TrackEvent(ANALYTICS_IAP_FIRST_PURCHASE);
-#endif
+            bool isFirstPurchase = !save.FirstPurchase;
 
+            if (isFirstPurchase)
                 save.FirstPurchase = true;
-            }
+
+#if MODULE_ANALYTICS
+            ProductData productData = GetProductData(item.ProductKeyType);
+
+            Analytics.TrackEvent(ANALYTICS_IAP_PURCHASED, new AnalyticsIAPData
+            {
+                Item = item,
+                StoreSpecificId = item.ID,
+                LocalizedPrice = productData != null ? (float)productData.Price : item.DefaultUSDPrice,
+                IsoCurrencyCode = productData != null ? productData.ISOCurrencyCode : string.Empty,
+                IsFirstPurchase = isFirstPurchase,
+            });
+#endif
 
             item.OnProductPurchased();
 
@@ -224,6 +244,10 @@ namespace Watermelon
 
         public static void OnPurchaseFailed(ProductKeyType productKey, Watermelon.PurchaseFailureReason failureReason)
         {
+#if MODULE_ANALYTICS
+            Analytics.TrackEvent(ANALYTICS_IAP_FAILED, new AnalyticsIAPFailData { Item = GetIAPItem(productKey), FailureReason = failureReason });
+#endif
+
             PurchaseFailed?.Invoke(productKey, failureReason);
         }
 

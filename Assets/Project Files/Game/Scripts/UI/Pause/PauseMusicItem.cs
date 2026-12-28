@@ -27,6 +27,8 @@ namespace Watermelon
         {
             isActive = !isActive;
 
+            GameTelemetry.SettingChanged(GameTelemetry.SETTING_MUSIC, isActive);
+
             if (isActive)
             {
                 imageRef.sprite = activeSprite;

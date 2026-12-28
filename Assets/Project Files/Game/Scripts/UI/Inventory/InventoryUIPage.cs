@@ -201,7 +201,11 @@ namespace Watermelon
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
 
-            CurrencyController.Add(CurrencyType.Coins, CalculateAllMoney());
+            var coins = CalculateAllMoney();
+
+            GameTelemetry.InventorySoldAll(coins, false);
+
+            CurrencyController.Add(CurrencyType.Coins, coins, GameTelemetry.SOURCE_INVENTORY_SELL_ALL);
 
             RemoveAllCurrencies();
         }
@@ -216,15 +220,23 @@ namespace Watermelon
             {
                 if (success)
                 {
-                    CurrencyController.Add(CurrencyType.Coins, CalculateAllMoney() * 3);
+                    var adCoins = CalculateAllMoney() * 3;
+
+                    GameTelemetry.InventorySoldAll(adCoins, true);
+
+                    CurrencyController.Add(CurrencyType.Coins, adCoins, GameTelemetry.SOURCE_INVENTORY_SELL_AD);
 
                     RemoveAllCurrencies();
                 }
-            });
+            }, GameTelemetry.PLACEMENT_INVENTORY_SELL);
 #else
             Debug.LogWarning("Ads module is missing - granting the reward without an ad!");
 
-            CurrencyController.Add(CurrencyType.Coins, CalculateAllMoney() * 3);
+            var coins = CalculateAllMoney() * 3;
+
+            GameTelemetry.InventorySoldAll(coins, true);
+
+            CurrencyController.Add(CurrencyType.Coins, coins, GameTelemetry.SOURCE_INVENTORY_SELL_AD);
 
             RemoveAllCurrencies();
 #endif

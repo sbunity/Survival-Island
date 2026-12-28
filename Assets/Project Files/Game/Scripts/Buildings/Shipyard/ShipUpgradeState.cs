@@ -4,7 +4,7 @@ namespace Watermelon
     {
         private const string SAVE_KEY = "ship_upgrades";
 
-        private static ShipyardSave Save => SaveController.GetSaveObject<ShipyardSave>(SAVE_KEY);
+        private static ShipyardSave Save => PlaythroughSave.Get<ShipyardSave>(SAVE_KEY);
 
         public static bool IsCompleted(string stageId)
         {

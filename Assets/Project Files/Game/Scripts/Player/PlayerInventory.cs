@@ -68,12 +68,17 @@ namespace Watermelon
 
         public void RecalculateCapacity()
         {
+            var wasFull = IsFull();
+
             currentCapacity = 0;
 
             for (int i = 0; i < currencies.Length; i++)
             {
                 currentCapacity += currencies[i].Amount;
             }
+
+            if (!wasFull && IsFull())
+                GameTelemetry.InventoryFull(maxCapacity);
 
             CapacityChanged?.Invoke();
         }

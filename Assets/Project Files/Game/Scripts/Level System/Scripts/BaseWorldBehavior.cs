@@ -206,6 +206,8 @@ namespace Watermelon
 
         internal void NotifyBaseUnderAttack()
         {
+            GameTelemetry.BaseUnderAttack();
+
             BaseUnderAttack?.Invoke();
         }
 

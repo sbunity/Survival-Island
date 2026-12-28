@@ -4,6 +4,8 @@ namespace Watermelon
     {
         private const string SAVE_KEY = "missionsProgress";
 
+        public static int CompletedCount => GetSave().Count;
+
         public static bool IsCompleted(string missionId)
         {
             if (string.IsNullOrEmpty(missionId))
@@ -25,7 +27,7 @@ namespace Watermelon
 
         private static MissionProgressSave GetSave()
         {
-            return SaveController.GetSaveObject<MissionProgressSave>(SAVE_KEY);
+            return PlaythroughSave.Get<MissionProgressSave>(SAVE_KEY);
         }
     }
 }

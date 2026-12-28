@@ -5230,7 +5230,7 @@ MonoBehaviour:
   genericReward:
     uiRewardInfo:
       headerText: YOU UNLOCK
-      previewIcon: {fileID: 0}
+      previewIcon: {fileID: 21300000, guid: 0a07687d5b897624db6f3d3415dde020, type: 3}
       mainText: IRON RESOURCE
       buttonText: OKAY
   useCustomTargetPosition: 0
@@ -23883,6 +23883,55 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 392603324}
   m_CullTransparentMesh: 1
+--- !u!1 &393658749
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 393658751}
+  - component: {fileID: 393658750}
+  m_Layer: 0
+  m_Name: Helper 2 Rescue Comic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &393658750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393658749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7840a1c9e346fd49ba14c42dd184f0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.RescueComicTrigger
+  comic:
+    guid: 74f45eca6911c8647b5228e02773d5c6
+    resourcePath: Comics/Helper Bridge Comic
+  delay: 1.5
+  rescueTarget: {fileID: 1862239977}
+--- !u!4 &393658751
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393658749}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 959720379}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &395846240
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30356,6 +30405,55 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 428392442}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &430145023
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 430145025}
+  - component: {fileID: 430145024}
+  m_Layer: 0
+  m_Name: Base Raid Comic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &430145024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 430145023}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9876021755dd6a4db796ec7eae2f79f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.MissionComicTrigger
+  comic:
+    guid: 2055109e64cf68649bd6798af4b79d92
+    resourcePath: Comics/Base Raid Comic
+  delay: 1.5
+  mission: {fileID: 725824178}
+--- !u!4 &430145025
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 430145023}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 959720379}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &433363317 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3672125828744499954, guid: 5664a03959e85d74eb8e406349a34f6c,
@@ -40017,6 +40115,55 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 802a9906ebaf778489c92a0a5f4897bf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &649671725
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 649671727}
+  - component: {fileID: 649671726}
+  m_Layer: 0
+  m_Name: Iron Mine Comic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &649671726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649671725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9876021755dd6a4db796ec7eae2f79f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.MissionComicTrigger
+  comic:
+    guid: 08783aae8cab3b045bdff625292a3815
+    resourcePath: Comics/Iron Mine Comic
+  delay: 1.5
+  mission: {fileID: 7540371}
+--- !u!4 &649671727
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649671725}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 959720379}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &650998397
 GameObject:
   m_ObjectHideFlags: 0
@@ -52267,6 +52414,55 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c7979544f4d69148a1a87028ce5bfd5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &905648052
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 905648053}
+  - component: {fileID: 905648054}
+  m_Layer: 0
+  m_Name: Helper 1 Rescue Comic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &905648053
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 905648052}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 959720379}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &905648054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 905648052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7840a1c9e346fd49ba14c42dd184f0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.RescueComicTrigger
+  comic:
+    guid: cadb3ff03ab9af844998e3f6dd9394d9
+    resourcePath: Comics/Helper Rescue Comic
+  delay: 1.5
+  rescueTarget: {fileID: 1327118833}
 --- !u!1001 &908592241
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -54489,6 +54685,43 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 957972818}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &959720378
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 959720379}
+  m_Layer: 0
+  m_Name: Comic Triggers
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &959720379
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 959720378}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 905648053}
+  - {fileID: 393658751}
+  - {fileID: 1912828912}
+  - {fileID: 430145025}
+  - {fileID: 649671727}
+  - {fileID: 1649572012}
+  m_Father: {fileID: 2625476478768325108}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &960268690
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -106882,6 +107115,55 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1648918031}
   m_CullTransparentMesh: 1
+--- !u!1 &1649572010
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1649572012}
+  - component: {fileID: 1649572011}
+  m_Layer: 0
+  m_Name: Boss Defeat Comic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1649572011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1649572010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9876021755dd6a4db796ec7eae2f79f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.MissionComicTrigger
+  comic:
+    guid: c60098e18e705ed4d8321bcc483ff422
+    resourcePath: Comics/Boss Defeat Comic
+  delay: 1.5
+  mission: {fileID: 118880452}
+--- !u!4 &1649572012
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1649572010}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 959720379}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1653832736
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -117472,7 +117754,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2419208618518662, guid: e232b4a6ff5c799408c364e6bb464e71, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.09
+      value: -0.9
       objectReference: {fileID: 0}
     - target: {fileID: 2419208618518662, guid: e232b4a6ff5c799408c364e6bb464e71, type: 3}
       propertyPath: m_LocalPosition.z
@@ -117510,41 +117792,6 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Shipwreck Loot
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: uniqueSaveID
-      value: ddd15cc5-8d2d-4082-b045-fbdb4ba795fd
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[0].amount
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[1].amount
-      value: 15
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[2].amount
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[1].currency
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5532832707920232776, guid: e232b4a6ff5c799408c364e6bb464e71,
-        type: 3}
-      propertyPath: initialResources.Array.data[2].currency
-      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -126238,6 +126485,55 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1911563743}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1912828911
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1912828912}
+  - component: {fileID: 1912828913}
+  m_Layer: 0
+  m_Name: Trader Rescue Comic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1912828912
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1912828911}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 959720379}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1912828913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1912828911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7840a1c9e346fd49ba14c42dd184f0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Watermelon.RescueComicTrigger
+  comic:
+    guid: 342aa616446743f40b811cd2ca4ef9e3
+    resourcePath: Comics/Trader Rescue Comic
+  delay: 1.5
+  rescueTarget: {fileID: 773305257}
 --- !u!1 &1914649783
 GameObject:
   m_ObjectHideFlags: 0
@@ -142367,6 +142663,12 @@ MonoBehaviour:
   - {fileID: 1836896734}
   - {fileID: 855640420}
   - {fileID: 1203055599}
+  - {fileID: 905648054}
+  - {fileID: 393658750}
+  - {fileID: 1912828913}
+  - {fileID: 430145024}
+  - {fileID: 649671726}
+  - {fileID: 1649572011}
   registeredNavmeshElements:
   - {fileID: 1327118833}
   - {fileID: 1862239977}
@@ -142382,8 +142684,8 @@ MonoBehaviour:
   navMeshSurface: {fileID: 438512383339899028}
   subWorldHandler:
     subworlds:
-    - {fileID: 18863360}
     - {fileID: 1820117116}
+    - {fileID: 18863360}
   diggingSpawnSettings:
     spawnDelay:
       firstValue: 0
@@ -142421,6 +142723,7 @@ Transform:
   - {fileID: 1780791335}
   - {fileID: 817708189}
   - {fileID: 1728899279}
+  - {fileID: 959720379}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2625476478768325109

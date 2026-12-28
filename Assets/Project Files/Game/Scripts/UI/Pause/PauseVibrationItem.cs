@@ -31,6 +31,8 @@ namespace Watermelon
         {
             isActive = !isActive;
 
+            GameTelemetry.SettingChanged(GameTelemetry.SETTING_VIBRATION, isActive);
+
             if (isActive)
             {
                 imageRef.sprite = activeSprite;

@@ -64,8 +64,9 @@ namespace Watermelon
         {
             OnWorldChangeZoneEntered?.Invoke();
 
-            if (travelManifest != null)
-                travelManifest.CommitTravel(destinationWorld.ID);
+            var relocatedHelpers = travelManifest != null ? travelManifest.CommitTravel(destinationWorld.ID) : 0;
+
+            GameTelemetry.WorldTravel(destinationWorld, relocatedHelpers);
 
             GameController.LoadWorld(destinationWorld.ID);
         }

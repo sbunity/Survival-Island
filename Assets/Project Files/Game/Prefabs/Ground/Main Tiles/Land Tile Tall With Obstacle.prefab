@@ -170,6 +170,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 35e95dc5ff2b64380880dd7ac5922847, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  m_SerializedVersion: 0
   m_Size: {x: 5.5, y: 10, z: 5.5}
   m_Center: {x: 0, y: -5.2, z: 0}
   m_Area: 1
@@ -291,7 +292,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: e1f0c89eb7f526e49a96312669c7cd93,
         type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: c60ddc058191bff4db6f731b383636c0, type: 2}
     - target: {fileID: -5754084199372789682, guid: e1f0c89eb7f526e49a96312669c7cd93,

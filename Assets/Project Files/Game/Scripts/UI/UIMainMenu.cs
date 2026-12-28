@@ -18,10 +18,9 @@ namespace Watermelon
         [SerializeField] Button newGameConfirmedButton;
         [SerializeField] Button newGameCancelButton;
 
-        private const string CutsceneWatchedKey = "IntroComicCutsceneWatched";
+        private const string IntroComicSceneName = "IntroComic";
 
-        // Temporarily disabled: Play and New Game go straight to the Game scene. Set to true to bring the intro comic back.
-        private static readonly bool IntroCutsceneEnabled = false;
+        private static readonly bool IntroCutsceneEnabled = true;
 
         public override void Init()
         {
@@ -45,6 +44,8 @@ namespace Watermelon
 
         protected override void OnShow()
         {
+            GameTelemetry.AppLoaded();
+
             NotifyOpened();
         }
 
@@ -65,11 +66,13 @@ namespace Watermelon
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
 
+            GameTelemetry.MenuPlayClicked(IntroCutsceneEnabled && !IntroComicSave.IsWatched);
+
             Overlay.Show(0.3f, () =>
             {
-                if(IntroCutsceneEnabled && PlayerPrefs.GetInt(CutsceneWatchedKey, 0) == 0)
+                if(IntroCutsceneEnabled && !IntroComicSave.IsWatched)
                 {
-                    SceneManager.LoadScene("IntroComic");
+                    SceneManager.LoadScene(IntroComicSceneName);
                 }
                 else
                 {
@@ -91,27 +94,24 @@ namespace Watermelon
 
         public void OnNewGameConfirmedButtonClicked()
         {
+#if MODULE_HAPTIC
+            Haptic.Play(Haptic.HAPTIC_LIGHT);
+#endif
+
+            AudioController.PlaySound(AudioController.GetClip("button_sound"));
+
             newGameConfirmationPopUp.SetActive(false);
 
-            WorldsDatabase worldsDatabase = WorldController.Database;
-            foreach(WorldData worldData in worldsDatabase.Worlds)
-            {
-                SaveController.DeleteFile(worldData.ID);
-            }
+            GameTelemetry.NewGameStarted();
 
-            WorldController.ResetWorldUnlocks();
+            PlaythroughSave.StartOver(WorldController.Database);
 
             Overlay.Show(0.3f, () =>
             {
-                PlayerPrefs.SetInt(CutsceneWatchedKey, 0);
-                PlayerPrefs.Save();
-                
-                SceneManager.LoadScene(IntroCutsceneEnabled ? "IntroComic" : "Game");
+                SceneManager.LoadScene(IntroCutsceneEnabled ? IntroComicSceneName : "Game");
 
                 Overlay.Hide(0.3f, null);
             });
-
-            OnPlayButtonClicked();
         }
 
         public void OnNewGameCanceledButtonClicked()
@@ -132,6 +132,8 @@ namespace Watermelon
 #endif
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
+
+            GameTelemetry.GameQuit(GameTelemetry.QUIT_SOURCE_MENU);
 
 #if UNITY_EDITOR
             UnityEditor.EditorApplication.isPlaying = false;

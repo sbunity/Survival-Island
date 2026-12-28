@@ -1,0 +1,18 @@
+{
+    "name": "Watermelon.Analytics",
+    "rootNamespace": "",
+    "references": [
+        "GUID:76f2c9e186c46a74e9e619b844eba591",
+        "GUID:2a1c6a40df50afc4e91f6365a598d744",
+        "GUID:320a7f1e3dd30bf4dbb1ac85ea51c249"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

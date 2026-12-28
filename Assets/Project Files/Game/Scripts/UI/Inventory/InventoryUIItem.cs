@@ -134,7 +134,9 @@ namespace Watermelon
 
             AudioController.PlaySound(AudioController.GetClip("button_sound"));
 
-            CurrencyController.Add(CurrencyType.Coins, MoneyCount);
+            GameTelemetry.InventoryItemSold(CurrencyType, CurrencyCount, MoneyCount);
+
+            CurrencyController.Add(CurrencyType.Coins, MoneyCount, GameTelemetry.SOURCE_INVENTORY_SELL);
             CurrencyController.Substract(CurrencyType, CurrencyCount);
 
             if (CurrencyController.HasAmount(CurrencyType, 1))

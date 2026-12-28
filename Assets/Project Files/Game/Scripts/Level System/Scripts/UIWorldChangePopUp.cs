@@ -52,6 +52,11 @@ namespace Watermelon
 
             var isDepartureLocked = WorldController.IsDepartureLocked;
 
+            GameTelemetry.TravelPopupOpened(isDepartureLocked);
+
+            if (isDepartureLocked)
+                GameTelemetry.ContentEndReached();
+
             destinationsContainer.gameObject.SetActive(!isDepartureLocked);
             toBeContinuedObject.SetActive(isDepartureLocked);
 

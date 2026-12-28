@@ -23,6 +23,7 @@ namespace Watermelon
             SaveKeyMap.Register(typeof(Watermelon.DefeatRaidMission.Save), "Watermelon.DefeatRaidMission+Save");
             SaveKeyMap.Register(typeof(Watermelon.DiggingPointSave), "Watermelon.DiggingPointSave");
             SaveKeyMap.Register(typeof(Watermelon.EnergyController.EnergySave), "Watermelon.EnergyController+EnergySave");
+            SaveKeyMap.Register(typeof(Watermelon.GameTelemetrySave), "Watermelon.GameTelemetrySave");
             SaveKeyMap.Register(typeof(Watermelon.GlobalUpgrades.UpgradeSavableObject), "Watermelon.GlobalUpgrades.UpgradeSavableObject");
             SaveKeyMap.Register(typeof(Watermelon.GroundUnlockMission.Save), "Watermelon.GroundUnlockMission+Save");
             SaveKeyMap.Register(typeof(Watermelon.GuardedHelperMission.Save), "Watermelon.GuardedHelperMission+Save");
@@ -33,6 +34,7 @@ namespace Watermelon
             SaveKeyMap.Register(typeof(Watermelon.IAPItem.Save), "Watermelon.IAPItem+Save");
             SaveKeyMap.Register(typeof(Watermelon.IAPManager.Save), "Watermelon.IAPManager+Save");
             SaveKeyMap.Register(typeof(Watermelon.InventorySave), "Watermelon.InventorySave");
+            SaveKeyMap.Register(typeof(Watermelon.MissionAnalyticsSave), "Watermelon.MissionAnalyticsSave");
             SaveKeyMap.Register(typeof(Watermelon.MissionProgressSave), "Watermelon.MissionProgressSave");
             SaveKeyMap.Register(typeof(Watermelon.OpenChestMission.Save), "Watermelon.OpenChestMission+Save");
             SaveKeyMap.Register(typeof(Watermelon.PeriodicRaidSave), "Watermelon.PeriodicRaidSave");

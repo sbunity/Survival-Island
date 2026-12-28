@@ -68,6 +68,9 @@ namespace Watermelon
 
             SetRaidStateHeld(IsActive);
 
+            if (IsActive)
+                GameTelemetry.RaidStarted(this, enemyType, TotalSpawned);
+
             return IsActive;
         }
 
@@ -92,6 +95,8 @@ namespace Watermelon
             IsActive = false;
 
             SetRaidStateHeld(false);
+
+            GameTelemetry.RaidStopped(this);
         }
 
         protected abstract bool PrepareWave(int count);
@@ -141,6 +146,8 @@ namespace Watermelon
                 IsActive = false;
 
                 SetRaidStateHeld(false);
+
+                GameTelemetry.RaidCleared(this, enemyType);
 
                 WaveCleared?.Invoke();
             }

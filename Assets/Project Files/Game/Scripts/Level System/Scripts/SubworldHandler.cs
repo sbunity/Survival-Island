@@ -49,6 +49,8 @@ namespace Watermelon
         {
             if (activeSubworld == null) return;
 
+            GameTelemetry.SubworldLeft(activeSubworld, true);
+
             activeSubworld.Disable();
             activeSubworld = null;
 
@@ -80,6 +82,8 @@ namespace Watermelon
 
                     worldBehavior.OnSubworldEntered();
                     OnSubworldEnetered?.Invoke();
+
+                    GameTelemetry.SubworldEntered(subworldBehaviour);
                 });
             }
         }
@@ -92,6 +96,8 @@ namespace Watermelon
             SubworldBehavior subworldBehaviour = subworldEntrance.SubworldBehavior;
             if (subworldBehaviour != null)
             {
+                GameTelemetry.SubworldLeft(subworldBehaviour, false);
+
                 subworldBehaviour.Disable();
 
                 activeSubworld = null;

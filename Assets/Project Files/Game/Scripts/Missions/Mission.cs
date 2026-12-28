@@ -91,7 +91,7 @@ namespace Watermelon
         {
             if (rewardType == MissionRewardType.Resources)
             {
-                CurrencyController.Add(resourceReward.CurrencyType, Mathf.RoundToInt(resourceReward.Amount * multiplier));
+                CurrencyController.Add(resourceReward.CurrencyType, Mathf.RoundToInt(resourceReward.Amount * multiplier), GameTelemetry.SOURCE_MISSION_REWARD);
             }
             else if (rewardType == MissionRewardType.Tool)
             {
@@ -185,6 +185,8 @@ namespace Watermelon
 
             if (stage == Stage.Collected)
                 MissionProgress.MarkCompleted(id);
+
+            GameTelemetry.MissionStageChanged(this, previousStage, stage);
 
             StageChanged(stage);
 

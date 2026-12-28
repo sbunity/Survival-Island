@@ -228,6 +228,11 @@ namespace Watermelon
             add => OpeningAreaUnlocked += value;
             remove => OpeningAreaUnlocked -= value;
         }
+        event SimpleCallback IGuardedRescueTarget.Rescued
+        {
+            add => HelperUnlocked += value;
+            remove => HelperUnlocked -= value;
+        }
 
         private void Awake()
         {
@@ -246,6 +251,7 @@ namespace Watermelon
 
             navMeshAgentBehaviour = new NavMeshAgentBehaviour();
             navMeshAgentBehaviour.Initialise(this, navMeshAgent);
+            navMeshAgentBehaviour.MovementStalled += OnNavigationStalled;
 
             stateMachine = GetComponent<HelperStateMachine>();
             stateMachine.enabled = false;
@@ -444,7 +450,16 @@ namespace Watermelon
             DisableWaitingAnimation();
 
             if (notify)
+            {
                 HelperUnlocked?.Invoke();
+
+                GameTelemetry.HelperRescued(this);
+            }
+        }
+
+        private void OnNavigationStalled()
+        {
+            GameTelemetry.HelperNavigationStalled(this, stateMachine != null ? stateMachine.CurrentState.ToString() : string.Empty);
         }
 
         private void InitialiseHealth()

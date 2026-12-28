@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc0a490507bb073439564f211f2b1f46, type: 3}
+  m_Name: Analytics Settings
+  m_EditorClassIdentifier: Watermelon.Analytics::Watermelon.AnalyticsSettings
+  isEnabled: 1
+  logEvents: 1
+  sessionTimeout: 30
+  trackErrors: 1
+  maxErrorsPerSession: 10
+  trackPerformance: 1
+  performanceInterval: 300

@@ -189,10 +189,14 @@ namespace Watermelon
             {
                 RequestNavMeshRebuild();
                 Rebuilt?.Invoke();
+
+                GameTelemetry.BuildingRebuilt(this);
                 return;
             }
 
             RequestNavMeshRebuild(unlockAnimation != null ? unlockAnimation.TotalAnimationDuration : 0f);
+
+            GameTelemetry.BuildingBuilt(this);
 
 #if MODULE_HAPTIC
             Haptic.Play(Haptic.HAPTIC_MEDIUM);
@@ -354,6 +358,8 @@ namespace Watermelon
             RequestNavMeshRebuild();
 
             Destroyed?.Invoke();
+
+            GameTelemetry.BuildingDestroyed(this);
 
             if (complex != null)
                 complex.BeginReconstruction();

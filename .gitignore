@@ -113,3 +113,7 @@ InitTestScene*.unity*
 /Keystore/
 *.keystore
 *.jks
+
+# Comic skin pipeline scratch (Codex inputs/outputs)
+/Tools/ComicSkins/Work/
+/Tools/ComicSkins/__pycache__/

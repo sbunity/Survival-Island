@@ -1,6 +1,5 @@
 using System.Collections.Generic;
 using UnityEditor;
-using UnityEditor.SceneManagement;
 using UnityEngine;
 
 // Menues customization tutorial
@@ -127,18 +126,6 @@ namespace Watermelon
 
         #endregion
 
-        [MenuItem("Actions/World 1 Scene", priority = 102)]
-        private static void World1Scene()
-        {
-            EditorSceneManager.OpenScene(@"Assets\Project Files\Game\Scenes\Worlds\World 1 [Full Demo].unity");
-        }
-
-        [MenuItem("Actions/World 2 Scene", priority = 102)]
-        private static void World2Scene()
-        {
-            EditorSceneManager.OpenScene(@"Assets\Project Files\Game\Scenes\Worlds\World 2 [Alt Demo].unity");
-        }
-        
         [MenuItem("Actions/Get Resources/None", true)]
         [MenuItem("Actions/Get Resources/All", true)]
         [MenuItem("Actions/Get Resources/Coins", true)]
@@ -156,13 +143,6 @@ namespace Watermelon
         private static bool IsGamePlaying()
         {
             return Application.isPlaying;
-        }
-
-        [MenuItem("Actions/World 1 Scene", true)]
-        [MenuItem("Actions/World 2 Scene", true)]
-        private static bool IsGameNotPlaying()
-        {
-            return !Application.isPlaying;
         }
     }
 }

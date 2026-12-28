@@ -162,7 +162,7 @@ namespace Watermelon
 
                 Watermelon.PurchaseFailureReason purchaseFailureReason = (Watermelon.PurchaseFailureReason)failureReason;
 
-                AnalyticsController.OnIAPFailed(item, purchaseFailureReason);
+                // AnalyticsController.OnIAPFailed(item, purchaseFailureReason);
 
                 IAPManager.OnPurchaseFailed(item.ProductKeyType, purchaseFailureReason);
             }
@@ -191,7 +191,7 @@ namespace Watermelon
 
                 Watermelon.PurchaseFailureReason purchaseFailureReason = (Watermelon.PurchaseFailureReason)failureDescription.reason;
 
-                AnalyticsController.OnIAPFailed(item, purchaseFailureReason);
+                // AnalyticsController.OnIAPFailed(item, purchaseFailureReason);
 
                 IAPManager.OnPurchaseFailed(item.ProductKeyType, purchaseFailureReason);
             }
@@ -272,7 +272,7 @@ namespace Watermelon
             IAPItem item = IAPManager.GetIAPItem(productKeyType);
             if (item != null)
             {
-                AnalyticsController.OnIAPClicked(item);
+                // AnalyticsController.OnIAPClicked(item);
 
                 for (int i = purchaseCallbacks.Count - 1; i >= 0; i--)
                 {
@@ -284,7 +284,7 @@ namespace Watermelon
 
                 purchaseCallbacks.Add(new PurchaseCallback(productKeyType, (iapData) =>
                 {
-                    AnalyticsController.OnIAPPurchased(iapData);
+                    // AnalyticsController.OnIAPPurchased(iapData);
                 }));
 
                 Controller.InitiatePurchase(item.ID);
@@ -306,7 +306,7 @@ namespace Watermelon
             IAPItem item = IAPManager.GetIAPItem(productKeyType);
             if (item != null)
             {
-                return new ProductData(Controller.products.WithID(item.ID));
+                return new ProductData(item, Controller.products.WithID(item.ID));
             }
 #endif
 

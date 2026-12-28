@@ -17,6 +17,8 @@ namespace Watermelon
 
         protected override void Click()
         {
+            GameTelemetry.GameQuit(GameTelemetry.QUIT_SOURCE_PAUSE);
+
             SaveController.Save(true, useThreads: false);
 
 #if UNITY_EDITOR

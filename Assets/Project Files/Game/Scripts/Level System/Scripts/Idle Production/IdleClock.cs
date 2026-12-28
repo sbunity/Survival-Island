@@ -14,9 +14,7 @@ namespace Watermelon
 
         public static TimeSave GetTimeSave()
         {
-            var saveFile = SaveController.GetFile(SaveController.DEFAULT_FILE_NAME);
-
-            return saveFile?.GetSaveObject<TimeSave>();
+            return PlaythroughSave.Get<TimeSave>();
         }
     }
 }
