@@ -268,17 +268,6 @@ struct InvokerFuncInvoker1<R, T1*>
 template <typename R, typename T1, typename T2>
 struct InvokerFuncInvoker2;
 template <typename R, typename T1, typename T2>
-struct InvokerFuncInvoker2<R, T1, T2*>
-{
-	static inline R Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1 p1, T2* p2)
-	{
-		R ret;
-		void* params[2] = { &p1, p2 };
-		method->invoker_method(methodPtr, method, obj, params, &ret);
-		return ret;
-	}
-};
-template <typename R, typename T1, typename T2>
 struct InvokerFuncInvoker2<R, T1*, T2>
 {
 	static inline R Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2 p2)
@@ -338,9 +327,6 @@ struct ConstrainedFuncInvoker1<R, T1*>
 	}
 };
 
-struct U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C;
-struct U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC;
-struct U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C;
 struct U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460;
 struct U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B;
 struct U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F;
@@ -354,6 +340,7 @@ struct U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F
 struct U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D;
 struct U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9;
 struct U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6;
+struct U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE;
 struct U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD;
 struct U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE;
 struct U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26;
@@ -369,29 +356,54 @@ struct Action_1_t7959E252A2863A6B522DFE35BFBAFADCCFDA397A;
 struct Action_1_t6B699D8D5CA909C34FC097E0C9250DB571D44F94;
 struct Action_1_t189B149227C4EB1A8EEBCBA074BF4012E9F88341;
 struct Action_1_t8962721928CB782B8FD4B406517D3C3ABD5CB4A8;
+struct Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43;
+struct Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099;
+struct Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D;
+struct Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C;
+struct Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7;
+struct Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460;
+struct Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61;
+struct Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC;
+struct Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75;
+struct Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998;
+struct Action_1_t04890841DB21A9BD561F85F02542B6597FA24122;
+struct Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0;
+struct Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056;
+struct Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575;
+struct Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E;
+struct Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB;
+struct Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF;
+struct Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6;
+struct Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04;
+struct Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6;
+struct Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637;
+struct Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB;
+struct Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F;
+struct Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE;
+struct Action_1_tD7912365230427D8A0620C52A248708D6736AEF9;
+struct Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE;
+struct Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7;
+struct Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D;
+struct Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC;
 struct Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04;
 struct Action_1_t3DC3411926243F1DB9C330F8E105B904E38C1A0B;
 struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
 struct Action_3_tF90A37B94256820313F23F3DF74A70B0A814E93E;
 struct Action_3_tB478117EDA3705EFAAD12C01604B7B4512861FF5;
-struct AsyncEnumerableToObservable_1_t1C8468B430CA20B410856632543F527559E40C05;
 struct AwaitOperationDropObserver_1_t6B9C7E3E10D6CDD6B157FA2898AEB3825D7C3946;
 struct AwaitOperationDropObserver_1_t50F9038D1E19C05B81A7C3B728EAB3F8D3709A01;
 struct AwaitOperationParallelConcurrentLimitObserver_1_tA4B6B4DCA0340F851B94FB983C25509DE2C830E4;
 struct AwaitOperationParallelConcurrentLimitObserver_1_t12922FA61095358A5A11FBE6E839D4EBAD9A47EB;
 struct AwaitOperationParallelObserver_1_t47EECB76AE57BA47C62A5772716B51021387AE04;
 struct AwaitOperationParallelObserver_1_t0100B2A535F11F834FEB019DC00424D65817E149;
-struct AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2;
 struct AwaitOperationSequentialObserver_1_tFF66809DAB07B05E84A07BB5963B5471E5730B67;
 struct AwaitOperationSequentialParallelConcurrentLimitObserver_2_t9E38328785D4C7DE0F0220D63030035BF5AF94B3;
 struct AwaitOperationSequentialParallelObserver_2_t89C4723C8F3F0C5731EDA4DD83E7698ABF29A732;
 struct AwaitOperationSwitchObserver_1_tD949E84848BFA054DD0FDC69337C5B835EDB5096;
 struct AwaitOperationSwitchObserver_1_t3204BA9991A8538C3015CE09EF4E0E05ABEE2758;
-struct AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02;
 struct AwaitOperationThrottleFirstLastObserver_1_tF159806F1795585075686DACEF9C47FC11D33406;
 struct ChannelReader_1_t938A43C49EE55FC1B9F099F2A68B30841DB49965;
 struct ChannelReader_1_tD12FCF0AE6C88BB6D495D364B7DBDF3040042511;
-struct ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49;
 struct ChannelReader_1_t3B5C3E5AE2E4D60F2DA58F305AD23D7CE8421C9C;
 struct ChannelWriter_1_t723C218FC5A52FAE24689F06224C954424EE5550;
 struct ChannelWriter_1_t75EDA2D7F46C65BAF5D77A1A48A668FA221B5F16;
@@ -399,18 +411,15 @@ struct ChannelWriter_1_t866A2D48EED6CF776E3F00BD8A846EF0B89028F0;
 struct ChannelWriter_1_tC4F5915C52F7975635DD2E399AEBB1D11BB7E3AE;
 struct ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184;
 struct Channel_1_t10B8622B91C71B6F0133416B4E1B7AA1BFC3987A;
-struct Channel_1_t26D52AB9690721E872BC96AC32AEB0553DA79152;
 struct Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8;
-struct Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB;
 struct ConcurrentDictionary_2_t366723254C7740975DA541B49F598C4ED164DE43;
-struct CreateFrom_1_tEBA56DA376E854131067531FCDF843AB988DA14B;
-struct CreateFrom_2_t5858EC8D1F4D1F2E42FD96C4C49BC40E3BD37ADB;
 struct Dictionary_2_t403063CE4960B4F46C688912237C6A27E550FF55;
 struct Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA;
 struct Dictionary_2_t514396B90715EDD83BB0470C76C2F426F9381C71;
 struct Dictionary_2_tBCCCFBCAC02A3C03E3C84D75696D4860D7444A35;
 struct Dictionary_2_tA348003A3C1CEFB3096E9D2A0BC7F1AC8EC4F710;
 struct Dictionary_2_t645C7B1DAE2D839B52A5E387C165CE13D5465B00;
+struct Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E;
 struct Dictionary_2_t4055F6540F36F21F9FEDAFB92D8E0089B38EBBC8;
 struct Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6;
 struct EqualityComparer_1_tECD5E5244542BCEA9946E4E9E894173EFA97E8DF;
@@ -424,7 +433,6 @@ struct Func_1_tD59A12717D79BFB403BF973694B1BE5B85474BD1;
 struct Func_2_t53C16EDB9A3E0F3470F3AFDC2589E59CC5AF63D5;
 struct Func_2_tD4DDFE1683E01166E2F8934282DC94BBDCD37DED;
 struct Func_2_t5A39F527D8F8F39ED11F19614A3FEED1A0DBB0D3;
-struct Func_2_t4288375E4BA20DA327D1ADD72FA3A2E6EE5B94FD;
 struct Func_2_tFF1CAC85222880163A1C809600226929CB7DA44C;
 struct Func_2_tD7DAC03E8DAB0E4A9E725E07098420C38B9B5BC9;
 struct Func_2_t9F45EF9F857977243C345F24571962D2521DB4A1;
@@ -433,22 +441,21 @@ struct Func_2_tACBF5A1656250800CE861707354491F0611F6624;
 struct Func_2_t2207037ADAE6BCBB2038EFC1599217F2258479E6;
 struct Func_2_tF410043014FD16C2F22223C6C5575F1A96738C61;
 struct Func_3_t8405246FA4174D01D5F07F8A51737739EE5376F3;
-struct Func_3_t44117382862993E894908869761F73CCA7B19F08;
 struct Func_3_tE8F85DA3CAC4998201E5C56356280AFAB7185B69;
 struct Func_3_tFCEB9D8CEAECBF6D0AD5440F96C6F9010270CE79;
 struct Func_3_tD4672AC72C1E53CC28A8BF74D54F77119CADFCF3;
 struct Func_3_t009E60D2B88B8B844FB90881977A21CC70E688A4;
-struct IAsyncEnumerable_1_t851F86D042623331F8F6B173C95268613579B412;
-struct IAsyncEnumerator_1_tFB115D6849D766F7A00501549DD0334715A62895;
 struct IEnumerable_1_tFCB3E41202F3CC65C7DE9B40C22F196A081E84D6;
 struct IEnumerable_1_tCE758D940790D6D0D56B457E522C195F8C413AF2;
 struct IEnumerable_1_tF95C9E01A913DD50575531C8305932628663D9E9;
 struct IEnumerable_1_t59205E11B75348429A2BBE5252FF6E1383C5BFD9;
 struct IEnumerable_1_t29E7244AE33B71FA0981E50D5BC73B7938F35C66;
+struct IEnumerable_1_tF08D3A63D90701633A3CEF86F391B53FE4FAAF66;
 struct IEnumerator_1_t48F4900A82CAF9059C2FEB04454888B64E155362;
 struct IEnumerator_1_tD6A90A7446DA8E6CF865EDFBBF18C1200BB6D452;
 struct IEnumerator_1_t43D2E4BA9246755F293DFA74F001FB1A70A648FD;
 struct IEnumerator_1_t75CB2681E18F7F2791528FA2CA60361FDB5DA08D;
+struct IEnumerator_1_t8A121F5E0F39BDB489820E5FAE4A6A44B5AFCA0A;
 struct IEqualityComparer_1_t4537FF5E9634FC142F7BF26B48CA727CCA436047;
 struct IEqualityComparer_1_t0AAF47C634574A1DCFB5915A378E485BCA259A3D;
 struct JsonPropertyDictionary_1_t0A096422CEA9F852671FF72DF77173AEB6F300A2;
@@ -468,6 +475,7 @@ struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD;
 struct List_1_tEA16F82F7871418E28EB6F551D77A8AD9F2E337F;
 struct List_1_t6115BBE78FE9310B180A2027321DF46F2A06AC95;
 struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A;
+struct List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A;
 struct List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED;
 struct Observer_1_t6DBE4AF0C1555189D34459611CE4F624D7EBB86B;
 struct Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498;
@@ -476,7 +484,6 @@ struct Predicate_1_t8342C85FF4E41CD1F7024AC0CDC3E5312A32CB12;
 struct Predicate_1_t7F48518B008C1472339EEEBABA3DE203FE1F26ED;
 struct Queue_1_t3FDA4808215BA63C01FE3DAEFD5FCE72D0FE70A5;
 struct Queue_1_t00794C5F46E3254E713B03F949E6AB3A1AB1FD41;
-struct ReadOnlyCollection_1_t0A3EEA206F04C2F9E8303E24D863C2E7FD258886;
 struct RefCounted_t6B975CD3D06E8D955346FC0D66E8F6E449D49A44;
 struct RefCounted_t0E133AD36715877AE1CE72539A0199B4D3AA8CD1;
 struct RefCounted_t81BCBAE57D930C934CF7A439452D65303AC6A8CD;
@@ -486,7 +493,6 @@ struct RefCounted_t812D790A2C787F18230F9234F6C9B84D4AC1A85A;
 struct Result_t9F723A00486BDFA09EDCB0A97E42BEBF4208D975;
 struct Result_t420EC3DB7CBFF98E377E8BC8AEC581F7FCD7A141;
 struct Result_t3B46D8CB111F11A3E1274C22D61B9130725BEE93;
-struct RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C;
 struct SparselyPopulatedArrayFragment_1_tB32DA8C2B7461E80CE4C271B76C103629BDFA035;
 struct StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9;
 struct StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491;
@@ -552,13 +558,13 @@ struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
 struct UnitU5BU5D_t9CAFFB76144C6247057E3009137640B3095E659E;
 struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC;
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
-struct AggregateException_t51B6205846DFB356B94452702201DD239D44422F;
 struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
 struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20;
 struct BaseVisualElementPanel_tE3811F3D1474B72CB6CD5BCEECFF5B5CBEC1E303;
 struct BaseWorldBehavior_t123E0ED43ABB93F9A2FA562CA1014EA815BC3AE0;
 struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
 struct BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23;
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3;
 struct CancellationCallbackInfo_tC8BE558ED1E173434DD1919D574C9FAFE501E22D;
 struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
 struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
@@ -575,6 +581,7 @@ struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
 struct EventCallbackRegistry_tE18297C3F7E535BD82EDA83EC6D6DAA386226B85;
 struct Exception_t;
 struct ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757;
+struct FieldInfo_t;
 struct FrameProvider_tB15460EB6BB3CA843538EE4B788E0579699D2F26;
 struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
 struct HubConnection_t38612C711FC8F432E3A1D48804E03F1A2B3817D3;
@@ -602,6 +609,7 @@ struct NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A;
 struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
 struct OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662;
 struct PathRef_t76F7677792A14AF9D6A6EAB7F08C1A3DC2B27A55;
+struct PropertyInfo_t;
 struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772;
 struct RenderData_t1ABE116B2B5E0409AC699E195922516606531DC2;
 struct ResolvedStyleAccess_t226CC840EBACEE31CE1139ED5F717532AFFAEB45;
@@ -645,13 +653,11 @@ struct CustomStyleAccess_t170C852102B4D09FB478B620A75B14D096F9F2B1;
 struct TypeData_t01D670B4E71B5571B38C7412B1E652A47D6AF66A;
 
 IL2CPP_EXTERN_C RuntimeClass* Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ChannelUtilities_t1B6926583C5EC7BFE8A7F3BC6C0DFBE2F1E4B1EA_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* HttpWebRequest_tDE1EF6EAE715BE99DB1645ED937A6A2AB930E7C9_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* IAsyncDisposable_t13081F446CE242837B032E063302DBD5AB7A233E_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var;
@@ -666,7 +672,6 @@ IL2CPP_EXTERN_C RuntimeClass* OperationCanceledException_tC97D0B4532C15E6F0E9F93
 IL2CPP_EXTERN_C RuntimeClass* ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_il2cpp_TypeInfo_var;
-IL2CPP_EXTERN_C RuntimeClass* ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* WebException_t106BE934ACC529D73F9EA01B0545487E8F6582C8_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C String_t* _stringLiteral803D03FD28839D5A4EC979D158FF62C2DFAC47BA;
@@ -685,10 +690,7 @@ IL2CPP_EXTERN_C const RuntimeMethod* ConfiguredValueTaskAwaiter_GetResult_m64479
 IL2CPP_EXTERN_C const RuntimeMethod* ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Task_1_ConfigureAwait_m6D6E50B04D1C9D7BCE597450FFAA1668FB2E11EA_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* Task_1_ConfigureAwait_mC453D0C963FB57BFAC27B1D66A4EAD4F2D7CA7A4_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_RuntimeMethod_var;
 IL2CPP_EXTERN_C const RuntimeMethod* ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var;
-IL2CPP_EXTERN_C const RuntimeMethod* ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_RuntimeMethod_var;
 struct ComputedTransitionProperty_tD8E4D8EB5DD69E063944F27A48D9263F4F1354E1_marshaled_com;
 struct ComputedTransitionProperty_tD8E4D8EB5DD69E063944F27A48D9263F4F1354E1_marshaled_pinvoke;
 struct Delegate_t_marshaled_com;
@@ -723,7 +725,6 @@ struct U3CU3Ec__241_1_t0D5A5DB588015BED89E0CEE48EEE9944A7428D57  : public Runtim
 struct U3CU3Ec__241_1_t1E1069A9F7DA011B883734F1DF889180BD1D8743  : public RuntimeObject
 {
 };
-struct U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C : public RuntimeObject {};
 struct U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460  : public RuntimeObject
 {
 	int32_t ___U3CU3E1__state;
@@ -822,9 +823,6 @@ struct ChannelReader_1_t938A43C49EE55FC1B9F099F2A68B30841DB49965  : public Runti
 struct ChannelReader_1_tD12FCF0AE6C88BB6D495D364B7DBDF3040042511  : public RuntimeObject
 {
 };
-struct ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49  : public RuntimeObject
-{
-};
 struct ChannelReader_1_t3B5C3E5AE2E4D60F2DA58F305AD23D7CE8421C9C  : public RuntimeObject
 {
 };
@@ -847,11 +845,6 @@ struct Channel_2_t4965B12B788A687D4351BD0D41F1B7775B5E303F  : public RuntimeObje
 {
 	ChannelReader_1_t938A43C49EE55FC1B9F099F2A68B30841DB49965* ___U3CReaderU3Ek__BackingField;
 	ChannelWriter_1_t723C218FC5A52FAE24689F06224C954424EE5550* ___U3CWriterU3Ek__BackingField;
-};
-struct Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB  : public RuntimeObject
-{
-	ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* ___U3CReaderU3Ek__BackingField;
-	ChannelWriter_1_tC4F5915C52F7975635DD2E399AEBB1D11BB7E3AE* ___U3CWriterU3Ek__BackingField;
 };
 struct Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE  : public RuntimeObject
 {
@@ -958,13 +951,6 @@ struct Queue_1_t00794C5F46E3254E713B03F949E6AB3A1AB1FD41  : public RuntimeObject
 	int32_t ____size;
 	int32_t ____version;
 	RuntimeObject* ____syncRoot;
-};
-struct RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C  : public RuntimeObject
-{
-	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___buffer;
-	int32_t ___head;
-	int32_t ___count;
-	int32_t ___mask;
 };
 struct StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9  : public RuntimeObject
 {
@@ -1101,30 +1087,13 @@ struct ArraySegment_1_t3DC888623B720A071D69279F1FCB95A109195093
 	int32_t ____offset;
 	int32_t ____count;
 };
-struct AsyncEnumerableToObservable_1_t1C8468B430CA20B410856632543F527559E40C05  : public Observable_1_t83425A087FE3B63C66EE3AC9DCA253CD6378A7A8
-{
-	RuntimeObject* ___U3CsourceU3EP;
-};
 struct AsyncLocalValueChangedArgs_1_t420F76E78415A26DEBFF7BD06061957A8A9422E5 
 {
 	RuntimeObject* ___U3CPreviousValueU3Ek__BackingField;
 	RuntimeObject* ___U3CCurrentValueU3Ek__BackingField;
 	bool ___U3CThreadContextChangedU3Ek__BackingField;
 };
-struct Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59 
-{
-	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___items;
-	int32_t ___count;
-};
-struct Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697 
-{
-	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___items;
-	int32_t ___count;
-};
 struct Channel_1_t10B8622B91C71B6F0133416B4E1B7AA1BFC3987A  : public Channel_2_t4965B12B788A687D4351BD0D41F1B7775B5E303F
-{
-};
-struct Channel_1_t26D52AB9690721E872BC96AC32AEB0553DA79152  : public Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB
 {
 };
 struct Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8  : public Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE
@@ -1165,24 +1134,24 @@ struct ConfiguredTaskAwaiter_tB2708B017EE82067B2492CD61623784137A1AE0A
 	Task_1_tDF1FF540D7D2248A08580387A39717B7FB7A9CF9* ___m_task;
 	bool ___m_continueOnCapturedContext;
 };
-struct CreateFrom_1_tEBA56DA376E854131067531FCDF843AB988DA14B  : public Observable_1_t83425A087FE3B63C66EE3AC9DCA253CD6378A7A8
-{
-	Func_2_t4288375E4BA20DA327D1ADD72FA3A2E6EE5B94FD* ___U3CfactoryU3EP;
-};
-struct CreateFrom_2_t5858EC8D1F4D1F2E42FD96C4C49BC40E3BD37ADB : public Observable_1_t83425A087FE3B63C66EE3AC9DCA253CD6378A7A8 {};
-struct Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3 
-{
-	RuntimeObject* ____enumerator;
-	bool ____continueOnCapturedContext;
-};
 struct FromAsync_1_t378D26BD26E27FD651CF190CD3B7C855EF5588D4  : public Observable_1_t83425A087FE3B63C66EE3AC9DCA253CD6378A7A8
 {
 	Func_2_tFF1CAC85222880163A1C809600226929CB7DA44C* ___U3CasyncFactoryU3EP;
 	bool ___U3CconfigureAwaitU3EP;
 };
+struct KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3 
+{
+	int32_t ___key;
+	RuntimeObject* ___value;
+};
 struct KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 
 {
 	RuntimeObject* ___key;
+	RuntimeObject* ___value;
+};
+struct KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B 
+{
+	float ___key;
 	RuntimeObject* ___value;
 };
 struct KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9 
@@ -1190,11 +1159,371 @@ struct KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9
 	String_t* ___key;
 	RuntimeObject* ___value;
 };
+struct NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B 
+{
+	uint8_t* ___m_Buffer;
+	int32_t ___m_Stride;
+	int32_t ___m_Length;
+};
+struct NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0 
+{
+	uint8_t* ___m_Buffer;
+	int32_t ___m_Stride;
+	int32_t ___m_Length;
+};
+struct NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882 
+{
+	uint8_t* ___m_Buffer;
+	int32_t ___m_Stride;
+	int32_t ___m_Length;
+};
+struct NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A 
+{
+	uint8_t* ___m_Buffer;
+	int32_t ___m_Stride;
+	int32_t ___m_Length;
+};
+struct NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 
+{
+	uint8_t* ___m_Buffer;
+	int32_t ___m_Stride;
+	int32_t ___m_Length;
+};
+struct NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9 
+{
+	uint8_t* ___m_Buffer;
+	int32_t ___m_Stride;
+	int32_t ___m_Length;
+};
 struct Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 
 {
 	bool ___hasValue;
 	int32_t ___value;
 };
+struct ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
+struct ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3 
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	RuntimeObject* ____value;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_pinvoke
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	char* ___U3CNameU3Ek__BackingField;
+};
+#endif
+#ifndef ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+#define ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com_define
+struct ResolvedMember_t3669C3E96291907A82AF3A75F683B84DEE869D01_marshaled_com
+{
+	FieldInfo_t* ____fieldInfo;
+	PropertyInfo_t* ____propertyInfo;
+	Il2CppIUnknown* ____value;
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+};
+#endif
 struct SparselyPopulatedArrayAddInfo_1_t3C73DC53EB2CF8545348E3275C09690FFA1E5359 
 {
 	SparselyPopulatedArrayFragment_1_tB32DA8C2B7461E80CE4C271B76C103629BDFA035* ____source;
@@ -1386,6 +1715,36 @@ struct Focusable_t39F2BAF0AF6CA465BC2BEDAF9B5B2CF379B846D0  : public CallbackEve
 	bool ___m_ExcludeFromFocusRing;
 	bool ___U3CisEligibleToReceiveFocusFromDisabledChildU3Ek__BackingField;
 };
+struct InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F 
+{
+	String_t* ___m_InterfaceName;
+	String_t* ___m_DeviceClass;
+	String_t* ___m_Manufacturer;
+	String_t* ___m_Product;
+	String_t* ___m_Serial;
+	String_t* ___m_Version;
+	String_t* ___m_Capabilities;
+};
+struct InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F_marshaled_pinvoke
+{
+	char* ___m_InterfaceName;
+	char* ___m_DeviceClass;
+	char* ___m_Manufacturer;
+	char* ___m_Product;
+	char* ___m_Serial;
+	char* ___m_Version;
+	char* ___m_Capabilities;
+};
+struct InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F_marshaled_com
+{
+	Il2CppChar* ___m_InterfaceName;
+	Il2CppChar* ___m_DeviceClass;
+	Il2CppChar* ___m_Manufacturer;
+	Il2CppChar* ___m_Product;
+	Il2CppChar* ___m_Serial;
+	Il2CppChar* ___m_Version;
+	Il2CppChar* ___m_Capabilities;
+};
 struct Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175 
 {
 	int16_t ___m_value;
@@ -1467,6 +1826,21 @@ struct RuleMatcher_t327CFEB02C81AA20E639DE949DCBBAB5E92FF28E_marshaled_com
 	StyleSheet_t6FAF43FCDB45BC6BED0522A222FD4C1A9BB10428* ___sheet;
 	StyleComplexSelector_tE46C29F65FDBA48D3152781187401C8B55B7D8AD* ___complexSelector;
 };
+struct ServiceIdentifier_tEA3A11D6C52113E92411750D74E474A959763C3B 
+{
+	RuntimeObject* ___U3CServiceKeyU3Ek__BackingField;
+	Type_t* ___U3CServiceTypeU3Ek__BackingField;
+};
+struct ServiceIdentifier_tEA3A11D6C52113E92411750D74E474A959763C3B_marshaled_pinvoke
+{
+	Il2CppIUnknown* ___U3CServiceKeyU3Ek__BackingField;
+	Type_t* ___U3CServiceTypeU3Ek__BackingField;
+};
+struct ServiceIdentifier_tEA3A11D6C52113E92411750D74E474A959763C3B_marshaled_com
+{
+	Il2CppIUnknown* ___U3CServiceKeyU3Ek__BackingField;
+	Type_t* ___U3CServiceTypeU3Ek__BackingField;
+};
 struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
 {
 	float ___m_value;
@@ -1482,6 +1856,24 @@ struct SingleAssignmentDisposableCore_t3DB0991EE820A1AB2CC6163B3384E0A5F076B1D8_
 struct SingleAssignmentDisposableCore_t3DB0991EE820A1AB2CC6163B3384E0A5F076B1D8_marshaled_com
 {
 	RuntimeObject* ___current;
+};
+struct Substring_t2E16755269E6716C22074D6BC0A9099915E67849 
+{
+	String_t* ___m_String;
+	int32_t ___m_Index;
+	int32_t ___m_Length;
+};
+struct Substring_t2E16755269E6716C22074D6BC0A9099915E67849_marshaled_pinvoke
+{
+	char* ___m_String;
+	int32_t ___m_Index;
+	int32_t ___m_Length;
+};
+struct Substring_t2E16755269E6716C22074D6BC0A9099915E67849_marshaled_com
+{
+	Il2CppChar* ___m_String;
+	int32_t ___m_Index;
+	int32_t ___m_Length;
 };
 struct TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A 
 {
@@ -1519,6 +1911,21 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915
 		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
 	};
 };
+struct ChainItemInfo_t7BD34A7A5B480D9121924E757A383C3B36AE068D 
+{
+	int32_t ___U3COrderU3Ek__BackingField;
+	Type_t* ___U3CImplementationTypeU3Ek__BackingField;
+};
+struct ChainItemInfo_t7BD34A7A5B480D9121924E757A383C3B36AE068D_marshaled_pinvoke
+{
+	int32_t ___U3COrderU3Ek__BackingField;
+	Type_t* ___U3CImplementationTypeU3Ek__BackingField;
+};
+struct ChainItemInfo_t7BD34A7A5B480D9121924E757A383C3B36AE068D_marshaled_com
+{
+	int32_t ___U3COrderU3Ek__BackingField;
+	Type_t* ___U3CImplementationTypeU3Ek__BackingField;
+};
 struct ConfiguredTaskAwaiter_t6D4C5E6B82017ED33DAFA1EFC33B0EFBE3137618 
 {
 	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_task;
@@ -1550,30 +1957,21 @@ struct Hierarchy_t4CF226F0EDE9C117C51C505730FC80641B1F1677_marshaled_com
 {
 	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___m_Owner;
 };
-struct U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC  : public RuntimeObject
-{
-	int32_t ___U3CU3E1__state;
-	RuntimeObject* ___U3CU3E2__current;
-	int32_t ___U3CU3El__initialThreadId;
-	RuntimeObject* ___source;
-	RuntimeObject* ___U3CU3E3__source;
-	Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59 ___U3CbufferU3E5__2;
-	int32_t ___U3CiU3E5__3;
-};
-struct U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C : public RuntimeObject {};
 struct U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D  : public RuntimeObject
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE ___tweenInfo;
-	float ___U3CelapsedTimeU3E5__2;
+	float ___U3CelapsedTimeU3E5__1;
+	float ___U3CpercentageU3E5__2;
 };
 struct U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB  : public RuntimeObject
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A ___tweenInfo;
-	float ___U3CelapsedTimeU3E5__2;
+	float ___U3CelapsedTimeU3E5__1;
+	float ___U3CpercentageU3E5__2;
 };
 struct ActionQueryMatcher_tB76860A856401075A2CF71D45AC72A9C0F1BB99E  : public UQueryMatcher_tF8783F54BA397641240DA7025126F6301EF53FF8
 {
@@ -1608,12 +2006,6 @@ struct AsyncTaskMethodBuilder_1_t9A3ADCFF6503F4230FFD38F6C333EBCF1A034AF4
 {
 	AsyncMethodBuilderCore_tD5ABB3A2536319A3345B32A5481E37E23DD8CEDF ___m_coreState;
 	Task_1_tDF1FF540D7D2248A08580387A39717B7FB7A9CF9* ___m_task;
-};
-struct ConfiguredCancelableAsyncEnumerable_1_t1F4B2D01242AEE76D6C00A0D79D4BEC7EF091FBF 
-{
-	RuntimeObject* ____enumerable;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ____cancellationToken;
-	bool ____continueOnCapturedContext;
 };
 struct ConfiguredTaskAwaitable_1_t4FEE7371A2C13ED40DD44F3753DAA8766C9D17D4 
 {
@@ -1667,6 +2059,11 @@ struct Enumerator_tE65B346FF60A1348A20B5E7986A1FA63343CB515
 	int32_t ____version;
 	KeyValuePair_2_tBEE55F2A4574C64393155C322376FD98C7BFC7B9 ____current;
 };
+struct KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43 
+{
+	ServiceIdentifier_tEA3A11D6C52113E92411750D74E474A959763C3B ___key;
+	ChainItemInfo_t7BD34A7A5B480D9121924E757A383C3B36AE068D ___value;
+};
 struct Observer_1_t6DBE4AF0C1555189D34459611CE4F624D7EBB86B  : public RuntimeObject
 {
 	SingleAssignmentDisposableCore_t3DB0991EE820A1AB2CC6163B3384E0A5F076B1D8 ___SourceSubscription;
@@ -1700,10 +2097,6 @@ struct Status_tE01E96437CB49CBFF241304B0B5F57A27CDE4B5F
 struct Task_1_t75694119DBB4B68675BB4BAB3E446BA4EE5C91C7  : public Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572
 {
 	Nullable_1_tCF32C56A2641879C053C86F273C0C6EC1B40BC28 ___m_result;
-};
-struct ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE 
-{
-	ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ____value;
 };
 struct ValueTaskToObservable_1_tEA3F56556F843FD4352329A17C4704C268E4C4D5 : public Observable_1_t83425A087FE3B63C66EE3AC9DCA253CD6378A7A8 {};
 typedef Il2CppFullySharedGenericStruct ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160;
@@ -1985,18 +2378,6 @@ struct TaskContinuationOptions_tF334758E3027B6DCFA9A814B17CE878029537814
 {
 	int32_t ___value__;
 };
-struct ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A 
-{
-	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ____value;
-};
-struct ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_marshaled_pinvoke
-{
-	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ____value;
-};
-struct ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_marshaled_com
-{
-	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ____value;
-};
 struct ValueTaskSourceStatus_t9F496A09D3BF95F42C0C5366D8DEBA49F08C4FD3 
 {
 	int32_t ___value__;
@@ -2021,64 +2402,45 @@ struct ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D
 {
 	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ____value;
 };
-struct U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C 
+struct AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 
 {
-	int32_t ___U3CU3E1__state;
-	AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D ___U3CU3Et__builder;
-	AsyncEnumerableToObservable_1_t1C8468B430CA20B410856632543F527559E40C05* ___U3CU3E4__this;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___cancellationToken;
-	Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* ___observer;
-	Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3 ___U3CU3E7__wrap1;
-	RuntimeObject* ___U3CU3E7__wrap2;
-	int32_t ___U3CU3E7__wrap3;
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ___U3CU3Eu__1;
-	ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D ___U3CU3Eu__2;
+	InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F ___description;
+	int32_t ___deviceId;
+	bool ___isNative;
+	bool ___isRemoved;
 };
-struct U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA 
+struct AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6_marshaled_pinvoke
 {
-	int32_t ___U3CU3E1__state;
-	AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D ___U3CU3Et__builder;
-	CreateFrom_1_tEBA56DA376E854131067531FCDF843AB988DA14B* ___U3CU3E4__this;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___cancellationToken;
-	Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* ___observer;
-	RuntimeObject* ___U3CU3E7__wrap1;
-	RuntimeObject* ___U3CU3E7__wrap2;
-	int32_t ___U3CU3E7__wrap3;
-	ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE ___U3CU3Eu__1;
-	ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A ___U3CU3Eu__2;
+	InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F_marshaled_pinvoke ___description;
+	int32_t ___deviceId;
+	int32_t ___isNative;
+	int32_t ___isRemoved;
 };
-struct U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8 
+struct AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6_marshaled_com
 {
-	int32_t ___U3CU3E1__state;
-	AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D ___U3CU3Et__builder;
-	CreateFrom_2_t5858EC8D1F4D1F2E42FD96C4C49BC40E3BD37ADB* ___U3CU3E4__this;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___cancellationToken;
-	Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* ___observer;
-	RuntimeObject* ___U3CU3E7__wrap1;
-	RuntimeObject* ___U3CU3E7__wrap2;
-	int32_t ___U3CU3E7__wrap3;
-	ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE ___U3CU3Eu__1;
-	ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A ___U3CU3Eu__2;
+	InputDeviceDescription_tE86DD77422AAF60ADDAC788B31E5A05E739B708F_marshaled_com ___description;
+	int32_t ___deviceId;
+	int32_t ___isNative;
+	int32_t ___isRemoved;
 };
-struct U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA 
+struct JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB 
 {
-	int32_t ___U3CU3E1__state;
-	AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D ___U3CU3Et__builder;
-	AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* ___U3CU3E4__this;
-	ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* ___U3CreaderU3E5__2;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___U3CtokenU3E5__3;
-	ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D ___U3CU3Eu__1;
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ___U3CU3Eu__2;
+	Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___text;
+	bool ___hasEscapes;
 };
-struct U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A 
+struct JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB_marshaled_pinvoke
 {
-	int32_t ___U3CU3E1__state;
-	AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D ___U3CU3Et__builder;
-	AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* ___U3CU3E4__this;
-	ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* ___U3CreaderU3E5__2;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___U3CtokenU3E5__3;
-	ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D ___U3CU3Eu__1;
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ___U3CU3Eu__2;
+	Substring_t2E16755269E6716C22074D6BC0A9099915E67849_marshaled_pinvoke ___text;
+	int32_t ___hasEscapes;
+};
+struct JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB_marshaled_com
+{
+	Substring_t2E16755269E6716C22074D6BC0A9099915E67849_marshaled_com ___text;
+	int32_t ___hasEscapes;
+};
+struct JsonValueType_t36BA339F107E5E9C0966C45F896E27F3BCC5A2AB 
+{
+	int32_t ___value__;
 };
 struct U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0 
 {
@@ -2208,6 +2570,17 @@ struct U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2
 	ValueCollection_t2CA931AE9F66C31D8FAF26F59D9F79AE1610F404* ___U3CU3E4__this;
 	Enumerator_tE65B346FF60A1348A20B5E7986A1FA63343CB515 ___U3CU3E7__wrap1;
 };
+struct U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE  : public RuntimeObject
+{
+	int32_t ___U3CU3E1__state;
+	AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 ___U3CU3E2__current;
+	int32_t ___U3CU3El__initialThreadId;
+	int32_t ___count;
+	int32_t ___U3CU3E3__count;
+	RuntimeObject* ___source;
+	RuntimeObject* ___U3CU3E3__source;
+	RuntimeObject* ___U3CU3E7__wrap1;
+};
 struct U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452 
 {
 	int32_t ___U3CU3E1__state;
@@ -2312,14 +2685,6 @@ struct AwaitOperationParallelObserver_1_t0100B2A535F11F834FEB019DC00424D65817E14
 	int32_t ___runningCount;
 	bool ___completed;
 };
-struct AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2  : public Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498
-{
-	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___cancellationTokenSource;
-	bool ___configureAwait;
-	bool ___cancelOnCompleted;
-	Channel_1_t26D52AB9690721E872BC96AC32AEB0553DA79152* ___channel;
-	bool ___completed;
-};
 struct AwaitOperationSequentialObserver_1_tFF66809DAB07B05E84A07BB5963B5471E5730B67  : public Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E
 {
 	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___cancellationTokenSource;
@@ -2366,14 +2731,6 @@ struct AwaitOperationSwitchObserver_1_t3204BA9991A8538C3015CE09EF4E0E05ABEE2758 
 	bool ___running;
 	bool ___completed;
 };
-struct AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02  : public Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498
-{
-	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___cancellationTokenSource;
-	bool ___configureAwait;
-	bool ___cancelOnCompleted;
-	Channel_1_t26D52AB9690721E872BC96AC32AEB0553DA79152* ___channel;
-	bool ___completed;
-};
 struct AwaitOperationThrottleFirstLastObserver_1_tF159806F1795585075686DACEF9C47FC11D33406  : public Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E
 {
 	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___cancellationTokenSource;
@@ -2381,6 +2738,42 @@ struct AwaitOperationThrottleFirstLastObserver_1_tF159806F1795585075686DACEF9C47
 	bool ___cancelOnCompleted;
 	Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8* ___channel;
 	bool ___completed;
+};
+struct NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t275C00CC374DEA66C69B3BB3992116F315A8E934 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_tB60512C6E4578B7CC8EB79321680E495E69ABF81 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
 };
 struct Result_t9F723A00486BDFA09EDCB0A97E42BEBF4208D975  : public RuntimeObject
 {
@@ -2450,10 +2843,6 @@ struct _ThrottleFirst_tA38D0B1ED06C69102207D6480511EA6C5FDA732A  : public Observ
 	RuntimeObject* ___gate;
 	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___cancellationTokenSource;
 	bool ___closing;
-};
-struct AggregateException_t51B6205846DFB356B94452702201DD239D44422F  : public Exception_t
-{
-	ReadOnlyCollection_1_t0A3EEA206F04C2F9E8303E24D863C2E7FD258886* ___m_innerExceptions;
 };
 struct AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06 
 {
@@ -2552,26 +2941,129 @@ struct Type_t  : public MemberInfo_t
 {
 	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
 };
-struct U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C 
+struct JsonValue_t01DB320267C848E729A400EF2345979978F851D2 
 {
-	int32_t ___U3CU3E1__state;
-	AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06 ___U3CU3Et__builder;
-	ChannelReader_1_tD12FCF0AE6C88BB6D495D364B7DBDF3040042511* ___inputChannel;
-	Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8* ___outputChannel;
-	RuntimeObject* ___U3CitemU3E5__2;
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ___U3CU3Eu__1;
+	int32_t ___type;
+	bool ___boolValue;
+	double ___realValue;
+	int64_t ___integerValue;
+	JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB ___stringValue;
+	List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* ___arrayValue;
+	Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* ___objectValue;
+	RuntimeObject* ___anyValue;
+};
+struct JsonValue_t01DB320267C848E729A400EF2345979978F851D2_marshaled_pinvoke
+{
+	int32_t ___type;
+	int32_t ___boolValue;
+	double ___realValue;
+	int64_t ___integerValue;
+	JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB_marshaled_pinvoke ___stringValue;
+	List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* ___arrayValue;
+	Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* ___objectValue;
+	Il2CppIUnknown* ___anyValue;
+};
+struct JsonValue_t01DB320267C848E729A400EF2345979978F851D2_marshaled_com
+{
+	int32_t ___type;
+	int32_t ___boolValue;
+	double ___realValue;
+	int64_t ___integerValue;
+	JsonString_tE22CDDA995FEFF514F3F334C93B6AB31B49773CB_marshaled_com ___stringValue;
+	List_1_t4A80BCCFB0BC8742C8BB601365DB07226750573A* ___arrayValue;
+	Dictionary_2_t6682243BDABA638FCBE4F1D9875B5B1455A7686E* ___objectValue;
+	Il2CppIUnknown* ___anyValue;
 };
 struct U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47  : public RuntimeObject
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
 	ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7 ___tweenInfo;
-	float ___U3CelapsedTimeU3E5__2;
+	float ___U3CelapsedTimeU3E5__1;
+	float ___U3CpercentageU3E5__2;
 };
 struct Action_1_t189B149227C4EB1A8EEBCBA074BF4012E9F88341  : public MulticastDelegate_t
 {
 };
 struct Action_1_t8962721928CB782B8FD4B406517D3C3ABD5CB4A8  : public MulticastDelegate_t
+{
+};
+struct Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43  : public MulticastDelegate_t
+{
+};
+struct Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099  : public MulticastDelegate_t
+{
+};
+struct Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C  : public MulticastDelegate_t
+{
+};
+struct Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7  : public MulticastDelegate_t
+{
+};
+struct Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460  : public MulticastDelegate_t
+{
+};
+struct Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61  : public MulticastDelegate_t
+{
+};
+struct Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC  : public MulticastDelegate_t
+{
+};
+struct Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75  : public MulticastDelegate_t
+{
+};
+struct Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998  : public MulticastDelegate_t
+{
+};
+struct Action_1_t04890841DB21A9BD561F85F02542B6597FA24122  : public MulticastDelegate_t
+{
+};
+struct Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0  : public MulticastDelegate_t
+{
+};
+struct Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056  : public MulticastDelegate_t
+{
+};
+struct Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575  : public MulticastDelegate_t
+{
+};
+struct Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E  : public MulticastDelegate_t
+{
+};
+struct Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6  : public MulticastDelegate_t
+{
+};
+struct Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04  : public MulticastDelegate_t
+{
+};
+struct Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6  : public MulticastDelegate_t
+{
+};
+struct Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637  : public MulticastDelegate_t
+{
+};
+struct Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB  : public MulticastDelegate_t
+{
+};
+struct Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F  : public MulticastDelegate_t
+{
+};
+struct Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE  : public MulticastDelegate_t
+{
+};
+struct Action_1_tD7912365230427D8A0620C52A248708D6736AEF9  : public MulticastDelegate_t
+{
+};
+struct Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE  : public MulticastDelegate_t
+{
+};
+struct Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7  : public MulticastDelegate_t
+{
+};
+struct Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D  : public MulticastDelegate_t
+{
+};
+struct Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC  : public MulticastDelegate_t
 {
 };
 struct Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04  : public MulticastDelegate_t
@@ -2604,9 +3096,6 @@ struct Func_2_tD4DDFE1683E01166E2F8934282DC94BBDCD37DED  : public MulticastDeleg
 struct Func_2_t5A39F527D8F8F39ED11F19614A3FEED1A0DBB0D3  : public MulticastDelegate_t
 {
 };
-struct Func_2_t4288375E4BA20DA327D1ADD72FA3A2E6EE5B94FD  : public MulticastDelegate_t
-{
-};
 struct Func_2_tFF1CAC85222880163A1C809600226929CB7DA44C  : public MulticastDelegate_t
 {
 };
@@ -2622,9 +3111,6 @@ struct Func_2_tF410043014FD16C2F22223C6C5575F1A96738C61  : public MulticastDeleg
 struct Func_3_t8405246FA4174D01D5F07F8A51737739EE5376F3  : public MulticastDelegate_t
 {
 };
-struct Func_3_t44117382862993E894908869761F73CCA7B19F08  : public MulticastDelegate_t
-{
-};
 struct Func_3_tE8F85DA3CAC4998201E5C56356280AFAB7185B69  : public MulticastDelegate_t
 {
 };
@@ -2636,6 +3122,21 @@ struct Func_3_tD4672AC72C1E53CC28A8BF74D54F77119CADFCF3  : public MulticastDeleg
 };
 struct Func_3_t009E60D2B88B8B844FB90881977A21CC70E688A4  : public MulticastDelegate_t
 {
+};
+struct KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C 
+{
+	RuntimeObject* ___key;
+	JsonValue_t01DB320267C848E729A400EF2345979978F851D2 ___value;
+};
+struct Page_t00291F75278697336C2012AEC6F5682758487EAE 
+{
+	NativeArray_1_t275C00CC374DEA66C69B3BB3992116F315A8E934 ___array;
+	int32_t ___used;
+};
+struct Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80 
+{
+	NativeArray_1_tB60512C6E4578B7CC8EB79321680E495E69ABF81 ___array;
+	int32_t ___used;
 };
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
 {
@@ -2725,6 +3226,15 @@ struct U3CWriteAsyncCoreU3Ed__4_tF0B4B3E5CEDAFF9E153645DC70F787F18AAC35EF
 	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ___U3CU3Eu__1;
 };
 typedef Il2CppFullySharedGenericStruct U3CWriteAsyncCoreU3Ed__4_t4F28A41D448F1E32F4DBC8A990C11E877B53ACD9;
+struct Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D  : public MulticastDelegate_t
+{
+};
+struct Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB  : public MulticastDelegate_t
+{
+};
+struct Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF  : public MulticastDelegate_t
+{
+};
 struct BindingId_t8BBB6188CD126EACCA07816C78760E92DC16620E 
 {
 	PropertyPath_tA523CA2740853534DF6C009C588464B45A6D0A79 ___m_PropertyPath;
@@ -3098,14 +3608,6 @@ struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
 {
 	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
 };
-struct ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_StaticFields
-{
-	Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ___s_invokeActionDelegate;
-};
-struct AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_StaticFields
-{
-	Task_1_tE41CFF640EB7C045550D9D0D92BE67533B084C17* ___s_cachedCompleted;
-};
 struct Type_t_StaticFields
 {
 	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
@@ -3274,37 +3776,11 @@ struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771  : public Runtim
 };
 
 
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Buffer_1__ctor_m072DE84AEC969582EB5760D4835747F9DC0C02AF_gshared (Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59* __this, RuntimeObject* ___0_source, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1__ctor_m685BB5646EEC473221EEEEB5198F7F021741E8FE_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m11F12AD959FE78FE9411817870AE1DF7BE612689_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Buffer_1__ctor_m55137EEF7AF9E0883A438776A066DA5520FFDE49_gshared (Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697* __this, RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_gshared_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_MoveNext_mB2CD1F4E08B2512C2868F560A5F8E65D5034ACE0_gshared (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_SetStateMachine_m91B7B6ABE0C15B31336E87488CA4C9CE509C06B1_gshared (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_gshared_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_gshared_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_MoveNext_m7B523E17E27B94DCA612BE0CAB82C1401FBC5632_gshared (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_SetStateMachine_mCB650A75B144F56570B8F362C2A888929C4BA291_gshared (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__4_MoveNext_mFAB7143C1180836CCA88AA0C7D4D6E3AD52B748D_gshared (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__4_SetStateMachine_mC70CC52CD4DFF53FE3D8296B32A556EB52FFE367_gshared (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunChannelU3Ed__87_1_MoveNext_m57DB522436A28AEFEBFA202914FEBF2F0DF71280_gshared (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunChannelU3Ed__87_1_SetStateMachine_m6184D37DAEE87C6E6314563E98F893DD9962943E_gshared (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* Channel_2_get_Reader_mDADA54C82A3EF9B560A4E4A2F493791D6499C098_gshared_inline (Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_mF07F9E26BEF48B4FD29A9311F5EEA933C4480A1C_gshared (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* ___1_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3_gshared (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, Exception_t* ___0_error, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_m3DFF438F5CAE64728D0E6D45FF928164891525C6_gshared (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* ___1_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929_gshared (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_m6496F89EC82A1B6CBB62BBEBDC298ADB596233BD_gshared (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m909E4A56FE0977AE8D35E2FAC291E4A7D16A6A40_gshared (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m5BCB9A76544D2A61AEC0326ECD4D5814B4F78684_gshared (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* ___1_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m1329CC87B94D31160C7C788BB5D9C3E356194139_gshared (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* ___1_stateMachine, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_m430AE584CAEE123BFF2F34FB261E7DC0C29DD3BC_gshared (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m7FB1DEDFF34C33B8077040E4F6C393B7FC7E790A_gshared (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_mD90EC83A45DB5BC0098B86145285381DD04D1849_gshared (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_SetStateMachine_mE6D2CE5E1EFD159A6D27457A3E2E8CD6C8F4FD17_gshared (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_m326219398CDE6A9AD802EBD4FB5D8787EDFFD5E2_gshared (U3CRunQueueWorkerU3Ed__13_tF0EEBD08E4D8DEF6B7FA55456ADC8205EC1A5738* __this, const RuntimeMethod* method) ;
@@ -3347,7 +3823,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_U3CU3Em__Final
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_IDisposable_Dispose_m9A0534BE24D11186929B5F8F04AA517B140E9CAF_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1__ctor_m20BAF1CDBCF9BB8313F6A346B77990C6C8933CC7_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_mB0BD0BE5420AE19ED46DB6A6516FE410E780A79B_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929_gshared (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27_mF5C8BA29EF2A28E404E8B02EF34BBF565A1B340A_gshared (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* ___0_awaiter, U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27* ___1_stateMachine, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3_gshared (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, Exception_t* ___0_error, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__12_MoveNext_mCC8EFE80ABD95EDF16CAAE3397F243540807B06D_gshared (U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__12_SetStateMachine_mED8FB3D1EA2684B6413EB0E2B59311DFB6AAACE5_gshared (U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__12_MoveNext_m1EA47AB1EAD6D9E7CEA98257803F1C9B9D6F9BC4_gshared (U3CStartAsyncU3Ed__12_tE22A63FEF5AC867D193B14C0FECA89F5C316F3DA* __this, const RuntimeMethod* method) ;
@@ -3400,6 +3878,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_U3CU3Em__Final
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_m12C30B173AC1AD09597B7DBE8B096830C404388F_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1__ctor_mFEAFCC2F1576630B8B938DB0410427219253879D_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m111232D6B8543523AECBB985D27847C99DC00685_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_m19C0826737E94A69E8FAA6184A8D38DC9B25ADC8_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_m26ADF33723C61CEF4E12E98400441B6FCA24CBDE_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1__ctor_m7A8B305B6D8F1FABEF789C878C814B3345D23E51_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m2B8D17C5B2868B45C5EC71CAC89A3EAC6D1F7E04_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskAwaitU3Ed__6_MoveNext_m67657B2D54E69724FB406B5D38F74D22F0A5E31C_gshared (U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskAwaitU3Ed__6_SetStateMachine_mF471E11EE1D44E02CD5F5967AA44885312948DD1_gshared (U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskAwaitU3Ed__7_MoveNext_m46FD6C1596559FA8B4715A30AC308C9F3B43409D_gshared (U3CTaskAwaitU3Ed__7_tDD94DB368EC85DC8EC4946C45C098BA0DF0A47BB* __this, const RuntimeMethod* method) ;
@@ -3489,33 +3971,23 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EqualityComparer_1_tECD5E5244542B
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_mCC9983804D8DC41E938E080075F9EA7BDD0C7059_gshared (Dictionary_2_t514396B90715EDD83BB0470C76C2F426F9381C71* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ActionQueryMatcher_get_callBack_mD7FC05F1253E7D7B3376CCEADA074C45E5C8EB36_gshared_inline (ActionQueryMatcher_tB76860A856401075A2CF71D45AC72A9C0F1BB99E* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mE34104DFE939FEC6E1156DA4853B282678C28759_gshared_inline (Action_3_tF90A37B94256820313F23F3DF74A70B0A814E93E* __this, float ___0_arg1, float ___1_arg2, float ___2_arg3, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, RuntimeObject* ___0_obj, bool ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_gshared_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_m4ECB561E0B6D905D70A95E3395999474CB7421B9_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_IsCompleted_m529E2EC3E02F40CA6C47B2AB6C3F3E1407B33CCC_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_Result_m3BE8C3D7E387729724AA74F8E6D7850B49BE4BE4_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTaskAwaiter_1__ctor_m0EF6D8990A5D903F76356C59F1E8A797E3FA5924_gshared_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, RuntimeObject* ___0_obj, bool ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_gshared_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EqualityComparer_1_tECD5E5244542BCEA9946E4E9E894173EFA97E8DF* EqualityComparer_1_CreateComparer_m90CFBBC1492097465600B56ECF620CA25F1C6A73_gshared (const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Task_1_get_ResultOnSuccess_m15F655DF9F8EE6F8388A9432454900F07EFC57BB_gshared_inline (Task_1_t824317F4B958F7512E8F7300511752937A6C6043* __this, const RuntimeMethod* method) ;
 
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* __this, const RuntimeMethod* method) ;
-inline void Buffer_1__ctor_m072DE84AEC969582EB5760D4835747F9DC0C02AF (Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59* __this, RuntimeObject* ___0_source, const RuntimeMethod* method)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED CancellationTokenSource_get_Token_m0FEC575DDDA2947476EE5D9B8F8AC887A4EEE3C4 (CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CancellationToken_get_IsCancellationRequested_m9744F7A1A82946FDD1DC68E905F1ED826471D350 (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 ValueTask_ConfigureAwait_mD017BB90D0662BB49334B6F21DECDFB2A1FEB3DB_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D ConfiguredValueTaskAwaitable_GetAwaiter_m6395546B9B8DB9CD2D906C5D8A72D0EF29BC245A_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mE5548FD86A673E6C1D2BD6E9A0B0A964C7EC60BC_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter_GetResult_mFBB47FD039A0362C444BFD04E190031DE6CFC182_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) ;
+inline ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method)
 {
-	((  void (*) (Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59*, RuntimeObject*, const RuntimeMethod*))Buffer_1__ctor_m072DE84AEC969582EB5760D4835747F9DC0C02AF_gshared)(__this, ___0_source, method);
-}
-inline void U3CReverseIteratorU3Ed__79_1__ctor_m685BB5646EEC473221EEEEB5198F7F021741E8FE (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method)
-{
-	((  void (*) (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC*, int32_t, const RuntimeMethod*))U3CReverseIteratorU3Ed__79_1__ctor_m685BB5646EEC473221EEEEB5198F7F021741E8FE_gshared)(__this, ___0_U3CU3E1__state, method);
-}
-inline RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m11F12AD959FE78FE9411817870AE1DF7BE612689 (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method)
-{
-	return ((  RuntimeObject* (*) (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC*, const RuntimeMethod*))U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m11F12AD959FE78FE9411817870AE1DF7BE612689_gshared)(__this, method);
-}
-inline void Buffer_1__ctor_m55137EEF7AF9E0883A438776A066DA5520FFDE49 (Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697* __this, RuntimeObject* ___0_source, const RuntimeMethod* method)
-{
-	((  void (*) (Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697*, RuntimeObject*, const RuntimeMethod*))Buffer_1__ctor_m55137EEF7AF9E0883A438776A066DA5520FFDE49_gshared)(__this, ___0_source, method);
+	return ((  ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 (*) (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*, bool, const RuntimeMethod*))ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_gshared_inline)(__this, ___0_continueOnCapturedContext, method);
 }
 inline ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, const RuntimeMethod* method)
 {
@@ -3529,129 +4001,19 @@ inline bool ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14B
 {
 	return ((  bool (*) (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*, const RuntimeMethod*))ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_gshared_inline)(__this, method);
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D ConfiguredValueTaskAwaitable_GetAwaiter_m6395546B9B8DB9CD2D906C5D8A72D0EF29BC245A_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mE5548FD86A673E6C1D2BD6E9A0B0A964C7EC60BC_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter_GetResult_mFBB47FD039A0362C444BFD04E190031DE6CFC182_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* ExceptionDispatchInfo_Capture_mC1C1C30D83DC04B2B7813DFCB67D07CCD4909803 (Exception_t* ___0_source, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionDispatchInfo_Throw_m06F398E346AE94C1CCEB636763A8CB26511F6330 (ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED OperationCanceledException_get_CancellationToken_m01589226730DFB64F0850198F867614F5A21CCBE_inline (OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CancellationToken_op_Equality_mE6D5B49C5476274AD7729F0EED838A77535E961D (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___0_left, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___1_right, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 Result_Failure_m58D625F7229081E7D6C5D3ECE93852B81959F2C0 (Exception_t* ___0_exception, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, Exception_t* ___0_exception, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, const RuntimeMethod* method) ;
-inline void U3CRunAsyncU3Ed__3_MoveNext_mB2CD1F4E08B2512C2868F560A5F8E65D5034ACE0 (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* __this, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C*, const RuntimeMethod*))U3CRunAsyncU3Ed__3_MoveNext_mB2CD1F4E08B2512C2868F560A5F8E65D5034ACE0_gshared)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
-inline void U3CRunAsyncU3Ed__3_SetStateMachine_m91B7B6ABE0C15B31336E87488CA4C9CE509C06B1 (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C*, RuntimeObject*, const RuntimeMethod*))U3CRunAsyncU3Ed__3_SetStateMachine_m91B7B6ABE0C15B31336E87488CA4C9CE509C06B1_gshared)(__this, ___0_stateMachine, method);
-}
-inline ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method)
-{
-	return ((  ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE (*) (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*, const RuntimeMethod*))ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_gshared_inline)(__this, method);
-}
-inline bool ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE*, const RuntimeMethod*))ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_gshared_inline)(__this, method);
-}
-inline bool ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE*, const RuntimeMethod*))ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_gshared_inline)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A ValueTask_GetAwaiter_mBF38283A206DB5DCBCFF49EBA4F84393B3D1104A (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTaskAwaiter_get_IsCompleted_m91A22F2D04E2154E443BEED30D65ED57D2F516D7_inline (ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTaskAwaiter_GetResult_mBBB0A3A59DE0066AAB1A73785D40CB3E62CB8EDD_inline (ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A* __this, const RuntimeMethod* method) ;
-inline void U3CRunAsyncU3Ed__3_MoveNext_m7B523E17E27B94DCA612BE0CAB82C1401FBC5632 (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* __this, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA*, const RuntimeMethod*))U3CRunAsyncU3Ed__3_MoveNext_m7B523E17E27B94DCA612BE0CAB82C1401FBC5632_gshared)(__this, method);
-}
-inline void U3CRunAsyncU3Ed__3_SetStateMachine_mCB650A75B144F56570B8F362C2A888929C4BA291 (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA*, RuntimeObject*, const RuntimeMethod*))U3CRunAsyncU3Ed__3_SetStateMachine_mCB650A75B144F56570B8F362C2A888929C4BA291_gshared)(__this, ___0_stateMachine, method);
-}
-inline void U3CRunAsyncU3Ed__4_MoveNext_mFAB7143C1180836CCA88AA0C7D4D6E3AD52B748D (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* __this, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8*, const RuntimeMethod*))U3CRunAsyncU3Ed__4_MoveNext_mFAB7143C1180836CCA88AA0C7D4D6E3AD52B748D_gshared)(__this, method);
-}
-inline void U3CRunAsyncU3Ed__4_SetStateMachine_mC70CC52CD4DFF53FE3D8296B32A556EB52FFE367 (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8*, RuntimeObject*, const RuntimeMethod*))U3CRunAsyncU3Ed__4_SetStateMachine_mC70CC52CD4DFF53FE3D8296B32A556EB52FFE367_gshared)(__this, ___0_stateMachine, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AggregateException_t51B6205846DFB356B94452702201DD239D44422F* Task_get_Exception_m11317CABA220E351C84B3E94B8A98F1565F42B45 (Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* __this, const RuntimeMethod* method) ;
-inline ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method)
-{
-	return ((  ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 (*) (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*, bool, const RuntimeMethod*))ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_gshared_inline)(__this, ___0_continueOnCapturedContext, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_SetException_mBE41863F0571E0177A15731294087DE45E1FC10B (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* __this, Exception_t* ___0_exception, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_SetResult_m76D8B84F0068257C1823B1200B00E58E0C8DDDDE (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* __this, const RuntimeMethod* method) ;
-inline void U3CRunChannelU3Ed__87_1_MoveNext_m57DB522436A28AEFEBFA202914FEBF2F0DF71280 (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* __this, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C*, const RuntimeMethod*))U3CRunChannelU3Ed__87_1_MoveNext_m57DB522436A28AEFEBFA202914FEBF2F0DF71280_gshared)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncTaskMethodBuilder_SetStateMachine_mE52B5B6B076025592A7AB462E3D26FA434AEB795 (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
-inline void U3CRunChannelU3Ed__87_1_SetStateMachine_m6184D37DAEE87C6E6314563E98F893DD9962943E (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C*, RuntimeObject*, const RuntimeMethod*))U3CRunChannelU3Ed__87_1_SetStateMachine_m6184D37DAEE87C6E6314563E98F893DD9962943E_gshared)(__this, ___0_stateMachine, method);
-}
-inline ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* Channel_2_get_Reader_mDADA54C82A3EF9B560A4E4A2F493791D6499C098_inline (Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB* __this, const RuntimeMethod* method)
-{
-	return ((  ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* (*) (Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB*, const RuntimeMethod*))Channel_2_get_Reader_mDADA54C82A3EF9B560A4E4A2F493791D6499C098_gshared_inline)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED CancellationTokenSource_get_Token_m0FEC575DDDA2947476EE5D9B8F8AC887A4EEE3C4 (CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CancellationToken_get_IsCancellationRequested_m9744F7A1A82946FDD1DC68E905F1ED826471D350 (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 ValueTask_ConfigureAwait_mD017BB90D0662BB49334B6F21DECDFB2A1FEB3DB_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) ;
-inline void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_mF07F9E26BEF48B4FD29A9311F5EEA933C4480A1C (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* ___1_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D*, U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA*, const RuntimeMethod*))AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_mF07F9E26BEF48B4FD29A9311F5EEA933C4480A1C_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
-}
-inline void Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3 (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, Exception_t* ___0_error, const RuntimeMethod* method)
-{
-	((  void (*) (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*, Exception_t*, const RuntimeMethod*))Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3_gshared)(__this, ___0_error, method);
-}
-inline void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_m3DFF438F5CAE64728D0E6D45FF928164891525C6 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* ___1_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*, U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA*, const RuntimeMethod*))AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_m3DFF438F5CAE64728D0E6D45FF928164891525C6_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 Result_get_Success_mA0BFC629F0A8FF858F2EE2D242898FE0E037DA0F (const RuntimeMethod* method) ;
-inline void Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929 (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*, const RuntimeMethod*))Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929_gshared)(__this, method);
-}
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ObservableSystem_GetUnhandledExceptionHandler_mABD5FA2181B4365ED37D6813295F874BFEC6A77F_inline (const RuntimeMethod* method) ;
 inline void Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* __this, Exception_t* ___0_obj, const RuntimeMethod* method)
 {
 	((  void (*) (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04*, Exception_t*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___0_obj, method);
 }
-inline void U3CRunQueueWorkerU3Ed__13_MoveNext_m6496F89EC82A1B6CBB62BBEBDC298ADB596233BD (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* __this, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA*, const RuntimeMethod*))U3CRunQueueWorkerU3Ed__13_MoveNext_m6496F89EC82A1B6CBB62BBEBDC298ADB596233BD_gshared)(__this, method);
-}
-inline void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m909E4A56FE0977AE8D35E2FAC291E4A7D16A6A40 (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA*, RuntimeObject*, const RuntimeMethod*))U3CRunQueueWorkerU3Ed__13_SetStateMachine_m909E4A56FE0977AE8D35E2FAC291E4A7D16A6A40_gshared)(__this, ___0_stateMachine, method);
-}
-inline void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m5BCB9A76544D2A61AEC0326ECD4D5814B4F78684 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* ___1_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D*, U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A*, const RuntimeMethod*))AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m5BCB9A76544D2A61AEC0326ECD4D5814B4F78684_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
-}
-inline void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m1329CC87B94D31160C7C788BB5D9C3E356194139 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* ___0_awaiter, U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* ___1_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*, U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A*, const RuntimeMethod*))AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m1329CC87B94D31160C7C788BB5D9C3E356194139_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
-}
-inline void U3CRunQueueWorkerU3Ed__13_MoveNext_m430AE584CAEE123BFF2F34FB261E7DC0C29DD3BC (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* __this, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A*, const RuntimeMethod*))U3CRunQueueWorkerU3Ed__13_MoveNext_m430AE584CAEE123BFF2F34FB261E7DC0C29DD3BC_gshared)(__this, method);
-}
-inline void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m7FB1DEDFF34C33B8077040E4F6C393B7FC7E790A (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	((  void (*) (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A*, RuntimeObject*, const RuntimeMethod*))U3CRunQueueWorkerU3Ed__13_SetStateMachine_m7FB1DEDFF34C33B8077040E4F6C393B7FC7E790A_gshared)(__this, ___0_stateMachine, method);
-}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, Exception_t* ___0_exception, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, const RuntimeMethod* method) ;
 inline void U3CRunQueueWorkerU3Ed__13_MoveNext_mD90EC83A45DB5BC0098B86145285381DD04D1849 (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0* __this, const RuntimeMethod* method)
 {
 	((  void (*) (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0*, const RuntimeMethod*))U3CRunQueueWorkerU3Ed__13_MoveNext_mD90EC83A45DB5BC0098B86145285381DD04D1849_gshared)(__this, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25 (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) ;
 inline void U3CRunQueueWorkerU3Ed__13_SetStateMachine_mE6D2CE5E1EFD159A6D27457A3E2E8CD6C8F4FD17 (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
 {
 	((  void (*) (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0*, RuntimeObject*, const RuntimeMethod*))U3CRunQueueWorkerU3Ed__13_SetStateMachine_mE6D2CE5E1EFD159A6D27457A3E2E8CD6C8F4FD17_gshared)(__this, ___0_stateMachine, method);
@@ -3788,6 +4150,8 @@ inline void U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_m69A9C0162383431A
 {
 	((  void (*) (U3CRunWithTimeoutWorkerU3Ed__241_1_tF4AF2946042DFE8C6BFB89CBDDA1B51F56E22356*, RuntimeObject*, const RuntimeMethod*))U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_m69A9C0162383431ABA5421204CD78BFB43A16761_gshared)(__this, ___0_stateMachine, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF (const RuntimeMethod* method) ;
 inline void U3CSelectManyIteratorU3Ed__17_2_U3CU3Em__Finally1_mDD56A26381C1903838E7979064E0C853B51985E2 (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method)
 {
 	((  void (*) (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460*, const RuntimeMethod*))U3CSelectManyIteratorU3Ed__17_2_U3CU3Em__Finally1_mDD56A26381C1903838E7979064E0C853B51985E2_gshared)(__this, method);
@@ -3804,6 +4168,7 @@ inline RuntimeObject* Func_2_Invoke_m6DD952B505787ACA6066464C5B6BF31ECB4C6372_in
 {
 	return ((  RuntimeObject* (*) (Func_2_t9F45EF9F857977243C345F24571962D2521DB4A1*, RuntimeObject*, const RuntimeMethod*))Func_2_Invoke_mDBA25DA5DA5B7E056FB9B026AF041F1385FB58A9_gshared_inline)(__this, ___0_arg, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* __this, const RuntimeMethod* method) ;
 inline void U3CSelectManyIteratorU3Ed__17_2__ctor_m97C1241630456070A85E9F50F33A4425F251826B (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method)
 {
 	((  void (*) (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460*, int32_t, const RuntimeMethod*))U3CSelectManyIteratorU3Ed__17_2__ctor_m97C1241630456070A85E9F50F33A4425F251826B_gshared)(__this, ___0_U3CU3E1__state, method);
@@ -3829,24 +4194,32 @@ inline RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_Generic_IEnum
 	return ((  RuntimeObject* (*) (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F*, const RuntimeMethod*))U3CSkipIteratorU3Ed__31_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_mB0BD0BE5420AE19ED46DB6A6516FE410E780A79B_gshared)(__this, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColorTween_ValidTarget_m1D7A682CE00048FAF1A3BDD55EB76F44C9122B4D (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ColorTween_get_ignoreTimeScale_mEDB15A4ADE3A0B9487D240964A7571247F974708_inline (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColorTween_get_ignoreTimeScale_mEDB15A4ADE3A0B9487D240964A7571247F974708 (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5 (const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ColorTween_get_duration_m40D8F08C13FF2FE7583746934C6A017A93398548_inline (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ColorTween_get_duration_m40D8F08C13FF2FE7583746934C6A017A93398548 (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTween_TweenValue_mF5CBA9BDE7F73E47F9CF26DC4EC2419694049860 (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, float ___0_floatPercentage, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FloatTween_ValidTarget_m4591FB5DBEE8762554B97A09B232893EE754D7DF (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FloatTween_get_ignoreTimeScale_m8FE31080B4800A6CFB89918E0803BB1BE21FDA4B_inline (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FloatTween_get_duration_mE71CD40934ED69FDD7CDA8D5438E9897E6E9FE7A_inline (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FloatTween_get_ignoreTimeScale_m8FE31080B4800A6CFB89918E0803BB1BE21FDA4B (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float FloatTween_get_duration_mE71CD40934ED69FDD7CDA8D5438E9897E6E9FE7A (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatTween_TweenValue_m022D385B013439E2FB8020F6A6BD329CECA81E89 (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, float ___0_floatPercentage, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FloatTween_ValidTarget_m36EABC84C8FEFF79EBAC8E9C3C7A394F1377E311 (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FloatTween_get_ignoreTimeScale_m6F6BDCBD59C19E68572370F9FE3D7373B4212B3B_inline (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FloatTween_get_duration_mB1496D38A618FF8282205FD3AA14CA9C6D76454D_inline (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool FloatTween_get_ignoreTimeScale_m6F6BDCBD59C19E68572370F9FE3D7373B4212B3B (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float FloatTween_get_duration_mB1496D38A618FF8282205FD3AA14CA9C6D76454D (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatTween_TweenValue_mE51344369BDDA58E9C3AEC62E1B1C1AC0349278E (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, float ___0_floatPercentage, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Interlocked_CompareExchange_mB06E8737D3DA41F9FFBC38A6D0583D515EFB5717 (int32_t* ___0_location1, int32_t ___1_value, int32_t ___2_comparand, const RuntimeMethod* method) ;
+inline void Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929 (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*, const RuntimeMethod*))Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929_gshared)(__this, method);
+}
 inline void AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27_mF5C8BA29EF2A28E404E8B02EF34BBF565A1B340A (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* __this, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* ___0_awaiter, U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27* ___1_stateMachine, const RuntimeMethod* method)
 {
 	((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D*, U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27*, const RuntimeMethod*))AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27_mF5C8BA29EF2A28E404E8B02EF34BBF565A1B340A_gshared)(__this, ___0_awaiter, ___1_stateMachine, method);
+}
+inline void Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3 (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498* __this, Exception_t* ___0_error, const RuntimeMethod* method)
+{
+	((  void (*) (Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*, Exception_t*, const RuntimeMethod*))Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3_gshared)(__this, ___0_error, method);
 }
 inline void U3CStartAsyncU3Ed__12_MoveNext_mCC8EFE80ABD95EDF16CAAE3397F243540807B06D (U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27* __this, const RuntimeMethod* method)
 {
@@ -3937,6 +4310,8 @@ inline void U3CStartAsyncU3Ed__16_SetStateMachine_m52606AD1C3550B3E4627AE6C25DD4
 {
 	((  void (*) (U3CStartAsyncU3Ed__16_t974AC1F6611978C17A6BAF711165B8880A1E643A*, RuntimeObject*, const RuntimeMethod*))U3CStartAsyncU3Ed__16_SetStateMachine_m52606AD1C3550B3E4627AE6C25DD48D468623E82_gshared)(__this, ___0_stateMachine, method);
 }
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED OperationCanceledException_get_CancellationToken_m01589226730DFB64F0850198F867614F5A21CCBE_inline (OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CancellationToken_op_Equality_mE6D5B49C5476274AD7729F0EED838A77535E961D (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___0_left, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED ___1_right, const RuntimeMethod* method) ;
 inline void U3CStartOpenGateU3Ed__11_MoveNext_mB31772ADBE0BFE6374248AFE9613A1AEA9FDF092 (U3CStartOpenGateU3Ed__11_t68336535C5F14A8206FA4F1406F98B796F51ADD5* __this, const RuntimeMethod* method)
 {
 	((  void (*) (U3CStartOpenGateU3Ed__11_t68336535C5F14A8206FA4F1406F98B796F51ADD5*, const RuntimeMethod*))U3CStartOpenGateU3Ed__11_MoveNext_mB31772ADBE0BFE6374248AFE9613A1AEA9FDF092_gshared)(__this, method);
@@ -4059,10 +4434,27 @@ inline RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnum
 {
 	return ((  RuntimeObject* (*) (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9*, const RuntimeMethod*))U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m111232D6B8543523AECBB985D27847C99DC00685_gshared)(__this, method);
 }
+inline void U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_m19C0826737E94A69E8FAA6184A8D38DC9B25ADC8 (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method)
+{
+	((  void (*) (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE*, const RuntimeMethod*))U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_m19C0826737E94A69E8FAA6184A8D38DC9B25ADC8_gshared)(__this, method);
+}
+inline void U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_m26ADF33723C61CEF4E12E98400441B6FCA24CBDE (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method)
+{
+	((  void (*) (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE*, const RuntimeMethod*))U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_m26ADF33723C61CEF4E12E98400441B6FCA24CBDE_gshared)(__this, method);
+}
+inline void U3CTakeIteratorU3Ed__25_1__ctor_m7A8B305B6D8F1FABEF789C878C814B3345D23E51 (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method)
+{
+	((  void (*) (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE*, int32_t, const RuntimeMethod*))U3CTakeIteratorU3Ed__25_1__ctor_m7A8B305B6D8F1FABEF789C878C814B3345D23E51_gshared)(__this, ___0_U3CU3E1__state, method);
+}
+inline RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m2B8D17C5B2868B45C5EC71CAC89A3EAC6D1F7E04 (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE*, const RuntimeMethod*))U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m2B8D17C5B2868B45C5EC71CAC89A3EAC6D1F7E04_gshared)(__this, method);
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConfiguredTaskAwaitable_tABE012B321A51A20F0D34F8122B9EAE3A054875C Task_ConfigureAwait_m0DD682B1D29B85067C993734C12E26554D6CBFF4 (Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t6D4C5E6B82017ED33DAFA1EFC33B0EFBE3137618 ConfiguredTaskAwaitable_GetAwaiter_m3F163D24211147E68FC5799A7D2D2BE7C07A60B5_inline (ConfiguredTaskAwaitable_tABE012B321A51A20F0D34F8122B9EAE3A054875C* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConfiguredTaskAwaiter_get_IsCompleted_mB189574F29658A59CC4C890B70538A9C5E835850 (ConfiguredTaskAwaiter_t6D4C5E6B82017ED33DAFA1EFC33B0EFBE3137618* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConfiguredTaskAwaiter_GetResult_mD51FDD775D0CF7511FEE2B6C144DB003DE73AC26 (ConfiguredTaskAwaiter_t6D4C5E6B82017ED33DAFA1EFC33B0EFBE3137618* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 Result_Failure_m58D625F7229081E7D6C5D3ECE93852B81959F2C0 (Exception_t* ___0_exception, const RuntimeMethod* method) ;
 inline void U3CTaskAwaitU3Ed__6_MoveNext_m67657B2D54E69724FB406B5D38F74D22F0A5E31C (U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452* __this, const RuntimeMethod* method)
 {
 	((  void (*) (U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452*, const RuntimeMethod*))U3CTaskAwaitU3Ed__6_MoveNext_m67657B2D54E69724FB406B5D38F74D22F0A5E31C_gshared)(__this, method);
@@ -4131,6 +4523,7 @@ inline ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* Result_g
 {
 	return ((  ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* (*) (Result_t9F723A00486BDFA09EDCB0A97E42BEBF4208D975*, const RuntimeMethod*))Result_get_Error_m9FAFA1989A80151A01E339FC1D2586F73C9D4C77_gshared_inline)(__this, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionDispatchInfo_Throw_m06F398E346AE94C1CCEB636763A8CB26511F6330 (ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
 inline void AsyncTaskMethodBuilder_1_SetException_m88A5DA36B0EF335ED8365A7E552263587E3DBDD8 (AsyncTaskMethodBuilder_1_t910B7EC8A2F62CB047AD22F7A146256453F59F4E* __this, Exception_t* ___0_exception, const RuntimeMethod* method)
 {
@@ -4497,11 +4890,19 @@ inline void Action_3_Invoke_mE34104DFE939FEC6E1156DA4853B282678C28759_inline (Ac
 	((  void (*) (Action_3_tF90A37B94256820313F23F3DF74A70B0A814E93E*, float, float, float, const RuntimeMethod*))Action_3_Invoke_mE34104DFE939FEC6E1156DA4853B282678C28759_gshared_inline)(__this, ___0_arg1, ___1_arg2, ___2_arg3, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, float ___0_p, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask__ctor_m82EE965BA61F399181B8414BB6ABB146C3332D7B_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, RuntimeObject* ___0_obj, int16_t ___1_token, bool ___2_continueOnCapturedContext, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable__ctor_mD9583661A0F3E2D6A23C37313CC015A30097CA31_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_m063C936DEC3C86E2F3F1CB8B2C629084A95E91A1_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_get_IsCompleted_mC9BF7154FF125E1B49DF8D06804DBED4CBC364D9_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_ThrowIfCompletedUnsuccessfully_mE62D61EB45AF96000EE4EDBB47991C7A1E62BBB1_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask__ctor_m82EE965BA61F399181B8414BB6ABB146C3332D7B_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, RuntimeObject* ___0_obj, int16_t ___1_token, bool ___2_continueOnCapturedContext, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable__ctor_mD9583661A0F3E2D6A23C37313CC015A30097CA31_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) ;
+inline void ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, RuntimeObject* ___0_obj, bool ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method)
+{
+	((  void (*) (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*, RuntimeObject*, bool, int16_t, bool, const RuntimeMethod*))ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_gshared_inline)(__this, ___0_obj, ___1_result, ___2_token, ___3_continueOnCapturedContext, method);
+}
+inline void ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589*, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, const RuntimeMethod*))ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_gshared_inline)(__this, ___0_value, method);
+}
 inline void ConfiguredValueTaskAwaiter__ctor_m4ECB561E0B6D905D70A95E3395999474CB7421B9_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method)
 {
 	((  void (*) (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, const RuntimeMethod*))ConfiguredValueTaskAwaiter__ctor_m4ECB561E0B6D905D70A95E3395999474CB7421B9_gshared_inline)(__this, ___0_value, method);
@@ -4513,18 +4914,6 @@ inline bool ValueTask_1_get_IsCompleted_m529E2EC3E02F40CA6C47B2AB6C3F3E1407B33CC
 inline bool ValueTask_1_get_Result_m3BE8C3D7E387729724AA74F8E6D7850B49BE4BE4_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method)
 {
 	return ((  bool (*) (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*, const RuntimeMethod*))ValueTask_1_get_Result_m3BE8C3D7E387729724AA74F8E6D7850B49BE4BE4_gshared_inline)(__this, method);
-}
-inline void ValueTaskAwaiter_1__ctor_m0EF6D8990A5D903F76356C59F1E8A797E3FA5924_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method)
-{
-	((  void (*) (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE*, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, const RuntimeMethod*))ValueTaskAwaiter_1__ctor_m0EF6D8990A5D903F76356C59F1E8A797E3FA5924_gshared_inline)(__this, ___0_value, method);
-}
-inline void ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, RuntimeObject* ___0_obj, bool ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method)
-{
-	((  void (*) (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*, RuntimeObject*, bool, int16_t, bool, const RuntimeMethod*))ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_gshared_inline)(__this, ___0_obj, ___1_result, ___2_token, ___3_continueOnCapturedContext, method);
-}
-inline void ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method)
-{
-	((  void (*) (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589*, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, const RuntimeMethod*))ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_gshared_inline)(__this, ___0_value, method);
 }
 inline EqualityComparer_1_tECD5E5244542BCEA9946E4E9E894173EFA97E8DF* EqualityComparer_1_CreateComparer_m90CFBBC1492097465600B56ECF620CA25F1C6A73 (const RuntimeMethod* method)
 {
@@ -4541,3186 +4930,7 @@ inline bool Task_1_get_ResultOnSuccess_m15F655DF9F8EE6F8388A9432454900F07EFC57BB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 69021
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseU3Ed__24__ctor_m967066EF49F88B83FA202D02AC4DAB88B7B5A522_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		int32_t L_0 = ___0_U3CU3E1__state;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), L_0);
-		int32_t L_1;
-		L_1 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2), L_1);
-		return;
-	}
-}
-// Method Definition Index: 69022
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseU3Ed__24_System_IDisposable_Dispose_m97777E1D93F2FCE91280A10F98760C8C8E464B3D_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, const RuntimeMethod* method) 
-{
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), ((int32_t)-2));
-		return;
-	}
-}
-// Method Definition Index: 69023
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CReverseU3Ed__24_MoveNext_m2609DA19EEE8011624AEF3EFA0C7532CD23DE70C_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, const RuntimeMethod* method) 
-{
-	const uint32_t SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3));
-	const Il2CppFullySharedGenericAny L_22 = alloca(SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-	const Il2CppFullySharedGenericAny L_32 = L_22;
-	const Il2CppFullySharedGenericAny L_42 = L_22;
-	int32_t V_0 = 0;
-	RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* V_1 = NULL;
-	int32_t V_2 = 0;
-	int32_t V_3 = 0;
-	{
-		int32_t L_0 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
-		V_0 = L_0;
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_1 = *(RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		switch (L_2)
-		{
-			case 0:
-			{
-				goto IL_0026;
-			}
-			case 1:
-			{
-				goto IL_0093;
-			}
-			case 2:
-			{
-				goto IL_00e8;
-			}
-			case 3:
-			{
-				goto IL_013a;
-			}
-		}
-	}
-	{
-		return (bool)0;
-	}
-
-IL_0026:
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_3 = V_1;
-		NullCheck(L_3);
-		int32_t L_4 = L_3->___count;
-		if (L_4)
-		{
-			goto IL_0037;
-		}
-	}
-	{
-		return (bool)0;
-	}
-
-IL_0037:
-	{
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_5 = V_1;
-		NullCheck(L_5);
-		int32_t L_6 = L_5->___head;
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_7 = V_1;
-		NullCheck(L_7);
-		int32_t L_8 = L_7->___mask;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4), ((int32_t)(L_6&L_8)));
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_9 = V_1;
-		NullCheck(L_9);
-		int32_t L_10 = L_9->___head;
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_11 = V_1;
-		NullCheck(L_11);
-		int32_t L_12 = L_11->___count;
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_13 = V_1;
-		NullCheck(L_13);
-		int32_t L_14 = L_13->___mask;
-		V_2 = ((int32_t)(((int32_t)il2cpp_codegen_add(L_10, L_12))&L_14));
-		int32_t L_15 = V_2;
-		int32_t L_16 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		if ((((int32_t)L_15) <= ((int32_t)L_16)))
-		{
-			goto IL_00bd;
-		}
-	}
-	{
-		int32_t L_17 = V_2;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), ((int32_t)il2cpp_codegen_subtract(L_17, 1)));
-		goto IL_00aa;
-	}
-
-IL_0073:
-	{
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_18 = V_1;
-		NullCheck(L_18);
-		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_19 = L_18->___buffer;
-		int32_t L_20 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		NullCheck(L_19);
-		int32_t L_21 = L_20;
-		il2cpp_codegen_memcpy(L_22, (L_19)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_21)), SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		il2cpp_codegen_write_instance_field_data(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1), L_22, SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 1);
-		return (bool)1;
-	}
-
-IL_0093:
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
-		int32_t L_23 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		V_3 = L_23;
-		int32_t L_24 = V_3;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), ((int32_t)il2cpp_codegen_subtract(L_24, 1)));
-	}
-
-IL_00aa:
-	{
-		int32_t L_25 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		int32_t L_26 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		if ((((int32_t)L_25) >= ((int32_t)L_26)))
-		{
-			goto IL_0073;
-		}
-	}
-	{
-		goto IL_015f;
-	}
-
-IL_00bd:
-	{
-		int32_t L_27 = V_2;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), ((int32_t)il2cpp_codegen_subtract(L_27, 1)));
-		goto IL_00ff;
-	}
-
-IL_00c8:
-	{
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_28 = V_1;
-		NullCheck(L_28);
-		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_29 = L_28->___buffer;
-		int32_t L_30 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		NullCheck(L_29);
-		int32_t L_31 = L_30;
-		il2cpp_codegen_memcpy(L_32, (L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)), SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		il2cpp_codegen_write_instance_field_data(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1), L_32, SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 2);
-		return (bool)1;
-	}
-
-IL_00e8:
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
-		int32_t L_33 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		V_3 = L_33;
-		int32_t L_34 = V_3;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), ((int32_t)il2cpp_codegen_subtract(L_34, 1)));
-	}
-
-IL_00ff:
-	{
-		int32_t L_35 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		if ((((int32_t)L_35) >= ((int32_t)0)))
-		{
-			goto IL_00c8;
-		}
-	}
-	{
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_36 = V_1;
-		NullCheck(L_36);
-		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_37 = L_36->___buffer;
-		NullCheck(L_37);
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_37)->max_length)), 1)));
-		goto IL_0151;
-	}
-
-IL_011a:
-	{
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_38 = V_1;
-		NullCheck(L_38);
-		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_39 = L_38->___buffer;
-		int32_t L_40 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		NullCheck(L_39);
-		int32_t L_41 = L_40;
-		il2cpp_codegen_memcpy(L_42, (L_39)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_41)), SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		il2cpp_codegen_write_instance_field_data(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1), L_42, SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 3);
-		return (bool)1;
-	}
-
-IL_013a:
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
-		int32_t L_43 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		V_3 = L_43;
-		int32_t L_44 = V_3;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), ((int32_t)il2cpp_codegen_subtract(L_44, 1)));
-	}
-
-IL_0151:
-	{
-		int32_t L_45 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		int32_t L_46 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		if ((((int32_t)L_45) >= ((int32_t)L_46)))
-		{
-			goto IL_011a;
-		}
-	}
-
-IL_015f:
-	{
-		return (bool)0;
-	}
-}
-// Method Definition Index: 69024
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseU3Ed__24_System_Collections_Generic_IEnumeratorU3CTU3E_get_Current_m1F4963DEC0CC61EF801A064329564989573A95E7_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
-{
-	const uint32_t SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3));
-	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-	{
-		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)), SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		il2cpp_codegen_memcpy(il2cppRetVal, L_0, SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		return;
-	}
-}
-// Method Definition Index: 69025
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseU3Ed__24_System_Collections_IEnumerator_Reset_m49DEAA8BF0F67208DE9DCD82EFD5D735077DC33A_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, const RuntimeMethod* method) 
-{
-	{
-		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
-		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
-	}
-}
-// Method Definition Index: 69026
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseU3Ed__24_System_Collections_IEnumerator_get_Current_m50E5355FEB558825584186684609AD0164482FB5_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, const RuntimeMethod* method) 
-{
-	const uint32_t SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3));
-	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-	{
-		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)), SizeOf_T_tCA006DBF74476905553C4D9CE3B40EE7D8EDA4B6);
-		RuntimeObject* L_1 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 3), L_0);
-		return L_1;
-	}
-}
-// Method Definition Index: 69027
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseU3Ed__24_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3D6C3C1434FFB080942FC419C90E4670C3380F61_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, const RuntimeMethod* method) 
-{
-	U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* V_0 = NULL;
-	{
-		int32_t L_0 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
-		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)-2)))))
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		int32_t L_1 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2));
-		int32_t L_2;
-		L_2 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
-		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 0);
-		V_0 = __this;
-		goto IL_0035;
-	}
-
-IL_0022:
-	{
-		U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* L_3 = (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
-		((  void (*) (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(L_3, 0, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
-		V_0 = L_3;
-		U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* L_4 = V_0;
-		RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C* L_5 = *(RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_4);
-		il2cpp_codegen_write_instance_field_data<RingBuffer_1_tDC36BE40EF06FE62C9E33422998C69254C83BF9C*>(L_4, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), L_5);
-	}
-
-IL_0035:
-	{
-		U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* L_6 = V_0;
-		return (RuntimeObject*)L_6;
-	}
-}
-// Method Definition Index: 69028
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseU3Ed__24_System_Collections_IEnumerable_GetEnumerator_mE52E816B899D5DC3E65A5BC4EAAD9FD4A34C8CB1_gshared (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C* __this, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject* L_0;
-		L_0 = ((  RuntimeObject* (*) (U3CReverseU3Ed__24_t3DC86B0041AB9AF6329A0796A7B7488B6E46B38C*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
-		return (RuntimeObject*)L_0;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 77569
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1__ctor_m685BB5646EEC473221EEEEB5198F7F021741E8FE_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		int32_t L_0 = ___0_U3CU3E1__state;
-		__this->___U3CU3E1__state = L_0;
-		int32_t L_1;
-		L_1 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
-		__this->___U3CU3El__initialThreadId = L_1;
-		return;
-	}
-}
-// Method Definition Index: 77570
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1_System_IDisposable_Dispose_m95DB0EDD0B03E8F220004B8F3888E117A6D28F02_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) 
-{
-	{
-		return;
-	}
-}
-// Method Definition Index: 77571
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CReverseIteratorU3Ed__79_1_MoveNext_m12DED18709B627A74D8F47B8A812FCF9A876E985_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	int32_t V_1 = 0;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		V_0 = L_0;
-		int32_t L_1 = V_0;
-		if (!L_1)
-		{
-			goto IL_0010;
-		}
-	}
-	{
-		int32_t L_2 = V_0;
-		if ((((int32_t)L_2) == ((int32_t)1)))
-		{
-			goto IL_0062;
-		}
-	}
-	{
-		return (bool)0;
-	}
-
-IL_0010:
-	{
-		__this->___U3CU3E1__state = (-1);
-		RuntimeObject* L_3 = __this->___source;
-		Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59 L_4;
-		memset((&L_4), 0, sizeof(L_4));
-		Buffer_1__ctor_m072DE84AEC969582EB5760D4835747F9DC0C02AF((&L_4), L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
-		__this->___U3CbufferU3E5__2 = L_4;
-		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CbufferU3E5__2))->___items), (void*)NULL);
-		Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59* L_5 = (Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59*)(&__this->___U3CbufferU3E5__2);
-		int32_t L_6 = L_5->___count;
-		__this->___U3CiU3E5__3 = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
-		goto IL_0079;
-	}
-
-IL_003d:
-	{
-		Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59* L_7 = (Buffer_1_t10E8615C3706C626725B10C3DDEF0AD28D233B59*)(&__this->___U3CbufferU3E5__2);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_7->___items;
-		int32_t L_9 = __this->___U3CiU3E5__3;
-		NullCheck(L_8);
-		int32_t L_10 = L_9;
-		RuntimeObject* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
-		__this->___U3CU3E2__current = L_11;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_11);
-		__this->___U3CU3E1__state = 1;
-		return (bool)1;
-	}
-
-IL_0062:
-	{
-		__this->___U3CU3E1__state = (-1);
-		int32_t L_12 = __this->___U3CiU3E5__3;
-		V_1 = L_12;
-		int32_t L_13 = V_1;
-		__this->___U3CiU3E5__3 = ((int32_t)il2cpp_codegen_subtract(L_13, 1));
-	}
-
-IL_0079:
-	{
-		int32_t L_14 = __this->___U3CiU3E5__3;
-		if ((((int32_t)L_14) >= ((int32_t)0)))
-		{
-			goto IL_003d;
-		}
-	}
-	{
-		return (bool)0;
-	}
-}
-// Method Definition Index: 77572
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumeratorU3CTSourceU3E_get_Current_m75696348EEFA01E44E736C4D672C4781F9112C97_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject* L_0 = __this->___U3CU3E2__current;
-		return L_0;
-	}
-}
-// Method Definition Index: 77573
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1_System_Collections_IEnumerator_Reset_m392917A398D3B9A7504623C7A64DA5FF2DD27776_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) 
-{
-	{
-		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
-		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
-	}
-}
-// Method Definition Index: 77574
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_IEnumerator_get_Current_m084D571AA48B30598569C39DD567560AF28B4299_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject* L_0 = __this->___U3CU3E2__current;
-		return L_0;
-	}
-}
-// Method Definition Index: 77575
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m11F12AD959FE78FE9411817870AE1DF7BE612689_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) 
-{
-	U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* V_0 = NULL;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)-2)))))
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		int32_t L_1 = __this->___U3CU3El__initialThreadId;
-		int32_t L_2;
-		L_2 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
-		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		__this->___U3CU3E1__state = 0;
-		V_0 = __this;
-		goto IL_0029;
-	}
-
-IL_0022:
-	{
-		U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* L_3 = (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
-		U3CReverseIteratorU3Ed__79_1__ctor_m685BB5646EEC473221EEEEB5198F7F021741E8FE(L_3, 0, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
-		V_0 = L_3;
-	}
-
-IL_0029:
-	{
-		U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* L_4 = V_0;
-		RuntimeObject* L_5 = __this->___U3CU3E3__source;
-		NullCheck(L_4);
-		L_4->___source = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&L_4->___source), (void*)L_5);
-		U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* L_6 = V_0;
-		return (RuntimeObject*)L_6;
-	}
-}
-// Method Definition Index: 77576
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_IEnumerable_GetEnumerator_m55D0E38CA8974898032F1AEC136A1295F2A2861B_gshared (U3CReverseIteratorU3Ed__79_1_tBCE9918AB7AFE61A7308121FC4FE7132FF9D4FEC* __this, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject* L_0;
-		L_0 = U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m11F12AD959FE78FE9411817870AE1DF7BE612689(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
-		return (RuntimeObject*)L_0;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 77569
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1__ctor_m639C26764B0F8A95FC823E188D4E677BBCBAEBBF_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
-{
-	{
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		int32_t L_0 = ___0_U3CU3E1__state;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), L_0);
-		int32_t L_1;
-		L_1 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2), L_1);
-		return;
-	}
-}
-// Method Definition Index: 77570
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1_System_IDisposable_Dispose_m616CC450AE3CCB0E19EF5EF0322BA28D7B10FF27_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, const RuntimeMethod* method) 
-{
-	{
-		return;
-	}
-}
-// Method Definition Index: 77571
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CReverseIteratorU3Ed__79_1_MoveNext_mA94377EE3E1EFF886C524A69811E833DD52BBDE0_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, const RuntimeMethod* method) 
-{
-	const uint32_t SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 5));
-	const Il2CppFullySharedGenericAny L_9 = alloca(SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-	int32_t V_0 = 0;
-	int32_t V_1 = 0;
-	{
-		int32_t L_0 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
-		V_0 = L_0;
-		int32_t L_1 = V_0;
-		if (!L_1)
-		{
-			goto IL_0010;
-		}
-	}
-	{
-		int32_t L_2 = V_0;
-		if ((((int32_t)L_2) == ((int32_t)1)))
-		{
-			goto IL_0062;
-		}
-	}
-	{
-		return (bool)0;
-	}
-
-IL_0010:
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
-		RuntimeObject* L_3 = *(RuntimeObject**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697 L_4;
-		memset((&L_4), 0, sizeof(L_4));
-		Buffer_1__ctor_m55137EEF7AF9E0883A438776A066DA5520FFDE49((&L_4), L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
-		il2cpp_codegen_write_instance_field_data<Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), L_4);
-		int32_t L_5 = (((Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5))))->___count;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6), ((int32_t)il2cpp_codegen_subtract(L_5, 1)));
-		goto IL_0079;
-	}
-
-IL_003d:
-	{
-		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = (((Buffer_1_tE71E32188387FE3B78503E8C2565BD78BE40C697*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5))))->___items;
-		int32_t L_7 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6));
-		NullCheck(L_6);
-		int32_t L_8 = L_7;
-		il2cpp_codegen_memcpy(L_9, (L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8)), SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-		il2cpp_codegen_write_instance_field_data(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1), L_9, SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 1);
-		return (bool)1;
-	}
-
-IL_0062:
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
-		int32_t L_10 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6));
-		V_1 = L_10;
-		int32_t L_11 = V_1;
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6), ((int32_t)il2cpp_codegen_subtract(L_11, 1)));
-	}
-
-IL_0079:
-	{
-		int32_t L_12 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6));
-		if ((((int32_t)L_12) >= ((int32_t)0)))
-		{
-			goto IL_003d;
-		}
-	}
-	{
-		return (bool)0;
-	}
-}
-// Method Definition Index: 77572
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumeratorU3CTSourceU3E_get_Current_mFC1C69581F882D10F5FAFE8DB286372B18384513_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
-{
-	const uint32_t SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 5));
-	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-	{
-		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)), SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-		il2cpp_codegen_memcpy(il2cppRetVal, L_0, SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-		return;
-	}
-}
-// Method Definition Index: 77573
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReverseIteratorU3Ed__79_1_System_Collections_IEnumerator_Reset_m9DA8206FDC9C981753CFF6DF031942FDD99BDB8E_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, const RuntimeMethod* method) 
-{
-	{
-		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
-		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
-	}
-}
-// Method Definition Index: 77574
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_IEnumerator_get_Current_m3BE7F74CDD48F448DAA3A03216887A4B9BAA78F3_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, const RuntimeMethod* method) 
-{
-	const uint32_t SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 5));
-	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-	{
-		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)), SizeOf_TSource_t01203F084DA9F3831FB1E3C86D77E984536413DC);
-		RuntimeObject* L_1 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 5), L_0);
-		return L_1;
-	}
-}
-// Method Definition Index: 77575
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_mFD5E16F72AA153BCCD35C7D655AC956B1CDDED04_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, const RuntimeMethod* method) 
-{
-	U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* V_0 = NULL;
-	{
-		int32_t L_0 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
-		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)-2)))))
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		int32_t L_1 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2));
-		int32_t L_2;
-		L_2 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
-		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 0);
-		V_0 = __this;
-		goto IL_0029;
-	}
-
-IL_0022:
-	{
-		U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* L_3 = (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
-		((  void (*) (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C*, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)))(L_3, 0, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
-		V_0 = L_3;
-	}
-
-IL_0029:
-	{
-		U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* L_4 = V_0;
-		RuntimeObject* L_5 = *(RuntimeObject**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		NullCheck(L_4);
-		il2cpp_codegen_write_instance_field_data<RuntimeObject*>(L_4, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), L_5);
-		U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* L_6 = V_0;
-		return (RuntimeObject*)L_6;
-	}
-}
-// Method Definition Index: 77576
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReverseIteratorU3Ed__79_1_System_Collections_IEnumerable_GetEnumerator_m0E458C7FA95A7FBFF906D13D55ED5AE46E8E8406_gshared (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C* __this, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject* L_0;
-		L_0 = ((  RuntimeObject* (*) (U3CReverseIteratorU3Ed__79_1_t654E1731541179CF0738EB017E50AF14F2F8561C*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 8)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
-		return (RuntimeObject*)L_0;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 66551
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_MoveNext_mB2CD1F4E08B2512C2868F560A5F8E65D5034ACE0_gshared (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	const uint32_t SizeOf_T_t9315D3975CE5FD54D73D15FE61B8198995546C0D = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 10));
-	const Il2CppFullySharedGenericAny L_12 = alloca(SizeOf_T_t9315D3975CE5FD54D73D15FE61B8198995546C0D);
-	const Il2CppFullySharedGenericAny L_14 = alloca(SizeOf_T_t9315D3975CE5FD54D73D15FE61B8198995546C0D);
-	int32_t V_0 = 0;
-	AsyncEnumerableToObservable_1_t1C8468B430CA20B410856632543F527559E40C05* V_1 = NULL;
-	ConfiguredCancelableAsyncEnumerable_1_t1F4B2D01242AEE76D6C00A0D79D4BEC7EF091FBF V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Il2CppFullySharedGenericAny V_3 = alloca(SizeOf_T_t9315D3975CE5FD54D73D15FE61B8198995546C0D);
-	memset(V_3, 0, SizeOf_T_t9315D3975CE5FD54D73D15FE61B8198995546C0D);
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	RuntimeObject* V_6 = NULL;
-	ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	Exception_t* V_9 = NULL;
-	OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* V_10 = NULL;
-	Exception_t* V_11 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 3> __active_exceptions;
-	Exception_t* G_B21_0 = NULL;
-	Exception_t* G_B20_0 = NULL;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		V_0 = L_0;
-		AsyncEnumerableToObservable_1_t1C8468B430CA20B410856632543F527559E40C05* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-	}
-	try
-	{
-		{
-			int32_t L_2 = V_0;
-		}
-		try
-		{
-			{
-				int32_t L_3 = V_0;
-				if (!L_3)
-				{
-					goto IL_004a_2;
-				}
-			}
-			{
-				int32_t L_4 = V_0;
-				if ((((int32_t)L_4) == ((int32_t)1)))
-				{
-					goto IL_0125_2;
-				}
-			}
-			{
-				AsyncEnumerableToObservable_1_t1C8468B430CA20B410856632543F527559E40C05* L_5 = V_1;
-				NullCheck(L_5);
-				RuntimeObject* L_6 = L_5->___U3CsourceU3EP;
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_7 = __this->___cancellationToken;
-				ConfiguredCancelableAsyncEnumerable_1_t1F4B2D01242AEE76D6C00A0D79D4BEC7EF091FBF L_8;
-				L_8 = ((  ConfiguredCancelableAsyncEnumerable_1_t1F4B2D01242AEE76D6C00A0D79D4BEC7EF091FBF (*) (RuntimeObject*, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3)))(L_6, L_7, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
-				V_2 = L_8;
-				Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3 L_9;
-				L_9 = ((  Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3 (*) (ConfiguredCancelableAsyncEnumerable_1_t1F4B2D01242AEE76D6C00A0D79D4BEC7EF091FBF*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5)))((&V_2), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
-				__this->___U3CU3E7__wrap1 = L_9;
-				Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CU3E7__wrap1))->____enumerator), (void*)NULL);
-				__this->___U3CU3E7__wrap2 = NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)NULL);
-				__this->___U3CU3E7__wrap3 = 0;
-			}
-
-IL_004a_2:
-			{
-			}
-			try
-			{
-				{
-					int32_t L_10 = V_0;
-					if (!L_10)
-					{
-						goto IL_00ab_3;
-					}
-				}
-				{
-					goto IL_0068_3;
-				}
-
-IL_0050_3:
-				{
-					Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3* L_11 = (Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3*)(&__this->___U3CU3E7__wrap1);
-					InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8), L_11, (Il2CppFullySharedGenericAny*)L_12);
-					il2cpp_codegen_memcpy(V_3, L_12, SizeOf_T_t9315D3975CE5FD54D73D15FE61B8198995546C0D);
-					Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_13 = __this->___observer;
-					il2cpp_codegen_memcpy(L_14, V_3, SizeOf_T_t9315D3975CE5FD54D73D15FE61B8198995546C0D);
-					NullCheck(L_13);
-					InvokerActionInvoker1< Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12), L_13, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 10)) ? L_14: *(void**)L_14));
-				}
-
-IL_0068_3:
-				{
-					Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3* L_15 = (Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3*)(&__this->___U3CU3E7__wrap1);
-					ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 L_16;
-					L_16 = ((  ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 (*) (Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13)))(L_15, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
-					V_5 = L_16;
-					ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_17;
-					L_17 = ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_inline((&V_5), ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-					V_4 = L_17;
-					bool L_18;
-					L_18 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_inline((&V_4), ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-					if (L_18)
-					{
-						goto IL_00c8_3;
-					}
-				}
-				{
-					int32_t L_19 = 0;
-					V_0 = L_19;
-					__this->___U3CU3E1__state = L_19;
-					ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_20 = V_4;
-					__this->___U3CU3Eu__1 = L_20;
-					Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__1))->____value))->____obj), (void*)NULL);
-					AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_21 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-					((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*, U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14)))(L_21, (&V_4), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
-					goto IL_01f3;
-				}
-
-IL_00ab_3:
-				{
-					ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_22 = __this->___U3CU3Eu__1;
-					V_4 = L_22;
-					ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* L_23 = (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*)(&__this->___U3CU3Eu__1);
-					il2cpp_codegen_initobj(L_23, sizeof(ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745));
-					int32_t L_24 = (-1);
-					V_0 = L_24;
-					__this->___U3CU3E1__state = L_24;
-				}
-
-IL_00c8_3:
-				{
-					bool L_25;
-					L_25 = ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_inline((&V_4), ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-					if (L_25)
-					{
-						goto IL_0050_3;
-					}
-				}
-				{
-					goto IL_00e2_2;
-				}
-			}
-			catch(Il2CppExceptionWrapper& e)
-			{
-				if(il2cpp_codegen_class_is_assignable_from (il2cpp_defaults.object_class, il2cpp_codegen_object_class(e.ex)))
-				{
-					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-					goto CATCH_00d6_2;
-				}
-				throw e;
-			}
-
-CATCH_00d6_2:
-			{
-				RuntimeObject* L_26 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
-				V_6 = L_26;
-				RuntimeObject* L_27 = V_6;
-				__this->___U3CU3E7__wrap2 = L_27;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)L_27);
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_00e2_2;
-			}
-
-IL_00e2_2:
-			{
-				Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3* L_28 = (Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3*)(&__this->___U3CU3E7__wrap1);
-				ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 L_29;
-				L_29 = ((  ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 (*) (Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16)))(L_28, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16));
-				V_8 = L_29;
-				ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_30;
-				L_30 = ConfiguredValueTaskAwaitable_GetAwaiter_m6395546B9B8DB9CD2D906C5D8A72D0EF29BC245A_inline((&V_8), NULL);
-				V_7 = L_30;
-				bool L_31;
-				L_31 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE5548FD86A673E6C1D2BD6E9A0B0A964C7EC60BC_inline((&V_7), NULL);
-				if (L_31)
-				{
-					goto IL_0142_2;
-				}
-			}
-			{
-				int32_t L_32 = 1;
-				V_0 = L_32;
-				__this->___U3CU3E1__state = L_32;
-				ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_33 = V_7;
-				__this->___U3CU3Eu__2 = L_33;
-				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__2))->____value))->____obj), (void*)NULL);
-				AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_34 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-				((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D*, U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17)))(L_34, (&V_7), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
-				goto IL_01f3;
-			}
-
-IL_0125_2:
-			{
-				ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_35 = __this->___U3CU3Eu__2;
-				V_7 = L_35;
-				ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* L_36 = (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D*)(&__this->___U3CU3Eu__2);
-				il2cpp_codegen_initobj(L_36, sizeof(ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D));
-				int32_t L_37 = (-1);
-				V_0 = L_37;
-				__this->___U3CU3E1__state = L_37;
-			}
-
-IL_0142_2:
-			{
-				ConfiguredValueTaskAwaiter_GetResult_mFBB47FD039A0362C444BFD04E190031DE6CFC182_inline((&V_7), NULL);
-				RuntimeObject* L_38 = __this->___U3CU3E7__wrap2;
-				V_6 = L_38;
-				RuntimeObject* L_39 = V_6;
-				if (!L_39)
-				{
-					goto IL_016c_2;
-				}
-			}
-			{
-				RuntimeObject* L_40 = V_6;
-				Exception_t* L_41 = ((Exception_t*)IsInstClass((RuntimeObject*)L_40, Exception_t_il2cpp_TypeInfo_var));
-				if (L_41)
-				{
-					G_B21_0 = L_41;
-					goto IL_0162_2;
-				}
-				G_B20_0 = L_41;
-			}
-			{
-				RuntimeObject* L_42 = V_6;
-				IL2CPP_RAISE_MANAGED_EXCEPTION(L_42, method);
-			}
-
-IL_0162_2:
-			{
-				ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* L_43;
-				L_43 = ExceptionDispatchInfo_Capture_mC1C1C30D83DC04B2B7813DFCB67D07CCD4909803(G_B21_0, NULL);
-				NullCheck(L_43);
-				ExceptionDispatchInfo_Throw_m06F398E346AE94C1CCEB636763A8CB26511F6330(L_43, NULL);
-			}
-
-IL_016c_2:
-			{
-				__this->___U3CU3E7__wrap2 = NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)NULL);
-				Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3* L_44 = (Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3*)(&__this->___U3CU3E7__wrap1);
-				il2cpp_codegen_initobj(L_44, sizeof(Enumerator_t0C387A8E9A8D5A65E72683C49F773472C21F72D3));
-				Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_45 = __this->___observer;
-				((  void (*) (Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 18)))(L_45, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 18));
-				goto IL_01c5_1;
-			}
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-			{
-				IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-				goto CATCH_018c_1;
-			}
-			throw e;
-		}
-
-CATCH_018c_1:
-		{
-			{
-				Exception_t* L_46 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-				V_9 = L_46;
-				Exception_t* L_47 = V_9;
-				V_10 = ((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IsInstClass((RuntimeObject*)L_47, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var))));
-				OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_48 = V_10;
-				if (!L_48)
-				{
-					goto IL_01b1_1;
-				}
-			}
-			{
-				OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_49 = V_10;
-				NullCheck(L_49);
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_50;
-				L_50 = OperationCanceledException_get_CancellationToken_m01589226730DFB64F0850198F867614F5A21CCBE_inline(L_49, NULL);
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_51 = __this->___cancellationToken;
-				il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var)));
-				bool L_52;
-				L_52 = CancellationToken_op_Equality_mE6D5B49C5476274AD7729F0EED838A77535E961D(L_50, L_51, NULL);
-				if (!L_52)
-				{
-					goto IL_01b1_1;
-				}
-			}
-			{
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_01e0;
-			}
-
-IL_01b1_1:
-			{
-				Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_53 = __this->___observer;
-				Exception_t* L_54 = V_9;
-				Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 L_55;
-				L_55 = Result_Failure_m58D625F7229081E7D6C5D3ECE93852B81959F2C0(L_54, NULL);
-				NullCheck(L_53);
-				((  void (*) (Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E*, Result_t1EEFFD204479E80A86CE4735CA81396E04B55412, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19)))(L_53, L_55, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_01c5_1;
-			}
-		}
-
-IL_01c5_1:
-		{
-			goto IL_01e0;
-		}
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_01c7;
-		}
-		throw e;
-	}
-
-CATCH_01c7:
-	{
-		Exception_t* L_56 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		V_11 = L_56;
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_57 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		Exception_t* L_58 = V_11;
-		AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B(L_57, L_58, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_01f3;
-	}
-
-IL_01e0:
-	{
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_59 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_59, NULL);
-	}
-
-IL_01f3:
-	{
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunAsyncU3Ed__3_MoveNext_mB2CD1F4E08B2512C2868F560A5F8E65D5034ACE0_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C*>(__this + _offset);
-	U3CRunAsyncU3Ed__3_MoveNext_mB2CD1F4E08B2512C2868F560A5F8E65D5034ACE0(_thisAdjusted, method);
-}
-// Method Definition Index: 66552
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_SetStateMachine_m91B7B6ABE0C15B31336E87488CA4C9CE509C06B1_gshared (U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
-{
-	{
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_0 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		RuntimeObject* L_1 = ___0_stateMachine;
-		AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25(L_0, L_1, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunAsyncU3Ed__3_SetStateMachine_m91B7B6ABE0C15B31336E87488CA4C9CE509C06B1_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunAsyncU3Ed__3_tFC744AC41DA17712654869822B080D6DB771799C*>(__this + _offset);
-	U3CRunAsyncU3Ed__3_SetStateMachine_m91B7B6ABE0C15B31336E87488CA4C9CE509C06B1(_thisAdjusted, ___0_stateMachine, method);
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 66347
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_MoveNext_m7B523E17E27B94DCA612BE0CAB82C1401FBC5632_gshared (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAsyncDisposable_t13081F446CE242837B032E063302DBD5AB7A233E_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	const uint32_t SizeOf_T_t85F85EC89F5ED7449E7B506E314C727898AB7319 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 8));
-	const Il2CppFullySharedGenericAny L_13 = alloca(SizeOf_T_t85F85EC89F5ED7449E7B506E314C727898AB7319);
-	const Il2CppFullySharedGenericAny L_15 = alloca(SizeOf_T_t85F85EC89F5ED7449E7B506E314C727898AB7319);
-	int32_t V_0 = 0;
-	CreateFrom_1_tEBA56DA376E854131067531FCDF843AB988DA14B* V_1 = NULL;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Il2CppFullySharedGenericAny V_3 = alloca(SizeOf_T_t85F85EC89F5ED7449E7B506E314C727898AB7319);
-	memset(V_3, 0, SizeOf_T_t85F85EC89F5ED7449E7B506E314C727898AB7319);
-	ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	RuntimeObject* V_6 = NULL;
-	ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	Exception_t* V_9 = NULL;
-	OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* V_10 = NULL;
-	Exception_t* V_11 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 3> __active_exceptions;
-	Exception_t* G_B23_0 = NULL;
-	Exception_t* G_B22_0 = NULL;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		V_0 = L_0;
-		CreateFrom_1_tEBA56DA376E854131067531FCDF843AB988DA14B* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-	}
-	try
-	{
-		{
-			int32_t L_2 = V_0;
-		}
-		try
-		{
-			{
-				int32_t L_3 = V_0;
-				if (!L_3)
-				{
-					goto IL_0050_2;
-				}
-			}
-			{
-				int32_t L_4 = V_0;
-				if ((((int32_t)L_4) == ((int32_t)1)))
-				{
-					goto IL_0133_2;
-				}
-			}
-			{
-				CreateFrom_1_tEBA56DA376E854131067531FCDF843AB988DA14B* L_5 = V_1;
-				NullCheck(L_5);
-				Func_2_t4288375E4BA20DA327D1ADD72FA3A2E6EE5B94FD* L_6 = L_5->___U3CfactoryU3EP;
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_7 = __this->___cancellationToken;
-				NullCheck(L_6);
-				RuntimeObject* L_8;
-				L_8 = InvokerFuncInvoker1< RuntimeObject*, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3), L_6, L_7);
-				il2cpp_codegen_initobj((&V_2), sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_9 = V_2;
-				NullCheck(L_8);
-				RuntimeObject* L_10;
-				L_10 = InterfaceFuncInvoker1< RuntimeObject*, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(0, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 4), L_8, L_9);
-				__this->___U3CU3E7__wrap1 = L_10;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap1), (void*)L_10);
-				__this->___U3CU3E7__wrap2 = NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)NULL);
-				__this->___U3CU3E7__wrap3 = 0;
-			}
-
-IL_0050_2:
-			{
-			}
-			try
-			{
-				{
-					int32_t L_11 = V_0;
-					if (!L_11)
-					{
-						goto IL_00b1_3;
-					}
-				}
-				{
-					goto IL_006e_3;
-				}
-
-IL_0056_3:
-				{
-					RuntimeObject* L_12 = __this->___U3CU3E7__wrap1;
-					NullCheck(L_12);
-					InterfaceActionInvoker1Invoker< Il2CppFullySharedGenericAny* >::Invoke(1, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 6), L_12, (Il2CppFullySharedGenericAny*)L_13);
-					il2cpp_codegen_memcpy(V_3, L_13, SizeOf_T_t85F85EC89F5ED7449E7B506E314C727898AB7319);
-					Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_14 = __this->___observer;
-					il2cpp_codegen_memcpy(L_15, V_3, SizeOf_T_t85F85EC89F5ED7449E7B506E314C727898AB7319);
-					NullCheck(L_14);
-					InvokerActionInvoker1< Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10), L_14, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 8)) ? L_15: *(void**)L_15));
-				}
-
-IL_006e_3:
-				{
-					RuntimeObject* L_16 = __this->___U3CU3E7__wrap1;
-					NullCheck(L_16);
-					ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_17;
-					L_17 = InterfaceFuncInvoker0< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D >::Invoke(0, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 6), L_16);
-					V_5 = L_17;
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE L_18;
-					L_18 = ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_inline((&V_5), ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_RuntimeMethod_var);
-					V_4 = L_18;
-					bool L_19;
-					L_19 = ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_inline((&V_4), ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_RuntimeMethod_var);
-					if (L_19)
-					{
-						goto IL_00ce_3;
-					}
-				}
-				{
-					int32_t L_20 = 0;
-					V_0 = L_20;
-					__this->___U3CU3E1__state = L_20;
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE L_21 = V_4;
-					__this->___U3CU3Eu__1 = L_21;
-					Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__1))->____value))->____obj), (void*)NULL);
-					AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_22 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-					((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE*, U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12)))(L_22, (&V_4), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12));
-					goto IL_01fc;
-				}
-
-IL_00b1_3:
-				{
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE L_23 = __this->___U3CU3Eu__1;
-					V_4 = L_23;
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* L_24 = (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE*)(&__this->___U3CU3Eu__1);
-					il2cpp_codegen_initobj(L_24, sizeof(ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE));
-					int32_t L_25 = (-1);
-					V_0 = L_25;
-					__this->___U3CU3E1__state = L_25;
-				}
-
-IL_00ce_3:
-				{
-					bool L_26;
-					L_26 = ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_inline((&V_4), ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_RuntimeMethod_var);
-					if (L_26)
-					{
-						goto IL_0056_3;
-					}
-				}
-				{
-					goto IL_00e8_2;
-				}
-			}
-			catch(Il2CppExceptionWrapper& e)
-			{
-				if(il2cpp_codegen_class_is_assignable_from (il2cpp_defaults.object_class, il2cpp_codegen_object_class(e.ex)))
-				{
-					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-					goto CATCH_00dc_2;
-				}
-				throw e;
-			}
-
-CATCH_00dc_2:
-			{
-				RuntimeObject* L_27 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
-				V_6 = L_27;
-				RuntimeObject* L_28 = V_6;
-				__this->___U3CU3E7__wrap2 = L_28;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)L_28);
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_00e8_2;
-			}
-
-IL_00e8_2:
-			{
-				RuntimeObject* L_29 = __this->___U3CU3E7__wrap1;
-				if (!L_29)
-				{
-					goto IL_0157_2;
-				}
-			}
-			{
-				RuntimeObject* L_30 = __this->___U3CU3E7__wrap1;
-				NullCheck((RuntimeObject*)L_30);
-				ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_31;
-				L_31 = InterfaceFuncInvoker0< ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F >::Invoke(0, IAsyncDisposable_t13081F446CE242837B032E063302DBD5AB7A233E_il2cpp_TypeInfo_var, (RuntimeObject*)L_30);
-				V_8 = L_31;
-				il2cpp_codegen_runtime_class_init_inline(ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A L_32;
-				L_32 = ValueTask_GetAwaiter_mBF38283A206DB5DCBCFF49EBA4F84393B3D1104A((&V_8), NULL);
-				V_7 = L_32;
-				il2cpp_codegen_runtime_class_init_inline(ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_il2cpp_TypeInfo_var);
-				bool L_33;
-				L_33 = ValueTaskAwaiter_get_IsCompleted_m91A22F2D04E2154E443BEED30D65ED57D2F516D7_inline((&V_7), NULL);
-				if (L_33)
-				{
-					goto IL_0150_2;
-				}
-			}
-			{
-				int32_t L_34 = 1;
-				V_0 = L_34;
-				__this->___U3CU3E1__state = L_34;
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A L_35 = V_7;
-				__this->___U3CU3Eu__2 = L_35;
-				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__2))->____value))->____obj), (void*)NULL);
-				AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_36 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-				((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A*, U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14)))(L_36, (&V_7), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
-				goto IL_01fc;
-			}
-
-IL_0133_2:
-			{
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A L_37 = __this->___U3CU3Eu__2;
-				V_7 = L_37;
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A* L_38 = (ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A*)(&__this->___U3CU3Eu__2);
-				il2cpp_codegen_initobj(L_38, sizeof(ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A));
-				int32_t L_39 = (-1);
-				V_0 = L_39;
-				__this->___U3CU3E1__state = L_39;
-			}
-
-IL_0150_2:
-			{
-				il2cpp_codegen_runtime_class_init_inline(ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_il2cpp_TypeInfo_var);
-				ValueTaskAwaiter_GetResult_mBBB0A3A59DE0066AAB1A73785D40CB3E62CB8EDD_inline((&V_7), NULL);
-			}
-
-IL_0157_2:
-			{
-				RuntimeObject* L_40 = __this->___U3CU3E7__wrap2;
-				V_6 = L_40;
-				RuntimeObject* L_41 = V_6;
-				if (!L_41)
-				{
-					goto IL_017a_2;
-				}
-			}
-			{
-				RuntimeObject* L_42 = V_6;
-				Exception_t* L_43 = ((Exception_t*)IsInstClass((RuntimeObject*)L_42, Exception_t_il2cpp_TypeInfo_var));
-				if (L_43)
-				{
-					G_B23_0 = L_43;
-					goto IL_0170_2;
-				}
-				G_B22_0 = L_43;
-			}
-			{
-				RuntimeObject* L_44 = V_6;
-				IL2CPP_RAISE_MANAGED_EXCEPTION(L_44, method);
-			}
-
-IL_0170_2:
-			{
-				ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* L_45;
-				L_45 = ExceptionDispatchInfo_Capture_mC1C1C30D83DC04B2B7813DFCB67D07CCD4909803(G_B23_0, NULL);
-				NullCheck(L_45);
-				ExceptionDispatchInfo_Throw_m06F398E346AE94C1CCEB636763A8CB26511F6330(L_45, NULL);
-			}
-
-IL_017a_2:
-			{
-				__this->___U3CU3E7__wrap2 = NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)NULL);
-				__this->___U3CU3E7__wrap1 = (RuntimeObject*)NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap1), (void*)(RuntimeObject*)NULL);
-				Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_46 = __this->___observer;
-				((  void (*) (Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15)))(L_46, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15));
-				goto IL_01ce_1;
-			}
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-			{
-				IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-				goto CATCH_0195_1;
-			}
-			throw e;
-		}
-
-CATCH_0195_1:
-		{
-			{
-				Exception_t* L_47 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-				V_9 = L_47;
-				Exception_t* L_48 = V_9;
-				V_10 = ((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IsInstClass((RuntimeObject*)L_48, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var))));
-				OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_49 = V_10;
-				if (!L_49)
-				{
-					goto IL_01ba_1;
-				}
-			}
-			{
-				OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_50 = V_10;
-				NullCheck(L_50);
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_51;
-				L_51 = OperationCanceledException_get_CancellationToken_m01589226730DFB64F0850198F867614F5A21CCBE_inline(L_50, NULL);
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_52 = __this->___cancellationToken;
-				il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var)));
-				bool L_53;
-				L_53 = CancellationToken_op_Equality_mE6D5B49C5476274AD7729F0EED838A77535E961D(L_51, L_52, NULL);
-				if (!L_53)
-				{
-					goto IL_01ba_1;
-				}
-			}
-			{
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_01e9;
-			}
-
-IL_01ba_1:
-			{
-				Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_54 = __this->___observer;
-				Exception_t* L_55 = V_9;
-				Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 L_56;
-				L_56 = Result_Failure_m58D625F7229081E7D6C5D3ECE93852B81959F2C0(L_55, NULL);
-				NullCheck(L_54);
-				((  void (*) (Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E*, Result_t1EEFFD204479E80A86CE4735CA81396E04B55412, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16)))(L_54, L_56, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16));
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_01ce_1;
-			}
-		}
-
-IL_01ce_1:
-		{
-			goto IL_01e9;
-		}
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_01d0;
-		}
-		throw e;
-	}
-
-CATCH_01d0:
-	{
-		Exception_t* L_57 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		V_11 = L_57;
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_58 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		Exception_t* L_59 = V_11;
-		AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B(L_58, L_59, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_01fc;
-	}
-
-IL_01e9:
-	{
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_60 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_60, NULL);
-	}
-
-IL_01fc:
-	{
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunAsyncU3Ed__3_MoveNext_m7B523E17E27B94DCA612BE0CAB82C1401FBC5632_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA*>(__this + _offset);
-	U3CRunAsyncU3Ed__3_MoveNext_m7B523E17E27B94DCA612BE0CAB82C1401FBC5632(_thisAdjusted, method);
-}
-// Method Definition Index: 66348
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__3_SetStateMachine_mCB650A75B144F56570B8F362C2A888929C4BA291_gshared (U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
-{
-	{
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_0 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		RuntimeObject* L_1 = ___0_stateMachine;
-		AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25(L_0, L_1, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunAsyncU3Ed__3_SetStateMachine_mCB650A75B144F56570B8F362C2A888929C4BA291_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunAsyncU3Ed__3_t2CA438737055AFCDF2EF5C35BCEF1C1B850615EA*>(__this + _offset);
-	U3CRunAsyncU3Ed__3_SetStateMachine_mCB650A75B144F56570B8F362C2A888929C4BA291(_thisAdjusted, ___0_stateMachine, method);
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 66352
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__4_MoveNext_mFAB7143C1180836CCA88AA0C7D4D6E3AD52B748D_gshared (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAsyncDisposable_t13081F446CE242837B032E063302DBD5AB7A233E_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	const uint32_t SizeOf_T_t43503C8918BA7656FA491061815B567AB5FDB2C7 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 9));
-	const uint32_t SizeOf_TState_t73F0C09CA6CD2F7BF4E4156F0E0EA6C5DCD2487C = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 3));
-	const Il2CppFullySharedGenericAny L_15 = alloca(SizeOf_T_t43503C8918BA7656FA491061815B567AB5FDB2C7);
-	const Il2CppFullySharedGenericAny L_17 = alloca(SizeOf_T_t43503C8918BA7656FA491061815B567AB5FDB2C7);
-	const Il2CppFullySharedGenericAny L_9 = alloca(SizeOf_TState_t73F0C09CA6CD2F7BF4E4156F0E0EA6C5DCD2487C);
-	int32_t V_0 = 0;
-	CreateFrom_2_t5858EC8D1F4D1F2E42FD96C4C49BC40E3BD37ADB* V_1 = NULL;
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Il2CppFullySharedGenericAny V_3 = alloca(SizeOf_T_t43503C8918BA7656FA491061815B567AB5FDB2C7);
-	memset(V_3, 0, SizeOf_T_t43503C8918BA7656FA491061815B567AB5FDB2C7);
-	ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	RuntimeObject* V_6 = NULL;
-	ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	Exception_t* V_9 = NULL;
-	OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* V_10 = NULL;
-	Exception_t* V_11 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 3> __active_exceptions;
-	Exception_t* G_B23_0 = NULL;
-	Exception_t* G_B22_0 = NULL;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		V_0 = L_0;
-		CreateFrom_2_t5858EC8D1F4D1F2E42FD96C4C49BC40E3BD37ADB* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-	}
-	try
-	{
-		{
-			int32_t L_2 = V_0;
-		}
-		try
-		{
-			{
-				int32_t L_3 = V_0;
-				if (!L_3)
-				{
-					goto IL_0056_2;
-				}
-			}
-			{
-				int32_t L_4 = V_0;
-				if ((((int32_t)L_4) == ((int32_t)1)))
-				{
-					goto IL_0139_2;
-				}
-			}
-			{
-				CreateFrom_2_t5858EC8D1F4D1F2E42FD96C4C49BC40E3BD37ADB* L_5 = V_1;
-				Func_3_t44117382862993E894908869761F73CCA7B19F08* L_6 = *(Func_3_t44117382862993E894908869761F73CCA7B19F08**)il2cpp_codegen_get_instance_field_data_pointer(L_5, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 1),1));
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_7 = __this->___cancellationToken;
-				CreateFrom_2_t5858EC8D1F4D1F2E42FD96C4C49BC40E3BD37ADB* L_8 = V_1;
-				il2cpp_codegen_memcpy(L_9, il2cpp_codegen_get_instance_field_data_pointer(L_8, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 1),0)), SizeOf_TState_t73F0C09CA6CD2F7BF4E4156F0E0EA6C5DCD2487C);
-				NullCheck(L_6);
-				RuntimeObject* L_10;
-				L_10 = InvokerFuncInvoker2< RuntimeObject*, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED, Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 4)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 4), L_6, L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 3)) ? L_9: *(void**)L_9));
-				il2cpp_codegen_initobj((&V_2), sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_11 = V_2;
-				NullCheck(L_10);
-				RuntimeObject* L_12;
-				L_12 = InterfaceFuncInvoker1< RuntimeObject*, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(0, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 5), L_10, L_11);
-				__this->___U3CU3E7__wrap1 = L_12;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap1), (void*)L_12);
-				__this->___U3CU3E7__wrap2 = NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)NULL);
-				__this->___U3CU3E7__wrap3 = 0;
-			}
-
-IL_0056_2:
-			{
-			}
-			try
-			{
-				{
-					int32_t L_13 = V_0;
-					if (!L_13)
-					{
-						goto IL_00b7_3;
-					}
-				}
-				{
-					goto IL_0074_3;
-				}
-
-IL_005c_3:
-				{
-					RuntimeObject* L_14 = __this->___U3CU3E7__wrap1;
-					NullCheck(L_14);
-					InterfaceActionInvoker1Invoker< Il2CppFullySharedGenericAny* >::Invoke(1, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 7), L_14, (Il2CppFullySharedGenericAny*)L_15);
-					il2cpp_codegen_memcpy(V_3, L_15, SizeOf_T_t43503C8918BA7656FA491061815B567AB5FDB2C7);
-					Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_16 = __this->___observer;
-					il2cpp_codegen_memcpy(L_17, V_3, SizeOf_T_t43503C8918BA7656FA491061815B567AB5FDB2C7);
-					NullCheck(L_16);
-					InvokerActionInvoker1< Il2CppFullySharedGenericAny >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 11)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 11), L_16, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 9)) ? L_17: *(void**)L_17));
-				}
-
-IL_0074_3:
-				{
-					RuntimeObject* L_18 = __this->___U3CU3E7__wrap1;
-					NullCheck(L_18);
-					ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_19;
-					L_19 = InterfaceFuncInvoker0< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D >::Invoke(0, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 7), L_18);
-					V_5 = L_19;
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE L_20;
-					L_20 = ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_inline((&V_5), ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_RuntimeMethod_var);
-					V_4 = L_20;
-					bool L_21;
-					L_21 = ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_inline((&V_4), ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_RuntimeMethod_var);
-					if (L_21)
-					{
-						goto IL_00d4_3;
-					}
-				}
-				{
-					int32_t L_22 = 0;
-					V_0 = L_22;
-					__this->___U3CU3E1__state = L_22;
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE L_23 = V_4;
-					__this->___U3CU3Eu__1 = L_23;
-					Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__1))->____value))->____obj), (void*)NULL);
-					AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_24 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-					((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE*, U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13)))(L_24, (&V_4), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
-					goto IL_0202;
-				}
-
-IL_00b7_3:
-				{
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE L_25 = __this->___U3CU3Eu__1;
-					V_4 = L_25;
-					ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* L_26 = (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE*)(&__this->___U3CU3Eu__1);
-					il2cpp_codegen_initobj(L_26, sizeof(ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE));
-					int32_t L_27 = (-1);
-					V_0 = L_27;
-					__this->___U3CU3E1__state = L_27;
-				}
-
-IL_00d4_3:
-				{
-					bool L_28;
-					L_28 = ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_inline((&V_4), ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_RuntimeMethod_var);
-					if (L_28)
-					{
-						goto IL_005c_3;
-					}
-				}
-				{
-					goto IL_00ee_2;
-				}
-			}
-			catch(Il2CppExceptionWrapper& e)
-			{
-				if(il2cpp_codegen_class_is_assignable_from (il2cpp_defaults.object_class, il2cpp_codegen_object_class(e.ex)))
-				{
-					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-					goto CATCH_00e2_2;
-				}
-				throw e;
-			}
-
-CATCH_00e2_2:
-			{
-				RuntimeObject* L_29 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
-				V_6 = L_29;
-				RuntimeObject* L_30 = V_6;
-				__this->___U3CU3E7__wrap2 = L_30;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)L_30);
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_00ee_2;
-			}
-
-IL_00ee_2:
-			{
-				RuntimeObject* L_31 = __this->___U3CU3E7__wrap1;
-				if (!L_31)
-				{
-					goto IL_015d_2;
-				}
-			}
-			{
-				RuntimeObject* L_32 = __this->___U3CU3E7__wrap1;
-				NullCheck((RuntimeObject*)L_32);
-				ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_33;
-				L_33 = InterfaceFuncInvoker0< ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F >::Invoke(0, IAsyncDisposable_t13081F446CE242837B032E063302DBD5AB7A233E_il2cpp_TypeInfo_var, (RuntimeObject*)L_32);
-				V_8 = L_33;
-				il2cpp_codegen_runtime_class_init_inline(ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A L_34;
-				L_34 = ValueTask_GetAwaiter_mBF38283A206DB5DCBCFF49EBA4F84393B3D1104A((&V_8), NULL);
-				V_7 = L_34;
-				il2cpp_codegen_runtime_class_init_inline(ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_il2cpp_TypeInfo_var);
-				bool L_35;
-				L_35 = ValueTaskAwaiter_get_IsCompleted_m91A22F2D04E2154E443BEED30D65ED57D2F516D7_inline((&V_7), NULL);
-				if (L_35)
-				{
-					goto IL_0156_2;
-				}
-			}
-			{
-				int32_t L_36 = 1;
-				V_0 = L_36;
-				__this->___U3CU3E1__state = L_36;
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A L_37 = V_7;
-				__this->___U3CU3Eu__2 = L_37;
-				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__2))->____value))->____obj), (void*)NULL);
-				AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_38 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-				((  void (*) (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*, ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A*, U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15)))(L_38, (&V_7), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15));
-				goto IL_0202;
-			}
-
-IL_0139_2:
-			{
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A L_39 = __this->___U3CU3Eu__2;
-				V_7 = L_39;
-				ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A* L_40 = (ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A*)(&__this->___U3CU3Eu__2);
-				il2cpp_codegen_initobj(L_40, sizeof(ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A));
-				int32_t L_41 = (-1);
-				V_0 = L_41;
-				__this->___U3CU3E1__state = L_41;
-			}
-
-IL_0156_2:
-			{
-				il2cpp_codegen_runtime_class_init_inline(ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A_il2cpp_TypeInfo_var);
-				ValueTaskAwaiter_GetResult_mBBB0A3A59DE0066AAB1A73785D40CB3E62CB8EDD_inline((&V_7), NULL);
-			}
-
-IL_015d_2:
-			{
-				RuntimeObject* L_42 = __this->___U3CU3E7__wrap2;
-				V_6 = L_42;
-				RuntimeObject* L_43 = V_6;
-				if (!L_43)
-				{
-					goto IL_0180_2;
-				}
-			}
-			{
-				RuntimeObject* L_44 = V_6;
-				Exception_t* L_45 = ((Exception_t*)IsInstClass((RuntimeObject*)L_44, Exception_t_il2cpp_TypeInfo_var));
-				if (L_45)
-				{
-					G_B23_0 = L_45;
-					goto IL_0176_2;
-				}
-				G_B22_0 = L_45;
-			}
-			{
-				RuntimeObject* L_46 = V_6;
-				IL2CPP_RAISE_MANAGED_EXCEPTION(L_46, method);
-			}
-
-IL_0176_2:
-			{
-				ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* L_47;
-				L_47 = ExceptionDispatchInfo_Capture_mC1C1C30D83DC04B2B7813DFCB67D07CCD4909803(G_B23_0, NULL);
-				NullCheck(L_47);
-				ExceptionDispatchInfo_Throw_m06F398E346AE94C1CCEB636763A8CB26511F6330(L_47, NULL);
-			}
-
-IL_0180_2:
-			{
-				__this->___U3CU3E7__wrap2 = NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)NULL);
-				__this->___U3CU3E7__wrap1 = (RuntimeObject*)NULL;
-				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap1), (void*)(RuntimeObject*)NULL);
-				Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_48 = __this->___observer;
-				((  void (*) (Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16)))(L_48, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16));
-				goto IL_01d4_1;
-			}
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-			{
-				IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-				goto CATCH_019b_1;
-			}
-			throw e;
-		}
-
-CATCH_019b_1:
-		{
-			{
-				Exception_t* L_49 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-				V_9 = L_49;
-				Exception_t* L_50 = V_9;
-				V_10 = ((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IsInstClass((RuntimeObject*)L_50, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var))));
-				OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_51 = V_10;
-				if (!L_51)
-				{
-					goto IL_01c0_1;
-				}
-			}
-			{
-				OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_52 = V_10;
-				NullCheck(L_52);
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_53;
-				L_53 = OperationCanceledException_get_CancellationToken_m01589226730DFB64F0850198F867614F5A21CCBE_inline(L_52, NULL);
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_54 = __this->___cancellationToken;
-				il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var)));
-				bool L_55;
-				L_55 = CancellationToken_op_Equality_mE6D5B49C5476274AD7729F0EED838A77535E961D(L_53, L_54, NULL);
-				if (!L_55)
-				{
-					goto IL_01c0_1;
-				}
-			}
-			{
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_01ef;
-			}
-
-IL_01c0_1:
-			{
-				Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E* L_56 = __this->___observer;
-				Exception_t* L_57 = V_9;
-				Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 L_58;
-				L_58 = Result_Failure_m58D625F7229081E7D6C5D3ECE93852B81959F2C0(L_57, NULL);
-				NullCheck(L_56);
-				((  void (*) (Observer_1_tA6259B3DBAED4ED5CF966A5BFF18C22298F6881E*, Result_t1EEFFD204479E80A86CE4735CA81396E04B55412, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17)))(L_56, L_58, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
-				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_01d4_1;
-			}
-		}
-
-IL_01d4_1:
-		{
-			goto IL_01ef;
-		}
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_01d6;
-		}
-		throw e;
-	}
-
-CATCH_01d6:
-	{
-		Exception_t* L_59 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		V_11 = L_59;
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_60 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		Exception_t* L_61 = V_11;
-		AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B(L_60, L_61, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_0202;
-	}
-
-IL_01ef:
-	{
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_62 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_62, NULL);
-	}
-
-IL_0202:
-	{
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunAsyncU3Ed__4_MoveNext_mFAB7143C1180836CCA88AA0C7D4D6E3AD52B748D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8*>(__this + _offset);
-	U3CRunAsyncU3Ed__4_MoveNext_mFAB7143C1180836CCA88AA0C7D4D6E3AD52B748D(_thisAdjusted, method);
-}
-// Method Definition Index: 66353
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunAsyncU3Ed__4_SetStateMachine_mC70CC52CD4DFF53FE3D8296B32A556EB52FFE367_gshared (U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
-{
-	{
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_0 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		RuntimeObject* L_1 = ___0_stateMachine;
-		AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25(L_0, L_1, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunAsyncU3Ed__4_SetStateMachine_mC70CC52CD4DFF53FE3D8296B32A556EB52FFE367_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunAsyncU3Ed__4_t0DF012E996D2963E56A37DAD876C2A0FE47D92C8*>(__this + _offset);
-	U3CRunAsyncU3Ed__4_SetStateMachine_mC70CC52CD4DFF53FE3D8296B32A556EB52FFE367(_thisAdjusted, ___0_stateMachine, method);
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 91436
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunChannelU3Ed__87_1_MoveNext_m57DB522436A28AEFEBFA202914FEBF2F0DF71280_gshared (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	const uint32_t SizeOf_TResult_t556ED0499459A3C4CF9F759C3136B150DB326F92 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 8));
-	const Il2CppFullySharedGenericAny L_31 = alloca(SizeOf_TResult_t556ED0499459A3C4CF9F759C3136B150DB326F92);
-	int32_t V_0 = 0;
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	Exception_t* V_5 = NULL;
-	Exception_t* V_6 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 2> __active_exceptions;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		V_0 = L_0;
-	}
-	try
-	{
-		{
-			int32_t L_1 = V_0;
-		}
-		{
-			auto __finallyBlock = il2cpp::utils::Finally([&]
-			{
-
-FINALLY_0173_1:
-				{
-					{
-						int32_t L_2 = V_0;
-						if ((((int32_t)L_2) >= ((int32_t)0)))
-						{
-							goto IL_019a_1;
-						}
-					}
-					{
-						Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8* L_3 = __this->___outputChannel;
-						NullCheck((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_3);
-						ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* L_4;
-						L_4 = ((  ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* (*) (Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3)))((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_3, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
-						NullCheck(L_4);
-						bool L_5;
-						L_5 = VirtualFuncInvoker1< bool, Exception_t* >::Invoke(4, L_4, (Exception_t*)NULL);
-						ChannelReader_1_tD12FCF0AE6C88BB6D495D364B7DBDF3040042511* L_6 = __this->___inputChannel;
-						NullCheck(L_6);
-						Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_7;
-						L_7 = VirtualFuncInvoker0< Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* >::Invoke(4, L_6);
-						NullCheck(L_7);
-						AggregateException_t51B6205846DFB356B94452702201DD239D44422F* L_8;
-						L_8 = Task_get_Exception_m11317CABA220E351C84B3E94B8A98F1565F42B45(L_7, NULL);
-					}
-
-IL_019a_1:
-					{
-						return;
-					}
-				}
-			});
-			try
-			{
-				try
-				{
-					{
-						int32_t L_9 = V_0;
-						if (!L_9)
-						{
-							goto IL_008e_3;
-						}
-					}
-					{
-						int32_t L_10 = V_0;
-						if ((((int32_t)L_10) == ((int32_t)1)))
-						{
-							goto IL_0130_3;
-						}
-					}
-					{
-						goto IL_00dd_3;
-					}
-
-IL_001b_3:
-					{
-						ChannelReader_1_tD12FCF0AE6C88BB6D495D364B7DBDF3040042511* L_11 = __this->___inputChannel;
-						RuntimeObject** L_12 = (RuntimeObject**)(&__this->___U3CitemU3E5__2);
-						NullCheck(L_11);
-						bool L_13;
-						L_13 = VirtualFuncInvoker1< bool, RuntimeObject** >::Invoke(5, L_11, L_12);
-						if (!L_13)
-						{
-							goto IL_00dd_3;
-						}
-					}
-					{
-						goto IL_00b8_3;
-					}
-
-IL_0036_3:
-					{
-						Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8* L_14 = __this->___outputChannel;
-						NullCheck((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_14);
-						ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* L_15;
-						L_15 = ((  ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* (*) (Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3)))((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_14, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
-						il2cpp_codegen_initobj((&V_2), sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-						CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_16 = V_2;
-						NullCheck(L_15);
-						ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_17;
-						L_17 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_15, L_16);
-						V_3 = L_17;
-						ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 L_18;
-						L_18 = ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_inline((&V_3), (bool)0, ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var);
-						V_4 = L_18;
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_19;
-						L_19 = ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_inline((&V_4), ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-						V_1 = L_19;
-						bool L_20;
-						L_20 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_inline((&V_1), ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-						if (L_20)
-						{
-							goto IL_00aa_3;
-						}
-					}
-					{
-						int32_t L_21 = 0;
-						V_0 = L_21;
-						__this->___U3CU3E1__state = L_21;
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_22 = V_1;
-						__this->___U3CU3Eu__1 = L_22;
-						Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__1))->____value))->____obj), (void*)NULL);
-						AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_23 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
-						il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
-						((  void (*) (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*, U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 6)))(L_23, (&V_1), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 6));
-						goto IL_01c9;
-					}
-
-IL_008e_3:
-					{
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_24 = __this->___U3CU3Eu__1;
-						V_1 = L_24;
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* L_25 = (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*)(&__this->___U3CU3Eu__1);
-						il2cpp_codegen_initobj(L_25, sizeof(ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745));
-						int32_t L_26 = (-1);
-						V_0 = L_26;
-						__this->___U3CU3E1__state = L_26;
-					}
-
-IL_00aa_3:
-					{
-						bool L_27;
-						L_27 = ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_inline((&V_1), ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-						if (L_27)
-						{
-							goto IL_00b8_3;
-						}
-					}
-					{
-						goto IL_01b6;
-					}
-
-IL_00b8_3:
-					{
-						Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8* L_28 = __this->___outputChannel;
-						NullCheck((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_28);
-						ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* L_29;
-						L_29 = ((  ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* (*) (Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3)))((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_28, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
-						RuntimeObject* L_30 = __this->___U3CitemU3E5__2;
-						void* L_32 = UnBox_Any(L_30, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 8), L_31);
-						NullCheck(L_29);
-						bool L_33;
-						L_33 = VirtualFuncInvoker1Invoker< bool, Il2CppFullySharedGenericAny >::Invoke(5, L_29, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 8)) ? (((Il2CppFullySharedGenericAny)(Il2CppFullySharedGenericAny*)L_32)): *(void**)(((Il2CppFullySharedGenericAny)(Il2CppFullySharedGenericAny*)L_32))));
-						if (!L_33)
-						{
-							goto IL_0036_3;
-						}
-					}
-					{
-						goto IL_001b_3;
-					}
-
-IL_00dd_3:
-					{
-						ChannelReader_1_tD12FCF0AE6C88BB6D495D364B7DBDF3040042511* L_34 = __this->___inputChannel;
-						il2cpp_codegen_initobj((&V_2), sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-						CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_35 = V_2;
-						NullCheck(L_34);
-						ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_36;
-						L_36 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_34, L_35);
-						V_3 = L_36;
-						ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 L_37;
-						L_37 = ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_inline((&V_3), (bool)0, ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var);
-						V_4 = L_37;
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_38;
-						L_38 = ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_inline((&V_4), ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-						V_1 = L_38;
-						bool L_39;
-						L_39 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_inline((&V_1), ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-						if (L_39)
-						{
-							goto IL_014c_3;
-						}
-					}
-					{
-						int32_t L_40 = 1;
-						V_0 = L_40;
-						__this->___U3CU3E1__state = L_40;
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_41 = V_1;
-						__this->___U3CU3Eu__1 = L_41;
-						Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__1))->____value))->____obj), (void*)NULL);
-						AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_42 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
-						il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
-						((  void (*) (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*, ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*, U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 6)))(L_42, (&V_1), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 6));
-						goto IL_01c9;
-					}
-
-IL_0130_3:
-					{
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_43 = __this->___U3CU3Eu__1;
-						V_1 = L_43;
-						ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* L_44 = (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*)(&__this->___U3CU3Eu__1);
-						il2cpp_codegen_initobj(L_44, sizeof(ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745));
-						int32_t L_45 = (-1);
-						V_0 = L_45;
-						__this->___U3CU3E1__state = L_45;
-					}
-
-IL_014c_3:
-					{
-						bool L_46;
-						L_46 = ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_inline((&V_1), ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-						if (L_46)
-						{
-							goto IL_001b_3;
-						}
-					}
-					{
-						goto IL_0171_2;
-					}
-				}
-				catch(Il2CppExceptionWrapper& e)
-				{
-					if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-					{
-						IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-						goto CATCH_015a_2;
-					}
-					throw e;
-				}
-
-CATCH_015a_2:
-				{
-					Exception_t* L_47 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-					V_5 = L_47;
-					Channel_1_t13488FCD1818C2FF08A9665501695959AE00DAF8* L_48 = __this->___outputChannel;
-					NullCheck((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_48);
-					ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* L_49;
-					L_49 = ((  ChannelWriter_1_tA79B11EC3A1AF9EE0006A219D53D21CEB8D90184* (*) (Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3)))((Channel_2_t02558881864A12D7BC6B74500A7D4F08B20A3AAE*)L_48, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
-					Exception_t* L_50 = V_5;
-					NullCheck(L_49);
-					bool L_51;
-					L_51 = VirtualFuncInvoker1< bool, Exception_t* >::Invoke(4, L_49, L_50);
-					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-					goto IL_0171_2;
-				}
-
-IL_0171_2:
-				{
-					goto IL_019b_1;
-				}
-			}
-			catch(Il2CppExceptionWrapper& e)
-			{
-				__finallyBlock.StoreException(e.ex);
-			}
-		}
-
-IL_019b_1:
-		{
-			goto IL_01b6;
-		}
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_019d;
-		}
-		throw e;
-	}
-
-CATCH_019d:
-	{
-		Exception_t* L_52 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		V_6 = L_52;
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_53 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
-		Exception_t* L_54 = V_6;
-		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var)));
-		AsyncTaskMethodBuilder_SetException_mBE41863F0571E0177A15731294087DE45E1FC10B(L_53, L_54, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_01c9;
-	}
-
-IL_01b6:
-	{
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_55 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
-		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
-		AsyncTaskMethodBuilder_SetResult_m76D8B84F0068257C1823B1200B00E58E0C8DDDDE(L_55, NULL);
-	}
-
-IL_01c9:
-	{
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunChannelU3Ed__87_1_MoveNext_m57DB522436A28AEFEBFA202914FEBF2F0DF71280_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C*>(__this + _offset);
-	U3CRunChannelU3Ed__87_1_MoveNext_m57DB522436A28AEFEBFA202914FEBF2F0DF71280(_thisAdjusted, method);
-}
-// Method Definition Index: 91437
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunChannelU3Ed__87_1_SetStateMachine_m6184D37DAEE87C6E6314563E98F893DD9962943E_gshared (U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06* L_0 = (AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06*)(&__this->___U3CU3Et__builder);
-		RuntimeObject* L_1 = ___0_stateMachine;
-		il2cpp_codegen_runtime_class_init_inline(AsyncTaskMethodBuilder_t7A5128C134547B5918EB1AA24FE47ED4C1DF3F06_il2cpp_TypeInfo_var);
-		AsyncTaskMethodBuilder_SetStateMachine_mE52B5B6B076025592A7AB462E3D26FA434AEB795(L_0, L_1, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunChannelU3Ed__87_1_SetStateMachine_m6184D37DAEE87C6E6314563E98F893DD9962943E_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunChannelU3Ed__87_1_t2AF8D231068A45C56A58B3427E61C6F38BB1471C*>(__this + _offset);
-	U3CRunChannelU3Ed__87_1_SetStateMachine_m6184D37DAEE87C6E6314563E98F893DD9962943E(_thisAdjusted, ___0_stateMachine, method);
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 65576
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_m6496F89EC82A1B6CBB62BBEBDC298ADB596233BD_gshared (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	int32_t V_0 = 0;
-	AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* V_1 = NULL;
-	Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	Exception_t* V_6 = NULL;
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D V_9;
-	memset((&V_9), 0, sizeof(V_9));
-	ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	Exception_t* V_11 = NULL;
-	Exception_t* V_12 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 3> __active_exceptions;
-	Exception_t* G_B28_0 = NULL;
-	Exception_t* G_B27_0 = NULL;
-	int32_t G_B29_0 = 0;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		V_0 = L_0;
-		AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-	}
-	try
-	{
-		{
-			int32_t L_2 = V_0;
-			if ((!(((uint32_t)L_2) > ((uint32_t)1))))
-			{
-				goto IL_0034_1;
-			}
-		}
-		{
-			AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_3 = V_1;
-			NullCheck(L_3);
-			Channel_1_t26D52AB9690721E872BC96AC32AEB0553DA79152* L_4 = L_3->___channel;
-			NullCheck((Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB*)L_4);
-			ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* L_5;
-			L_5 = Channel_2_get_Reader_mDADA54C82A3EF9B560A4E4A2F493791D6499C098_inline((Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB*)L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 4));
-			__this->___U3CreaderU3E5__2 = L_5;
-			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CreaderU3E5__2), (void*)L_5);
-			AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_6 = V_1;
-			NullCheck(L_6);
-			CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* L_7 = L_6->___cancellationTokenSource;
-			NullCheck(L_7);
-			CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_8;
-			L_8 = CancellationTokenSource_get_Token_m0FEC575DDDA2947476EE5D9B8F8AC887A4EEE3C4(L_7, NULL);
-			__this->___U3CtokenU3E5__3 = L_8;
-			Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CtokenU3E5__3))->____source), (void*)NULL);
-		}
-
-IL_0034_1:
-		{
-		}
-		try
-		{
-			{
-				int32_t L_9 = V_0;
-				if (!L_9)
-				{
-					goto IL_0056_2;
-				}
-			}
-			{
-				int32_t L_10 = V_0;
-				if ((((int32_t)L_10) == ((int32_t)1)))
-				{
-					goto IL_0165_2;
-				}
-			}
-			{
-				goto IL_0109_2;
-			}
-
-IL_0044_2:
-			{
-				ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* L_11 = __this->___U3CreaderU3E5__2;
-				NullCheck(L_11);
-				bool L_12;
-				L_12 = VirtualFuncInvoker1< bool, Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B* >::Invoke(5, L_11, (&V_2));
-				if (!L_12)
-				{
-					goto IL_0109_2;
-				}
-			}
-
-IL_0056_2:
-			{
-			}
-			try
-			{
-				{
-					int32_t L_13 = V_0;
-					if (!L_13)
-					{
-						goto IL_00c4_3;
-					}
-				}
-				{
-					CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_14 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&__this->___U3CtokenU3E5__3);
-					il2cpp_codegen_runtime_class_init_inline(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var);
-					bool L_15;
-					L_15 = CancellationToken_get_IsCancellationRequested_m9744F7A1A82946FDD1DC68E905F1ED826471D350(L_14, NULL);
-					if (!L_15)
-					{
-						goto IL_006c_3;
-					}
-				}
-				{
-					goto IL_020b;
-				}
-
-IL_006c_3:
-				{
-					AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_16 = V_1;
-					Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B L_17 = V_2;
-					CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_18 = __this->___U3CtokenU3E5__3;
-					AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_19 = V_1;
-					NullCheck(L_19);
-					bool L_20 = L_19->___configureAwait;
-					NullCheck(L_16);
-					ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_21;
-					L_21 = VirtualFuncInvoker3< ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F, Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED, bool >::Invoke(10, L_16, L_17, L_18, L_20);
-					V_4 = L_21;
-					AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_22 = V_1;
-					NullCheck(L_22);
-					bool L_23 = L_22->___configureAwait;
-					il2cpp_codegen_runtime_class_init_inline(ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-					ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 L_24;
-					L_24 = ValueTask_ConfigureAwait_mD017BB90D0662BB49334B6F21DECDFB2A1FEB3DB_inline((&V_4), L_23, NULL);
-					V_5 = L_24;
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_25;
-					L_25 = ConfiguredValueTaskAwaitable_GetAwaiter_m6395546B9B8DB9CD2D906C5D8A72D0EF29BC245A_inline((&V_5), NULL);
-					V_3 = L_25;
-					bool L_26;
-					L_26 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE5548FD86A673E6C1D2BD6E9A0B0A964C7EC60BC_inline((&V_3), NULL);
-					if (L_26)
-					{
-						goto IL_00e0_3;
-					}
-				}
-				{
-					int32_t L_27 = 0;
-					V_0 = L_27;
-					__this->___U3CU3E1__state = L_27;
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_28 = V_3;
-					__this->___U3CU3Eu__1 = L_28;
-					Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__1))->____value))->____obj), (void*)NULL);
-					AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_29 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-					AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_mF07F9E26BEF48B4FD29A9311F5EEA933C4480A1C(L_29, (&V_3), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10));
-					goto IL_0231;
-				}
-
-IL_00c4_3:
-				{
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_30 = __this->___U3CU3Eu__1;
-					V_3 = L_30;
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* L_31 = (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D*)(&__this->___U3CU3Eu__1);
-					il2cpp_codegen_initobj(L_31, sizeof(ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D));
-					int32_t L_32 = (-1);
-					V_0 = L_32;
-					__this->___U3CU3E1__state = L_32;
-				}
-
-IL_00e0_3:
-				{
-					ConfiguredValueTaskAwaiter_GetResult_mFBB47FD039A0362C444BFD04E190031DE6CFC182_inline((&V_3), NULL);
-					goto IL_0044_2;
-				}
-			}
-			catch(Il2CppExceptionWrapper& e)
-			{
-				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-				{
-					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-					goto CATCH_00ec_2;
-				}
-				throw e;
-			}
-
-CATCH_00ec_2:
-			{
-				{
-					Exception_t* L_33 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-					V_6 = L_33;
-					Exception_t* L_34 = V_6;
-					if (!((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IsInstClass((RuntimeObject*)L_34, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var)))))
-					{
-						goto IL_00fc_2;
-					}
-				}
-				{
-					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-					goto IL_020b;
-				}
-
-IL_00fc_2:
-				{
-					AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_35 = V_1;
-					Exception_t* L_36 = V_6;
-					NullCheck((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_35);
-					Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_35, L_36, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12));
-					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-					goto IL_0044_2;
-				}
-			}
-
-IL_0109_2:
-			{
-				ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* L_37 = __this->___U3CreaderU3E5__2;
-				il2cpp_codegen_initobj((&V_8), sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_38 = V_8;
-				NullCheck(L_37);
-				ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_39;
-				L_39 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_37, L_38);
-				V_9 = L_39;
-				AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_40 = V_1;
-				NullCheck(L_40);
-				bool L_41 = L_40->___configureAwait;
-				ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 L_42;
-				L_42 = ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_inline((&V_9), L_41, ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var);
-				V_10 = L_42;
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_43;
-				L_43 = ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_inline((&V_10), ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-				V_7 = L_43;
-				bool L_44;
-				L_44 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_inline((&V_7), ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-				if (L_44)
-				{
-					goto IL_0182_2;
-				}
-			}
-			{
-				int32_t L_45 = 1;
-				V_0 = L_45;
-				__this->___U3CU3E1__state = L_45;
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_46 = V_7;
-				__this->___U3CU3Eu__2 = L_46;
-				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__2))->____value))->____obj), (void*)NULL);
-				AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_47 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-				AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA_m3DFF438F5CAE64728D0E6D45FF928164891525C6(L_47, (&V_7), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
-				goto IL_0231;
-			}
-
-IL_0165_2:
-			{
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_48 = __this->___U3CU3Eu__2;
-				V_7 = L_48;
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* L_49 = (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*)(&__this->___U3CU3Eu__2);
-				il2cpp_codegen_initobj(L_49, sizeof(ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745));
-				int32_t L_50 = (-1);
-				V_0 = L_50;
-				__this->___U3CU3E1__state = L_50;
-			}
-
-IL_0182_2:
-			{
-				bool L_51;
-				L_51 = ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_inline((&V_7), ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-				if (L_51)
-				{
-					goto IL_0044_2;
-				}
-			}
-			{
-				AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_52 = V_1;
-				NullCheck(L_52);
-				bool* L_53 = (bool*)(&L_52->___completed);
-				bool L_54;
-				L_54 = VolatileRead(L_53);
-				if (!L_54)
-				{
-					goto IL_01ac_2;
-				}
-			}
-			{
-				AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_55 = V_1;
-				Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 L_56;
-				L_56 = Result_get_Success_mA0BFC629F0A8FF858F2EE2D242898FE0E037DA0F(NULL);
-				NullCheck(L_55);
-				VirtualActionInvoker1< Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 >::Invoke(11, L_55, L_56);
-				AwaitOperationSequentialObserver_1_tEA83DD7D9C93DAB596F7335A92C8D0521322F8A2* L_57 = V_1;
-				NullCheck((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_57);
-				Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_57, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16));
-			}
-
-IL_01ac_2:
-			{
-				goto IL_01dd_1;
-			}
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			{
-				{
-					bool __filter_local = false;
-					try
-					{
-						{
-							Exception_t* L_58 = (Exception_t*)e.ex;;
-							Exception_t* L_59 = ((Exception_t*)IsInstClass((RuntimeObject*)L_58, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var))));
-							if (L_59)
-							{
-								G_B28_0 = L_59;
-								goto IL_01ba_1;
-							}
-							G_B27_0 = L_59;
-						}
-						{
-							G_B29_0 = 0;
-							goto IL_01cc_1;
-						}
-
-IL_01ba_1:
-						{
-							V_11 = G_B28_0;
-							Exception_t* L_60 = V_11;
-							G_B29_0 = ((!(((uint32_t)((((int32_t)((!(((RuntimeObject*)(OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IsInstClass((RuntimeObject*)L_60, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var))))) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0)) == ((int32_t)0))? 1 : 0)) <= ((uint32_t)0)))? 1 : 0);
-						}
-
-IL_01cc_1:
-						{
-							__filter_local = (G_B29_0) ? true : false;
-						}
-					}
-					catch(Il2CppExceptionWrapper&)
-					{
-						__filter_local = false;
-					}
-					if (__filter_local)
-					{
-						IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-						goto FILTER_01ce_1;
-					}
-				}
-			}
-			throw e;
-		}
-
-FILTER_01ce_1:
-		{
-			Exception_t* L_61 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ObservableSystem_tD83E987AEF1790CA5881E85EDD71BE637792001E_il2cpp_TypeInfo_var)));
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_62;
-			L_62 = ObservableSystem_GetUnhandledExceptionHandler_mABD5FA2181B4365ED37D6813295F874BFEC6A77F_inline(NULL);
-			Exception_t* L_63 = V_11;
-			NullCheck(L_62);
-			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(L_62, L_63, NULL);
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_01dd_1;
-		}
-
-IL_01dd_1:
-		{
-			goto IL_020b;
-		}
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_01df;
-		}
-		throw e;
-	}
-
-CATCH_01df:
-	{
-		Exception_t* L_64 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		V_12 = L_64;
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		__this->___U3CreaderU3E5__2 = (ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CreaderU3E5__2), (void*)(ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL);
-		CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_65 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&__this->___U3CtokenU3E5__3);
-		il2cpp_codegen_initobj(L_65, sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_66 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		Exception_t* L_67 = V_12;
-		AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B(L_66, L_67, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_0231;
-	}
-
-IL_020b:
-	{
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		__this->___U3CreaderU3E5__2 = (ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CreaderU3E5__2), (void*)(ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL);
-		CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_68 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&__this->___U3CtokenU3E5__3);
-		il2cpp_codegen_initobj(L_68, sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_69 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_69, NULL);
-	}
-
-IL_0231:
-	{
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_MoveNext_m6496F89EC82A1B6CBB62BBEBDC298ADB596233BD_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA*>(__this + _offset);
-	U3CRunQueueWorkerU3Ed__13_MoveNext_m6496F89EC82A1B6CBB62BBEBDC298ADB596233BD(_thisAdjusted, method);
-}
-// Method Definition Index: 65577
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m909E4A56FE0977AE8D35E2FAC291E4A7D16A6A40_gshared (U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
-{
-	{
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_0 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		RuntimeObject* L_1 = ___0_stateMachine;
-		AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25(L_0, L_1, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m909E4A56FE0977AE8D35E2FAC291E4A7D16A6A40_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__13_tA532342329BD5C380B2E14FD0A5D251B39B5B6BA*>(__this + _offset);
-	U3CRunQueueWorkerU3Ed__13_SetStateMachine_m909E4A56FE0977AE8D35E2FAC291E4A7D16A6A40(_thisAdjusted, ___0_stateMachine, method);
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 65651
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_m430AE584CAEE123BFF2F34FB261E7DC0C29DD3BC_gshared (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	int32_t V_0 = 0;
-	AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* V_1 = NULL;
-	Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	Exception_t* V_6 = NULL;
-	ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D V_9;
-	memset((&V_9), 0, sizeof(V_9));
-	ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	Exception_t* V_11 = NULL;
-	Exception_t* V_12 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 3> __active_exceptions;
-	Exception_t* G_B28_0 = NULL;
-	Exception_t* G_B27_0 = NULL;
-	int32_t G_B29_0 = 0;
-	{
-		int32_t L_0 = __this->___U3CU3E1__state;
-		V_0 = L_0;
-		AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-	}
-	try
-	{
-		{
-			int32_t L_2 = V_0;
-			if ((!(((uint32_t)L_2) > ((uint32_t)1))))
-			{
-				goto IL_0034_1;
-			}
-		}
-		{
-			AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_3 = V_1;
-			NullCheck(L_3);
-			Channel_1_t26D52AB9690721E872BC96AC32AEB0553DA79152* L_4 = L_3->___channel;
-			NullCheck((Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB*)L_4);
-			ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* L_5;
-			L_5 = Channel_2_get_Reader_mDADA54C82A3EF9B560A4E4A2F493791D6499C098_inline((Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB*)L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 4));
-			__this->___U3CreaderU3E5__2 = L_5;
-			Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CreaderU3E5__2), (void*)L_5);
-			AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_6 = V_1;
-			NullCheck(L_6);
-			CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* L_7 = L_6->___cancellationTokenSource;
-			NullCheck(L_7);
-			CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_8;
-			L_8 = CancellationTokenSource_get_Token_m0FEC575DDDA2947476EE5D9B8F8AC887A4EEE3C4(L_7, NULL);
-			__this->___U3CtokenU3E5__3 = L_8;
-			Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CtokenU3E5__3))->____source), (void*)NULL);
-		}
-
-IL_0034_1:
-		{
-		}
-		try
-		{
-			{
-				int32_t L_9 = V_0;
-				if (!L_9)
-				{
-					goto IL_0056_2;
-				}
-			}
-			{
-				int32_t L_10 = V_0;
-				if ((((int32_t)L_10) == ((int32_t)1)))
-				{
-					goto IL_0165_2;
-				}
-			}
-			{
-				goto IL_0109_2;
-			}
-
-IL_0044_2:
-			{
-				ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* L_11 = __this->___U3CreaderU3E5__2;
-				NullCheck(L_11);
-				bool L_12;
-				L_12 = VirtualFuncInvoker1< bool, Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B* >::Invoke(5, L_11, (&V_2));
-				if (!L_12)
-				{
-					goto IL_0109_2;
-				}
-			}
-
-IL_0056_2:
-			{
-			}
-			try
-			{
-				{
-					int32_t L_13 = V_0;
-					if (!L_13)
-					{
-						goto IL_00c4_3;
-					}
-				}
-				{
-					CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_14 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&__this->___U3CtokenU3E5__3);
-					il2cpp_codegen_runtime_class_init_inline(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED_il2cpp_TypeInfo_var);
-					bool L_15;
-					L_15 = CancellationToken_get_IsCancellationRequested_m9744F7A1A82946FDD1DC68E905F1ED826471D350(L_14, NULL);
-					if (!L_15)
-					{
-						goto IL_006c_3;
-					}
-				}
-				{
-					goto IL_020b;
-				}
-
-IL_006c_3:
-				{
-					AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_16 = V_1;
-					Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B L_17 = V_2;
-					CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_18 = __this->___U3CtokenU3E5__3;
-					AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_19 = V_1;
-					NullCheck(L_19);
-					bool L_20 = L_19->___configureAwait;
-					NullCheck(L_16);
-					ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_21;
-					L_21 = VirtualFuncInvoker3< ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F, Unit_t862A8C88C4CF30C1C7B0C545B2D9FA9BB276E44B, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED, bool >::Invoke(10, L_16, L_17, L_18, L_20);
-					V_4 = L_21;
-					AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_22 = V_1;
-					NullCheck(L_22);
-					bool L_23 = L_22->___configureAwait;
-					il2cpp_codegen_runtime_class_init_inline(ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-					ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 L_24;
-					L_24 = ValueTask_ConfigureAwait_mD017BB90D0662BB49334B6F21DECDFB2A1FEB3DB_inline((&V_4), L_23, NULL);
-					V_5 = L_24;
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_25;
-					L_25 = ConfiguredValueTaskAwaitable_GetAwaiter_m6395546B9B8DB9CD2D906C5D8A72D0EF29BC245A_inline((&V_5), NULL);
-					V_3 = L_25;
-					bool L_26;
-					L_26 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE5548FD86A673E6C1D2BD6E9A0B0A964C7EC60BC_inline((&V_3), NULL);
-					if (L_26)
-					{
-						goto IL_00e0_3;
-					}
-				}
-				{
-					int32_t L_27 = 0;
-					V_0 = L_27;
-					__this->___U3CU3E1__state = L_27;
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_28 = V_3;
-					__this->___U3CU3Eu__1 = L_28;
-					Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__1))->____value))->____obj), (void*)NULL);
-					AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_29 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-					AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m5BCB9A76544D2A61AEC0326ECD4D5814B4F78684(L_29, (&V_3), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10));
-					goto IL_0231;
-				}
-
-IL_00c4_3:
-				{
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D L_30 = __this->___U3CU3Eu__1;
-					V_3 = L_30;
-					ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* L_31 = (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D*)(&__this->___U3CU3Eu__1);
-					il2cpp_codegen_initobj(L_31, sizeof(ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D));
-					int32_t L_32 = (-1);
-					V_0 = L_32;
-					__this->___U3CU3E1__state = L_32;
-				}
-
-IL_00e0_3:
-				{
-					ConfiguredValueTaskAwaiter_GetResult_mFBB47FD039A0362C444BFD04E190031DE6CFC182_inline((&V_3), NULL);
-					goto IL_0044_2;
-				}
-			}
-			catch(Il2CppExceptionWrapper& e)
-			{
-				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-				{
-					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-					goto CATCH_00ec_2;
-				}
-				throw e;
-			}
-
-CATCH_00ec_2:
-			{
-				{
-					Exception_t* L_33 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-					V_6 = L_33;
-					Exception_t* L_34 = V_6;
-					if (!((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IsInstClass((RuntimeObject*)L_34, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var)))))
-					{
-						goto IL_00fc_2;
-					}
-				}
-				{
-					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-					goto IL_020b;
-				}
-
-IL_00fc_2:
-				{
-					AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_35 = V_1;
-					Exception_t* L_36 = V_6;
-					NullCheck((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_35);
-					Observer_1_OnErrorResume_m56761B921E76DE5AF34D50B96C18032CDF21BEB3((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_35, L_36, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12));
-					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-					goto IL_0044_2;
-				}
-			}
-
-IL_0109_2:
-			{
-				ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* L_37 = __this->___U3CreaderU3E5__2;
-				il2cpp_codegen_initobj((&V_8), sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_38 = V_8;
-				NullCheck(L_37);
-				ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_39;
-				L_39 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_37, L_38);
-				V_9 = L_39;
-				AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_40 = V_1;
-				NullCheck(L_40);
-				bool L_41 = L_40->___configureAwait;
-				ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 L_42;
-				L_42 = ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_inline((&V_9), L_41, ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_RuntimeMethod_var);
-				V_10 = L_42;
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_43;
-				L_43 = ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_inline((&V_10), ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_RuntimeMethod_var);
-				V_7 = L_43;
-				bool L_44;
-				L_44 = ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_inline((&V_7), ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_RuntimeMethod_var);
-				if (L_44)
-				{
-					goto IL_0182_2;
-				}
-			}
-			{
-				int32_t L_45 = 1;
-				V_0 = L_45;
-				__this->___U3CU3E1__state = L_45;
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_46 = V_7;
-				__this->___U3CU3Eu__2 = L_46;
-				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3Eu__2))->____value))->____obj), (void*)NULL);
-				AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_47 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-				AsyncVoidMethodBuilder_AwaitUnsafeOnCompleted_TisConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745_TisU3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A_m1329CC87B94D31160C7C788BB5D9C3E356194139(L_47, (&V_7), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
-				goto IL_0231;
-			}
-
-IL_0165_2:
-			{
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_48 = __this->___U3CU3Eu__2;
-				V_7 = L_48;
-				ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* L_49 = (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745*)(&__this->___U3CU3Eu__2);
-				il2cpp_codegen_initobj(L_49, sizeof(ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745));
-				int32_t L_50 = (-1);
-				V_0 = L_50;
-				__this->___U3CU3E1__state = L_50;
-			}
-
-IL_0182_2:
-			{
-				bool L_51;
-				L_51 = ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_inline((&V_7), ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_RuntimeMethod_var);
-				if (L_51)
-				{
-					goto IL_0044_2;
-				}
-			}
-			{
-				AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_52 = V_1;
-				NullCheck(L_52);
-				bool* L_53 = (bool*)(&L_52->___completed);
-				bool L_54;
-				L_54 = VolatileRead(L_53);
-				if (!L_54)
-				{
-					goto IL_01ac_2;
-				}
-			}
-			{
-				AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_55 = V_1;
-				Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 L_56;
-				L_56 = Result_get_Success_mA0BFC629F0A8FF858F2EE2D242898FE0E037DA0F(NULL);
-				NullCheck(L_55);
-				VirtualActionInvoker1< Result_t1EEFFD204479E80A86CE4735CA81396E04B55412 >::Invoke(11, L_55, L_56);
-				AwaitOperationThrottleFirstLastObserver_1_t6C0A31D3587E714A7D49604C519A971C2024BC02* L_57 = V_1;
-				NullCheck((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_57);
-				Observer_1_Dispose_m21ED151BF399839D0D78958E65BDEA6FE3511929((Observer_1_tA035F186CA6D0BF692DADE6F583E1C8FBF466498*)L_57, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 16));
-			}
-
-IL_01ac_2:
-			{
-				goto IL_01dd_1;
-			}
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			{
-				{
-					bool __filter_local = false;
-					try
-					{
-						{
-							Exception_t* L_58 = (Exception_t*)e.ex;;
-							Exception_t* L_59 = ((Exception_t*)IsInstClass((RuntimeObject*)L_58, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var))));
-							if (L_59)
-							{
-								G_B28_0 = L_59;
-								goto IL_01ba_1;
-							}
-							G_B27_0 = L_59;
-						}
-						{
-							G_B29_0 = 0;
-							goto IL_01cc_1;
-						}
-
-IL_01ba_1:
-						{
-							V_11 = G_B28_0;
-							Exception_t* L_60 = V_11;
-							G_B29_0 = ((!(((uint32_t)((((int32_t)((!(((RuntimeObject*)(OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)((OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)IsInstClass((RuntimeObject*)L_60, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var))))) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0)) == ((int32_t)0))? 1 : 0)) <= ((uint32_t)0)))? 1 : 0);
-						}
-
-IL_01cc_1:
-						{
-							__filter_local = (G_B29_0) ? true : false;
-						}
-					}
-					catch(Il2CppExceptionWrapper&)
-					{
-						__filter_local = false;
-					}
-					if (__filter_local)
-					{
-						IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-						goto FILTER_01ce_1;
-					}
-				}
-			}
-			throw e;
-		}
-
-FILTER_01ce_1:
-		{
-			Exception_t* L_61 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ObservableSystem_tD83E987AEF1790CA5881E85EDD71BE637792001E_il2cpp_TypeInfo_var)));
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_62;
-			L_62 = ObservableSystem_GetUnhandledExceptionHandler_mABD5FA2181B4365ED37D6813295F874BFEC6A77F_inline(NULL);
-			Exception_t* L_63 = V_11;
-			NullCheck(L_62);
-			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(L_62, L_63, NULL);
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_01dd_1;
-		}
-
-IL_01dd_1:
-		{
-			goto IL_020b;
-		}
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_01df;
-		}
-		throw e;
-	}
-
-CATCH_01df:
-	{
-		Exception_t* L_64 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		V_12 = L_64;
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		__this->___U3CreaderU3E5__2 = (ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CreaderU3E5__2), (void*)(ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL);
-		CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_65 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&__this->___U3CtokenU3E5__3);
-		il2cpp_codegen_initobj(L_65, sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_66 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		Exception_t* L_67 = V_12;
-		AsyncVoidMethodBuilder_SetException_mD9A6F5D1A99A62AC9DF322901BFDE05193CB177B(L_66, L_67, NULL);
-		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_0231;
-	}
-
-IL_020b:
-	{
-		__this->___U3CU3E1__state = ((int32_t)-2);
-		__this->___U3CreaderU3E5__2 = (ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CreaderU3E5__2), (void*)(ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49*)NULL);
-		CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED* L_68 = (CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED*)(&__this->___U3CtokenU3E5__3);
-		il2cpp_codegen_initobj(L_68, sizeof(CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED));
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_69 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		AsyncVoidMethodBuilder_SetResult_m008490FDF057D5F5D871F537C7A58BE36027F3DC(L_69, NULL);
-	}
-
-IL_0231:
-	{
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_MoveNext_m430AE584CAEE123BFF2F34FB261E7DC0C29DD3BC_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
-{
-	U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A*>(__this + _offset);
-	U3CRunQueueWorkerU3Ed__13_MoveNext_m430AE584CAEE123BFF2F34FB261E7DC0C29DD3BC(_thisAdjusted, method);
-}
-// Method Definition Index: 65652
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m7FB1DEDFF34C33B8077040E4F6C393B7FC7E790A_gshared (U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
-{
-	{
-		AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D* L_0 = (AsyncVoidMethodBuilder_t253E37B63E7E7B504878AE6563347C147F98EF2D*)(&__this->___U3CU3Et__builder);
-		RuntimeObject* L_1 = ___0_stateMachine;
-		AsyncVoidMethodBuilder_SetStateMachine_m48640FB81C34D4C2B5A5BBA7F5AE17DC50BF1A25(L_0, L_1, NULL);
-		return;
-	}
-}
-IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_SetStateMachine_m7FB1DEDFF34C33B8077040E4F6C393B7FC7E790A_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method)
-{
-	U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A* _thisAdjusted;
-	int32_t _offset = 1;
-	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__13_tC0669489F777C7186CBACCEE7CE532A35939C18A*>(__this + _offset);
-	U3CRunQueueWorkerU3Ed__13_SetStateMachine_m7FB1DEDFF34C33B8077040E4F6C393B7FC7E790A(_thisAdjusted, ___0_stateMachine, method);
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 65576
+// Method Definition Index: 65922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_mD90EC83A45DB5BC0098B86145285381DD04D1849_gshared (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7823,7 +5033,7 @@ IL_0044_2:
 				ChannelReader_1_t3B5C3E5AE2E4D60F2DA58F305AD23D7CE8421C9C* L_11 = __this->___U3CreaderU3E5__2;
 				NullCheck(L_11);
 				bool L_12;
-				L_12 = VirtualFuncInvoker1< bool, Il2CppFullySharedGenericAny* >::Invoke(5, L_11, (Il2CppFullySharedGenericAny*)V_2);
+				L_12 = VirtualFuncInvoker1< bool, Il2CppFullySharedGenericAny* >::Invoke(6, L_11, (Il2CppFullySharedGenericAny*)V_2);
 				if (!L_12)
 				{
 					goto IL_0109_2;
@@ -7958,7 +5168,7 @@ IL_0109_2:
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_38 = V_8;
 				NullCheck(L_37);
 				ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_39;
-				L_39 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_37, L_38);
+				L_39 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(7, L_37, L_38);
 				V_9 = L_39;
 				AwaitOperationSequentialObserver_1_tFF66809DAB07B05E84A07BB5963B5471E5730B67* L_40 = V_1;
 				NullCheck(L_40);
@@ -8150,7 +5360,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_MoveNext_mD90EC83A45DB5BC0098B86
 	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0*>(__this + _offset);
 	U3CRunQueueWorkerU3Ed__13_MoveNext_mD90EC83A45DB5BC0098B86145285381DD04D1849(_thisAdjusted, method);
 }
-// Method Definition Index: 65577
+// Method Definition Index: 65923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_SetStateMachine_mE6D2CE5E1EFD159A6D27457A3E2E8CD6C8F4FD17_gshared (U3CRunQueueWorkerU3Ed__13_t8DE156C741FDC2446A84B702D9FFD1FCDBB079A0* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -8175,7 +5385,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_SetStateMachine_mE6D2CE5E1EFD159
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65651
+// Method Definition Index: 65997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_MoveNext_m326219398CDE6A9AD802EBD4FB5D8787EDFFD5E2_gshared (U3CRunQueueWorkerU3Ed__13_tF0EEBD08E4D8DEF6B7FA55456ADC8205EC1A5738* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8278,7 +5488,7 @@ IL_0044_2:
 				ChannelReader_1_t3B5C3E5AE2E4D60F2DA58F305AD23D7CE8421C9C* L_11 = __this->___U3CreaderU3E5__2;
 				NullCheck(L_11);
 				bool L_12;
-				L_12 = VirtualFuncInvoker1< bool, Il2CppFullySharedGenericAny* >::Invoke(5, L_11, (Il2CppFullySharedGenericAny*)V_2);
+				L_12 = VirtualFuncInvoker1< bool, Il2CppFullySharedGenericAny* >::Invoke(6, L_11, (Il2CppFullySharedGenericAny*)V_2);
 				if (!L_12)
 				{
 					goto IL_0109_2;
@@ -8413,7 +5623,7 @@ IL_0109_2:
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_38 = V_8;
 				NullCheck(L_37);
 				ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_39;
-				L_39 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_37, L_38);
+				L_39 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(7, L_37, L_38);
 				V_9 = L_39;
 				AwaitOperationThrottleFirstLastObserver_1_tF159806F1795585075686DACEF9C47FC11D33406* L_40 = V_1;
 				NullCheck(L_40);
@@ -8605,7 +5815,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_MoveNext_m326219398CDE6A9AD802EB
 	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__13_tF0EEBD08E4D8DEF6B7FA55456ADC8205EC1A5738*>(__this + _offset);
 	U3CRunQueueWorkerU3Ed__13_MoveNext_m326219398CDE6A9AD802EBD4FB5D8787EDFFD5E2(_thisAdjusted, method);
 }
-// Method Definition Index: 65652
+// Method Definition Index: 65998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__13_SetStateMachine_mCD864285173A46BAC8681CED9705EBFBD5130B63_gshared (U3CRunQueueWorkerU3Ed__13_tF0EEBD08E4D8DEF6B7FA55456ADC8205EC1A5738* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -8630,7 +5840,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__13_SetStateMachine_mCD864285173A46B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65617
+// Method Definition Index: 65963
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__14_MoveNext_m8E7487B697AAC929B3FB093440A8832263399090_gshared (U3CRunQueueWorkerU3Ed__14_t7921703507D2E14CF3E3B0883AE706C54CA5FCD9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8737,7 +5947,7 @@ IL_0044_2:
 				ChannelReader_1_t938A43C49EE55FC1B9F099F2A68B30841DB49965* L_11 = *(ChannelReader_1_t938A43C49EE55FC1B9F099F2A68B30841DB49965**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 0),3));
 				NullCheck(L_11);
 				bool L_12;
-				L_12 = VirtualFuncInvoker1< bool, ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160* >::Invoke(5, L_11, (((ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 0),5)))));
+				L_12 = VirtualFuncInvoker1< bool, ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160* >::Invoke(6, L_11, (((ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 0),5)))));
 				if (!L_12)
 				{
 					goto IL_0114_2;
@@ -8861,7 +6071,7 @@ IL_0114_2:
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_33 = V_7;
 				NullCheck(L_32);
 				ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_34;
-				L_34 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_32, L_33);
+				L_34 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(7, L_32, L_33);
 				V_8 = L_34;
 				AwaitOperationSequentialParallelObserver_2_t89C4723C8F3F0C5731EDA4DD83E7698ABF29A732* L_35 = V_1;
 				NullCheck(L_35);
@@ -9044,7 +6254,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__14_MoveNext_m8E7487B697AAC929B3FB09
 	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__14_t7921703507D2E14CF3E3B0883AE706C54CA5FCD9*>(__this + _offset);
 	U3CRunQueueWorkerU3Ed__14_MoveNext_m8E7487B697AAC929B3FB093440A8832263399090(_thisAdjusted, method);
 }
-// Method Definition Index: 65618
+// Method Definition Index: 65964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__14_SetStateMachine_m6C93BBD03E87E0B7431293E824E2CF913A5D8B00_gshared (U3CRunQueueWorkerU3Ed__14_t7921703507D2E14CF3E3B0883AE706C54CA5FCD9* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -9068,7 +6278,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__14_SetStateMachine_m6C93BBD03E87E0B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65641
+// Method Definition Index: 65987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__19_MoveNext_mEA774B3B72D72D908C987A495541B022DE946268_gshared (U3CRunQueueWorkerU3Ed__19_t85B18D061FB179C38ECDC1B349BE57B1B45C46EC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9177,7 +6387,7 @@ IL_0044_2:
 				ChannelReader_1_t938A43C49EE55FC1B9F099F2A68B30841DB49965* L_11 = *(ChannelReader_1_t938A43C49EE55FC1B9F099F2A68B30841DB49965**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 0),3));
 				NullCheck(L_11);
 				bool L_12;
-				L_12 = VirtualFuncInvoker1< bool, ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160* >::Invoke(5, L_11, (((ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 0),5)))));
+				L_12 = VirtualFuncInvoker1< bool, ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160* >::Invoke(6, L_11, (((ValueTuple_2_t34815F1AC984ADDC80E636AA8988BB2DC7590160*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 0),5)))));
 				if (!L_12)
 				{
 					goto IL_0114_2;
@@ -9388,7 +6598,7 @@ IL_0161_2:
 				CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_48 = V_9;
 				NullCheck(L_47);
 				ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_49;
-				L_49 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(6, L_47, L_48);
+				L_49 = VirtualFuncInvoker1< ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED >::Invoke(7, L_47, L_48);
 				V_10 = L_49;
 				AwaitOperationSequentialParallelConcurrentLimitObserver_2_t9E38328785D4C7DE0F0220D63030035BF5AF94B3* L_50 = V_1;
 				NullCheck(L_50);
@@ -9622,7 +6832,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__19_MoveNext_mEA774B3B72D72D908C987A
 	_thisAdjusted = reinterpret_cast<U3CRunQueueWorkerU3Ed__19_t85B18D061FB179C38ECDC1B349BE57B1B45C46EC*>(__this + _offset);
 	U3CRunQueueWorkerU3Ed__19_MoveNext_mEA774B3B72D72D908C987A495541B022DE946268(_thisAdjusted, method);
 }
-// Method Definition Index: 65642
+// Method Definition Index: 65988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunQueueWorkerU3Ed__19_SetStateMachine_m2BBE0089A3CBE80248C406957EB01F73A3944D29_gshared (U3CRunQueueWorkerU3Ed__19_t85B18D061FB179C38ECDC1B349BE57B1B45C46EC* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -9646,7 +6856,7 @@ IL2CPP_EXTERN_C  void U3CRunQueueWorkerU3Ed__19_SetStateMachine_m2BBE0089A3CBE80
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 43199
+// Method Definition Index: 59148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_mF8DD15261AFB22555512B3056CCEB44BA4DE5AA5_gshared (U3CRunWithTimeoutWorkerU3Ed__241_1_tDE53CD5B9E3CD333FB07896A39AC6018C98DD361* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9917,7 +7127,7 @@ IL2CPP_EXTERN_C  void U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_mF8DD15261AFB2
 	_thisAdjusted = reinterpret_cast<U3CRunWithTimeoutWorkerU3Ed__241_1_tDE53CD5B9E3CD333FB07896A39AC6018C98DD361*>(__this + _offset);
 	U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_mF8DD15261AFB22555512B3056CCEB44BA4DE5AA5(_thisAdjusted, method);
 }
-// Method Definition Index: 43200
+// Method Definition Index: 59149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_m436D87BD9B7E92F34025C1DEF6D9158EF2D3651E_gshared (U3CRunWithTimeoutWorkerU3Ed__241_1_tDE53CD5B9E3CD333FB07896A39AC6018C98DD361* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -9943,7 +7153,7 @@ IL2CPP_EXTERN_C  void U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_m436D87
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 43199
+// Method Definition Index: 59148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_m4247B3A00EA0BF32851928C72283766CE89D38C6_gshared (U3CRunWithTimeoutWorkerU3Ed__241_1_tD9DD933EB72FA1581A247BCDCECE2DBE127AAD93* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10214,7 +7424,7 @@ IL2CPP_EXTERN_C  void U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_m4247B3A00EA0B
 	_thisAdjusted = reinterpret_cast<U3CRunWithTimeoutWorkerU3Ed__241_1_tD9DD933EB72FA1581A247BCDCECE2DBE127AAD93*>(__this + _offset);
 	U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_m4247B3A00EA0BF32851928C72283766CE89D38C6(_thisAdjusted, method);
 }
-// Method Definition Index: 43200
+// Method Definition Index: 59149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_mFEDCF054CBF0B20F68CD39754E2CDCA0AFB86487_gshared (U3CRunWithTimeoutWorkerU3Ed__241_1_tD9DD933EB72FA1581A247BCDCECE2DBE127AAD93* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -10240,7 +7450,7 @@ IL2CPP_EXTERN_C  void U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_mFEDCF0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 43199
+// Method Definition Index: 59148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_m5611BDCED6E1FE6014D81219434F3A90D681FF0E_gshared (U3CRunWithTimeoutWorkerU3Ed__241_1_tF4AF2946042DFE8C6BFB89CBDDA1B51F56E22356* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10514,7 +7724,7 @@ IL2CPP_EXTERN_C  void U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_m5611BDCED6E1F
 	_thisAdjusted = reinterpret_cast<U3CRunWithTimeoutWorkerU3Ed__241_1_tF4AF2946042DFE8C6BFB89CBDDA1B51F56E22356*>(__this + _offset);
 	U3CRunWithTimeoutWorkerU3Ed__241_1_MoveNext_m5611BDCED6E1FE6014D81219434F3A90D681FF0E(_thisAdjusted, method);
 }
-// Method Definition Index: 43200
+// Method Definition Index: 59149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_m69A9C0162383431ABA5421204CD78BFB43A16761_gshared (U3CRunWithTimeoutWorkerU3Ed__241_1_tF4AF2946042DFE8C6BFB89CBDDA1B51F56E22356* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -10540,7 +7750,7 @@ IL2CPP_EXTERN_C  void U3CRunWithTimeoutWorkerU3Ed__241_1_SetStateMachine_m69A9C0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77494
+// Method Definition Index: 78016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2__ctor_m97C1241630456070A85E9F50F33A4425F251826B_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -10553,7 +7763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2__ctor_m9
 		return;
 	}
 }
-// Method Definition Index: 77495
+// Method Definition Index: 78017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_IDisposable_Dispose_m84833338745BD5FCCC685381F7B750A8B7761242_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -10641,7 +7851,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 77496
+// Method Definition Index: 78018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSelectManyIteratorU3Ed__17_2_MoveNext_m018F6D9E2D612A347E3D7DBA7915F76BCD13E984_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10789,7 +7999,7 @@ IL_00c9:
 		return L_18;
 	}
 }
-// Method Definition Index: 77497
+// Method Definition Index: 78019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_U3CU3Em__Finally1_mDD56A26381C1903838E7979064E0C853B51985E2_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10817,7 +8027,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77498
+// Method Definition Index: 78020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_U3CU3Em__Finally2_m2684EF307EE94963840DE7E15C376CF4A78726DB_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10845,7 +8055,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 77499
+// Method Definition Index: 78021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_2_System_Collections_Generic_IEnumeratorU3CTResultU3E_get_Current_m0DBFEE5BC1BCD1317C7FB0AEDF9A96DE08F7ACA6_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10853,7 +8063,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_
 		return L_0;
 	}
 }
-// Method Definition Index: 77500
+// Method Definition Index: 78022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_Collections_IEnumerator_Reset_mD3EF3FCFF487E193CEF556B21EC6226E896B599F_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10862,7 +8072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_C
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77501
+// Method Definition Index: 78023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_2_System_Collections_IEnumerator_get_Current_m4EE907E5DB82A5CCCC1171DAB631CCFD6C0FA353_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10870,7 +8080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_
 		return L_0;
 	}
 }
-// Method Definition Index: 77502
+// Method Definition Index: 78024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_2_System_Collections_Generic_IEnumerableU3CTResultU3E_GetEnumerator_mBE4D4722EA426B3413FA95791FE4F856CEDB2122_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* V_0 = NULL;
@@ -10919,7 +8129,7 @@ IL_0029:
 		return (RuntimeObject*)L_8;
 	}
 }
-// Method Definition Index: 77503
+// Method Definition Index: 78025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_2_System_Collections_IEnumerable_GetEnumerator_mEA08F19AF53C85300D9268CC24AED4C1C25DDF5A_gshared (U3CSelectManyIteratorU3Ed__17_2_tB25EF93E4FE145DB1CE3B81C7854EAD9C5C38460* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10936,7 +8146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77494
+// Method Definition Index: 78016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2__ctor_m33A699F2BE5BB6C4ABAD64F6F47DC5CA4F508CB5_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -10949,7 +8159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2__ctor_m3
 		return;
 	}
 }
-// Method Definition Index: 77495
+// Method Definition Index: 78017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_IDisposable_Dispose_mEFC3680E94E7BA858C5CDAC93DF4467E3CF1BF9D_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -11037,7 +8247,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 77496
+// Method Definition Index: 78018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSelectManyIteratorU3Ed__17_2_MoveNext_m1A10ECF44EE24F8CDB39BB03AC9D40A758615294_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11186,7 +8396,7 @@ IL_00c9:
 		return L_18;
 	}
 }
-// Method Definition Index: 77497
+// Method Definition Index: 78019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_U3CU3Em__Finally1_m49016F51A43C29344B40F9C2857DC19A9285671D_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11214,7 +8424,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77498
+// Method Definition Index: 78020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_U3CU3Em__Finally2_mFAFB523010870B3E2083F988314856593FFB8EEF_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11242,7 +8452,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 77499
+// Method Definition Index: 78021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_Collections_Generic_IEnumeratorU3CTResultU3E_get_Current_m8DB6DF94D04FD359FC667F2280BA9C1CBC6AC2B5_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TResult_t35BDCF3171C0EE725B7DC1042A0653542D1C8B80 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 14));
@@ -11253,7 +8463,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_C
 		return;
 	}
 }
-// Method Definition Index: 77500
+// Method Definition Index: 78022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_Collections_IEnumerator_Reset_m27E729F30573E6BE2872DF3D3FD0BECBFA1E66BE_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11262,7 +8472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSelectManyIteratorU3Ed__17_2_System_C
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77501
+// Method Definition Index: 78023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_2_System_Collections_IEnumerator_get_Current_m4F76CAE1F64A27D1A2D667EFC7577F678713C1C2_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TResult_t35BDCF3171C0EE725B7DC1042A0653542D1C8B80 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 14));
@@ -11273,7 +8483,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_
 		return L_1;
 	}
 }
-// Method Definition Index: 77502
+// Method Definition Index: 78024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_2_System_Collections_Generic_IEnumerableU3CTResultU3E_GetEnumerator_mA004C3604665DB47007257A2F3345BBB73857FBF_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* V_0 = NULL;
@@ -11320,7 +8530,7 @@ IL_0029:
 		return (RuntimeObject*)L_8;
 	}
 }
-// Method Definition Index: 77503
+// Method Definition Index: 78025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_2_System_Collections_IEnumerable_GetEnumerator_m05204B1240D8C64B64520F3B8D9ACABB45E0815E_gshared (U3CSelectManyIteratorU3Ed__17_2_tCDBBC5EAD5E67D0D44121301E93C64CC26FAD80B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11337,7 +8547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSelectManyIteratorU3Ed__17_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77513
+// Method Definition Index: 78035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1__ctor_m20BAF1CDBCF9BB8313F6A346B77990C6C8933CC7_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -11350,7 +8560,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1__ctor_m20BAF1C
 		return;
 	}
 }
-// Method Definition Index: 77514
+// Method Definition Index: 78036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_IDisposable_Dispose_m9A0534BE24D11186929B5F8F04AA517B140E9CAF_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -11399,7 +8609,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77515
+// Method Definition Index: 78037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSkipIteratorU3Ed__31_1_MoveNext_mF700D74D8154B128F530DC3CF579F1A04B12CEF5_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11547,7 +8757,7 @@ IL_00b1:
 		return L_15;
 	}
 }
-// Method Definition Index: 77516
+// Method Definition Index: 78038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_U3CU3Em__Finally1_m6DF871ADA91DBBED487359C1B40FC996E121318C_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11575,7 +8785,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77517
+// Method Definition Index: 78039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_Generic_IEnumeratorU3CTSourceU3E_get_Current_mAF4E6F25D0CAD24AA25A606109021EBF295CB8E1_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11583,7 +8793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_Syst
 		return L_0;
 	}
 }
-// Method Definition Index: 77518
+// Method Definition Index: 78040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_Collections_IEnumerator_Reset_mC6B5EE1F45AAAC0B14C2E4925F67467F708212E0_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11592,7 +8802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_Collect
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77519
+// Method Definition Index: 78041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_IEnumerator_get_Current_mC9AD6C47A125EBB680210AC1DFF4D594B3B36508_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11600,7 +8810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_Syst
 		return L_0;
 	}
 }
-// Method Definition Index: 77520
+// Method Definition Index: 78042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_mB0BD0BE5420AE19ED46DB6A6516FE410E780A79B_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* V_0 = NULL;
@@ -11648,7 +8858,7 @@ IL_0029:
 		return (RuntimeObject*)L_8;
 	}
 }
-// Method Definition Index: 77521
+// Method Definition Index: 78043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_IEnumerable_GetEnumerator_mAE6E2DE6A8B594E551457967D1B2C46194E31BD8_gshared (U3CSkipIteratorU3Ed__31_1_t58E74A0C1789CE330172491EDCE6F0E532F18E3F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11665,7 +8875,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_Syst
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77513
+// Method Definition Index: 78035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1__ctor_mD076B95BA149A2BC72F664904D782A2C5BA90EB4_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -11678,7 +8888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1__ctor_mD076B95
 		return;
 	}
 }
-// Method Definition Index: 77514
+// Method Definition Index: 78036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_IDisposable_Dispose_m0E61E1AB1918BFE15627FE5ABEC4584CE9E506C7_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -11727,7 +8937,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77515
+// Method Definition Index: 78037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSkipIteratorU3Ed__31_1_MoveNext_m101E0E47DA52C920D44581E39C6D44F360557546_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11873,7 +9083,7 @@ IL_00b1:
 		return L_15;
 	}
 }
-// Method Definition Index: 77516
+// Method Definition Index: 78038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_U3CU3Em__Finally1_m55E33861E979F219166A4AA98DE992DD6ABB290A_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11901,7 +9111,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77517
+// Method Definition Index: 78039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_Collections_Generic_IEnumeratorU3CTSourceU3E_get_Current_mCB4F785E1ADD294552C267D75A81E39B858AC736_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TSource_t389D5725BEFB58FEDCD9427DE2D08AA2CDB4A679 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6));
@@ -11912,7 +9122,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_Collect
 		return;
 	}
 }
-// Method Definition Index: 77518
+// Method Definition Index: 78040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_Collections_IEnumerator_Reset_m0AAD9B6D32FED2B15874D627126440A27F0E6687_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11921,7 +9131,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSkipIteratorU3Ed__31_1_System_Collect
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77519
+// Method Definition Index: 78041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_IEnumerator_get_Current_mC323B577D5CB7C833A15F00FE952D5D541EB29EE_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TSource_t389D5725BEFB58FEDCD9427DE2D08AA2CDB4A679 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6));
@@ -11932,7 +9142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_Syst
 		return L_1;
 	}
 }
-// Method Definition Index: 77520
+// Method Definition Index: 78042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_mF443B7059A6E7531A7BE16A78014232BA25F16B5_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, const RuntimeMethod* method) 
 {
 	U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* V_0 = NULL;
@@ -11979,7 +9189,7 @@ IL_0029:
 		return (RuntimeObject*)L_8;
 	}
 }
-// Method Definition Index: 77521
+// Method Definition Index: 78043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_System_Collections_IEnumerable_GetEnumerator_m4D9A7CC9CAD0DD79BE067ECB3B1FE42A1236A056_gshared (U3CSkipIteratorU3Ed__31_1_t8B1D6AE9A7C0BB41D3444F5928ECA775D0A54CC3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11996,7 +9206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSkipIteratorU3Ed__31_1_Syst
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 88115
+// Method Definition Index: 88114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_m0F5A38D7B55D76D7DD1A22C7D2346C87C12C2BC7_gshared (U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -12006,55 +9216,78 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_m0F5A38D7B55D76D7D
 		return;
 	}
 }
-// Method Definition Index: 88116
+// Method Definition Index: 88115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_IDisposable_Dispose_m4351C087BA62D9A48B3D9F1DDC95D03907470F42_gshared (U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 88117
+// Method Definition Index: 88116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__2_MoveNext_m6C0E7121B9FE2C414F762B67F7A2616E0360C61D_gshared (U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	float V_1 = 0.0f;
-	float G_B8_0 = 0.0f;
-	U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* G_B8_1 = NULL;
-	float G_B7_0 = 0.0f;
-	U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* G_B7_1 = NULL;
-	float G_B9_0 = 0.0f;
-	float G_B9_1 = 0.0f;
-	U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* G_B9_2 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	float G_B12_0 = 0.0f;
+	U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* G_B12_1 = NULL;
+	float G_B11_0 = 0.0f;
+	U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* G_B11_1 = NULL;
+	float G_B13_0 = 0.0f;
+	float G_B13_1 = 0.0f;
+	U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* G_B13_2 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
 		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_0012;
 		}
 	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
 	{
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_00a8;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_00c5;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0013:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:196>
 		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_3 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
 		bool L_4;
 		L_4 = ColorTween_ValidTarget_m1D7A682CE00048FAF1A3BDD55EB76F44C9122B4D(L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_4)
+		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002f;
+			goto IL_003d;
 		}
 	}
 	{
@@ -12062,63 +9295,63 @@ IL_0013:
 		return (bool)0;
 	}
 
-IL_002f:
+IL_003d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:199>
-		__this->___U3CelapsedTimeU3E5__2 = (0.0f);
-		goto IL_00af;
+		__this->___U3CelapsedTimeU3E5__1 = (0.0f);
+		goto IL_00cd;
 	}
 
-IL_003c:
+IL_004d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:202>
-		float L_5 = __this->___U3CelapsedTimeU3E5__2;
-		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_6 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
-		bool L_7;
-		L_7 = ColorTween_get_ignoreTimeScale_mEDB15A4ADE3A0B9487D240964A7571247F974708_inline(L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
-		if (L_7)
+		float L_6 = __this->___U3CelapsedTimeU3E5__1;
+		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_7 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
+		bool L_8;
+		L_8 = ColorTween_get_ignoreTimeScale_mEDB15A4ADE3A0B9487D240964A7571247F974708(L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
+		if (L_8)
 		{
-			G_B8_0 = L_5;
-			G_B8_1 = __this;
-			goto IL_005d;
+			G_B12_0 = L_6;
+			G_B12_1 = __this;
+			goto IL_006f;
 		}
-		G_B7_0 = L_5;
-		G_B7_1 = __this;
+		G_B11_0 = L_6;
+		G_B11_1 = __this;
 	}
-	{
-		float L_8;
-		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		G_B9_0 = L_8;
-		G_B9_1 = G_B7_0;
-		G_B9_2 = G_B7_1;
-		goto IL_0062;
-	}
-
-IL_005d:
 	{
 		float L_9;
-		L_9 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
-		G_B9_0 = L_9;
-		G_B9_1 = G_B8_0;
-		G_B9_2 = G_B8_1;
+		L_9 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B13_0 = L_9;
+		G_B13_1 = G_B11_0;
+		G_B13_2 = G_B11_1;
+		goto IL_0074;
 	}
 
-IL_0062:
+IL_006f:
 	{
-		NullCheck(G_B9_2);
-		G_B9_2->___U3CelapsedTimeU3E5__2 = ((float)il2cpp_codegen_add(G_B9_1, G_B9_0));
+		float L_10;
+		L_10 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B13_0 = L_10;
+		G_B13_1 = G_B12_0;
+		G_B13_2 = G_B12_1;
+	}
+
+IL_0074:
+	{
+		NullCheck(G_B13_2);
+		G_B13_2->___U3CelapsedTimeU3E5__1 = ((float)il2cpp_codegen_add(G_B13_1, G_B13_0));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:203>
-		float L_10 = __this->___U3CelapsedTimeU3E5__2;
-		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_11 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
-		float L_12;
-		L_12 = ColorTween_get_duration_m40D8F08C13FF2FE7583746934C6A017A93398548_inline(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		float L_11 = __this->___U3CelapsedTimeU3E5__1;
+		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_12 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
 		float L_13;
-		L_13 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_10/L_12)), NULL);
-		V_1 = L_13;
+		L_13 = ColorTween_get_duration_m40D8F08C13FF2FE7583746934C6A017A93398548(L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		float L_14;
+		L_14 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_11/L_13)), NULL);
+		__this->___U3CpercentageU3E5__2 = L_14;
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:204>
-		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_14 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
-		float L_15 = V_1;
-		ColorTween_TweenValue_mF5CBA9BDE7F73E47F9CF26DC4EC2419694049860(L_14, L_15, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_15 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
+		float L_16 = __this->___U3CpercentageU3E5__2;
+		ColorTween_TweenValue_mF5CBA9BDE7F73E47F9CF26DC4EC2419694049860(L_15, L_16, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:205>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
@@ -12126,32 +9359,34 @@ IL_0062:
 		return (bool)1;
 	}
 
-IL_00a8:
+IL_00c5:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_00af:
+IL_00cd:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:200>
-		float L_16 = __this->___U3CelapsedTimeU3E5__2;
-		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_17 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
-		float L_18;
-		L_18 = ColorTween_get_duration_m40D8F08C13FF2FE7583746934C6A017A93398548_inline(L_17, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
-		if ((((float)L_16) < ((float)L_18)))
+		float L_17 = __this->___U3CelapsedTimeU3E5__1;
+		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_18 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
+		float L_19;
+		L_19 = ColorTween_get_duration_m40D8F08C13FF2FE7583746934C6A017A93398548(L_18, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		V_2 = (bool)((((float)L_17) < ((float)L_19))? 1 : 0);
+		bool L_20 = V_2;
+		if (L_20)
 		{
-			goto IL_003c;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:207>
-		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_19 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
-		ColorTween_TweenValue_mF5CBA9BDE7F73E47F9CF26DC4EC2419694049860(L_19, (1.0f), il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* L_21 = (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7*)(&__this->___tweenInfo);
+		ColorTween_TweenValue_mF5CBA9BDE7F73E47F9CF26DC4EC2419694049860(L_21, (1.0f), il2cpp_rgctx_method(method->klass->rgctx_data, 5));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:208>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 88118
+// Method Definition Index: 88117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mD5C399E5BDB2CD1C80065E31712D51A1FF1F7A57_gshared (U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12159,7 +9394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 		return L_0;
 	}
 }
-// Method Definition Index: 88119
+// Method Definition Index: 88118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnumerator_Reset_m64D83100E98E7B17D411F510BF48AF601D3D3E5D_gshared (U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12168,7 +9403,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnum
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 88120
+// Method Definition Index: 88119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_IEnumerator_get_Current_m3088183566ADDAEDFA7AA42C1345A1E3A6472D7F_gshared (U3CStartU3Ed__2_t9658309751B877709F2F33E5F2E46BE104025E47* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12184,7 +9419,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75642
+// Method Definition Index: 69627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_m204C7F34151276EE628D17B5C5DECF463BFE649C_gshared (U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -12194,55 +9429,78 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_m204C7F34151276EE6
 		return;
 	}
 }
-// Method Definition Index: 75643
+// Method Definition Index: 69628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_IDisposable_Dispose_m6B7D5BE524D360F5211ADB261392102C044F80BA_gshared (U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 75644
+// Method Definition Index: 69629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__2_MoveNext_m09688763C8F18912CAD8923032A738C019C73021_gshared (U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	float V_1 = 0.0f;
-	float G_B8_0 = 0.0f;
-	U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* G_B8_1 = NULL;
-	float G_B7_0 = 0.0f;
-	U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* G_B7_1 = NULL;
-	float G_B9_0 = 0.0f;
-	float G_B9_1 = 0.0f;
-	U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* G_B9_2 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	float G_B12_0 = 0.0f;
+	U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* G_B12_1 = NULL;
+	float G_B11_0 = 0.0f;
+	U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* G_B11_1 = NULL;
+	float G_B13_0 = 0.0f;
+	float G_B13_1 = 0.0f;
+	U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* G_B13_2 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
 		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_0012;
 		}
 	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
 	{
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_00a8;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_00c5;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0013:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:198>
 		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_3 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
 		bool L_4;
 		L_4 = FloatTween_ValidTarget_m4591FB5DBEE8762554B97A09B232893EE754D7DF(L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_4)
+		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002f;
+			goto IL_003d;
 		}
 	}
 	{
@@ -12250,63 +9508,63 @@ IL_0013:
 		return (bool)0;
 	}
 
-IL_002f:
+IL_003d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:201>
-		__this->___U3CelapsedTimeU3E5__2 = (0.0f);
-		goto IL_00af;
+		__this->___U3CelapsedTimeU3E5__1 = (0.0f);
+		goto IL_00cd;
 	}
 
-IL_003c:
+IL_004d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:204>
-		float L_5 = __this->___U3CelapsedTimeU3E5__2;
-		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_6 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
-		bool L_7;
-		L_7 = FloatTween_get_ignoreTimeScale_m8FE31080B4800A6CFB89918E0803BB1BE21FDA4B_inline(L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
-		if (L_7)
+		float L_6 = __this->___U3CelapsedTimeU3E5__1;
+		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_7 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
+		bool L_8;
+		L_8 = FloatTween_get_ignoreTimeScale_m8FE31080B4800A6CFB89918E0803BB1BE21FDA4B(L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
+		if (L_8)
 		{
-			G_B8_0 = L_5;
-			G_B8_1 = __this;
-			goto IL_005d;
+			G_B12_0 = L_6;
+			G_B12_1 = __this;
+			goto IL_006f;
 		}
-		G_B7_0 = L_5;
-		G_B7_1 = __this;
+		G_B11_0 = L_6;
+		G_B11_1 = __this;
 	}
-	{
-		float L_8;
-		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		G_B9_0 = L_8;
-		G_B9_1 = G_B7_0;
-		G_B9_2 = G_B7_1;
-		goto IL_0062;
-	}
-
-IL_005d:
 	{
 		float L_9;
-		L_9 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
-		G_B9_0 = L_9;
-		G_B9_1 = G_B8_0;
-		G_B9_2 = G_B8_1;
+		L_9 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B13_0 = L_9;
+		G_B13_1 = G_B11_0;
+		G_B13_2 = G_B11_1;
+		goto IL_0074;
 	}
 
-IL_0062:
+IL_006f:
 	{
-		NullCheck(G_B9_2);
-		G_B9_2->___U3CelapsedTimeU3E5__2 = ((float)il2cpp_codegen_add(G_B9_1, G_B9_0));
+		float L_10;
+		L_10 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B13_0 = L_10;
+		G_B13_1 = G_B12_0;
+		G_B13_2 = G_B12_1;
+	}
+
+IL_0074:
+	{
+		NullCheck(G_B13_2);
+		G_B13_2->___U3CelapsedTimeU3E5__1 = ((float)il2cpp_codegen_add(G_B13_1, G_B13_0));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:205>
-		float L_10 = __this->___U3CelapsedTimeU3E5__2;
-		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_11 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
-		float L_12;
-		L_12 = FloatTween_get_duration_mE71CD40934ED69FDD7CDA8D5438E9897E6E9FE7A_inline(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		float L_11 = __this->___U3CelapsedTimeU3E5__1;
+		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_12 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
 		float L_13;
-		L_13 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_10/L_12)), NULL);
-		V_1 = L_13;
+		L_13 = FloatTween_get_duration_mE71CD40934ED69FDD7CDA8D5438E9897E6E9FE7A(L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		float L_14;
+		L_14 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_11/L_13)), NULL);
+		__this->___U3CpercentageU3E5__2 = L_14;
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:206>
-		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_14 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
-		float L_15 = V_1;
-		FloatTween_TweenValue_m022D385B013439E2FB8020F6A6BD329CECA81E89(L_14, L_15, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_15 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
+		float L_16 = __this->___U3CpercentageU3E5__2;
+		FloatTween_TweenValue_m022D385B013439E2FB8020F6A6BD329CECA81E89(L_15, L_16, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:207>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
@@ -12314,32 +9572,34 @@ IL_0062:
 		return (bool)1;
 	}
 
-IL_00a8:
+IL_00c5:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_00af:
+IL_00cd:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:202>
-		float L_16 = __this->___U3CelapsedTimeU3E5__2;
-		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_17 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
-		float L_18;
-		L_18 = FloatTween_get_duration_mE71CD40934ED69FDD7CDA8D5438E9897E6E9FE7A_inline(L_17, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
-		if ((((float)L_16) < ((float)L_18)))
+		float L_17 = __this->___U3CelapsedTimeU3E5__1;
+		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_18 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
+		float L_19;
+		L_19 = FloatTween_get_duration_mE71CD40934ED69FDD7CDA8D5438E9897E6E9FE7A(L_18, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		V_2 = (bool)((((float)L_17) < ((float)L_19))? 1 : 0);
+		bool L_20 = V_2;
+		if (L_20)
 		{
-			goto IL_003c;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:209>
-		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_19 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
-		FloatTween_TweenValue_m022D385B013439E2FB8020F6A6BD329CECA81E89(L_19, (1.0f), il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* L_21 = (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE*)(&__this->___tweenInfo);
+		FloatTween_TweenValue_m022D385B013439E2FB8020F6A6BD329CECA81E89(L_21, (1.0f), il2cpp_rgctx_method(method->klass->rgctx_data, 5));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:210>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 75645
+// Method Definition Index: 69630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m5044D7E234666651B25F2A52669B1DABAC9F6EF6_gshared (U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12347,7 +9607,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 		return L_0;
 	}
 }
-// Method Definition Index: 75646
+// Method Definition Index: 69631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnumerator_Reset_m277B54F5F241ABED88C7A5EDFFC9DCB802BFEDA8_gshared (U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12356,7 +9616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnum
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 75647
+// Method Definition Index: 69632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_IEnumerator_get_Current_m8886A998ED59423A494B615E495C54F92AF2D9E1_gshared (U3CStartU3Ed__2_tC9423255CD49C2088D279B9AA846474D4B59D80D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12372,7 +9632,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 88115
+// Method Definition Index: 88114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_mD1B548DCCF5485603C6FB4E9EB5431232DD5B8D0_gshared (U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -12382,55 +9642,78 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_mD1B548DCCF5485603
 		return;
 	}
 }
-// Method Definition Index: 88116
+// Method Definition Index: 88115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_IDisposable_Dispose_mE258FFEEFB9655204943CAC39DD7B45C5C86302E_gshared (U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 88117
+// Method Definition Index: 88116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__2_MoveNext_mDC58E8E564F94A2ABFD7CF2CBD1FF7624A45064C_gshared (U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	float V_1 = 0.0f;
-	float G_B8_0 = 0.0f;
-	U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* G_B8_1 = NULL;
-	float G_B7_0 = 0.0f;
-	U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* G_B7_1 = NULL;
-	float G_B9_0 = 0.0f;
-	float G_B9_1 = 0.0f;
-	U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* G_B9_2 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	float G_B12_0 = 0.0f;
+	U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* G_B12_1 = NULL;
+	float G_B11_0 = 0.0f;
+	U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* G_B11_1 = NULL;
+	float G_B13_0 = 0.0f;
+	float G_B13_1 = 0.0f;
+	U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* G_B13_2 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
 		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_0012;
 		}
 	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
 	{
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_00a8;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_00c5;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0013:
+IL_001b:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:196>
 		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_3 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
 		bool L_4;
 		L_4 = FloatTween_ValidTarget_m36EABC84C8FEFF79EBAC8E9C3C7A394F1377E311(L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_4)
+		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002f;
+			goto IL_003d;
 		}
 	}
 	{
@@ -12438,63 +9721,63 @@ IL_0013:
 		return (bool)0;
 	}
 
-IL_002f:
+IL_003d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:199>
-		__this->___U3CelapsedTimeU3E5__2 = (0.0f);
-		goto IL_00af;
+		__this->___U3CelapsedTimeU3E5__1 = (0.0f);
+		goto IL_00cd;
 	}
 
-IL_003c:
+IL_004d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:202>
-		float L_5 = __this->___U3CelapsedTimeU3E5__2;
-		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_6 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
-		bool L_7;
-		L_7 = FloatTween_get_ignoreTimeScale_m6F6BDCBD59C19E68572370F9FE3D7373B4212B3B_inline(L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
-		if (L_7)
+		float L_6 = __this->___U3CelapsedTimeU3E5__1;
+		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_7 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
+		bool L_8;
+		L_8 = FloatTween_get_ignoreTimeScale_m6F6BDCBD59C19E68572370F9FE3D7373B4212B3B(L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
+		if (L_8)
 		{
-			G_B8_0 = L_5;
-			G_B8_1 = __this;
-			goto IL_005d;
+			G_B12_0 = L_6;
+			G_B12_1 = __this;
+			goto IL_006f;
 		}
-		G_B7_0 = L_5;
-		G_B7_1 = __this;
+		G_B11_0 = L_6;
+		G_B11_1 = __this;
 	}
-	{
-		float L_8;
-		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		G_B9_0 = L_8;
-		G_B9_1 = G_B7_0;
-		G_B9_2 = G_B7_1;
-		goto IL_0062;
-	}
-
-IL_005d:
 	{
 		float L_9;
-		L_9 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
-		G_B9_0 = L_9;
-		G_B9_1 = G_B8_0;
-		G_B9_2 = G_B8_1;
+		L_9 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B13_0 = L_9;
+		G_B13_1 = G_B11_0;
+		G_B13_2 = G_B11_1;
+		goto IL_0074;
 	}
 
-IL_0062:
+IL_006f:
 	{
-		NullCheck(G_B9_2);
-		G_B9_2->___U3CelapsedTimeU3E5__2 = ((float)il2cpp_codegen_add(G_B9_1, G_B9_0));
+		float L_10;
+		L_10 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B13_0 = L_10;
+		G_B13_1 = G_B12_0;
+		G_B13_2 = G_B12_1;
+	}
+
+IL_0074:
+	{
+		NullCheck(G_B13_2);
+		G_B13_2->___U3CelapsedTimeU3E5__1 = ((float)il2cpp_codegen_add(G_B13_1, G_B13_0));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:203>
-		float L_10 = __this->___U3CelapsedTimeU3E5__2;
-		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_11 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
-		float L_12;
-		L_12 = FloatTween_get_duration_mB1496D38A618FF8282205FD3AA14CA9C6D76454D_inline(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		float L_11 = __this->___U3CelapsedTimeU3E5__1;
+		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_12 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
 		float L_13;
-		L_13 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_10/L_12)), NULL);
-		V_1 = L_13;
+		L_13 = FloatTween_get_duration_mB1496D38A618FF8282205FD3AA14CA9C6D76454D(L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		float L_14;
+		L_14 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_11/L_13)), NULL);
+		__this->___U3CpercentageU3E5__2 = L_14;
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:204>
-		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_14 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
-		float L_15 = V_1;
-		FloatTween_TweenValue_mE51344369BDDA58E9C3AEC62E1B1C1AC0349278E(L_14, L_15, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_15 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
+		float L_16 = __this->___U3CpercentageU3E5__2;
+		FloatTween_TweenValue_mE51344369BDDA58E9C3AEC62E1B1C1AC0349278E(L_15, L_16, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:205>
 		__this->___U3CU3E2__current = NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)NULL);
@@ -12502,32 +9785,34 @@ IL_0062:
 		return (bool)1;
 	}
 
-IL_00a8:
+IL_00c5:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_00af:
+IL_00cd:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:200>
-		float L_16 = __this->___U3CelapsedTimeU3E5__2;
-		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_17 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
-		float L_18;
-		L_18 = FloatTween_get_duration_mB1496D38A618FF8282205FD3AA14CA9C6D76454D_inline(L_17, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
-		if ((((float)L_16) < ((float)L_18)))
+		float L_17 = __this->___U3CelapsedTimeU3E5__1;
+		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_18 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
+		float L_19;
+		L_19 = FloatTween_get_duration_mB1496D38A618FF8282205FD3AA14CA9C6D76454D(L_18, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
+		V_2 = (bool)((((float)L_17) < ((float)L_19))? 1 : 0);
+		bool L_20 = V_2;
+		if (L_20)
 		{
-			goto IL_003c;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:207>
-		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_19 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
-		FloatTween_TweenValue_mE51344369BDDA58E9C3AEC62E1B1C1AC0349278E(L_19, (1.0f), il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* L_21 = (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A*)(&__this->___tweenInfo);
+		FloatTween_TweenValue_mE51344369BDDA58E9C3AEC62E1B1C1AC0349278E(L_21, (1.0f), il2cpp_rgctx_method(method->klass->rgctx_data, 5));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:208>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 88118
+// Method Definition Index: 88117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mE21E9F330D2C7762000788F9E4D277595F4615A8_gshared (U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12535,7 +9820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 		return L_0;
 	}
 }
-// Method Definition Index: 88119
+// Method Definition Index: 88118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnumerator_Reset_m40F8D57298F464D37ACA59B3E0FDE57233F1A637_gshared (U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12544,7 +9829,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnum
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 88120
+// Method Definition Index: 88119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_IEnumerator_get_Current_m5FFBD5E0572400854A31B2C0C67DF459207A3F4D_gshared (U3CStartU3Ed__2_t623C57A50EEA01089DB79D6F1F1217F89E158FEB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12560,7 +9845,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 75642
+// Method Definition Index: 69627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_mDF05087BBC59C18E5CF5357E924F318D4F9DA1CF_gshared (U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -12570,60 +9855,83 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_mDF05087BBC59C18E5
 		return;
 	}
 }
-// Method Definition Index: 75643
+// Method Definition Index: 69628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_IDisposable_Dispose_mF833F55896DA165807267D9479DC1289521A0697_gshared (U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 75644
+// Method Definition Index: 69629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__2_MoveNext_m660DB78FA8569F2F91486950B44AB9555C9F4C5C_gshared (U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* __this, const RuntimeMethod* method) 
 {
 	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_6 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_11 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_15 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_17 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_19 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_7 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_12 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_16 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_18 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_21 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	int32_t V_0 = 0;
-	float V_1 = 0.0f;
-	float G_B8_0 = 0.0f;
-	U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* G_B8_1 = NULL;
-	float G_B7_0 = 0.0f;
-	U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* G_B7_1 = NULL;
-	float G_B9_0 = 0.0f;
-	float G_B9_1 = 0.0f;
-	U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* G_B9_2 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	float G_B12_0 = 0.0f;
+	U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* G_B12_1 = NULL;
+	float G_B11_0 = 0.0f;
+	U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* G_B11_1 = NULL;
+	float G_B13_0 = 0.0f;
+	float G_B13_1 = 0.0f;
+	U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* G_B13_2 = NULL;
 	{
 		int32_t L_0 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
 		V_0 = L_0;
 		int32_t L_1 = V_0;
 		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_0012;
 		}
 	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
 	{
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_00a8;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_00c5;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0013:
+IL_001b:
 	{
 		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:198>
 		bool L_4;
 		L_4 = ConstrainedFuncInvoker0< bool >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 2), L_3, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-		if (L_4)
+		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002f;
+			goto IL_003d;
 		}
 	}
 	{
@@ -12631,90 +9939,92 @@ IL_0013:
 		return (bool)0;
 	}
 
-IL_002f:
+IL_003d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:201>
 		il2cpp_codegen_write_instance_field_data<float>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), (0.0f));
-		goto IL_00af;
+		goto IL_00cd;
 	}
 
-IL_003c:
+IL_004d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:204>
-		float L_5 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		bool L_7;
-		L_7 = ConstrainedFuncInvoker0< bool >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 3), L_6, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-		if (L_7)
+		float L_6 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		bool L_8;
+		L_8 = ConstrainedFuncInvoker0< bool >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 3), L_7, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		if (L_8)
 		{
-			G_B8_0 = L_5;
-			G_B8_1 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)__this);
-			goto IL_005d;
+			G_B12_0 = L_6;
+			G_B12_1 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)__this);
+			goto IL_006f;
 		}
-		G_B7_0 = L_5;
-		G_B7_1 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)__this);
+		G_B11_0 = L_6;
+		G_B11_1 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)__this);
 	}
-	{
-		float L_8;
-		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		G_B9_0 = L_8;
-		G_B9_1 = G_B7_0;
-		G_B9_2 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)G_B7_1);
-		goto IL_0062;
-	}
-
-IL_005d:
 	{
 		float L_9;
-		L_9 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
-		G_B9_0 = L_9;
-		G_B9_1 = G_B8_0;
-		G_B9_2 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)G_B8_1);
+		L_9 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B13_0 = L_9;
+		G_B13_1 = G_B11_0;
+		G_B13_2 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)G_B11_1);
+		goto IL_0074;
 	}
 
-IL_0062:
+IL_006f:
 	{
-		NullCheck(G_B9_2);
-		il2cpp_codegen_write_instance_field_data<float>(G_B9_2, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), ((float)il2cpp_codegen_add(G_B9_1, G_B9_0)));
+		float L_10;
+		L_10 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B13_0 = L_10;
+		G_B13_1 = G_B12_0;
+		G_B13_2 = ((U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685*)G_B12_1);
+	}
+
+IL_0074:
+	{
+		NullCheck(G_B13_2);
+		il2cpp_codegen_write_instance_field_data<float>(G_B13_2, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), ((float)il2cpp_codegen_add(G_B13_1, G_B13_0)));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:205>
-		float L_10 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		float L_12;
-		L_12 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_11, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		float L_11 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		float L_13;
-		L_13 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_10/L_12)), NULL);
-		V_1 = L_13;
+		L_13 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_12, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		float L_14;
+		L_14 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_11/L_13)), NULL);
+		il2cpp_codegen_write_instance_field_data<float>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4), L_14);
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:206>
-		float L_14 = V_1;
-		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_15, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_14);
+		float L_15 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
+		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_16, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_15);
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:207>
 		il2cpp_codegen_write_instance_field_data<RuntimeObject*>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1), NULL);
 		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 1);
 		return (bool)1;
 	}
 
-IL_00a8:
+IL_00c5:
 	{
 		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
 	}
 
-IL_00af:
+IL_00cd:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:202>
-		float L_16 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		float L_18;
-		L_18 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_17, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-		if ((((float)L_16) < ((float)L_18)))
+		float L_17 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		float L_19;
+		L_19 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_18, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		V_2 = (bool)((((float)L_17) < ((float)L_19))? 1 : 0);
+		bool L_20 = V_2;
+		if (L_20)
 		{
-			goto IL_003c;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:209>
-		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_19, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (1.0f));
+		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_21, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (1.0f));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:210>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 75645
+// Method Definition Index: 69630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m680A7188E646F2A5D5877DF596361383C047D7F8_gshared (U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12722,7 +10032,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 		return L_0;
 	}
 }
-// Method Definition Index: 75646
+// Method Definition Index: 69631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnumerator_Reset_mDA235ED91A0322A3DE68B0BD16507FA012A2208C_gshared (U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12731,7 +10041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnum
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 75647
+// Method Definition Index: 69632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_IEnumerator_get_Current_mA025352AE72434A95089D1DE12873AA207709B29_gshared (U3CStartU3Ed__2_t1568C5BC91DF861B9E8D83BD27BF6FB38F40D685* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12747,7 +10057,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 88115
+// Method Definition Index: 88114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_m71C11BAA53B11582C099CF052464B764C63725A1_gshared (U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -12757,60 +10067,83 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2__ctor_m71C11BAA53B11582C
 		return;
 	}
 }
-// Method Definition Index: 88116
+// Method Definition Index: 88115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_IDisposable_Dispose_mEF28E0C41B34C83793771A6807889A3652C5E0C0_gshared (U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 88117
+// Method Definition Index: 88116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CStartU3Ed__2_MoveNext_m065109F8928C6D22F88CC4048CBD58CF30DA1C03_gshared (U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* __this, const RuntimeMethod* method) 
 {
 	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_6 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_11 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_15 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_17 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_19 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_7 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_12 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_16 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_18 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_21 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	int32_t V_0 = 0;
-	float V_1 = 0.0f;
-	float G_B8_0 = 0.0f;
-	U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* G_B8_1 = NULL;
-	float G_B7_0 = 0.0f;
-	U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* G_B7_1 = NULL;
-	float G_B9_0 = 0.0f;
-	float G_B9_1 = 0.0f;
-	U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* G_B9_2 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	float G_B12_0 = 0.0f;
+	U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* G_B12_1 = NULL;
+	float G_B11_0 = 0.0f;
+	U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* G_B11_1 = NULL;
+	float G_B13_0 = 0.0f;
+	float G_B13_1 = 0.0f;
+	U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* G_B13_2 = NULL;
 	{
 		int32_t L_0 = *(int32_t*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
 		V_0 = L_0;
 		int32_t L_1 = V_0;
 		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_0012;
 		}
 	}
+	{
+		goto IL_000c;
+	}
+
+IL_000c:
 	{
 		int32_t L_2 = V_0;
 		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_00a8;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0019;
+	}
+
+IL_0012:
+	{
+		goto IL_001b;
+	}
+
+IL_0014:
+	{
+		goto IL_00c5;
+	}
+
+IL_0019:
 	{
 		return (bool)0;
 	}
 
-IL_0013:
+IL_001b:
 	{
 		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:196>
 		bool L_4;
 		L_4 = ConstrainedFuncInvoker0< bool >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 2), L_3, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-		if (L_4)
+		V_1 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002f;
+			goto IL_003d;
 		}
 	}
 	{
@@ -12818,90 +10151,92 @@ IL_0013:
 		return (bool)0;
 	}
 
-IL_002f:
+IL_003d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:199>
 		il2cpp_codegen_write_instance_field_data<float>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), (0.0f));
-		goto IL_00af;
+		goto IL_00cd;
 	}
 
-IL_003c:
+IL_004d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:202>
-		float L_5 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		bool L_7;
-		L_7 = ConstrainedFuncInvoker0< bool >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 3), L_6, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-		if (L_7)
+		float L_6 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		bool L_8;
+		L_8 = ConstrainedFuncInvoker0< bool >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 3), L_7, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		if (L_8)
 		{
-			G_B8_0 = L_5;
-			G_B8_1 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)__this);
-			goto IL_005d;
+			G_B12_0 = L_6;
+			G_B12_1 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)__this);
+			goto IL_006f;
 		}
-		G_B7_0 = L_5;
-		G_B7_1 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)__this);
+		G_B11_0 = L_6;
+		G_B11_1 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)__this);
 	}
-	{
-		float L_8;
-		L_8 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		G_B9_0 = L_8;
-		G_B9_1 = G_B7_0;
-		G_B9_2 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)G_B7_1);
-		goto IL_0062;
-	}
-
-IL_005d:
 	{
 		float L_9;
-		L_9 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
-		G_B9_0 = L_9;
-		G_B9_1 = G_B8_0;
-		G_B9_2 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)G_B8_1);
+		L_9 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B13_0 = L_9;
+		G_B13_1 = G_B11_0;
+		G_B13_2 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)G_B11_1);
+		goto IL_0074;
 	}
 
-IL_0062:
+IL_006f:
 	{
-		NullCheck(G_B9_2);
-		il2cpp_codegen_write_instance_field_data<float>(G_B9_2, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), ((float)il2cpp_codegen_add(G_B9_1, G_B9_0)));
+		float L_10;
+		L_10 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B13_0 = L_10;
+		G_B13_1 = G_B12_0;
+		G_B13_2 = ((U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942*)G_B12_1);
+	}
+
+IL_0074:
+	{
+		NullCheck(G_B13_2);
+		il2cpp_codegen_write_instance_field_data<float>(G_B13_2, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3), ((float)il2cpp_codegen_add(G_B13_1, G_B13_0)));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:203>
-		float L_10 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		float L_12;
-		L_12 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_11, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		float L_11 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		float L_13;
-		L_13 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_10/L_12)), NULL);
-		V_1 = L_13;
+		L_13 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_12, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		float L_14;
+		L_14 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_11/L_13)), NULL);
+		il2cpp_codegen_write_instance_field_data<float>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4), L_14);
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:204>
-		float L_14 = V_1;
-		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_15, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_14);
+		float L_15 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
+		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_16, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_15);
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:205>
 		il2cpp_codegen_write_instance_field_data<RuntimeObject*>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1), NULL);
 		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), 1);
 		return (bool)1;
 	}
 
-IL_00a8:
+IL_00c5:
 	{
 		il2cpp_codegen_write_instance_field_data<int32_t>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0), (-1));
 	}
 
-IL_00af:
+IL_00cd:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:200>
-		float L_16 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		float L_18;
-		L_18 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_17, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-		if ((((float)L_16) < ((float)L_18)))
+		float L_17 = *(float*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		float L_19;
+		L_19 = ConstrainedFuncInvoker0< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 4), L_18, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		V_2 = (bool)((((float)L_17) < ((float)L_19))? 1 : 0);
+		bool L_20 = V_2;
+		if (L_20)
 		{
-			goto IL_003c;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:207>
-		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_19, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (1.0f));
+		ConstrainedActionInvoker1< float >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_21, (void*)(((Il2CppFullySharedGenericStruct*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (1.0f));
 		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:208>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 88118
+// Method Definition Index: 88117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m5D54349DF24EE5D22A50D0020D95BF15EA486C4D_gshared (U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12909,7 +10244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 		return L_0;
 	}
 }
-// Method Definition Index: 88119
+// Method Definition Index: 88118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnumerator_Reset_m808D1884D246783D5DD46C128DE778FB855F2FE9_gshared (U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12918,7 +10253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartU3Ed__2_System_Collections_IEnum
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 88120
+// Method Definition Index: 88119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collections_IEnumerator_get_Current_mC76C8F02C58C45F7B6CB284B18BD2EFA6C603E15_gshared (U3CStartU3Ed__2_tBF82820C779B852A606DE0B61E09B9EB4A27F942* __this, const RuntimeMethod* method) 
 {
 	{
@@ -12934,7 +10269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CStartU3Ed__2_System_Collect
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65586
+// Method Definition Index: 65932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__12_MoveNext_mCC8EFE80ABD95EDF16CAAE3397F243540807B06D_gshared (U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13173,7 +10508,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__12_MoveNext_mCC8EFE80ABD95EDF16CAAE3397
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27*>(__this + _offset);
 	U3CStartAsyncU3Ed__12_MoveNext_mCC8EFE80ABD95EDF16CAAE3397F243540807B06D(_thisAdjusted, method);
 }
-// Method Definition Index: 65587
+// Method Definition Index: 65933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__12_SetStateMachine_mED8FB3D1EA2684B6413EB0E2B59311DFB6AAACE5_gshared (U3CStartAsyncU3Ed__12_t39949F7A7857B26AEC62FEE955396CD1C0BE6E27* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -13198,7 +10533,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__12_SetStateMachine_mED8FB3D1EA2684B6413
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65586
+// Method Definition Index: 65932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__12_MoveNext_m1EA47AB1EAD6D9E7CEA98257803F1C9B9D6F9BC4_gshared (U3CStartAsyncU3Ed__12_tE22A63FEF5AC867D193B14C0FECA89F5C316F3DA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13434,7 +10769,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__12_MoveNext_m1EA47AB1EAD6D9E7CEA9825780
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__12_tE22A63FEF5AC867D193B14C0FECA89F5C316F3DA*>(__this + _offset);
 	U3CStartAsyncU3Ed__12_MoveNext_m1EA47AB1EAD6D9E7CEA98257803F1C9B9D6F9BC4(_thisAdjusted, method);
 }
-// Method Definition Index: 65587
+// Method Definition Index: 65933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__12_SetStateMachine_m1D815FFAFFB37DA5579D78A6C823367E02F9416C_gshared (U3CStartAsyncU3Ed__12_tE22A63FEF5AC867D193B14C0FECA89F5C316F3DA* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -13458,7 +10793,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__12_SetStateMachine_m1D815FFAFFB37DA5579
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65606
+// Method Definition Index: 65952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_MoveNext_m8F98B8956BC3214EFFBD39445595672E8CC06C60_gshared (U3CStartAsyncU3Ed__14_t6093BA032DC560A117876CD20507F2F2FBDBC599* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13708,7 +11043,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_MoveNext_m8F98B8956BC3214EFFBD394455
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__14_t6093BA032DC560A117876CD20507F2F2FBDBC599*>(__this + _offset);
 	U3CStartAsyncU3Ed__14_MoveNext_m8F98B8956BC3214EFFBD39445595672E8CC06C60(_thisAdjusted, method);
 }
-// Method Definition Index: 65607
+// Method Definition Index: 65953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_SetStateMachine_mE458FF3C2CE93F468553F4C1D9E4CB85992623B8_gshared (U3CStartAsyncU3Ed__14_t6093BA032DC560A117876CD20507F2F2FBDBC599* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -13733,7 +11068,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_SetStateMachine_mE458FF3C2CE93F46855
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65596
+// Method Definition Index: 65942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_MoveNext_m8AC5F258DF216FF2A4E9702B11B16CB5C8ECC74F_gshared (U3CStartAsyncU3Ed__14_t107C801F437BC8127F2D77621FC6FA53DD9366DF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14034,7 +11369,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_MoveNext_m8AC5F258DF216FF2A4E9702B11
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__14_t107C801F437BC8127F2D77621FC6FA53DD9366DF*>(__this + _offset);
 	U3CStartAsyncU3Ed__14_MoveNext_m8AC5F258DF216FF2A4E9702B11B16CB5C8ECC74F(_thisAdjusted, method);
 }
-// Method Definition Index: 65597
+// Method Definition Index: 65943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_SetStateMachine_m351E764359C94AD1ADE0C063A654416FD235292C_gshared (U3CStartAsyncU3Ed__14_t107C801F437BC8127F2D77621FC6FA53DD9366DF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -14059,7 +11394,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_SetStateMachine_m351E764359C94AD1ADE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65606
+// Method Definition Index: 65952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_MoveNext_mC7922A0B4EB0485EE3145449EC4C1DB5E7BBBA17_gshared (U3CStartAsyncU3Ed__14_t015622B774C8D5200F934ADC4C3F09ACB07C194A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14306,7 +11641,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_MoveNext_mC7922A0B4EB0485EE3145449EC
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__14_t015622B774C8D5200F934ADC4C3F09ACB07C194A*>(__this + _offset);
 	U3CStartAsyncU3Ed__14_MoveNext_mC7922A0B4EB0485EE3145449EC4C1DB5E7BBBA17(_thisAdjusted, method);
 }
-// Method Definition Index: 65607
+// Method Definition Index: 65953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_SetStateMachine_mA5B81460A279B630B112CA8714549111477EFF72_gshared (U3CStartAsyncU3Ed__14_t015622B774C8D5200F934ADC4C3F09ACB07C194A* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -14330,7 +11665,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_SetStateMachine_mA5B81460A279B630B11
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65596
+// Method Definition Index: 65942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_MoveNext_m743F87A4817B4F8B85570EF5CC1D4AED19D1AD01_gshared (U3CStartAsyncU3Ed__14_t592010FE09C6B31A579E27F1F886C1CB1A8EFDB9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14627,7 +11962,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_MoveNext_m743F87A4817B4F8B85570EF5CC
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__14_t592010FE09C6B31A579E27F1F886C1CB1A8EFDB9*>(__this + _offset);
 	U3CStartAsyncU3Ed__14_MoveNext_m743F87A4817B4F8B85570EF5CC1D4AED19D1AD01(_thisAdjusted, method);
 }
-// Method Definition Index: 65597
+// Method Definition Index: 65943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__14_SetStateMachine_m8693AC273947843A1C7FBA045C1C2393BF8C0B04_gshared (U3CStartAsyncU3Ed__14_t592010FE09C6B31A579E27F1F886C1CB1A8EFDB9* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -14651,7 +11986,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__14_SetStateMachine_m8693AC273947843A1C7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65627
+// Method Definition Index: 65973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__16_MoveNext_m8BEDF60D98C71ADFB74F371528423DB094FAFC74_gshared (U3CStartAsyncU3Ed__16_t5C213D5C2C365C4A4D0730A89455393E072518F2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15014,7 +12349,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__16_MoveNext_m8BEDF60D98C71ADFB74F371528
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__16_t5C213D5C2C365C4A4D0730A89455393E072518F2*>(__this + _offset);
 	U3CStartAsyncU3Ed__16_MoveNext_m8BEDF60D98C71ADFB74F371528423DB094FAFC74(_thisAdjusted, method);
 }
-// Method Definition Index: 65628
+// Method Definition Index: 65974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__16_SetStateMachine_m1888AC0F8D0A275726FF6C44B159CA8A6892173C_gshared (U3CStartAsyncU3Ed__16_t5C213D5C2C365C4A4D0730A89455393E072518F2* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -15039,7 +12374,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__16_SetStateMachine_m1888AC0F8D0A275726F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 65627
+// Method Definition Index: 65973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__16_MoveNext_m2BDCE6F23A6F8088DAD39CFE69DFF286F8C91487_gshared (U3CStartAsyncU3Ed__16_t974AC1F6611978C17A6BAF711165B8880A1E643A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15399,7 +12734,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__16_MoveNext_m2BDCE6F23A6F8088DAD39CFE69
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__16_t974AC1F6611978C17A6BAF711165B8880A1E643A*>(__this + _offset);
 	U3CStartAsyncU3Ed__16_MoveNext_m2BDCE6F23A6F8088DAD39CFE69DFF286F8C91487(_thisAdjusted, method);
 }
-// Method Definition Index: 65628
+// Method Definition Index: 65974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__16_SetStateMachine_m52606AD1C3550B3E4627AE6C25DD48D468623E82_gshared (U3CStartAsyncU3Ed__16_t974AC1F6611978C17A6BAF711165B8880A1E643A* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -15423,7 +12758,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__16_SetStateMachine_m52606AD1C3550B3E462
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67984
+// Method Definition Index: 68330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartOpenGateU3Ed__11_MoveNext_mB31772ADBE0BFE6374248AFE9613A1AEA9FDF092_gshared (U3CStartOpenGateU3Ed__11_t68336535C5F14A8206FA4F1406F98B796F51ADD5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15713,7 +13048,7 @@ IL2CPP_EXTERN_C  void U3CStartOpenGateU3Ed__11_MoveNext_mB31772ADBE0BFE6374248AF
 	_thisAdjusted = reinterpret_cast<U3CStartOpenGateU3Ed__11_t68336535C5F14A8206FA4F1406F98B796F51ADD5*>(__this + _offset);
 	U3CStartOpenGateU3Ed__11_MoveNext_mB31772ADBE0BFE6374248AFE9613A1AEA9FDF092(_thisAdjusted, method);
 }
-// Method Definition Index: 67985
+// Method Definition Index: 68331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartOpenGateU3Ed__11_SetStateMachine_m7DA4A53BDD16DD6AE4FCAA9C6BDA72D0BE04608E_gshared (U3CStartOpenGateU3Ed__11_t68336535C5F14A8206FA4F1406F98B796F51ADD5* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -15737,7 +13072,7 @@ IL2CPP_EXTERN_C  void U3CStartOpenGateU3Ed__11_SetStateMachine_m7DA4A53BDD16DD6A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 66926
+// Method Definition Index: 67272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartWindowU3Ed__11_MoveNext_m5EFB79847CE9E554DE93F6430C6D1027B68EBBA3_gshared (U3CStartWindowU3Ed__11_t670E82CABFA26D2CF2EEA4FD0BBA582C4B51B4BE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16043,7 +13378,7 @@ IL2CPP_EXTERN_C  void U3CStartWindowU3Ed__11_MoveNext_m5EFB79847CE9E554DE93F6430
 	_thisAdjusted = reinterpret_cast<U3CStartWindowU3Ed__11_t670E82CABFA26D2CF2EEA4FD0BBA582C4B51B4BE*>(__this + _offset);
 	U3CStartWindowU3Ed__11_MoveNext_m5EFB79847CE9E554DE93F6430C6D1027B68EBBA3(_thisAdjusted, method);
 }
-// Method Definition Index: 66927
+// Method Definition Index: 67273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartWindowU3Ed__11_SetStateMachine_mA6615E2C72BC5C656E3830BE4397163D84084E63_gshared (U3CStartWindowU3Ed__11_t670E82CABFA26D2CF2EEA4FD0BBA582C4B51B4BE* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16067,7 +13402,7 @@ IL2CPP_EXTERN_C  void U3CStartWindowU3Ed__11_SetStateMachine_mA6615E2C72BC5C656E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 91438
+// Method Definition Index: 93124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStreamAsChannelCoreAsyncU3Ed__86_1_MoveNext_mCC852E3D2B3283FB1221DB3790A5B226BC39BAEA_gshared (U3CStreamAsChannelCoreAsyncU3Ed__86_1_t0172B9CA117DB4EB91AB33D80D04C665BDCDF771* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16216,7 +13551,7 @@ IL2CPP_EXTERN_C  void U3CStreamAsChannelCoreAsyncU3Ed__86_1_MoveNext_mCC852E3D2B
 	_thisAdjusted = reinterpret_cast<U3CStreamAsChannelCoreAsyncU3Ed__86_1_t0172B9CA117DB4EB91AB33D80D04C665BDCDF771*>(__this + _offset);
 	U3CStreamAsChannelCoreAsyncU3Ed__86_1_MoveNext_mCC852E3D2B3283FB1221DB3790A5B226BC39BAEA(_thisAdjusted, method);
 }
-// Method Definition Index: 91439
+// Method Definition Index: 93125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStreamAsChannelCoreAsyncU3Ed__86_1_SetStateMachine_m51F1C42B01FC4BDD5C0E829EBF7E6FCABDC2EC14_gshared (U3CStreamAsChannelCoreAsyncU3Ed__86_1_t0172B9CA117DB4EB91AB33D80D04C665BDCDF771* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16242,7 +13577,7 @@ IL2CPP_EXTERN_C  void U3CStreamAsChannelCoreAsyncU3Ed__86_1_SetStateMachine_m51F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 66375
+// Method Definition Index: 66721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeTaskU3Ed__4_MoveNext_m052E6AB2661058ACBC414CF15BA1FF626A72B4BD_gshared (U3CSubscribeTaskU3Ed__4_t27E3D7BE60859BABC6726686D26AB99E7B492B15* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16473,7 +13808,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeTaskU3Ed__4_MoveNext_m052E6AB2661058ACBC414CF1
 	_thisAdjusted = reinterpret_cast<U3CSubscribeTaskU3Ed__4_t27E3D7BE60859BABC6726686D26AB99E7B492B15*>(__this + _offset);
 	U3CSubscribeTaskU3Ed__4_MoveNext_m052E6AB2661058ACBC414CF15BA1FF626A72B4BD(_thisAdjusted, method);
 }
-// Method Definition Index: 66376
+// Method Definition Index: 66722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeTaskU3Ed__4_SetStateMachine_m2B50F4EF6C3BDFD62230E8CE60201D16CB27F06F_gshared (U3CSubscribeTaskU3Ed__4_t27E3D7BE60859BABC6726686D26AB99E7B492B15* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16497,7 +13832,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeTaskU3Ed__4_SetStateMachine_m2B50F4EF6C3BDFD62
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 66534
+// Method Definition Index: 66880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeTaskU3Ed__4_MoveNext_mDFA1E5896806392A2709E3990B92EB86C109E8EE_gshared (U3CSubscribeTaskU3Ed__4_t96DAE83C52C8070E88C2CEC7B9F25105879EE8E1* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tFACA590C30691CF633FDDFE62D21C2A03147DF32 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 14));
@@ -16688,7 +14023,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeTaskU3Ed__4_MoveNext_mDFA1E5896806392A2709E399
 	_thisAdjusted = reinterpret_cast<U3CSubscribeTaskU3Ed__4_t96DAE83C52C8070E88C2CEC7B9F25105879EE8E1*>(__this + _offset);
 	U3CSubscribeTaskU3Ed__4_MoveNext_mDFA1E5896806392A2709E3990B92EB86C109E8EE(_thisAdjusted, method);
 }
-// Method Definition Index: 66535
+// Method Definition Index: 66881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeTaskU3Ed__4_SetStateMachine_mBC6E8DFEE854C11FCD0863B491A018A9F8FE3A7B_gshared (U3CSubscribeTaskU3Ed__4_t96DAE83C52C8070E88C2CEC7B9F25105879EE8E1* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16713,7 +14048,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeTaskU3Ed__4_SetStateMachine_mBC6E8DFEE854C11FC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 66544
+// Method Definition Index: 66890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeTaskU3Ed__4_MoveNext_m5D6754DD149B69071FCE911C6030F2819985B7D9_gshared (U3CSubscribeTaskU3Ed__4_t21096BEC55E86069159B7AEBC276AFDA8DFD58A1* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tAEE60D5D4C7D454E865AC701A07AA696F4FF40CE = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 15));
@@ -16899,7 +14234,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeTaskU3Ed__4_MoveNext_m5D6754DD149B69071FCE911C
 	_thisAdjusted = reinterpret_cast<U3CSubscribeTaskU3Ed__4_t21096BEC55E86069159B7AEBC276AFDA8DFD58A1*>(__this + _offset);
 	U3CSubscribeTaskU3Ed__4_MoveNext_m5D6754DD149B69071FCE911C6030F2819985B7D9(_thisAdjusted, method);
 }
-// Method Definition Index: 66545
+// Method Definition Index: 66891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSubscribeTaskU3Ed__4_SetStateMachine_m353206ED9D9B15DBE5305258C8E5B3CD67F1024F_gshared (U3CSubscribeTaskU3Ed__4_t21096BEC55E86069159B7AEBC276AFDA8DFD58A1* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -16923,7 +14258,7 @@ IL2CPP_EXTERN_C  void U3CSubscribeTaskU3Ed__4_SetStateMachine_m353206ED9D9B15DBE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 69853
+// Method Definition Index: 75594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9__ctor_mE80A232A56B4F9B710213B888A18E5722EB8E557_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F1518F6A5806383972875EC0945F09* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -16933,7 +14268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2D
 		return;
 	}
 }
-// Method Definition Index: 69854
+// Method Definition Index: 75595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_IDisposable_Dispose_m784154B5FEB29486949D6B2E2AEC368B8900693A_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F1518F6A5806383972875EC0945F09* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -16982,7 +14317,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 69855
+// Method Definition Index: 75596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_MoveNext_m1F6E169F01B78E7D211C57E7ACF8B7FB702EEB8E_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F1518F6A5806383972875EC0945F09* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -17096,7 +14431,7 @@ IL_0091:
 		return L_13;
 	}
 }
-// Method Definition Index: 69856
+// Method Definition Index: 75597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_U3CU3Em__Finally1_mE2AB5CC5EDDCA47F8FF3C0E974FB075733B97735_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F1518F6A5806383972875EC0945F09* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17106,7 +14441,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2D
 		return;
 	}
 }
-// Method Definition Index: 69857
+// Method Definition Index: 75598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m13A825D1AA4BE32C6FD95F46AC8EC8996AF3F981_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F1518F6A5806383972875EC0945F09* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17114,7 +14449,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnu
 		return L_0;
 	}
 }
-// Method Definition Index: 69858
+// Method Definition Index: 75599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_Collections_IEnumerator_Reset_m6D29E57A2A53A3FEA53230F5A8DF521BCEC65433_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F1518F6A5806383972875EC0945F09* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17123,7 +14458,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2D
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 69859
+// Method Definition Index: 75600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_Collections_IEnumerator_get_Current_mC4FB1C2B427B37A390A07FC3E393F4AF4893F1DA_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_t9255737E30F1518F6A5806383972875EC0945F09* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17139,7 +14474,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnu
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 69882
+// Method Definition Index: 75623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9__ctor_m1804CD87F86F80E26633805002155BC4B5EBB974_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -17149,7 +14484,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2D
 		return;
 	}
 }
-// Method Definition Index: 69883
+// Method Definition Index: 75624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_IDisposable_Dispose_mDCB0AEAA23CD5EF2A4049749F28447B36620968E_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -17198,7 +14533,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 69884
+// Method Definition Index: 75625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_MoveNext_mD0DBD998011FEAAFB880D7AD8F4B3379DBE9FC33_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D* __this, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -17312,7 +14647,7 @@ IL_0096:
 		return L_13;
 	}
 }
-// Method Definition Index: 69885
+// Method Definition Index: 75626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_U3CU3Em__Finally1_m7AC799C925BFAA029F9EFF01CDEE2E16D243F9F3_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17322,7 +14657,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2D
 		return;
 	}
 }
-// Method Definition Index: 69886
+// Method Definition Index: 75627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_mA2C0FCEA71A91C356B1F2C271F6FEE3BCE36690C_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17330,7 +14665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnu
 		return L_0;
 	}
 }
-// Method Definition Index: 69887
+// Method Definition Index: 75628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_Collections_IEnumerator_Reset_mF9D897285FB9BA7D59DFA653F8E666B64F0CB2B0_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17339,7 +14674,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSystemU2DCollectionsU2DIEnumerableU2D
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 69888
+// Method Definition Index: 75629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_System_Collections_IEnumerator_get_Current_m53A4BBBB7C5C82A609ACD42A42664D1F7D871F56_gshared (U3CSystemU2DCollectionsU2DIEnumerableU2DGetEnumeratorU3Ed__9_tF9C33509BB2DD3EFCF0D04D86B4C5F0E4E3F172D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17355,7 +14690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CSystemU2DCollectionsU2DIEnu
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77504
+// Method Definition Index: 78026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1__ctor_mFEAFCC2F1576630B8B938DB0410427219253879D_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -17368,7 +14703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1__ctor_mFEAFCC2
 		return;
 	}
 }
-// Method Definition Index: 77505
+// Method Definition Index: 78027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_m12C30B173AC1AD09597B7DBE8B096830C404388F_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -17417,7 +14752,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77506
+// Method Definition Index: 78028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTakeIteratorU3Ed__25_1_MoveNext_m93FB54D87A5F7F8E2DA410492DF0B0A3DB1A6C40_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17549,7 +14884,7 @@ IL_009e:
 		return L_14;
 	}
 }
-// Method Definition Index: 77507
+// Method Definition Index: 78029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_mBDDDBFD9D2EE86DCE076CEE7D961A0791AB103D7_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17577,7 +14912,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77508
+// Method Definition Index: 78030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumeratorU3CTSourceU3E_get_Current_mF6253EACCBDD3AC43C9D262B9499DA27AA908A30_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17585,7 +14920,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_Syst
 		return L_0;
 	}
 }
-// Method Definition Index: 77509
+// Method Definition Index: 78031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerator_Reset_m6A950CF75F03FEF8B1D8FA3348E230835BA6BBFE_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17594,7 +14929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_Collect
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77510
+// Method Definition Index: 78032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerator_get_Current_m3B12D75AF5F238F74515603C15E720BD158ACE2A_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17602,7 +14937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_Syst
 		return L_0;
 	}
 }
-// Method Definition Index: 77511
+// Method Definition Index: 78033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m111232D6B8543523AECBB985D27847C99DC00685_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* V_0 = NULL;
@@ -17650,7 +14985,7 @@ IL_0029:
 		return (RuntimeObject*)L_8;
 	}
 }
-// Method Definition Index: 77512
+// Method Definition Index: 78034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerable_GetEnumerator_mD86EFEFE5A8288CB4CAF0804B8F7A09347DD3D79_gshared (U3CTakeIteratorU3Ed__25_1_t2A8EA71A5DCED7EB2CD190B4B97A611C34A8C3A9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17667,7 +15002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_Syst
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77504
+// Method Definition Index: 78026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1__ctor_m20A663042F91B646AC7BDEDD20277D4B3E88C89A_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -17680,7 +15015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1__ctor_m20A6630
 		return;
 	}
 }
-// Method Definition Index: 77505
+// Method Definition Index: 78027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_mF01FC34FDAD66BE6F993271603DEAED0A4DBFA9E_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -17729,7 +15064,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77506
+// Method Definition Index: 78028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTakeIteratorU3Ed__25_1_MoveNext_mDB0835FF25145CD0E2FC2BBDD48CD775DB9D3D38_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17861,7 +15196,7 @@ IL_009e:
 		return L_14;
 	}
 }
-// Method Definition Index: 77507
+// Method Definition Index: 78029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_m0882EF563FB47D3C802993910EDFBC95CB6C4A70_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17889,7 +15224,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77508
+// Method Definition Index: 78030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumeratorU3CTSourceU3E_get_Current_m8B8B2EE94656D3AB3F8201152A5F99178EBF289F_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TSource_t02EF8D3CCA7118FDF603FB8654AF79F2FF0F068A = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6));
@@ -17900,7 +15235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_Collect
 		return;
 	}
 }
-// Method Definition Index: 77509
+// Method Definition Index: 78031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerator_Reset_mE916A4A45DED11DD7E6864310B362A2990ABF8AB_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17909,7 +15244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_Collect
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77510
+// Method Definition Index: 78032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerator_get_Current_m014C3115FEF118E241B1340B568690063A216ED4_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TSource_t02EF8D3CCA7118FDF603FB8654AF79F2FF0F068A = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6));
@@ -17920,7 +15255,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_Syst
 		return L_1;
 	}
 }
-// Method Definition Index: 77511
+// Method Definition Index: 78033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m839A6572F40028B2BDF29A905926B2C926FCB807_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, const RuntimeMethod* method) 
 {
 	U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* V_0 = NULL;
@@ -17967,7 +15302,7 @@ IL_0029:
 		return (RuntimeObject*)L_8;
 	}
 }
-// Method Definition Index: 77512
+// Method Definition Index: 78034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerable_GetEnumerator_mCC7BE5AF799EBCA21641098F5C29B0EBFDE45080_gshared (U3CTakeIteratorU3Ed__25_1_tD4D474F09A3C7FBE184C68E193D2CB850FAE65C6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17984,7 +15319,340 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_Syst
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67931
+// Method Definition Index: 78026
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1__ctor_m7A8B305B6D8F1FABEF789C878C814B3345D23E51_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		int32_t L_0 = ___0_U3CU3E1__state;
+		__this->___U3CU3E1__state = L_0;
+		int32_t L_1;
+		L_1 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
+		__this->___U3CU3El__initialThreadId = L_1;
+		return;
+	}
+}
+// Method Definition Index: 78027
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_m26ADF33723C61CEF4E12E98400441B6FCA24CBDE_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		if ((((int32_t)L_1) == ((int32_t)((int32_t)-3))))
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		int32_t L_2 = V_0;
+		if ((!(((uint32_t)L_2) == ((uint32_t)1))))
+		{
+			goto IL_001a;
+		}
+	}
+
+IL_0010:
+	{
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0013:
+			{
+				U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_m19C0826737E94A69E8FAA6184A8D38DC9B25ADC8(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
+				return;
+			}
+		});
+		try
+		{
+			goto IL_001a;
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_001a:
+	{
+		return;
+	}
+}
+// Method Definition Index: 78028
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CTakeIteratorU3Ed__25_1_MoveNext_m4E05CCD6B224F6BE703958211A9919B798C578D2_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	int32_t V_3 = 0;
+	{
+		auto __finallyBlock = il2cpp::utils::Fault([&]
+		{
+
+FAULT_0097:
+			{
+				U3CTakeIteratorU3Ed__25_1_System_IDisposable_Dispose_m26ADF33723C61CEF4E12E98400441B6FCA24CBDE(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
+				return;
+			}
+		});
+		try
+		{
+			{
+				int32_t L_0 = __this->___U3CU3E1__state;
+				V_1 = L_0;
+				int32_t L_1 = V_1;
+				if (!L_1)
+				{
+					goto IL_0015_1;
+				}
+			}
+			{
+				int32_t L_2 = V_1;
+				if ((((int32_t)L_2) == ((int32_t)1)))
+				{
+					goto IL_005e_1;
+				}
+			}
+			{
+				V_0 = (bool)0;
+				goto IL_009e;
+			}
+
+IL_0015_1:
+			{
+				__this->___U3CU3E1__state = (-1);
+				int32_t L_3 = __this->___count;
+				if ((((int32_t)L_3) <= ((int32_t)0)))
+				{
+					goto IL_0093_1;
+				}
+			}
+			{
+				RuntimeObject* L_4 = __this->___source;
+				NullCheck(L_4);
+				RuntimeObject* L_5;
+				L_5 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, il2cpp_rgctx_data(method->klass->rgctx_data, 2), L_4);
+				__this->___U3CU3E7__wrap1 = L_5;
+				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap1), (void*)L_5);
+				__this->___U3CU3E1__state = ((int32_t)-3);
+				goto IL_0079_1;
+			}
+
+IL_0040_1:
+			{
+				RuntimeObject* L_6 = __this->___U3CU3E7__wrap1;
+				NullCheck(L_6);
+				AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_7;
+				L_7 = InterfaceFuncInvoker0< AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 >::Invoke(0, il2cpp_rgctx_data(method->klass->rgctx_data, 4), L_6);
+				V_2 = L_7;
+				AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_8 = V_2;
+				__this->___U3CU3E2__current = L_8;
+				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3E2__current))->___description))->___m_InterfaceName), (void*)NULL);
+				#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3E2__current))->___description))->___m_DeviceClass), (void*)NULL);
+				#endif
+				#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3E2__current))->___description))->___m_Manufacturer), (void*)NULL);
+				#endif
+				#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3E2__current))->___description))->___m_Product), (void*)NULL);
+				#endif
+				#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3E2__current))->___description))->___m_Serial), (void*)NULL);
+				#endif
+				#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3E2__current))->___description))->___m_Version), (void*)NULL);
+				#endif
+				#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+				Il2CppCodeGenWriteBarrier((void**)&((&(((&__this->___U3CU3E2__current))->___description))->___m_Capabilities), (void*)NULL);
+				#endif
+				__this->___U3CU3E1__state = 1;
+				V_0 = (bool)1;
+				goto IL_009e;
+			}
+
+IL_005e_1:
+			{
+				__this->___U3CU3E1__state = ((int32_t)-3);
+				int32_t L_9 = __this->___count;
+				V_3 = ((int32_t)il2cpp_codegen_subtract(L_9, 1));
+				int32_t L_10 = V_3;
+				__this->___count = L_10;
+				int32_t L_11 = V_3;
+				if (!L_11)
+				{
+					goto IL_0086_1;
+				}
+			}
+
+IL_0079_1:
+			{
+				RuntimeObject* L_12 = __this->___U3CU3E7__wrap1;
+				NullCheck((RuntimeObject*)L_12);
+				bool L_13;
+				L_13 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, (RuntimeObject*)L_12);
+				if (L_13)
+				{
+					goto IL_0040_1;
+				}
+			}
+
+IL_0086_1:
+			{
+				U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_m19C0826737E94A69E8FAA6184A8D38DC9B25ADC8(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 1));
+				__this->___U3CU3E7__wrap1 = (RuntimeObject*)NULL;
+				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap1), (void*)(RuntimeObject*)NULL);
+			}
+
+IL_0093_1:
+			{
+				V_0 = (bool)0;
+				goto IL_009e;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_009e:
+	{
+		bool L_14 = V_0;
+		return L_14;
+	}
+}
+// Method Definition Index: 78029
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_U3CU3Em__Finally1_m19C0826737E94A69E8FAA6184A8D38DC9B25ADC8_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		__this->___U3CU3E1__state = (-1);
+		RuntimeObject* L_0 = __this->___U3CU3E7__wrap1;
+		if (!L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		RuntimeObject* L_1 = __this->___U3CU3E7__wrap1;
+		NullCheck((RuntimeObject*)L_1);
+		InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, (RuntimeObject*)L_1);
+	}
+
+IL_001a:
+	{
+		return;
+	}
+}
+// Method Definition Index: 78030
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumeratorU3CTSourceU3E_get_Current_m812A7DD5761E1B2DC9065821DA623E68F8C378C9_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	{
+		AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_0 = __this->___U3CU3E2__current;
+		return L_0;
+	}
+}
+// Method Definition Index: 78031
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerator_Reset_m5C7498E77D1152AC1F8978D2257E0106FE15FE30_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	{
+		NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A* L_0 = (NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NotSupportedException_t1429765983D409BD2986508963C98D214E4EBF4A_il2cpp_TypeInfo_var)));
+		NotSupportedException__ctor_m1398D0CDE19B36AA3DE9392879738C1EA2439CDF(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
+	}
+}
+// Method Definition Index: 78032
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerator_get_Current_m38F1A7FC85DAF1AF5B5FC41A29058AD9B22E3312_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	{
+		AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_0 = __this->___U3CU3E2__current;
+		AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 6), &L_1);
+		return L_2;
+	}
+}
+// Method Definition Index: 78033
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m2B8D17C5B2868B45C5EC71CAC89A3EAC6D1F7E04_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* V_0 = NULL;
+	{
+		int32_t L_0 = __this->___U3CU3E1__state;
+		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)-2)))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		int32_t L_1 = __this->___U3CU3El__initialThreadId;
+		int32_t L_2;
+		L_2 = Environment_get_CurrentManagedThreadId_m66483AADCCC13272EBDCD94D31D2E52603C24BDF(NULL);
+		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		__this->___U3CU3E1__state = 0;
+		V_0 = __this;
+		goto IL_0029;
+	}
+
+IL_0022:
+	{
+		U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* L_3 = (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->klass->rgctx_data, 0));
+		U3CTakeIteratorU3Ed__25_1__ctor_m7A8B305B6D8F1FABEF789C878C814B3345D23E51(L_3, 0, il2cpp_rgctx_method(method->klass->rgctx_data, 8));
+		V_0 = L_3;
+	}
+
+IL_0029:
+	{
+		U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* L_4 = V_0;
+		RuntimeObject* L_5 = __this->___U3CU3E3__source;
+		NullCheck(L_4);
+		L_4->___source = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&L_4->___source), (void*)L_5);
+		U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* L_6 = V_0;
+		int32_t L_7 = __this->___U3CU3E3__count;
+		NullCheck(L_6);
+		L_6->___count = L_7;
+		U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* L_8 = V_0;
+		return (RuntimeObject*)L_8;
+	}
+}
+// Method Definition Index: 78034
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CTakeIteratorU3Ed__25_1_System_Collections_IEnumerable_GetEnumerator_m4C07B24118E5BB0DC42848CDE280AF6829A9C3E1_gshared (U3CTakeIteratorU3Ed__25_1_tB8922508AB1B1644E78BC0D397CC4146B7D9B3CE* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0;
+		L_0 = U3CTakeIteratorU3Ed__25_1_System_Collections_Generic_IEnumerableU3CTSourceU3E_GetEnumerator_m2B8D17C5B2868B45C5EC71CAC89A3EAC6D1F7E04(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
+		return (RuntimeObject*)L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 68277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskAwaitU3Ed__6_MoveNext_m67657B2D54E69724FB406B5D38F74D22F0A5E31C_gshared (U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -18139,7 +15807,7 @@ IL2CPP_EXTERN_C  void U3CTaskAwaitU3Ed__6_MoveNext_m67657B2D54E69724FB406B5D38F7
 	_thisAdjusted = reinterpret_cast<U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452*>(__this + _offset);
 	U3CTaskAwaitU3Ed__6_MoveNext_m67657B2D54E69724FB406B5D38F74D22F0A5E31C(_thisAdjusted, method);
 }
-// Method Definition Index: 67932
+// Method Definition Index: 68278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskAwaitU3Ed__6_SetStateMachine_mF471E11EE1D44E02CD5F5967AA44885312948DD1_gshared (U3CTaskAwaitU3Ed__6_tFCD69220CF3E68BF734FBFFBEF45DBB2B5676452* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -18164,7 +15832,7 @@ IL2CPP_EXTERN_C  void U3CTaskAwaitU3Ed__6_SetStateMachine_mF471E11EE1D44E02CD5F5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67687
+// Method Definition Index: 68033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskAwaitU3Ed__7_MoveNext_m46FD6C1596559FA8B4715A30AC308C9F3B43409D_gshared (U3CTaskAwaitU3Ed__7_tDD94DB368EC85DC8EC4946C45C098BA0DF0A47BB* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -18318,7 +15986,7 @@ IL2CPP_EXTERN_C  void U3CTaskAwaitU3Ed__7_MoveNext_m46FD6C1596559FA8B4715A30AC30
 	_thisAdjusted = reinterpret_cast<U3CTaskAwaitU3Ed__7_tDD94DB368EC85DC8EC4946C45C098BA0DF0A47BB*>(__this + _offset);
 	U3CTaskAwaitU3Ed__7_MoveNext_m46FD6C1596559FA8B4715A30AC308C9F3B43409D(_thisAdjusted, method);
 }
-// Method Definition Index: 67688
+// Method Definition Index: 68034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskAwaitU3Ed__7_SetStateMachine_m84BC4EF9B9178AF7FBDE0CA43E0C07C3D5F36C1C_gshared (U3CTaskAwaitU3Ed__7_tDD94DB368EC85DC8EC4946C45C098BA0DF0A47BB* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -18343,7 +16011,7 @@ IL2CPP_EXTERN_C  void U3CTaskAwaitU3Ed__7_SetStateMachine_m84BC4EF9B9178AF7FBDE0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67941
+// Method Definition Index: 68287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskStartU3Ed__10_MoveNext_m05777C40006E33E1718F682E8D1AA427945BF49A_gshared (U3CTaskStartU3Ed__10_t6C8867527F3CBF2F4FD47E3F071AAB3B8FDEEC56* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18554,7 +16222,7 @@ IL2CPP_EXTERN_C  void U3CTaskStartU3Ed__10_MoveNext_m05777C40006E33E1718F682E8D1
 	_thisAdjusted = reinterpret_cast<U3CTaskStartU3Ed__10_t6C8867527F3CBF2F4FD47E3F071AAB3B8FDEEC56*>(__this + _offset);
 	U3CTaskStartU3Ed__10_MoveNext_m05777C40006E33E1718F682E8D1AA427945BF49A(_thisAdjusted, method);
 }
-// Method Definition Index: 67942
+// Method Definition Index: 68288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskStartU3Ed__10_SetStateMachine_m21F55593D874FA0F4960D96D71275D67745B1301_gshared (U3CTaskStartU3Ed__10_t6C8867527F3CBF2F4FD47E3F071AAB3B8FDEEC56* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -18578,7 +16246,7 @@ IL2CPP_EXTERN_C  void U3CTaskStartU3Ed__10_SetStateMachine_m21F55593D874FA0F4960
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67697
+// Method Definition Index: 68043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskStartU3Ed__11_MoveNext_mB436845C00CFE64B50446589FB18FBD8D5DC60A6_gshared (U3CTaskStartU3Ed__11_tE0EB4B207B1EE82558747B13E10FCAC954AFD4EB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18789,7 +16457,7 @@ IL2CPP_EXTERN_C  void U3CTaskStartU3Ed__11_MoveNext_mB436845C00CFE64B50446589FB1
 	_thisAdjusted = reinterpret_cast<U3CTaskStartU3Ed__11_tE0EB4B207B1EE82558747B13E10FCAC954AFD4EB*>(__this + _offset);
 	U3CTaskStartU3Ed__11_MoveNext_mB436845C00CFE64B50446589FB18FBD8D5DC60A6(_thisAdjusted, method);
 }
-// Method Definition Index: 67698
+// Method Definition Index: 68044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTaskStartU3Ed__11_SetStateMachine_mDDC1EC201EFFC5C3919DB264A68F5F61705921FA_gshared (U3CTaskStartU3Ed__11_tE0EB4B207B1EE82558747B13E10FCAC954AFD4EB* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -18813,7 +16481,7 @@ IL2CPP_EXTERN_C  void U3CTaskStartU3Ed__11_SetStateMachine_mDDC1EC201EFFC5C3919D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 43353
+// Method Definition Index: 59302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCompletionU3Ed__15_MoveNext_m769C3BF7070F1A8EA3AA91166C23675D94750482_gshared (U3CWaitForCompletionU3Ed__15_tBDA3F288439FE7046BD6F46BA290F1DF864F8882* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -18967,7 +16635,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCompletionU3Ed__15_MoveNext_m769C3BF7070F1A8EA3A
 	_thisAdjusted = reinterpret_cast<U3CWaitForCompletionU3Ed__15_tBDA3F288439FE7046BD6F46BA290F1DF864F8882*>(__this + _offset);
 	U3CWaitForCompletionU3Ed__15_MoveNext_m769C3BF7070F1A8EA3AA91166C23675D94750482(_thisAdjusted, method);
 }
-// Method Definition Index: 43354
+// Method Definition Index: 59303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCompletionU3Ed__15_SetStateMachine_mE1C7D275DFFA665B0CED340156B2601F7D35541E_gshared (U3CWaitForCompletionU3Ed__15_tBDA3F288439FE7046BD6F46BA290F1DF864F8882* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -18993,7 +16661,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCompletionU3Ed__15_SetStateMachine_mE1C7D275DFFA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 43353
+// Method Definition Index: 59302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCompletionU3Ed__15_MoveNext_mFEFF97B1FDCCE6FCDD738D1BC19B28873B9AD9F4_gshared (U3CWaitForCompletionU3Ed__15_t9E060FE7291342719C045F76EA67AD067BF74208* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -19146,7 +16814,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCompletionU3Ed__15_MoveNext_mFEFF97B1FDCCE6FCDD7
 	_thisAdjusted = reinterpret_cast<U3CWaitForCompletionU3Ed__15_t9E060FE7291342719C045F76EA67AD067BF74208*>(__this + _offset);
 	U3CWaitForCompletionU3Ed__15_MoveNext_mFEFF97B1FDCCE6FCDD738D1BC19B28873B9AD9F4(_thisAdjusted, method);
 }
-// Method Definition Index: 43354
+// Method Definition Index: 59303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCompletionU3Ed__15_SetStateMachine_m76AEB813CBAA56D2BD5D742B03F366704675A0DC_gshared (U3CWaitForCompletionU3Ed__15_t9E060FE7291342719C045F76EA67AD067BF74208* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19172,7 +16840,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCompletionU3Ed__15_SetStateMachine_m76AEB813CBAA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 43353
+// Method Definition Index: 59302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCompletionU3Ed__15_MoveNext_m0627E58E33A26A6238717A4FE1C333BDDC45B39D_gshared (U3CWaitForCompletionU3Ed__15_t1E7A90912CE0FB4BBFDADC017893E65373B96937* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tC397F007079D66109961F3ED03CE03DB46F97504 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 22));
@@ -19328,7 +16996,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCompletionU3Ed__15_MoveNext_m0627E58E33A26A62387
 	_thisAdjusted = reinterpret_cast<U3CWaitForCompletionU3Ed__15_t1E7A90912CE0FB4BBFDADC017893E65373B96937*>(__this + _offset);
 	U3CWaitForCompletionU3Ed__15_MoveNext_m0627E58E33A26A6238717A4FE1C333BDDC45B39D(_thisAdjusted, method);
 }
-// Method Definition Index: 43354
+// Method Definition Index: 59303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWaitForCompletionU3Ed__15_SetStateMachine_m193015C8A9A30959F8709F36131ED5F6119D8B2F_gshared (U3CWaitForCompletionU3Ed__15_t1E7A90912CE0FB4BBFDADC017893E65373B96937* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19354,7 +17022,7 @@ IL2CPP_EXTERN_C  void U3CWaitForCompletionU3Ed__15_SetStateMachine_m193015C8A9A3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 89056
+// Method Definition Index: 90911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWithCancellationU3Ed__1_1_MoveNext_m4FC06428E45A628CE90145DFF57FA4E712355C42_gshared (U3CWithCancellationU3Ed__1_1_t3A8E83F7A15FCFF7D7C74B2FBDB1DC4A9F04C5EF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19665,7 +17333,7 @@ IL2CPP_EXTERN_C  void U3CWithCancellationU3Ed__1_1_MoveNext_m4FC06428E45A628CE90
 	_thisAdjusted = reinterpret_cast<U3CWithCancellationU3Ed__1_1_t3A8E83F7A15FCFF7D7C74B2FBDB1DC4A9F04C5EF*>(__this + _offset);
 	U3CWithCancellationU3Ed__1_1_MoveNext_m4FC06428E45A628CE90145DFF57FA4E712355C42(_thisAdjusted, method);
 }
-// Method Definition Index: 89057
+// Method Definition Index: 90912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWithCancellationU3Ed__1_1_SetStateMachine_m0F521BDDD90AEDC3A50E4722C33AFE1D959AB2DA_gshared (U3CWithCancellationU3Ed__1_1_t3A8E83F7A15FCFF7D7C74B2FBDB1DC4A9F04C5EF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19691,7 +17359,7 @@ IL2CPP_EXTERN_C  void U3CWithCancellationU3Ed__1_1_SetStateMachine_m0F521BDDD90A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105232
+// Method Definition Index: 105451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_MoveNext_m61AC7CFC10D90AE71A863EEC4949022F88BBAA0D_gshared (U3CWriteAsyncCoreU3Ed__4_tE659FE8B65B467EF818DDEBD1FAFA3F378C12739* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19852,7 +17520,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_MoveNext_m61AC7CFC10D90AE71A863EE
 	_thisAdjusted = reinterpret_cast<U3CWriteAsyncCoreU3Ed__4_tE659FE8B65B467EF818DDEBD1FAFA3F378C12739*>(__this + _offset);
 	U3CWriteAsyncCoreU3Ed__4_MoveNext_m61AC7CFC10D90AE71A863EEC4949022F88BBAA0D(_thisAdjusted, method);
 }
-// Method Definition Index: 105233
+// Method Definition Index: 105452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_m5BD871CC1DA5937415736840F333022DF8360E11_gshared (U3CWriteAsyncCoreU3Ed__4_tE659FE8B65B467EF818DDEBD1FAFA3F378C12739* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -19877,7 +17545,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_m5BD871CC1DA59374
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105232
+// Method Definition Index: 105451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_MoveNext_m02D55B153102EBE34D2345CB201444A9B5913B5A_gshared (U3CWriteAsyncCoreU3Ed__4_t6B453949A47217FED47B7C14EE5F9AD0DA72CFDD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20038,7 +17706,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_MoveNext_m02D55B153102EBE34D2345C
 	_thisAdjusted = reinterpret_cast<U3CWriteAsyncCoreU3Ed__4_t6B453949A47217FED47B7C14EE5F9AD0DA72CFDD*>(__this + _offset);
 	U3CWriteAsyncCoreU3Ed__4_MoveNext_m02D55B153102EBE34D2345CB201444A9B5913B5A(_thisAdjusted, method);
 }
-// Method Definition Index: 105233
+// Method Definition Index: 105452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_m96451D12D53A8CBC3F40BFE020572F8AAC3EB575_gshared (U3CWriteAsyncCoreU3Ed__4_t6B453949A47217FED47B7C14EE5F9AD0DA72CFDD* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -20063,7 +17731,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_m96451D12D53A8CBC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105232
+// Method Definition Index: 105451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_MoveNext_m25B3FEF5910518716DAE361379F5D59BADD564E0_gshared (U3CWriteAsyncCoreU3Ed__4_tF0B4B3E5CEDAFF9E153645DC70F787F18AAC35EF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20224,7 +17892,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_MoveNext_m25B3FEF5910518716DAE361
 	_thisAdjusted = reinterpret_cast<U3CWriteAsyncCoreU3Ed__4_tF0B4B3E5CEDAFF9E153645DC70F787F18AAC35EF*>(__this + _offset);
 	U3CWriteAsyncCoreU3Ed__4_MoveNext_m25B3FEF5910518716DAE361379F5D59BADD564E0(_thisAdjusted, method);
 }
-// Method Definition Index: 105233
+// Method Definition Index: 105452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_m42D6189F8548C871511AE2B7E0B146E6FDDB7777_gshared (U3CWriteAsyncCoreU3Ed__4_tF0B4B3E5CEDAFF9E153645DC70F787F18AAC35EF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -20249,7 +17917,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_m42D6189F8548C871
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 105232
+// Method Definition Index: 105451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_MoveNext_m4A891388B7DC0153D4401260DAD424483F4061AF_gshared (U3CWriteAsyncCoreU3Ed__4_t4F28A41D448F1E32F4DBC8A990C11E877B53ACD9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20407,7 +18075,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_MoveNext_m4A891388B7DC0153D440126
 	_thisAdjusted = reinterpret_cast<U3CWriteAsyncCoreU3Ed__4_t4F28A41D448F1E32F4DBC8A990C11E877B53ACD9*>(__this + _offset);
 	U3CWriteAsyncCoreU3Ed__4_MoveNext_m4A891388B7DC0153D4401260DAD424483F4061AF(_thisAdjusted, method);
 }
-// Method Definition Index: 105233
+// Method Definition Index: 105452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_mDEE658071E49F0F9FF850CF93B91F7D9061BC42A_gshared (U3CWriteAsyncCoreU3Ed__4_t4F28A41D448F1E32F4DBC8A990C11E877B53ACD9* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	{
@@ -20431,7 +18099,7 @@ IL2CPP_EXTERN_C  void U3CWriteAsyncCoreU3Ed__4_SetStateMachine_mDEE658071E49F0F9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77541
+// Method Definition Index: 78063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_mCF9C97B7AB35227BF9FE2D815ABE8B99CDE227D2_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -20444,7 +18112,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_mCF9C97B7
 		return;
 	}
 }
-// Method Definition Index: 77542
+// Method Definition Index: 78064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_IDisposable_Dispose_m988FE04C94281BECE5CE76A9F8E3F7231C056E75_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -20532,7 +18200,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 77543
+// Method Definition Index: 78065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_MoveNext_mC56A885BFA74725BBDC0046912E60E82727C9499_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20667,7 +18335,7 @@ IL_00c9:
 		return L_17;
 	}
 }
-// Method Definition Index: 77544
+// Method Definition Index: 78066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally1_m8065A8EEB997507CDC25C83155A9EB4010DD771C_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20695,7 +18363,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77545
+// Method Definition Index: 78067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally2_mDB121753BD8B9161E23B6443C661D39384E89021_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20723,7 +18391,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 77546
+// Method Definition Index: 78068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumeratorU3CTResultU3E_get_Current_mBC499A1750BF118A2D175180F8B9EB2160F850EA_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20731,7 +18399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_System_Collecti
 		return L_0;
 	}
 }
-// Method Definition Index: 77547
+// Method Definition Index: 78069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_Reset_m4383298FE265DA8CC2F2175BADDA4349F1B01AD6_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20740,7 +18408,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collecti
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77548
+// Method Definition Index: 78070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_get_Current_mE5931D7250C97C90716827B9C56ED8DC49207BB0_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20750,7 +18418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 		return L_2;
 	}
 }
-// Method Definition Index: 77549
+// Method Definition Index: 78071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumerableU3CTResultU3E_GetEnumerator_m5A5CAE03EFDD97DFCD94CB58AE7C5FA81739DFD4_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* V_0 = NULL;
@@ -20804,7 +18472,7 @@ IL_0029:
 		return (RuntimeObject*)L_10;
 	}
 }
-// Method Definition Index: 77550
+// Method Definition Index: 78072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerable_GetEnumerator_mAD351C69239ACA7BC6676106796DA7B4CB12FA4D_gshared (U3CZipIteratorU3Ed__65_3_t520335489610CF5E954D4B7C02833E6B15C329AD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20821,7 +18489,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77541
+// Method Definition Index: 78063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_m14974AB01D9DB5206B1AD50CADB8B4A3DD9208DE_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -20834,7 +18502,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_m14974AB0
 		return;
 	}
 }
-// Method Definition Index: 77542
+// Method Definition Index: 78064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_IDisposable_Dispose_m3BD593FFE346A61B23B60BBB309C02C79C8DA28D_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -20922,7 +18590,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 77543
+// Method Definition Index: 78065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_MoveNext_mAEFEAD9369C2FC44BB30C3F46BAB88AE5AB37AA2_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21057,7 +18725,7 @@ IL_00c9:
 		return L_17;
 	}
 }
-// Method Definition Index: 77544
+// Method Definition Index: 78066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally1_m58040DCE89A773DE3E199A2BFBD180C291A5400E_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21085,7 +18753,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77545
+// Method Definition Index: 78067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally2_mA9F2475478F5D792766FCFB4526BFC1FB8B82E80_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21113,7 +18781,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 77546
+// Method Definition Index: 78068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumeratorU3CTResultU3E_get_Current_mB12E468CB3CC05D0E193C1E3C262E7F4CF5B1D55_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21121,7 +18789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_System_Collecti
 		return L_0;
 	}
 }
-// Method Definition Index: 77547
+// Method Definition Index: 78069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_Reset_m69B723D69D0B6C6133ACDC2DB7CC27426263651A_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21130,7 +18798,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collecti
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77548
+// Method Definition Index: 78070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_get_Current_m27C92C6BC00C472CF19E1CA59E006C14F3F4357C_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21140,7 +18808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 		return L_2;
 	}
 }
-// Method Definition Index: 77549
+// Method Definition Index: 78071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumerableU3CTResultU3E_GetEnumerator_mA330BCE0E2446F204D63D648AF6C45D30668ED1F_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* V_0 = NULL;
@@ -21194,7 +18862,7 @@ IL_0029:
 		return (RuntimeObject*)L_10;
 	}
 }
-// Method Definition Index: 77550
+// Method Definition Index: 78072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerable_GetEnumerator_m352A90D2342ACEE0DD2B4229912B92E52AA49407_gshared (U3CZipIteratorU3Ed__65_3_t95ACCC105EFDBA1C819A32A188571F3A785D0ECE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21211,7 +18879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77541
+// Method Definition Index: 78063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_m699D92CBABDA10C7660C5948F4ADD69C6F46AF55_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -21224,7 +18892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_m699D92CB
 		return;
 	}
 }
-// Method Definition Index: 77542
+// Method Definition Index: 78064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_IDisposable_Dispose_m6353167B05EF49FF29B430E60CA430D78BAA1EF9_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -21312,7 +18980,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 77543
+// Method Definition Index: 78065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_MoveNext_mA2CA1030912EA327D10944BCB7652FBFB60C20A7_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21447,7 +19115,7 @@ IL_00c9:
 		return L_17;
 	}
 }
-// Method Definition Index: 77544
+// Method Definition Index: 78066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally1_m7F010EA9E1134184830385AFE5DC120BDB16751D_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21475,7 +19143,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77545
+// Method Definition Index: 78067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally2_mCB5CD7D1FA03D14DA518E7F4507DDA44BA6E62BC_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21503,7 +19171,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 77546
+// Method Definition Index: 78068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumeratorU3CTResultU3E_get_Current_m55E8FA613C48A91231DE0D68B65B3BCAE0D06F40_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21511,7 +19179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_System_Collecti
 		return L_0;
 	}
 }
-// Method Definition Index: 77547
+// Method Definition Index: 78069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_Reset_m7A8B88B0CBE2D99FA557B2B29AA021DFE1059810_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21520,7 +19188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collecti
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77548
+// Method Definition Index: 78070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_get_Current_m182589DCC9E8E50D45419B786D7EC03035B4F02B_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21530,7 +19198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 		return L_2;
 	}
 }
-// Method Definition Index: 77549
+// Method Definition Index: 78071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumerableU3CTResultU3E_GetEnumerator_mA2B4AF3E7C7128ABEC4D5C31D432A5D32E70D32E_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* V_0 = NULL;
@@ -21584,7 +19252,7 @@ IL_0029:
 		return (RuntimeObject*)L_10;
 	}
 }
-// Method Definition Index: 77550
+// Method Definition Index: 78072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerable_GetEnumerator_m77B7D9894809F804A0E4CD771B761774482F4228_gshared (U3CZipIteratorU3Ed__65_3_t9D61F96064D791B52E052490B718CC96216E7D26* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21601,7 +19269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 77541
+// Method Definition Index: 78063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_m2323E55B246F2D8B374E7ABF316FDD9AD5EF495B_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -21614,7 +19282,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3__ctor_m2323E55B
 		return;
 	}
 }
-// Method Definition Index: 77542
+// Method Definition Index: 78064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_IDisposable_Dispose_m0F7962DBEAA43703775E9AD97DB22DEB0A85036C_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -21702,7 +19370,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 77543
+// Method Definition Index: 78065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CZipIteratorU3Ed__65_3_MoveNext_m139FE414507343EB7CD0EB042BF369478041C4E8_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21836,7 +19504,7 @@ IL_00c9:
 		return L_17;
 	}
 }
-// Method Definition Index: 77544
+// Method Definition Index: 78066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally1_m28180F712AE6AC1805E093F7ABCB5AD678021710_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21864,7 +19532,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 77545
+// Method Definition Index: 78067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_U3CU3Em__Finally2_mCAF3D344809DDE3F0DD0C135480251DE33D1218D_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21892,7 +19560,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 77546
+// Method Definition Index: 78068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumeratorU3CTResultU3E_get_Current_mCBB10B0955A75E065108C92A8893CEC89507E1B9_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TResult_t87B67239931598C832A9C418795D02F0F44EE59F = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 15));
@@ -21903,7 +19571,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collecti
 		return;
 	}
 }
-// Method Definition Index: 77547
+// Method Definition Index: 78069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_Reset_m28C8F741C2331A36E5E87D07A861B2830064B308_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21912,7 +19580,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CZipIteratorU3Ed__65_3_System_Collecti
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, method);
 	}
 }
-// Method Definition Index: 77548
+// Method Definition Index: 78070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerator_get_Current_mD11DF9FCDF013443B98D6B67A26676DEE2BF0A9E_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TResult_t87B67239931598C832A9C418795D02F0F44EE59F = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 15));
@@ -21923,7 +19591,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 		return L_1;
 	}
 }
-// Method Definition Index: 77549
+// Method Definition Index: 78071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_Generic_IEnumerableU3CTResultU3E_GetEnumerator_mF97201B8683B34476674231E46F3549BF492C6F1_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* V_0 = NULL;
@@ -21974,7 +19642,7 @@ IL_0029:
 		return (RuntimeObject*)L_10;
 	}
 }
-// Method Definition Index: 77550
+// Method Definition Index: 78072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_System_Collections_IEnumerable_GetEnumerator_mA7F7DBF1ADB8C03A36E76305FB39EF4EE6A243A1_gshared (U3CZipIteratorU3Ed__65_3_t6B6AB4B150F71E377433F73C5DDD40F9DC0525DC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21991,7 +19659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CZipIteratorU3Ed__65_3_Syste
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 45728
+// Method Definition Index: 37785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AbstractComplexBehavior_2_get_ID_m1A86F6DED3A40242B92DE32A684FF3CA832ABC0E_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22000,7 +19668,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AbstractComplexBehavior_2_get_ID_m1
 		return L_0;
 	}
 }
-// Method Definition Index: 45729
+// Method Definition Index: 37786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 AbstractComplexBehavior_2_get_Position_m3297FE28293E2FC07D0B305A2DF79D497DA39EAC_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22014,7 +19682,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 45730
+// Method Definition Index: 37787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* AbstractComplexBehavior_2_get_Cost_mCAB7DFE880C3EDB4F2D20A35118D17EFC22FF96F_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22023,7 +19691,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435F
 		return L_0;
 	}
 }
-// Method Definition Index: 45731
+// Method Definition Index: 37788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_Cost_m66E2DC161FEAE7AE1F54E5D70F2AFD525ADBFD6B_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -22034,7 +19702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_Cost_m66E2
 		return;
 	}
 }
-// Method Definition Index: 45732
+// Method Definition Index: 37789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_ConstructionHitsRequired_m27A1337D66D7FD65993D6A98409FAFE03F043E5A_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22043,7 +19711,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_Constru
 		return L_0;
 	}
 }
-// Method Definition Index: 45733
+// Method Definition Index: 37790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_HitsMade_m7EEF24A15894DAEC0323B93D2D40FFAD3A90B8E2_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22052,6 +19720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_HitsMad
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:35>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
@@ -22060,23 +19729,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_HitsMad
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (L_1)
 		{
-			goto IL_0010;
+			goto IL_0011;
 		}
 	}
 	{
-		return 0;
+		G_B3_0 = 0;
+		goto IL_001c;
 	}
 
-IL_0010:
+IL_0011:
 	{
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = ConstructionPointBehavior_get_HitsMade_m77DB39EE00680227DA8496EF68955E8D97C567FA(L_2, NULL);
-		return L_3;
+		G_B3_0 = L_3;
+	}
+
+IL_001c:
+	{
+		return G_B3_0;
 	}
 }
-// Method Definition Index: 45734
+// Method Definition Index: 37791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* AbstractComplexBehavior_2_get_CostLeft_mD7A2295F70957FE460ED9D9628053948914F2493_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22094,7 +19769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435F
 		return L_1;
 	}
 }
-// Method Definition Index: 45735
+// Method Definition Index: 37792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBePurchased_m5F638B27125A5C3AEB52AB6AC4588803679141C2_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22103,7 +19778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBePurch
 		return L_0;
 	}
 }
-// Method Definition Index: 45736
+// Method Definition Index: 37793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBePurchased_mFE23C02848ED764FD4CD1FFF3721D0FBBFF984B4_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -22113,7 +19788,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBePurch
 		return;
 	}
 }
-// Method Definition Index: 45737
+// Method Definition Index: 37794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBeConstructed_mDFD94AC2091BCAC9BAE196382D0AC8FCCBB5634F_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22122,7 +19797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBeConst
 		return L_0;
 	}
 }
-// Method Definition Index: 45738
+// Method Definition Index: 37795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBeConstructed_m9F7DE30FFAB4A21A0651EE1E3D0878C45F58F7C4_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -22132,7 +19807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBeConst
 		return;
 	}
 }
-// Method Definition Index: 45739
+// Method Definition Index: 37796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_IsOpen_m4942D5BE2A77C997458E6324D68F054B42287CCE_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22141,7 +19816,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_IsOpen_m49
 		return L_0;
 	}
 }
-// Method Definition Index: 45740
+// Method Definition Index: 37797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_IsOpen_mF4D9F14EDF36DFEDC2B5D04775355E4A1EB83BB6_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -22151,7 +19826,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_IsOpen_mF4
 		return;
 	}
 }
-// Method Definition Index: 45741
+// Method Definition Index: 37798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Awake_mED3F6CBBB4A59743488489ACC32C4331F3CBA396_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22164,29 +19839,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Awake_mED3F6CB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF8EB6DC1FF84C12CE5ED0B31C803114FF59731C8);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:48>
 		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_0 = __this->___cost;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0019;
+			goto IL_0020;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:49>
-		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_1 = __this->___cost;
-		ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* L_2 = (ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F*)il2cpp_codegen_object_new(ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F_il2cpp_TypeInfo_var);
-		ResourcesList__ctor_m9803C37C5EC99F43AA2FC6A06D9E8129A3B5DA34(L_2, (RuntimeObject*)L_1, NULL);
-		AbstractComplexBehavior_2_set_Cost_m66E2DC161FEAE7AE1F54E5D70F2AFD525ADBFD6B_inline(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
+		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_2 = __this->___cost;
+		ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* L_3 = (ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F*)il2cpp_codegen_object_new(ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F_il2cpp_TypeInfo_var);
+		ResourcesList__ctor_m9803C37C5EC99F43AA2FC6A06D9E8129A3B5DA34(L_3, (RuntimeObject*)L_2, NULL);
+		AbstractComplexBehavior_2_set_Cost_m66E2DC161FEAE7AE1F54E5D70F2AFD525ADBFD6B_inline(__this, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
 	}
 
-IL_0019:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:51>
-		RuntimeObject* L_3 = __this->___purchaser;
-		if (L_3)
+		RuntimeObject* L_4 = __this->___purchaser;
+		V_1 = (bool)((((RuntimeObject*)(RuntimeObject*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002d;
+			goto IL_0039;
 		}
 	}
 	{
@@ -22194,40 +19876,46 @@ IL_0019:
 		__this->___isOpenFromStart = (bool)1;
 	}
 
-IL_002d:
+IL_0039:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:55>
-		RuntimeObject* L_4 = __this->___unlockable;
-		if (L_4)
+		RuntimeObject* L_6 = __this->___unlockable;
+		V_2 = (bool)((((RuntimeObject*)(RuntimeObject*)L_6) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_7 = V_2;
+		if (!L_7)
 		{
-			goto IL_0055;
+			goto IL_0069;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:57>
 		NullCheck((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)__this);
-		String_t* L_5;
-		L_5 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)__this, NULL);
-		String_t* L_6;
-		L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralA6BA695E586FB26BAC07CBC581FC71B7F7152D16, L_5, _stringLiteralF8EB6DC1FF84C12CE5ED0B31C803114FF59731C8, NULL);
+		String_t* L_8;
+		L_8 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)__this, NULL);
+		String_t* L_9;
+		L_9 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralA6BA695E586FB26BAC07CBC581FC71B7F7152D16, L_8, _stringLiteralF8EB6DC1FF84C12CE5ED0B31C803114FF59731C8, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2((RuntimeObject*)L_6, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2((RuntimeObject*)L_9, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:58>
-		return;
+		goto IL_0081;
 	}
 
-IL_0055:
+IL_0069:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:61>
-		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___unlockable);
-		String_t* L_8 = __this->___id;
-		NullCheck((RuntimeObject*)(*L_7));
-		InterfaceActionInvoker1< String_t* >::Invoke(3, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_7), L_8);
+		RuntimeObject** L_10 = (RuntimeObject**)(&__this->___unlockable);
+		String_t* L_11 = __this->___id;
+		NullCheck((RuntimeObject*)(*L_10));
+		InterfaceActionInvoker1< String_t* >::Invoke(3, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_10), L_11);
+	}
+
+IL_0081:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 45742
+// Method Definition Index: 37799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeOrSubscribe_mB464A117B27239EB2FAA427502406C1B1B4E6FDB_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22236,47 +19924,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeOrSubscr
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:66>
 		bool L_0 = __this->___isInitialised;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0012;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:68>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_1 = ___0_callback;
-		if (!L_1)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
+		if (L_2)
 		{
-			goto IL_0029;
+			goto IL_0011;
 		}
 	}
 	{
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		NullCheck(L_2);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(L_2, NULL);
-		return;
+		goto IL_0018;
 	}
 
-IL_0012:
+IL_0011:
+	{
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
+		NullCheck(L_3);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(L_3, NULL);
+	}
+
+IL_0018:
+	{
+		goto IL_0034;
+	}
+
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:72>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = __this->___initialisedCallback;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
-		Delegate_t* L_5;
-		L_5 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00((Delegate_t*)L_3, (Delegate_t*)L_4, NULL);
-		__this->___initialisedCallback = ((SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)CastclassSealed((RuntimeObject*)L_5, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialisedCallback), (void*)((SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)CastclassSealed((RuntimeObject*)L_5, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var)));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = __this->___initialisedCallback;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_5 = ___0_callback;
+		Delegate_t* L_6;
+		L_6 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00((Delegate_t*)L_4, (Delegate_t*)L_5, NULL);
+		__this->___initialisedCallback = ((SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)CastclassSealed((RuntimeObject*)L_6, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialisedCallback), (void*)((SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)CastclassSealed((RuntimeObject*)L_6, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var)));
 	}
 
-IL_0029:
+IL_0034:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 45743
+// Method Definition Index: 37800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeInitialiseCallback_m354DC77E632D0ACFC476C1658D0039E2F3BF3792_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
@@ -22290,21 +19990,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeInitiali
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_0013;
+			goto IL_0014;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0018;
+		goto IL_001a;
 	}
 
-IL_0013:
+IL_0014:
 	{
 		NullCheck(G_B2_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B2_0, NULL);
 	}
 
-IL_0018:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:81>
 		__this->___initialisedCallback = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)NULL;
@@ -22313,7 +20013,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 45744
+// Method Definition Index: 37801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_LookUpIsOpen_m95160DCDE0D79DE906E94710C9F995EFFE411658_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22324,136 +20024,163 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_LookUpIsOpen_m
 		s_Il2CppMethodInitialized = true;
 	}
 	bool V_0 = false;
-	int32_t G_B9_0 = 0;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
+	int32_t G_B6_0 = 0;
 	int32_t G_B11_0 = 0;
-	int32_t G_B10_0 = 0;
-	int32_t G_B12_0 = 0;
-	int32_t G_B12_1 = 0;
+	int32_t G_B14_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:86>
 		bool L_0 = __this->___isInitialised;
-		if (!L_0)
+		V_2 = L_0;
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_000f;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:86>
-		bool L_1;
-		L_1 = AbstractComplexBehavior_2_get_IsOpen_m4942D5BE2A77C997458E6324D68F054B42287CCE_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
-		return L_1;
+		bool L_2;
+		L_2 = AbstractComplexBehavior_2_get_IsOpen_m4942D5BE2A77C997458E6324D68F054B42287CCE_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
+		V_3 = L_2;
+		goto IL_009d;
 	}
 
-IL_000f:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:88>
-		RuntimeObject* L_2 = __this->___purchaser;
-		if (L_2)
-		{
-			goto IL_002a;
-		}
-	}
-	{
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_4)
+		RuntimeObject* L_3 = __this->___purchaser;
+		if (L_3)
 		{
 			goto IL_0032;
 		}
 	}
-
-IL_002a:
 	{
-		bool L_5 = __this->___isOpenFromStart;
-		if (!L_5)
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = __this->___constructionPoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_5)
 		{
-			goto IL_0034;
+			goto IL_003a;
 		}
 	}
 
 IL_0032:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:88>
-		return (bool)1;
+		bool L_6 = __this->___isOpenFromStart;
+		G_B6_0 = ((int32_t)(L_6));
+		goto IL_003b;
 	}
 
-IL_0034:
+IL_003a:
+	{
+		G_B6_0 = 1;
+	}
+
+IL_003b:
+	{
+		V_4 = (bool)G_B6_0;
+		bool L_7 = V_4;
+		if (!L_7)
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:88>
+		V_3 = (bool)1;
+		goto IL_009d;
+	}
+
+IL_0045:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:90>
-		RuntimeObject* L_6 = __this->___purchaser;
-		if (!L_6)
+		RuntimeObject* L_8 = __this->___purchaser;
+		if (!L_8)
 		{
-			goto IL_0058;
+			goto IL_0069;
 		}
 	}
 	{
-		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___purchaser);
-		NullCheck((RuntimeObject*)(*L_7));
-		bool L_8;
-		L_8 = InterfaceFuncInvoker1< bool, RuntimeObject* >::Invoke(12, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_7), (RuntimeObject*)__this);
-		G_B9_0 = ((((int32_t)L_8) == ((int32_t)0))? 1 : 0);
-		goto IL_0059;
-	}
-
-IL_0058:
-	{
-		G_B9_0 = 0;
-	}
-
-IL_0059:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:91>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_9 = __this->___constructionPoint;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		RuntimeObject** L_9 = (RuntimeObject**)(&__this->___purchaser);
+		NullCheck((RuntimeObject*)(*L_9));
 		bool L_10;
-		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_10)
-		{
-			G_B11_0 = G_B9_0;
-			goto IL_0078;
-		}
-		G_B10_0 = G_B9_0;
+		L_10 = InterfaceFuncInvoker1< bool, RuntimeObject* >::Invoke(12, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_9), (RuntimeObject*)__this);
+		G_B11_0 = ((((int32_t)L_10) == ((int32_t)0))? 1 : 0);
+		goto IL_006a;
 	}
+
+IL_0069:
 	{
+		G_B11_0 = 0;
+	}
+
+IL_006a:
+	{
+		V_0 = (bool)G_B11_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:91>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_11 = __this->___constructionPoint;
-		NullCheck(L_11);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_12;
-		L_12 = ConstructionPointBehavior_LookUpConstructed_m6671D1087487F28233C44D75DF7A968DE1E416DF(L_11, (RuntimeObject*)__this, NULL);
-		G_B12_0 = ((((int32_t)L_12) == ((int32_t)0))? 1 : 0);
-		G_B12_1 = G_B10_0;
-		goto IL_0079;
-	}
-
-IL_0078:
-	{
-		G_B12_0 = 0;
-		G_B12_1 = G_B11_0;
-	}
-
-IL_0079:
-	{
-		V_0 = (bool)G_B12_0;
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:92>
-		bool L_13 = V_0;
-		if (!((int32_t)(G_B12_1|(int32_t)L_13)))
+		L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_12)
 		{
-			goto IL_0080;
+			goto IL_008a;
+		}
+	}
+	{
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_13 = __this->___constructionPoint;
+		NullCheck(L_13);
+		bool L_14;
+		L_14 = ConstructionPointBehavior_LookUpConstructed_m6671D1087487F28233C44D75DF7A968DE1E416DF(L_13, (RuntimeObject*)__this, NULL);
+		G_B14_0 = ((((int32_t)L_14) == ((int32_t)0))? 1 : 0);
+		goto IL_008b;
+	}
+
+IL_008a:
+	{
+		G_B14_0 = 0;
+	}
+
+IL_008b:
+	{
+		V_1 = (bool)G_B14_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:92>
+		bool L_15 = V_0;
+		bool L_16 = V_1;
+		V_5 = (bool)((int32_t)((int32_t)L_15|(int32_t)L_16));
+		bool L_17 = V_5;
+		if (!L_17)
+		{
+			goto IL_0099;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:92>
-		return (bool)0;
+		V_3 = (bool)0;
+		goto IL_009d;
 	}
 
-IL_0080:
+IL_0099:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:94>
-		return (bool)1;
+		V_3 = (bool)1;
+		goto IL_009d;
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:95>
+		bool L_18 = V_3;
+		return L_18;
 	}
 }
-// Method Definition Index: 45745
+// Method Definition Index: 37802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Init_mC5452AE34C3DEAAD8055BD7D465812325510847D_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22463,106 +20190,125 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Init_mC5452AE3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:99>
 		bool L_0 = __this->___isOpenFromStart;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_005c;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:101>
+		RuntimeObject* L_2 = __this->___purchaser;
+		V_1 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_2) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:102>
+		RuntimeObject** L_4 = (RuntimeObject**)(&__this->___purchaser);
+		NullCheck((RuntimeObject*)(*L_4));
+		InterfaceActionInvoker0::Invoke(10, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_4));
+	}
+
+IL_0030:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:104>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = __this->___constructionPoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_2 = L_6;
+		bool L_7 = V_2;
+		if (!L_7)
 		{
 			goto IL_004c;
 		}
 	}
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:101>
-		RuntimeObject* L_1 = __this->___purchaser;
-		if (!L_1)
-		{
-			goto IL_0026;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:102>
-		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
-		NullCheck((RuntimeObject*)(*L_2));
-		InterfaceActionInvoker0::Invoke(10, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2));
-	}
-
-IL_0026:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:104>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_4)
-		{
-			goto IL_003f;
-		}
-	}
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:105>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = __this->___constructionPoint;
-		NullCheck(L_5);
-		ConstructionPointBehavior_Destroy_m8BE85D67047A78815F1D033ADA05326CAEE69DD3(L_5, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_8 = __this->___constructionPoint;
+		NullCheck(L_8);
+		ConstructionPointBehavior_Destroy_m8BE85D67047A78815F1D033ADA05326CAEE69DD3(L_8, NULL);
 	}
 
-IL_003f:
+IL_004c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:107>
 		AbstractComplexBehavior_2_InitOpen_m195216130660CE3F3CD99AB5B16851CFC28711F0(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:109>
 		AbstractComplexBehavior_2_InvokeInitialiseCallback_m354DC77E632D0ACFC476C1658D0039E2F3BF3792(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:111>
-		return;
+		goto IL_00a6;
 	}
 
-IL_004c:
+IL_005c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:114>
-		RuntimeObject* L_6 = __this->___purchaser;
-		if (!L_6)
+		RuntimeObject* L_9 = __this->___purchaser;
+		V_3 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_9) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_10 = V_3;
+		if (!L_10)
 		{
-			goto IL_0061;
+			goto IL_0079;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:116>
 		AbstractComplexBehavior_2_PurchaserInit_m5152A2A83D938F26EC3E74CACB4AAF4693F24BEC(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
-		goto IL_007d;
+		goto IL_009f;
 	}
 
-IL_0061:
+IL_0079:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:118>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_7 = __this->___constructionPoint;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_11 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_8;
-		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_8)
+		bool L_12;
+		L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_4 = L_12;
+		bool L_13 = V_4;
+		if (!L_13)
 		{
-			goto IL_0077;
+			goto IL_0096;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:120>
 		AbstractComplexBehavior_2_ConstructionInit_m1491F6B8C27B795FA42158A5BD43250C4AEA24E5(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		goto IL_007d;
+		goto IL_009f;
 	}
 
-IL_0077:
+IL_0096:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:124>
 		AbstractComplexBehavior_2_InitOpen_m195216130660CE3F3CD99AB5B16851CFC28711F0(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 	}
 
-IL_007d:
+IL_009f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:127>
 		AbstractComplexBehavior_2_InvokeInitialiseCallback_m354DC77E632D0ACFC476C1658D0039E2F3BF3792(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
+	}
+
+IL_00a6:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:128>
 		return;
 	}
 }
-// Method Definition Index: 45746
+// Method Definition Index: 37803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_PurchaserInit_m5152A2A83D938F26EC3E74CACB4AAF4693F24BEC_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22572,78 +20318,105 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_PurchaserInit_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:132>
 		RuntimeObject** L_0 = (RuntimeObject**)(&__this->___purchaser);
 		NullCheck((RuntimeObject*)(*L_0));
 		bool L_1;
 		L_1 = InterfaceFuncInvoker1< bool, RuntimeObject* >::Invoke(0, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_0), (RuntimeObject*)__this);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0030;
+			goto IL_0042;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:134>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0029;
+			goto IL_0036;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:136>
 		AbstractComplexBehavior_2_ConstructionInit_m1491F6B8C27B795FA42158A5BD43250C4AEA24E5(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		return;
+		goto IL_003f;
 	}
 
-IL_0029:
+IL_0036:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:140>
 		AbstractComplexBehavior_2_InitOpen_m195216130660CE3F3CD99AB5B16851CFC28711F0(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		return;
 	}
 
-IL_0030:
+IL_003f:
+	{
+		goto IL_004b;
+	}
+
+IL_0042:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:145>
 		AbstractComplexBehavior_2_InitNotPurchased_m190691CD224495D88EECE2845C6E388440FE18C7(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+	}
+
+IL_004b:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:148>
+		goto IL_004d;
+	}
+
+IL_004d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:149>
 		return;
 	}
 }
-// Method Definition Index: 45747
+// Method Definition Index: 37804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_ConstructionInit_m1491F6B8C27B795FA42158A5BD43250C4AEA24E5_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:153>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_0, (RuntimeObject*)__this, NULL);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0015;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:155>
 		AbstractComplexBehavior_2_InitOpen_m195216130660CE3F3CD99AB5B16851CFC28711F0(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		return;
+		goto IL_0028;
 	}
 
-IL_0015:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:159>
 		AbstractComplexBehavior_2_InitNotConstructed_m61388107185E87D965D6136F04504C4E113E36BA(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 15));
+	}
+
+IL_0028:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:161>
 		return;
 	}
 }
-// Method Definition Index: 45748
+// Method Definition Index: 37805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitOpen_m195216130660CE3F3CD99AB5B16851CFC28711F0_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22667,7 +20440,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitOpen_m1952
 		return;
 	}
 }
-// Method Definition Index: 45749
+// Method Definition Index: 37806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotConstructed_m61388107185E87D965D6136F04504C4E113E36BA_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22693,7 +20466,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotConstru
 		return;
 	}
 }
-// Method Definition Index: 45750
+// Method Definition Index: 37807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotPurchased_m190691CD224495D88EECE2845C6E388440FE18C7_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22703,6 +20476,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotPurchas
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:185>
 		AbstractComplexBehavior_2_set_CanBePurchased_mFE23C02848ED764FD4CD1FFF3721D0FBBFF984B4_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
@@ -22713,29 +20487,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotPurchas
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0027;
+			goto IL_002d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:189>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		NullCheck(L_2);
-		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_2, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		NullCheck(L_3);
+		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_3, NULL);
 	}
 
-IL_0027:
+IL_002d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:191>
-		RuntimeObject** L_3 = (RuntimeObject**)(&__this->___unlockable);
-		NullCheck((RuntimeObject*)(*L_3));
-		InterfaceActionInvoker0::Invoke(1, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_3));
+		RuntimeObject** L_4 = (RuntimeObject**)(&__this->___unlockable);
+		NullCheck((RuntimeObject*)(*L_4));
+		InterfaceActionInvoker0::Invoke(1, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_4));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:192>
 		return;
 	}
 }
-// Method Definition Index: 45751
+// Method Definition Index: 37808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Purchase_m7B60B1C911B0F639D2A482C22E4D19AA1A5B595F_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22746,6 +20522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Purchase_m7B60
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:198>
 		RuntimeObject** L_0 = (RuntimeObject**)(&__this->___purchaser);
@@ -22758,27 +20535,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Purchase_m7B60
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0046;
+			goto IL_0050;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:203>
 		AbstractComplexBehavior_2_set_CanBeConstructed_m9F7DE30FFAB4A21A0651EE1E3D0878C45F58F7C4_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:204>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
-		NullCheck(L_3);
-		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_3, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:205>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = __this->___constructionPoint;
 		NullCheck(L_4);
-		bool L_5;
-		L_5 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_4, (RuntimeObject*)__this, NULL);
-		return;
+		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_4, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:205>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = __this->___constructionPoint;
+		NullCheck(L_5);
+		bool L_6;
+		L_6 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_5, (RuntimeObject*)__this, NULL);
+		goto IL_007c;
 	}
 
-IL_0046:
+IL_0050:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:209>
 		AbstractComplexBehavior_2_set_CanBePurchased_mFE23C02848ED764FD4CD1FFF3721D0FBBFF984B4_inline(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
@@ -22787,14 +20566,18 @@ IL_0046:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:211>
 		AbstractComplexBehavior_2_set_IsOpen_mF4D9F14EDF36DFEDC2B5D04775355E4A1EB83BB6_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:212>
-		RuntimeObject** L_6 = (RuntimeObject**)(&__this->___unlockable);
-		NullCheck((RuntimeObject*)(*L_6));
-		InterfaceActionInvoker0::Invoke(2, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_6));
+		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___unlockable);
+		NullCheck((RuntimeObject*)(*L_7));
+		InterfaceActionInvoker0::Invoke(2, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_7));
+	}
+
+IL_007c:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:214>
 		return;
 	}
 }
-// Method Definition Index: 45752
+// Method Definition Index: 37809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnablePurchase_m87F3480120D0365C04A468CA790E8F94045F24FF_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22803,6 +20586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnablePurchase
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:218>
 		RuntimeObject* L_0 = __this->___purchaser;
@@ -22810,25 +20594,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnablePurchase
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:219>
 		bool L_1;
 		L_1 = AbstractComplexBehavior_2_get_CanBePurchased_m5F638B27125A5C3AEB52AB6AC4588803679141C2_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_002d;
+			goto IL_0032;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:220>
-		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
-		NullCheck((RuntimeObject*)(*L_2));
-		InterfaceActionInvoker0::Invoke(6, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2));
+		RuntimeObject** L_3 = (RuntimeObject**)(&__this->___purchaser);
+		NullCheck((RuntimeObject*)(*L_3));
+		InterfaceActionInvoker0::Invoke(6, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_3));
 	}
 
-IL_002d:
+IL_0032:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:221>
 		return;
 	}
 }
-// Method Definition Index: 45753
+// Method Definition Index: 37810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisablePurchase_mAFCF51A63BFE91F5AB5A2891675C84F23CA4D477_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22837,30 +20623,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisablePurchas
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:225>
 		AbstractComplexBehavior_2_set_CanBePurchased_mFE23C02848ED764FD4CD1FFF3721D0FBBFF984B4_inline(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:226>
 		RuntimeObject* L_0 = __this->___purchaser;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0025;
+			goto IL_002d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:227>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___purchaser);
-		NullCheck((RuntimeObject*)(*L_1));
-		InterfaceActionInvoker0::Invoke(7, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_1));
+		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
+		NullCheck((RuntimeObject*)(*L_2));
+		InterfaceActionInvoker0::Invoke(7, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2));
 	}
 
-IL_0025:
+IL_002d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:228>
 		return;
 	}
 }
-// Method Definition Index: 45754
+// Method Definition Index: 37811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Construct_mE561C13BA269BBFF2D9AB3A2926FC25A9E578ACB_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22869,26 +20658,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Construct_mE56
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:236>
 		bool L_0;
 		L_0 = AbstractComplexBehavior_2_get_CanBeConstructed_mDFD94AC2091BCAC9BAE196382D0AC8FCCBB5634F_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 25));
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:236>
-		return;
+		goto IL_0046;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:238>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_1 = __this->___constructionPoint;
-		NullCheck(L_1);
-		ConstructionPointBehavior_Complete_mAF44A2BA2863C3C463C269082ECA6999BD026166(L_1, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
+		NullCheck(L_2);
+		ConstructionPointBehavior_Complete_mAF44A2BA2863C3C463C269082ECA6999BD026166(L_2, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:240>
 		AbstractComplexBehavior_2_set_CanBePurchased_mFE23C02848ED764FD4CD1FFF3721D0FBBFF984B4_inline(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:241>
@@ -22896,14 +20688,18 @@ IL_0009:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:242>
 		AbstractComplexBehavior_2_set_IsOpen_mF4D9F14EDF36DFEDC2B5D04775355E4A1EB83BB6_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:244>
-		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___unlockable);
-		NullCheck((RuntimeObject*)(*L_2));
-		InterfaceActionInvoker0::Invoke(2, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2));
+		RuntimeObject** L_3 = (RuntimeObject**)(&__this->___unlockable);
+		NullCheck((RuntimeObject*)(*L_3));
+		InterfaceActionInvoker0::Invoke(2, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_3));
+	}
+
+IL_0046:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:245>
 		return;
 	}
 }
-// Method Definition Index: 45755
+// Method Definition Index: 37812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitialiseReconstruction_mA725DD698C8C0722AB07F7BEB4D094AC8D9E7D6E_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, bool ___0_resetProgress, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22915,19 +20711,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitialiseReco
 		s_Il2CppMethodInitialized = true;
 	}
 	bool V_0 = false;
-	RuntimeObject* V_1 = NULL;
-	int32_t V_2 = 0;
+	bool V_1 = false;
+	bool V_2 = false;
+	RuntimeObject* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	bool V_6 = false;
 	RuntimeObject** G_B4_0 = NULL;
 	RuntimeObject** G_B2_0 = NULL;
 	RuntimeObject** G_B3_0 = NULL;
 	ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* G_B7_0 = NULL;
 	ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* G_B6_0 = NULL;
-	int32_t G_B11_0 = 0;
-	int32_t G_B14_0 = 0;
 	int32_t G_B12_0 = 0;
-	int32_t G_B13_0 = 0;
-	int32_t G_B15_0 = 0;
-	int32_t G_B15_1 = 0;
+	int32_t G_B16_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:249>
 		AbstractComplexBehavior_2_set_IsOpen_mF4D9F14EDF36DFEDC2B5D04775355E4A1EB83BB6_inline(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
@@ -22937,207 +20733,225 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitialiseReco
 		AbstractComplexBehavior_2_set_CanBeConstructed_m9F7DE30FFAB4A21A0651EE1E3D0878C45F58F7C4_inline(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:253>
 		bool L_0 = ___0_resetProgress;
-		if (!L_0)
+		V_2 = L_0;
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_005f;
+			goto IL_0069;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:255>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___purchaser);
-		il2cpp_codegen_initobj((&V_1), sizeof(RuntimeObject*));
-		RuntimeObject* L_2 = V_1;
-		if (L_2)
+		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
+		il2cpp_codegen_initobj((&V_3), sizeof(RuntimeObject*));
+		RuntimeObject* L_3 = V_3;
+		if (L_3)
 		{
-			G_B4_0 = L_1;
-			goto IL_0041;
+			G_B4_0 = L_2;
+			goto IL_0048;
 		}
-		G_B2_0 = L_1;
+		G_B2_0 = L_2;
 	}
 	{
-		RuntimeObject* L_3 = (*(RuntimeObject**)G_B2_0);
-		V_1 = L_3;
-		RuntimeObject* L_4 = V_1;
-		if (L_4)
+		RuntimeObject* L_4 = (*(RuntimeObject**)G_B2_0);
+		V_3 = L_4;
+		RuntimeObject* L_5 = V_3;
+		if (L_5)
 		{
-			G_B4_0 = (&V_1);
-			goto IL_0041;
+			G_B4_0 = (&V_3);
+			goto IL_0048;
 		}
-		G_B3_0 = (&V_1);
+		G_B3_0 = (&V_3);
 	}
 	{
-		goto IL_004d;
+		goto IL_0055;
 	}
 
-IL_0041:
+IL_0048:
 	{
 		NullCheck((RuntimeObject*)(*G_B4_0));
 		InterfaceActionInvoker1< RuntimeObject* >::Invoke(9, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*G_B4_0), (RuntimeObject*)__this);
 	}
 
-IL_004d:
+IL_0055:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:256>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = __this->___constructionPoint;
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_6 = L_5;
-		if (L_6)
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_6 = __this->___constructionPoint;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_7 = L_6;
+		if (L_7)
 		{
-			G_B7_0 = L_6;
-			goto IL_0059;
+			G_B7_0 = L_7;
+			goto IL_0061;
 		}
-		G_B6_0 = L_6;
+		G_B6_0 = L_7;
 	}
 	{
-		goto IL_005f;
+		goto IL_0068;
 	}
 
-IL_0059:
+IL_0061:
 	{
 		NullCheck(G_B7_0);
 		ConstructionPointBehavior_ResetForReconstruction_mC9BC1D15D8FEA9F62BCD2FFB0E9065198189C8F2(G_B7_0, (RuntimeObject*)__this, NULL);
 	}
 
-IL_005f:
+IL_0068:
+	{
+	}
+
+IL_0069:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:259>
-		RuntimeObject* L_7 = __this->___purchaser;
-		if (!L_7)
+		RuntimeObject* L_8 = __this->___purchaser;
+		if (!L_8)
 		{
-			goto IL_0080;
+			goto IL_008a;
 		}
 	}
 	{
-		RuntimeObject** L_8 = (RuntimeObject**)(&__this->___purchaser);
-		NullCheck((RuntimeObject*)(*L_8));
-		bool L_9;
-		L_9 = InterfaceFuncInvoker1< bool, RuntimeObject* >::Invoke(0, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_8), (RuntimeObject*)__this);
-		G_B11_0 = ((int32_t)(L_9));
-		goto IL_0081;
+		RuntimeObject** L_9 = (RuntimeObject**)(&__this->___purchaser);
+		NullCheck((RuntimeObject*)(*L_9));
+		bool L_10;
+		L_10 = InterfaceFuncInvoker1< bool, RuntimeObject* >::Invoke(0, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_9), (RuntimeObject*)__this);
+		G_B12_0 = ((int32_t)(L_10));
+		goto IL_008b;
 	}
 
-IL_0080:
+IL_008a:
 	{
-		G_B11_0 = 0;
+		G_B12_0 = 0;
 	}
 
-IL_0081:
+IL_008b:
 	{
+		V_0 = (bool)G_B12_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:260>
-		int32_t L_10 = G_B11_0;
-		if (L_10)
+		bool L_11 = V_0;
+		if (L_11)
 		{
-			G_B14_0 = L_10;
-			goto IL_00a0;
+			goto IL_00ab;
 		}
-		G_B12_0 = L_10;
 	}
 	{
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_11 = __this->___constructionPoint;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_12 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_12;
-		L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_12)
+		bool L_13;
+		L_13 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_13)
 		{
-			G_B14_0 = G_B12_0;
-			goto IL_00a0;
+			goto IL_00ab;
 		}
-		G_B13_0 = G_B12_0;
 	}
 	{
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_13 = __this->___constructionPoint;
-		NullCheck(L_13);
-		bool L_14;
-		L_14 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_13, (RuntimeObject*)__this, NULL);
-		G_B15_0 = ((int32_t)(L_14));
-		G_B15_1 = G_B13_0;
-		goto IL_00a1;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_14 = __this->___constructionPoint;
+		NullCheck(L_14);
+		bool L_15;
+		L_15 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_14, (RuntimeObject*)__this, NULL);
+		G_B16_0 = ((int32_t)(L_15));
+		goto IL_00ac;
 	}
 
-IL_00a0:
+IL_00ab:
 	{
-		G_B15_0 = 0;
-		G_B15_1 = G_B14_0;
+		G_B16_0 = 0;
 	}
 
-IL_00a1:
+IL_00ac:
 	{
-		V_0 = (bool)G_B15_0;
+		V_1 = (bool)G_B16_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:262>
-		bool L_15 = V_0;
-		int32_t L_16;
-		L_16 = CombatSystemLogic_GetRebuildStage_m3D3314477E1FE7F8AA6885714846786D8954BD16((bool)G_B15_1, L_15, NULL);
-		V_2 = L_16;
-		int32_t L_17 = V_2;
-		if (!L_17)
+		bool L_16 = V_0;
+		bool L_17 = V_1;
+		int32_t L_18;
+		L_18 = CombatSystemLogic_GetRebuildStage_m3D3314477E1FE7F8AA6885714846786D8954BD16(L_16, L_17, NULL);
+		V_5 = L_18;
+		int32_t L_19 = V_5;
+		V_4 = L_19;
+		int32_t L_20 = V_4;
+		if (!L_20)
 		{
-			goto IL_00b2;
+			goto IL_00c7;
 		}
 	}
 	{
-		int32_t L_18 = V_2;
-		if ((((int32_t)L_18) == ((int32_t)1)))
-		{
-			goto IL_00d3;
-		}
-	}
-	{
-		goto IL_00e6;
+		goto IL_00c0;
 	}
 
-IL_00b2:
+IL_00c0:
+	{
+		int32_t L_21 = V_4;
+		if ((((int32_t)L_21) == ((int32_t)1)))
+		{
+			goto IL_00ef;
+		}
+	}
+	{
+		goto IL_0105;
+	}
+
+IL_00c7:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:265>
 		AbstractComplexBehavior_2_set_CanBePurchased_mFE23C02848ED764FD4CD1FFF3721D0FBBFF984B4_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:267>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_19 = __this->___constructionPoint;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_22 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_20;
-		L_20 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_19, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_20)
+		bool L_23;
+		L_23 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_22, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_6 = L_23;
+		bool L_24 = V_6;
+		if (!L_24)
 		{
-			goto IL_00fe;
+			goto IL_00ed;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:268>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_21 = __this->___constructionPoint;
-		NullCheck(L_21);
-		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_21, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:269>
-		return;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_25 = __this->___constructionPoint;
+		NullCheck(L_25);
+		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_25, NULL);
 	}
 
-IL_00d3:
+IL_00ed:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:269>
+		goto IL_0121;
+	}
+
+IL_00ef:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:272>
 		AbstractComplexBehavior_2_set_CanBeConstructed_m9F7DE30FFAB4A21A0651EE1E3D0878C45F58F7C4_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:273>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_22 = __this->___constructionPoint;
-		NullCheck(L_22);
-		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_22, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_26 = __this->___constructionPoint;
+		NullCheck(L_26);
+		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_26, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:274>
-		return;
+		goto IL_0121;
 	}
 
-IL_00e6:
+IL_0105:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:277>
 		AbstractComplexBehavior_2_set_IsOpen_mF4D9F14EDF36DFEDC2B5D04775355E4A1EB83BB6_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:278>
-		RuntimeObject** L_23 = (RuntimeObject**)(&__this->___unlockable);
-		NullCheck((RuntimeObject*)(*L_23));
-		InterfaceActionInvoker0::Invoke(2, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_23));
+		RuntimeObject** L_27 = (RuntimeObject**)(&__this->___unlockable);
+		NullCheck((RuntimeObject*)(*L_27));
+		InterfaceActionInvoker0::Invoke(2, IUnlockable_t98D660958B9A02383A1E123BEFF323336CE42398_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_27));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:279>
+		goto IL_0121;
 	}
 
-IL_00fe:
+IL_0121:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:281>
 		return;
 	}
 }
-// Method Definition Index: 45756
+// Method Definition Index: 37813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnableConstructing_m5D1B60C21071510FBA9623BAA8D0994B9CA94B65_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:285>
 		RuntimeObject* L_0 = __this->___unlockable;
@@ -23145,25 +20959,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnableConstruc
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:286>
 		bool L_1;
 		L_1 = AbstractComplexBehavior_2_get_CanBeConstructed_mDFD94AC2091BCAC9BAE196382D0AC8FCCBB5634F_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 25));
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0027;
+			goto IL_002c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:287>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		NullCheck(L_2);
-		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_2, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		NullCheck(L_3);
+		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_3, NULL);
 	}
 
-IL_0027:
+IL_002c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:288>
 		return;
 	}
 }
-// Method Definition Index: 45757
+// Method Definition Index: 37814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisableCounstructing_mBEC5927C579EC340A9D8CF42007D1C3A2EEFB19C_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23172,6 +20988,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisableCounstr
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:292>
 		AbstractComplexBehavior_2_set_CanBeConstructed_m9F7DE30FFAB4A21A0651EE1E3D0878C45F58F7C4_inline(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
@@ -23180,25 +20997,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisableCounstr
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0020;
+			goto IL_0025;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:294>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		NullCheck(L_2);
-		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_2, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		NullCheck(L_3);
+		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_3, NULL);
 	}
 
-IL_0020:
+IL_0025:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:295>
 		return;
 	}
 }
-// Method Definition Index: 45758
+// Method Definition Index: 37815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* AbstractComplexBehavior_2_GetConstrutionIcon_m635C27B44D6922A7FD4A7CDB5844B71F315CD88D_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23207,33 +21026,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:299>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001a;
+			goto IL_0020;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:301>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		NullCheck(L_2);
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_3;
-		L_3 = ConstructionPointBehavior_GetConstructionIcon_m4EE8CB3615A1D342E94147E3E4D46ADD70AA373D(L_2, NULL);
-		return L_3;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		NullCheck(L_3);
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_4;
+		L_4 = ConstructionPointBehavior_GetConstructionIcon_m4EE8CB3615A1D342E94147E3E4D46ADD70AA373D(L_3, NULL);
+		V_1 = L_4;
+		goto IL_0024;
 	}
 
-IL_001a:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:304>
-		return (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL;
+		V_1 = (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:305>
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45759
+// Method Definition Index: 37816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnPurchased_mF0ADA7618AF8E730DB56C2331332F10543FFDF1A_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23242,31 +21074,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnPur
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:313>
 		RuntimeObject* L_0 = __this->___purchaser;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:315>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___purchaser);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		NullCheck((RuntimeObject*)(*L_1));
-		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(2, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_1), L_2);
+		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
+		NullCheck((RuntimeObject*)(*L_2));
+		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(2, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2), L_3);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:317>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:320>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:321>
+		bool L_4 = V_1;
+		return L_4;
 	}
 }
-// Method Definition Index: 45760
+// Method Definition Index: 37817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnPurchased_mEB1351173324144E643B1DB6ACF364499FEA84A1_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23275,31 +21120,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnP
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:325>
 		RuntimeObject* L_0 = __this->___purchaser;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:327>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___purchaser);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		NullCheck((RuntimeObject*)(*L_1));
-		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(3, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_1), L_2);
+		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
+		NullCheck((RuntimeObject*)(*L_2));
+		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(3, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2), L_3);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:329>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:332>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:333>
+		bool L_4 = V_1;
+		return L_4;
 	}
 }
-// Method Definition Index: 45761
+// Method Definition Index: 37818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnResourcePlaced_m37A85DDC77E6B449FB4CADA379E7400DE34A947B_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23308,31 +21166,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnRes
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:337>
 		RuntimeObject* L_0 = __this->___purchaser;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:339>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___purchaser);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		NullCheck((RuntimeObject*)(*L_1));
-		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(4, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_1), L_2);
+		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
+		NullCheck((RuntimeObject*)(*L_2));
+		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(4, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2), L_3);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:341>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:344>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:345>
+		bool L_4 = V_1;
+		return L_4;
 	}
 }
-// Method Definition Index: 45762
+// Method Definition Index: 37819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnResourcePlaced_mC7008808B03D4FE6AE651359EDDC5D1694E45ABC_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23341,31 +21212,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnR
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:349>
 		RuntimeObject* L_0 = __this->___purchaser;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:351>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___purchaser);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		NullCheck((RuntimeObject*)(*L_1));
-		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(5, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_1), L_2);
+		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
+		NullCheck((RuntimeObject*)(*L_2));
+		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(5, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2), L_3);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:353>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:356>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:357>
+		bool L_4 = V_1;
+		return L_4;
 	}
 }
-// Method Definition Index: 45763
+// Method Definition Index: 37820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnConstructed_mE7798361057FF0C4CFE55E3D5D541F34621DFCB6_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23374,34 +21258,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnCon
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:361>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:363>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:365>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:368>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:369>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45764
+// Method Definition Index: 37821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnConstructed_m05467CCBB79E27D47EF8D147D32F972D676127AD_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23410,34 +21307,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:373>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:375>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:377>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:380>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:381>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45765
+// Method Definition Index: 37822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnGotHit_mE2056F619E57275524A66FF2FBD73FEA4D82DA1B_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23446,34 +21356,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnGot
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:385>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:387>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_add_OnGotHit_m95E3BC010594A79614B1FD88AA73AA4E92A05D23(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_add_OnGotHit_m95E3BC010594A79614B1FD88AA73AA4E92A05D23(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:389>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:392>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:393>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45766
+// Method Definition Index: 37823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnGotHit_m6BC911204BAFCEF264805AF4A298EBF65725FC91_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23482,34 +21405,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnG
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:397>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:399>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_remove_OnGotHit_m71CA7A4381DF3614E9F4386AAC2AB46820430719(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_remove_OnGotHit_m71CA7A4381DF3614E9F4386AAC2AB46820430719(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:401>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:404>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:405>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45767
+// Method Definition Index: 37824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnFullyUnlocked_mB4063BAF5CA2EF1A8E94531C71173BFC4C07660A_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23519,53 +21455,70 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnFul
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:409>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:411>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:412>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:414>
-		RuntimeObject* L_4 = __this->___purchaser;
-		if (!L_4)
+		RuntimeObject* L_5 = __this->___purchaser;
+		V_2 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_5) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_6 = V_2;
+		if (!L_6)
 		{
-			goto IL_003d;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:416>
-		RuntimeObject** L_5 = (RuntimeObject**)(&__this->___purchaser);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = ___0_callback;
-		NullCheck((RuntimeObject*)(*L_5));
-		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(2, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_5), L_6);
+		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___purchaser);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = ___0_callback;
+		NullCheck((RuntimeObject*)(*L_7));
+		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(2, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_7), L_8);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:417>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_003d:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:420>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0051;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:421>
+		bool L_9 = V_1;
+		return L_9;
 	}
 }
-// Method Definition Index: 45768
+// Method Definition Index: 37825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnFullyUnlocked_mB7E5C0522C001F16D31F56D41BA0AA5C2AEA21BB_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23575,83 +21528,125 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:425>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:427>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = __this->___constructionPoint;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:428>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:430>
-		RuntimeObject* L_4 = __this->___purchaser;
-		if (!L_4)
+		RuntimeObject* L_5 = __this->___purchaser;
+		V_2 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_5) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_6 = V_2;
+		if (!L_6)
 		{
-			goto IL_003d;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:432>
-		RuntimeObject** L_5 = (RuntimeObject**)(&__this->___purchaser);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = ___0_callback;
-		NullCheck((RuntimeObject*)(*L_5));
-		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(3, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_5), L_6);
+		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___purchaser);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = ___0_callback;
+		NullCheck((RuntimeObject*)(*L_7));
+		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(3, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_7), L_8);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:433>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_003d:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:436>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0051;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:437>
+		bool L_9 = V_1;
+		return L_9;
 	}
 }
-// Method Definition Index: 45769
+// Method Definition Index: 37826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBePurchased_m7535CF09A07D0CF158C86134394EB3BE733A50A9_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:445>
 		RuntimeObject* L_0 = __this->___purchaser;
 		if (!L_0)
 		{
-			goto IL_0017;
+			goto IL_0019;
 		}
 	}
 	{
 		bool L_1 = __this->___isOpenFromStart;
-		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		G_B3_0 = ((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_001a;
 	}
 
-IL_0017:
+IL_0019:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_001a:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:446>
+		bool L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 45770
+// Method Definition Index: 37827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorHavePurhcasePoint_mA9009EA178311503AEFC088A042D2D8235A2F3B2_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:450>
 		RuntimeObject* L_0 = __this->___purchaser;
-		return (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		goto IL_0012;
+	}
+
+IL_0012:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:451>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 45771
+// Method Definition Index: 37828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBeConstructed_m9837440A2A3BBB2F95F7FC0AC2263702A22F8765_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23660,12 +21655,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBeCon
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:455>
 		bool L_0 = __this->___isOpenFromStart;
 		if (L_0)
 		{
-			goto IL_0018;
+			goto IL_001a;
 		}
 	}
 	{
@@ -23673,15 +21670,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBeCon
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		G_B3_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		goto IL_001b;
 	}
 
-IL_0018:
+IL_001a:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_001b:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:456>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 45772
+// Method Definition Index: 37829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_UpdatePurchaseCostInEditor_mF82A294E544CA63A48C6190E3BA6CBC006F4C920_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23691,50 +21702,56 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_UpdatePurchase
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:460>
 		RuntimeObject* L_0 = __this->___purchaser;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0024;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:461>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___purchaser);
-		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_2 = __this->___cost;
-		NullCheck((RuntimeObject*)(*L_1));
-		InterfaceActionInvoker1< List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* >::Invoke(11, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_1), L_2);
+		RuntimeObject** L_2 = (RuntimeObject**)(&__this->___purchaser);
+		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_3 = __this->___cost;
+		NullCheck((RuntimeObject*)(*L_2));
+		InterfaceActionInvoker1< List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* >::Invoke(11, IPurchaser_tD5BCE859F3E29301ACEDC1FB7B58C3405ECB901D_il2cpp_TypeInfo_var, (RuntimeObject*)(*L_2), L_3);
 	}
 
-IL_0024:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:463>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = __this->___constructionPoint;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = __this->___constructionPoint;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_4)
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_5;
+		bool L_6 = V_1;
+		if (!L_6)
 		{
-			goto IL_0043;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:464>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = __this->___constructionPoint;
-		int32_t L_6;
-		L_6 = AbstractComplexBehavior_2_get_ConstructionHitsRequired_m27A1337D66D7FD65993D6A98409FAFE03F043E5A_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 32));
-		NullCheck(L_5);
-		ConstructionPointBehavior_UpdateCostInEditor_mA4793F1DC4082FDD956E028A010E456D6E623C41(L_5, L_6, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_7 = __this->___constructionPoint;
+		int32_t L_8;
+		L_8 = AbstractComplexBehavior_2_get_ConstructionHitsRequired_m27A1337D66D7FD65993D6A98409FAFE03F043E5A_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 32));
+		NullCheck(L_7);
+		ConstructionPointBehavior_UpdateCostInEditor_mA4793F1DC4082FDD956E028A010E456D6E623C41(L_7, L_8, NULL);
 	}
 
-IL_0043:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:465>
 		return;
 	}
 }
-// Method Definition Index: 45773
+// Method Definition Index: 37830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2__ctor_m9F62E74167B12C56A400BD48CC6FE0E3DB0F773B_gshared (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23750,7 +21767,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2__ctor_m9F62E74
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 45728
+// Method Definition Index: 37785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AbstractComplexBehavior_2_get_ID_m867650733F2DCF70F4A3EA2E414D4A442E56354E_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23759,7 +21776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AbstractComplexBehavior_2_get_ID_m8
 		return L_0;
 	}
 }
-// Method Definition Index: 45729
+// Method Definition Index: 37786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 AbstractComplexBehavior_2_get_Position_mA731CC13450DD615FCEEFE5BA75DACB7D0EEDA1E_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23773,7 +21790,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 45730
+// Method Definition Index: 37787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* AbstractComplexBehavior_2_get_Cost_m87F367F1A110F707536E84AE339F3A1CF7AC75B1_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23782,7 +21799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435F
 		return L_0;
 	}
 }
-// Method Definition Index: 45731
+// Method Definition Index: 37788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_Cost_mB585478A4BECEAE80C0F5AE019DDAFD0365D1558_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23792,7 +21809,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_Cost_mB585
 		return;
 	}
 }
-// Method Definition Index: 45732
+// Method Definition Index: 37789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_ConstructionHitsRequired_m7E15F075B1AF97B90F90B9640D4D2D5BD5824000_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23801,7 +21818,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_Constru
 		return L_0;
 	}
 }
-// Method Definition Index: 45733
+// Method Definition Index: 37790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_HitsMade_m6CABB1F826C0A3AFDE4E692E2FF857C66BCD3EFE_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23810,6 +21827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_HitsMad
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:35>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
@@ -23818,23 +21836,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_HitsMad
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (L_1)
 		{
-			goto IL_0010;
+			goto IL_0011;
 		}
 	}
 	{
-		return 0;
+		G_B3_0 = 0;
+		goto IL_001c;
 	}
 
-IL_0010:
+IL_0011:
 	{
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = ConstructionPointBehavior_get_HitsMade_m77DB39EE00680227DA8496EF68955E8D97C567FA(L_2, NULL);
-		return L_3;
+		G_B3_0 = L_3;
+	}
+
+IL_001c:
+	{
+		return G_B3_0;
 	}
 }
-// Method Definition Index: 45734
+// Method Definition Index: 37791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* AbstractComplexBehavior_2_get_CostLeft_m5929FB99C1DD26F091221BB0C628EA58D106767B_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	void* L_0 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
@@ -23845,7 +21869,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourcesList_t82E47F0A68F9E7554C6BD1CADE435F
 		return L_1;
 	}
 }
-// Method Definition Index: 45735
+// Method Definition Index: 37792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBePurchased_m1749619A8E12EE0E29AECBECE8460AE98048EC34_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23854,7 +21878,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBePurch
 		return L_0;
 	}
 }
-// Method Definition Index: 45736
+// Method Definition Index: 37793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBePurchased_m8718EEEA063CF7CFE0B9F6733764684F94B27E96_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23864,7 +21888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBePurch
 		return;
 	}
 }
-// Method Definition Index: 45737
+// Method Definition Index: 37794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBeConstructed_m1203C1E9862219F788F6D2B0842DEA6897E772E3_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23873,7 +21897,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBeConst
 		return L_0;
 	}
 }
-// Method Definition Index: 45738
+// Method Definition Index: 37795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBeConstructed_m891785D9DFEB4EBD2CB49AA3868FD8DF1B3D111D_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23883,7 +21907,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBeConst
 		return;
 	}
 }
-// Method Definition Index: 45739
+// Method Definition Index: 37796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_IsOpen_mA72BF2D3825559C6209D8E93D5FC9A0E5DC21FF5_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23892,7 +21916,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_IsOpen_mA7
 		return L_0;
 	}
 }
-// Method Definition Index: 45740
+// Method Definition Index: 37797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_IsOpen_mE8F568B9AEE86AF24F009722DAD034086F56C0A9_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23902,7 +21926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_IsOpen_mE8
 		return;
 	}
 }
-// Method Definition Index: 45741
+// Method Definition Index: 37798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Awake_m007A9F6F45A10BEF3D808854563FC9ACC92B693C_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23916,33 +21940,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Awake_m007A9F6
 	}
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
 	const uint32_t SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 4));
-	void* L_10 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
-	const Il2CppFullySharedGenericAny L_5 = alloca(SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2);
-	const Il2CppFullySharedGenericAny L_3 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	void* L_15 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	const Il2CppFullySharedGenericAny L_8 = alloca(SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2);
+	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:48>
 		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_0 = *(List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0019;
+			goto IL_0020;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:49>
-		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_1 = *(List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* L_2 = (ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F*)il2cpp_codegen_object_new(ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F_il2cpp_TypeInfo_var);
-		ResourcesList__ctor_m9803C37C5EC99F43AA2FC6A06D9E8129A3B5DA34(L_2, (RuntimeObject*)L_1, NULL);
-		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 3)))(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
+		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_2 = *(List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
+		ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* L_3 = (ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F*)il2cpp_codegen_object_new(ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F_il2cpp_TypeInfo_var);
+		ResourcesList__ctor_m9803C37C5EC99F43AA2FC6A06D9E8129A3B5DA34(L_3, (RuntimeObject*)L_2, NULL);
+		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 3)))(__this, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
 	}
 
-IL_0019:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:51>
-		il2cpp_codegen_memcpy(L_3, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_4 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_3);
-		if (L_4)
+		il2cpp_codegen_memcpy(L_4, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_5 = !il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_4);
+		bool L_6 = L_5;
+		V_1 = L_6;
+		bool L_7 = V_1;
+		if (!L_7)
 		{
-			goto IL_002d;
+			goto IL_0039;
 		}
 	}
 	{
@@ -23950,39 +21982,46 @@ IL_0019:
 		il2cpp_codegen_write_instance_field_data<bool>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4), (bool)1);
 	}
 
-IL_002d:
+IL_0039:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:55>
-		il2cpp_codegen_memcpy(L_5, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)), SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2);
-		bool L_6 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 4), L_5);
-		if (L_6)
+		il2cpp_codegen_memcpy(L_8, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)), SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2);
+		bool L_9 = !il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 4), L_8);
+		bool L_10 = L_9;
+		V_2 = L_10;
+		bool L_11 = V_2;
+		if (!L_11)
 		{
-			goto IL_0055;
+			goto IL_0069;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:57>
 		NullCheck((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)__this);
-		String_t* L_7;
-		L_7 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)__this, NULL);
-		String_t* L_8;
-		L_8 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralA6BA695E586FB26BAC07CBC581FC71B7F7152D16, L_7, _stringLiteralF8EB6DC1FF84C12CE5ED0B31C803114FF59731C8, NULL);
+		String_t* L_12;
+		L_12 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)__this, NULL);
+		String_t* L_13;
+		L_13 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralA6BA695E586FB26BAC07CBC581FC71B7F7152D16, L_12, _stringLiteralF8EB6DC1FF84C12CE5ED0B31C803114FF59731C8, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2((RuntimeObject*)L_8, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2((RuntimeObject*)L_13, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:58>
-		return;
+		goto IL_0081;
 	}
 
-IL_0055:
+IL_0069:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:61>
-		String_t* L_9 = *(String_t**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
-		ConstrainedActionInvoker1< String_t* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_10, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))), L_9);
+		String_t* L_14 = *(String_t**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),0));
+		ConstrainedActionInvoker1< String_t* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 5), L_15, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))), L_14);
+	}
+
+IL_0081:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 45742
+// Method Definition Index: 37799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeOrSubscribe_m178C926E099B0FF45BBE0EE957588867AAF59C63_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23991,46 +22030,58 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeOrSubscr
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:66>
 		bool L_0 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),11));
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0012;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:68>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_1 = ___0_callback;
-		if (!L_1)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
+		if (L_2)
 		{
-			goto IL_0029;
+			goto IL_0011;
 		}
 	}
 	{
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		NullCheck(L_2);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(L_2, NULL);
-		return;
+		goto IL_0018;
 	}
 
-IL_0012:
+IL_0011:
+	{
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
+		NullCheck(L_3);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(L_3, NULL);
+	}
+
+IL_0018:
+	{
+		goto IL_0034;
+	}
+
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:72>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = *(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),12));
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
-		Delegate_t* L_5;
-		L_5 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00((Delegate_t*)L_3, (Delegate_t*)L_4, NULL);
-		il2cpp_codegen_write_instance_field_data<SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),12), ((SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)CastclassSealed((RuntimeObject*)L_5, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var)));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = *(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),12));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_5 = ___0_callback;
+		Delegate_t* L_6;
+		L_6 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00((Delegate_t*)L_4, (Delegate_t*)L_5, NULL);
+		il2cpp_codegen_write_instance_field_data<SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),12), ((SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)CastclassSealed((RuntimeObject*)L_6, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var)));
 	}
 
-IL_0029:
+IL_0034:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 45743
+// Method Definition Index: 37800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeInitialiseCallback_m54E1FE6F087B19E8A1C000B05AD2B39ABAED1136_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
@@ -24044,21 +22095,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InvokeInitiali
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_0013;
+			goto IL_0014;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0018;
+		goto IL_001a;
 	}
 
-IL_0013:
+IL_0014:
 	{
 		NullCheck(G_B2_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B2_0, NULL);
 	}
 
-IL_0018:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:81>
 		il2cpp_codegen_write_instance_field_data<SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),12), (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)NULL);
@@ -24066,7 +22117,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 45744
+// Method Definition Index: 37801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_LookUpIsOpen_m17D800FE6B67448E62F94F602E04C5B6441A356B_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24076,140 +22127,167 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_LookUpIsOpen_m
 		s_Il2CppMethodInitialized = true;
 	}
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_9 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-	const Il2CppFullySharedGenericAny L_7 = L_2;
+	void* L_11 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	const Il2CppFullySharedGenericAny L_3 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	const Il2CppFullySharedGenericAny L_9 = L_3;
 	bool V_0 = false;
-	int32_t G_B9_0 = 0;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
+	int32_t G_B6_0 = 0;
 	int32_t G_B11_0 = 0;
-	int32_t G_B10_0 = 0;
-	int32_t G_B12_0 = 0;
-	int32_t G_B12_1 = 0;
+	int32_t G_B14_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:86>
 		bool L_0 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),11));
-		if (!L_0)
+		V_2 = L_0;
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_000f;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:86>
-		bool L_1;
-		L_1 = ((  bool (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
-		return L_1;
+		bool L_2;
+		L_2 = ((  bool (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
+		V_3 = L_2;
+		goto IL_009d;
 	}
 
-IL_000f:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:88>
-		il2cpp_codegen_memcpy(L_2, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_3 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_2);
-		if (L_3)
-		{
-			goto IL_002a;
-		}
-	}
-	{
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_5;
-		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_5)
+		il2cpp_codegen_memcpy(L_3, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_4 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_3);
+		if (L_4)
 		{
 			goto IL_0032;
 		}
 	}
-
-IL_002a:
 	{
-		bool L_6 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		if (!L_6)
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_6)
 		{
-			goto IL_0034;
+			goto IL_003a;
 		}
 	}
 
 IL_0032:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:88>
-		return (bool)1;
+		bool L_7 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
+		G_B6_0 = ((int32_t)(L_7));
+		goto IL_003b;
 	}
 
-IL_0034:
+IL_003a:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:90>
-		il2cpp_codegen_memcpy(L_7, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_8 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_7);
+		G_B6_0 = 1;
+	}
+
+IL_003b:
+	{
+		V_4 = (bool)G_B6_0;
+		bool L_8 = V_4;
 		if (!L_8)
 		{
-			goto IL_0058;
+			goto IL_0045;
 		}
 	}
 	{
-		bool L_10;
-		L_10 = ConstrainedFuncInvoker1< bool, RuntimeObject* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 7), L_9, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (RuntimeObject*)__this);
-		G_B9_0 = ((((int32_t)L_10) == ((int32_t)0))? 1 : 0);
-		goto IL_0059;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:88>
+		V_3 = (bool)1;
+		goto IL_009d;
 	}
 
-IL_0058:
+IL_0045:
 	{
-		G_B9_0 = 0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:90>
+		il2cpp_codegen_memcpy(L_9, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_10 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_9);
+		if (!L_10)
+		{
+			goto IL_0069;
+		}
 	}
-
-IL_0059:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:91>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_11 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_12;
-		L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_12)
-		{
-			G_B11_0 = G_B9_0;
-			goto IL_0078;
-		}
-		G_B10_0 = G_B9_0;
+		L_12 = ConstrainedFuncInvoker1< bool, RuntimeObject* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 7), L_11, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (RuntimeObject*)__this);
+		G_B11_0 = ((((int32_t)L_12) == ((int32_t)0))? 1 : 0);
+		goto IL_006a;
 	}
+
+IL_0069:
 	{
+		G_B11_0 = 0;
+	}
+
+IL_006a:
+	{
+		V_0 = (bool)G_B11_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:91>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_13 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_13);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_14;
-		L_14 = ConstructionPointBehavior_LookUpConstructed_m6671D1087487F28233C44D75DF7A968DE1E416DF(L_13, (RuntimeObject*)__this, NULL);
-		G_B12_0 = ((((int32_t)L_14) == ((int32_t)0))? 1 : 0);
-		G_B12_1 = G_B10_0;
-		goto IL_0079;
-	}
-
-IL_0078:
-	{
-		G_B12_0 = 0;
-		G_B12_1 = G_B11_0;
-	}
-
-IL_0079:
-	{
-		V_0 = (bool)G_B12_0;
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:92>
-		bool L_15 = V_0;
-		if (!((int32_t)(G_B12_1|(int32_t)L_15)))
+		L_14 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_14)
 		{
-			goto IL_0080;
+			goto IL_008a;
+		}
+	}
+	{
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_15 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_15);
+		bool L_16;
+		L_16 = ConstructionPointBehavior_LookUpConstructed_m6671D1087487F28233C44D75DF7A968DE1E416DF(L_15, (RuntimeObject*)__this, NULL);
+		G_B14_0 = ((((int32_t)L_16) == ((int32_t)0))? 1 : 0);
+		goto IL_008b;
+	}
+
+IL_008a:
+	{
+		G_B14_0 = 0;
+	}
+
+IL_008b:
+	{
+		V_1 = (bool)G_B14_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:92>
+		bool L_17 = V_0;
+		bool L_18 = V_1;
+		V_5 = (bool)((int32_t)((int32_t)L_17|(int32_t)L_18));
+		bool L_19 = V_5;
+		if (!L_19)
+		{
+			goto IL_0099;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:92>
-		return (bool)0;
+		V_3 = (bool)0;
+		goto IL_009d;
 	}
 
-IL_0080:
+IL_0099:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:94>
-		return (bool)1;
+		V_3 = (bool)1;
+		goto IL_009d;
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:95>
+		bool L_20 = V_3;
+		return L_20;
 	}
 }
-// Method Definition Index: 45745
+// Method Definition Index: 37802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Init_m1EE9F229E8AECB57B1F41C8A94B74F93C7E3D521_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24219,109 +22297,130 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Init_m1EE9F229
 		s_Il2CppMethodInitialized = true;
 	}
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-	const Il2CppFullySharedGenericAny L_7 = L_1;
+	void* L_6 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	const Il2CppFullySharedGenericAny L_11 = L_2;
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:99>
 		bool L_0 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_005c;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:101>
+		il2cpp_codegen_memcpy(L_2, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_3 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_2);
+		bool L_4 = L_3;
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:102>
+		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 8), L_6, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+	}
+
+IL_0030:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:104>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_7 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_2 = L_8;
+		bool L_9 = V_2;
+		if (!L_9)
 		{
 			goto IL_004c;
 		}
 	}
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:101>
-		il2cpp_codegen_memcpy(L_1, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_2 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_1);
-		if (!L_2)
-		{
-			goto IL_0026;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:102>
-		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 8), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-	}
-
-IL_0026:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:104>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_5;
-		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_5)
-		{
-			goto IL_003f;
-		}
-	}
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:105>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_6 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_6);
-		ConstructionPointBehavior_Destroy_m8BE85D67047A78815F1D033ADA05326CAEE69DD3(L_6, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_10 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_10);
+		ConstructionPointBehavior_Destroy_m8BE85D67047A78815F1D033ADA05326CAEE69DD3(L_10, NULL);
 	}
 
-IL_003f:
+IL_004c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:107>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:109>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:111>
-		return;
+		goto IL_00a6;
 	}
 
-IL_004c:
+IL_005c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:114>
-		il2cpp_codegen_memcpy(L_7, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_8 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_7);
-		if (!L_8)
+		il2cpp_codegen_memcpy(L_11, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_12 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_11);
+		bool L_13 = L_12;
+		V_3 = L_13;
+		bool L_14 = V_3;
+		if (!L_14)
 		{
-			goto IL_0061;
+			goto IL_0079;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:116>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 11)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
-		goto IL_007d;
+		goto IL_009f;
 	}
 
-IL_0061:
+IL_0079:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:118>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_9 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_15 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_10;
-		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_10)
+		bool L_16;
+		L_16 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_4 = L_16;
+		bool L_17 = V_4;
+		if (!L_17)
 		{
-			goto IL_0077;
+			goto IL_0096;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:120>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 12)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		goto IL_007d;
+		goto IL_009f;
 	}
 
-IL_0077:
+IL_0096:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:124>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
 	}
 
-IL_007d:
+IL_009f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:127>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
+	}
+
+IL_00a6:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:128>
 		return;
 	}
 }
-// Method Definition Index: 45746
+// Method Definition Index: 37803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_PurchaserInit_m1318345636EEF8EFCB570717E945CACBF2171D99_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24331,76 +22430,103 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_PurchaserInit_
 		s_Il2CppMethodInitialized = true;
 	}
 	void* L_0 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:132>
 		bool L_1;
 		L_1 = ConstrainedFuncInvoker1< bool, RuntimeObject* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 13), L_0, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (RuntimeObject*)__this);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0030;
+			goto IL_0042;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:134>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0029;
+			goto IL_0036;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:136>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 12)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		return;
+		goto IL_003f;
 	}
 
-IL_0029:
+IL_0036:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:140>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		return;
 	}
 
-IL_0030:
+IL_003f:
+	{
+		goto IL_004b;
+	}
+
+IL_0042:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:145>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 14)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+	}
+
+IL_004b:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:148>
+		goto IL_004d;
+	}
+
+IL_004d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:149>
 		return;
 	}
 }
-// Method Definition Index: 45747
+// Method Definition Index: 37804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_ConstructionInit_mEC247E495423D42DD9ED1FF3CAB7C9F69FD2F7DA_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:153>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_0, (RuntimeObject*)__this, NULL);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0015;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:155>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		return;
+		goto IL_0028;
 	}
 
-IL_0015:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:159>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 15)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 15));
+	}
+
+IL_0028:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:161>
 		return;
 	}
 }
-// Method Definition Index: 45748
+// Method Definition Index: 37805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitOpen_mF0DDBF8016EDFBE1BE206862B5978D3FBD8A1B9B_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	void* L_0 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
@@ -24417,7 +22543,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitOpen_mF0DD
 		return;
 	}
 }
-// Method Definition Index: 45749
+// Method Definition Index: 37806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotConstructed_m263BA1E9700884CED79CD969124AD0CADBA4CCCF_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	void* L_1 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
@@ -24436,7 +22562,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotConstru
 		return;
 	}
 }
-// Method Definition Index: 45750
+// Method Definition Index: 37807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotPurchased_m0FB22D2A49DEAB04B71037DB410BF3387051B25B_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24445,7 +22571,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotPurchas
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	void* L_4 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:185>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
@@ -24456,27 +22583,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitNotPurchas
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0027;
+			goto IL_002d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:189>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_2);
-		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_2, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_3);
+		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_3, NULL);
 	}
 
-IL_0027:
+IL_002d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:191>
-		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 20), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
+		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 20), L_4, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:192>
 		return;
 	}
 }
-// Method Definition Index: 45751
+// Method Definition Index: 37808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Purchase_m12841DBC756BA7B1EB0926A8E3300C6D393FA8F7_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24486,7 +22615,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Purchase_m1284
 		s_Il2CppMethodInitialized = true;
 	}
 	void* L_0 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_6 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	void* L_7 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:198>
 		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 8), L_0, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
@@ -24497,27 +22627,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Purchase_m1284
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0046;
+			goto IL_0050;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:203>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 17)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:204>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_3);
-		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_3, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:205>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		NullCheck(L_4);
-		bool L_5;
-		L_5 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_4, (RuntimeObject*)__this, NULL);
-		return;
+		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_4, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:205>
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_5);
+		bool L_6;
+		L_6 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_5, (RuntimeObject*)__this, NULL);
+		goto IL_007c;
 	}
 
-IL_0046:
+IL_0050:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:209>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)))(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
@@ -24526,17 +22658,22 @@ IL_0046:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:211>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 19)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:212>
-		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 21), L_6, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
+		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 21), L_7, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
+	}
+
+IL_007c:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:214>
 		return;
 	}
 }
-// Method Definition Index: 45752
+// Method Definition Index: 37809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnablePurchase_mB48D3B6F508E4F69DE0A49B0B6860571248E77CB_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_4 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_5 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:218>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
@@ -24546,74 +22683,83 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnablePurchase
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:219>
 		bool L_3;
 		L_3 = ((  bool (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 22)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
-		if (!L_3)
+		V_0 = L_3;
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_002d;
+			goto IL_0032;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:220>
-		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 23), L_4, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 23), L_5, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
 	}
 
-IL_002d:
+IL_0032:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:221>
 		return;
 	}
 }
-// Method Definition Index: 45753
+// Method Definition Index: 37810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisablePurchase_mB77D07D4581B4F90D40748701F9F556F6EA42F36_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_2 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_4 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:225>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)))(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:226>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
-		if (!L_1)
+		bool L_2 = L_1;
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0025;
+			goto IL_002d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:227>
-		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 24), L_2, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
+		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 24), L_4, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
 	}
 
-IL_0025:
+IL_002d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:228>
 		return;
 	}
 }
-// Method Definition Index: 45754
+// Method Definition Index: 37811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_Construct_m3D72A82A7112575EBA69A743FEDDB6CD58F8034A_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
-	void* L_2 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:236>
 		bool L_0;
 		L_0 = ((  bool (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 25)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 25));
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:236>
-		return;
+		goto IL_0046;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:238>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_1 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_1);
-		ConstructionPointBehavior_Complete_mAF44A2BA2863C3C463C269082ECA6999BD026166(L_1, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_2);
+		ConstructionPointBehavior_Complete_mAF44A2BA2863C3C463C269082ECA6999BD026166(L_2, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:240>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)))(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:241>
@@ -24621,12 +22767,16 @@ IL_0009:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:242>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 19)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:244>
-		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 21), L_2, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
+		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 21), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
+	}
+
+IL_0046:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:245>
 		return;
 	}
 }
-// Method Definition Index: 45755
+// Method Definition Index: 37812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitialiseReconstruction_m04CCDEED10050F52A7EE52F5B76EFC03260FD53C_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, bool ___0_resetProgress, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24636,29 +22786,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitialiseReco
 		s_Il2CppMethodInitialized = true;
 	}
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_6 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_11 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	void* L_26 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
-	const Il2CppFullySharedGenericAny L_1 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-	const Il2CppFullySharedGenericAny L_3 = L_1;
-	const Il2CppFullySharedGenericAny L_9 = L_1;
-	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	void* L_7 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_12 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_30 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 4)));
+	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	const Il2CppFullySharedGenericAny L_4 = L_2;
+	const Il2CppFullySharedGenericAny L_10 = L_2;
+	const Il2CppFullySharedGenericAny L_5 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 	bool V_0 = false;
-	Il2CppFullySharedGenericAny V_1 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-	memset(V_1, 0, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-	int32_t V_2 = 0;
+	bool V_1 = false;
+	bool V_2 = false;
+	Il2CppFullySharedGenericAny V_3 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	memset(V_3, 0, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	bool V_6 = false;
 	Il2CppFullySharedGenericAny* G_B4_0 = NULL;
 	Il2CppFullySharedGenericAny* G_B2_0 = NULL;
 	Il2CppFullySharedGenericAny G_B3_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 	memset(G_B3_0, 0, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 	ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* G_B7_0 = NULL;
 	ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* G_B6_0 = NULL;
-	int32_t G_B11_0 = 0;
-	int32_t G_B14_0 = 0;
 	int32_t G_B12_0 = 0;
-	int32_t G_B13_0 = 0;
-	int32_t G_B15_0 = 0;
-	int32_t G_B15_1 = 0;
+	int32_t G_B16_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:249>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 19)))(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
@@ -24668,206 +22818,224 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_InitialiseReco
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 17)))(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:253>
 		bool L_0 = ___0_resetProgress;
-		if (!L_0)
+		V_2 = L_0;
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_005f;
+			goto IL_0069;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:255>
-		il2cpp_codegen_initobj((Il2CppFullySharedGenericAny*)V_1, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		il2cpp_codegen_memcpy(L_1, V_1, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_2 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_1);
-		if (L_2)
+		il2cpp_codegen_initobj((Il2CppFullySharedGenericAny*)V_3, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		il2cpp_codegen_memcpy(L_2, V_3, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_3 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_2);
+		if (L_3)
 		{
 			G_B4_0 = ((Il2CppFullySharedGenericAny*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
-			goto IL_0041;
+			goto IL_0048;
 		}
 		G_B2_0 = ((Il2CppFullySharedGenericAny*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))));
 	}
 	{
-		il2cpp_codegen_memcpy(L_3, G_B2_0, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		il2cpp_codegen_memcpy(V_1, L_3, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		il2cpp_codegen_memcpy(L_4, V_1, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_5 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_4);
-		if (L_5)
+		il2cpp_codegen_memcpy(L_4, G_B2_0, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		il2cpp_codegen_memcpy(V_3, L_4, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		il2cpp_codegen_memcpy(L_5, V_3, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_6 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_5);
+		if (L_6)
 		{
-			G_B4_0 = ((Il2CppFullySharedGenericAny*)(Il2CppFullySharedGenericAny*)V_1);
-			goto IL_0041;
+			G_B4_0 = ((Il2CppFullySharedGenericAny*)(Il2CppFullySharedGenericAny*)V_3);
+			goto IL_0048;
 		}
-		il2cpp_codegen_memcpy(G_B3_0, (Il2CppFullySharedGenericAny*)V_1, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		il2cpp_codegen_memcpy(G_B3_0, (Il2CppFullySharedGenericAny*)V_3, SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 	}
 	{
-		goto IL_004d;
+		goto IL_0055;
 	}
 
-IL_0041:
+IL_0048:
 	{
-		ConstrainedActionInvoker1< RuntimeObject* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 26), L_6, (void*)G_B4_0, (RuntimeObject*)__this);
+		ConstrainedActionInvoker1< RuntimeObject* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 26), L_7, (void*)G_B4_0, (RuntimeObject*)__this);
 	}
 
-IL_004d:
+IL_0055:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:256>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_7 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_8 = L_7;
-		if (L_8)
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_8 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_9 = L_8;
+		if (L_9)
 		{
-			G_B7_0 = L_8;
-			goto IL_0059;
+			G_B7_0 = L_9;
+			goto IL_0061;
 		}
-		G_B6_0 = L_8;
+		G_B6_0 = L_9;
 	}
 	{
-		goto IL_005f;
+		goto IL_0068;
 	}
 
-IL_0059:
+IL_0061:
 	{
 		NullCheck(G_B7_0);
 		ConstructionPointBehavior_ResetForReconstruction_mC9BC1D15D8FEA9F62BCD2FFB0E9065198189C8F2(G_B7_0, (RuntimeObject*)__this, NULL);
 	}
 
-IL_005f:
+IL_0068:
+	{
+	}
+
+IL_0069:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:259>
-		il2cpp_codegen_memcpy(L_9, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_10 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_9);
-		if (!L_10)
+		il2cpp_codegen_memcpy(L_10, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_11 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_10);
+		if (!L_11)
 		{
-			goto IL_0080;
+			goto IL_008a;
 		}
 	}
 	{
-		bool L_12;
-		L_12 = ConstrainedFuncInvoker1< bool, RuntimeObject* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 13), L_11, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (RuntimeObject*)__this);
-		G_B11_0 = ((int32_t)(L_12));
-		goto IL_0081;
+		bool L_13;
+		L_13 = ConstrainedFuncInvoker1< bool, RuntimeObject* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 13), L_12, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), (RuntimeObject*)__this);
+		G_B12_0 = ((int32_t)(L_13));
+		goto IL_008b;
 	}
 
-IL_0080:
+IL_008a:
 	{
-		G_B11_0 = 0;
+		G_B12_0 = 0;
 	}
 
-IL_0081:
+IL_008b:
 	{
+		V_0 = (bool)G_B12_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:260>
-		int32_t L_13 = G_B11_0;
-		if (L_13)
+		bool L_14 = V_0;
+		if (L_14)
 		{
-			G_B14_0 = L_13;
-			goto IL_00a0;
+			goto IL_00ab;
 		}
-		G_B12_0 = L_13;
 	}
 	{
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_14 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_15 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_15;
-		L_15 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_15)
+		bool L_16;
+		L_16 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_16)
 		{
-			G_B14_0 = G_B12_0;
-			goto IL_00a0;
+			goto IL_00ab;
 		}
-		G_B13_0 = G_B12_0;
 	}
 	{
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_16 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_16);
-		bool L_17;
-		L_17 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_16, (RuntimeObject*)__this, NULL);
-		G_B15_0 = ((int32_t)(L_17));
-		G_B15_1 = G_B13_0;
-		goto IL_00a1;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_17 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_17);
+		bool L_18;
+		L_18 = ConstructionPointBehavior_Init_m362DA0C0CB70FA5E5B33A787476844CD01454010(L_17, (RuntimeObject*)__this, NULL);
+		G_B16_0 = ((int32_t)(L_18));
+		goto IL_00ac;
 	}
 
-IL_00a0:
+IL_00ab:
 	{
-		G_B15_0 = 0;
-		G_B15_1 = G_B14_0;
+		G_B16_0 = 0;
 	}
 
-IL_00a1:
+IL_00ac:
 	{
-		V_0 = (bool)G_B15_0;
+		V_1 = (bool)G_B16_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:262>
-		bool L_18 = V_0;
-		int32_t L_19;
-		L_19 = CombatSystemLogic_GetRebuildStage_m3D3314477E1FE7F8AA6885714846786D8954BD16((bool)G_B15_1, L_18, NULL);
-		V_2 = L_19;
-		int32_t L_20 = V_2;
-		if (!L_20)
+		bool L_19 = V_0;
+		bool L_20 = V_1;
+		int32_t L_21;
+		L_21 = CombatSystemLogic_GetRebuildStage_m3D3314477E1FE7F8AA6885714846786D8954BD16(L_19, L_20, NULL);
+		V_5 = L_21;
+		int32_t L_22 = V_5;
+		V_4 = L_22;
+		int32_t L_23 = V_4;
+		if (!L_23)
 		{
-			goto IL_00b2;
+			goto IL_00c7;
 		}
 	}
 	{
-		int32_t L_21 = V_2;
-		if ((((int32_t)L_21) == ((int32_t)1)))
-		{
-			goto IL_00d3;
-		}
-	}
-	{
-		goto IL_00e6;
+		goto IL_00c0;
 	}
 
-IL_00b2:
+IL_00c0:
+	{
+		int32_t L_24 = V_4;
+		if ((((int32_t)L_24) == ((int32_t)1)))
+		{
+			goto IL_00ef;
+		}
+	}
+	{
+		goto IL_0105;
+	}
+
+IL_00c7:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:265>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:267>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_22 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_25 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_23;
-		L_23 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_22, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_23)
+		bool L_26;
+		L_26 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_25, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_6 = L_26;
+		bool L_27 = V_6;
+		if (!L_27)
 		{
-			goto IL_00fe;
+			goto IL_00ed;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:268>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_24 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_24);
-		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_24, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:269>
-		return;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_28 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_28);
+		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_28, NULL);
 	}
 
-IL_00d3:
+IL_00ed:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:269>
+		goto IL_0121;
+	}
+
+IL_00ef:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:272>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 17)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:273>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_25 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_25);
-		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_25, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_29 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_29);
+		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_29, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:274>
-		return;
+		goto IL_0121;
 	}
 
-IL_00e6:
+IL_0105:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:277>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 19)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:278>
-		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 21), L_26, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
+		ConstrainedActionInvoker0::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 4), il2cpp_rgctx_method(method->klass->rgctx_data, 21), L_30, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)))));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:279>
+		goto IL_0121;
 	}
 
-IL_00fe:
+IL_0121:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:281>
 		return;
 	}
 }
-// Method Definition Index: 45756
+// Method Definition Index: 37813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnableConstructing_m7750273923AA2FB3F8144B59AA0131D4640F48BC_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 4));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2);
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:285>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1)), SizeOf_T_t8589556E5491D9AF9B398E10DA92A398A41F25A2);
@@ -24877,25 +23045,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_EnableConstruc
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:286>
 		bool L_3;
 		L_3 = ((  bool (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 25)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 25));
-		if (!L_3)
+		V_0 = L_3;
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_0027;
+			goto IL_002c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:287>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_4);
-		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_4, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_5 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_5);
+		ConstructionPointBehavior_Enable_m4C30A331E2C6302925159FF4D368DA0DC814E7F2(L_5, NULL);
 	}
 
-IL_0027:
+IL_002c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:288>
 		return;
 	}
 }
-// Method Definition Index: 45757
+// Method Definition Index: 37814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisableCounstructing_m398CC977726499BB9AC1A8B5CF31067605E28C14_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24904,6 +23074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisableCounstr
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:292>
 		((  void (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 17)))(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 17));
@@ -24912,25 +23083,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_DisableCounstr
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0020;
+			goto IL_0025;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:294>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_2);
-		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_2, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_3);
+		ConstructionPointBehavior_Disable_m5BB63C5B3D308782366CDC96F69FD70FC64C66E7(L_3, NULL);
 	}
 
-IL_0020:
+IL_0025:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:295>
 		return;
 	}
 }
-// Method Definition Index: 45758
+// Method Definition Index: 37815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* AbstractComplexBehavior_2_GetConstrutionIcon_m99C8FDF9687523946AE9AE3AC3E9C46A6FCB936D_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24939,149 +23112,218 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:299>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001a;
+			goto IL_0020;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:301>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		NullCheck(L_2);
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_3;
-		L_3 = ConstructionPointBehavior_GetConstructionIcon_m4EE8CB3615A1D342E94147E3E4D46ADD70AA373D(L_2, NULL);
-		return L_3;
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		NullCheck(L_3);
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_4;
+		L_4 = ConstructionPointBehavior_GetConstructionIcon_m4EE8CB3615A1D342E94147E3E4D46ADD70AA373D(L_3, NULL);
+		V_1 = L_4;
+		goto IL_0024;
 	}
 
-IL_001a:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:304>
-		return (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL;
+		V_1 = (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*)NULL;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:305>
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45759
+// Method Definition Index: 37816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnPurchased_m844049A8FE225DD900E9BB51F06955ECAE943D9D_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_5 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:313>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
-		if (!L_1)
+		bool L_2 = L_1;
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:315>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 27), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_2);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 27), L_5, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_4);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:317>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:320>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:321>
+		bool L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 45760
+// Method Definition Index: 37817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnPurchased_m2CDD78831ED36D87E945106DCE996370695E4AEA_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_5 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:325>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
-		if (!L_1)
+		bool L_2 = L_1;
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:327>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 28), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_2);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 28), L_5, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_4);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:329>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:332>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:333>
+		bool L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 45761
+// Method Definition Index: 37818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnResourcePlaced_m2E455F710F2BB18D2621EA759DAB150AB405F8F0_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_5 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:337>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
-		if (!L_1)
+		bool L_2 = L_1;
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:339>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 29), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_2);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 29), L_5, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_4);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:341>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:344>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:345>
+		bool L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 45762
+// Method Definition Index: 37819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnResourcePlaced_m5798A36B605BF1B2E55284ECDE2514BE235968CD_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_5 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:349>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
-		if (!L_1)
+		bool L_2 = L_1;
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0021;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:351>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
-		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_2);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 30), L_5, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_4);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:353>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_002f;
 	}
 
-IL_0021:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:356>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002f;
+	}
+
+IL_002f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:357>
+		bool L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 45763
+// Method Definition Index: 37820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnConstructed_mF2B77A8A73CB91D8D8CC6C2ADDABD2E8550AF25C_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25090,34 +23332,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnCon
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:361>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:363>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:365>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:368>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:369>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45764
+// Method Definition Index: 37821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnConstructed_mCBE1411DA5EC4D211D843B8031085813646F0E38_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25126,34 +23381,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:373>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:375>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:377>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:380>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:381>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45765
+// Method Definition Index: 37822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnGotHit_mA6791A3503B8D7E8F43245AF098DEEF6AF3441B2_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25162,34 +23430,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnGot
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:385>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:387>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_add_OnGotHit_m95E3BC010594A79614B1FD88AA73AA4E92A05D23(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_add_OnGotHit_m95E3BC010594A79614B1FD88AA73AA4E92A05D23(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:389>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:392>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:393>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45766
+// Method Definition Index: 37823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnGotHit_m8EA726E5D2025BD93BD987AE59C4EC7B60E06A2A_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25198,34 +23479,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnG
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:397>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:399>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_remove_OnGotHit_m71CA7A4381DF3614E9F4386AAC2AB46820430719(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_remove_OnGotHit_m71CA7A4381DF3614E9F4386AAC2AB46820430719(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:401>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0027;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:404>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:405>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 45767
+// Method Definition Index: 37824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnFullyUnlocked_m3BBE9ED7A04E46F001AC962C0DE52B261FFE61D4_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25235,54 +23529,72 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_SubscribeOnFul
 		s_Il2CppMethodInitialized = true;
 	}
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_7 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	void* L_10 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	const Il2CppFullySharedGenericAny L_5 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:409>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:411>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_add_OnConstructed_mE3E59BF60F040530BE382BDAFE96B6F7BA94D408(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:412>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:414>
-		il2cpp_codegen_memcpy(L_4, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_5 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_4);
-		if (!L_5)
+		il2cpp_codegen_memcpy(L_5, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_6 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_5);
+		bool L_7 = L_6;
+		V_2 = L_7;
+		bool L_8 = V_2;
+		if (!L_8)
 		{
-			goto IL_003d;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:416>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = ___0_callback;
-		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 27), L_7, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_6);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_9 = ___0_callback;
+		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 27), L_10, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_9);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:417>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_003d:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:420>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0051;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:421>
+		bool L_11 = V_1;
+		return L_11;
 	}
 }
-// Method Definition Index: 45768
+// Method Definition Index: 37825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnFullyUnlocked_m4AEFCF5594EED88B3C9A5094AA418383D2A4E876_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25292,91 +23604,134 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_UnsubscribeOnF
 		s_Il2CppMethodInitialized = true;
 	}
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_7 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
-	const Il2CppFullySharedGenericAny L_4 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	void* L_10 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	const Il2CppFullySharedGenericAny L_5 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:425>
 		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_0 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001c;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:427>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_2 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___0_callback;
-		NullCheck(L_2);
-		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_2, L_3, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_3 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_4 = ___0_callback;
+		NullCheck(L_3);
+		ConstructionPointBehavior_remove_OnConstructed_m0B0D398E943EDA98E4E762000A1201669B819AF1(L_3, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:428>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_001c:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:430>
-		il2cpp_codegen_memcpy(L_4, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
-		bool L_5 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_4);
-		if (!L_5)
+		il2cpp_codegen_memcpy(L_5, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+		bool L_6 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_5);
+		bool L_7 = L_6;
+		V_2 = L_7;
+		bool L_8 = V_2;
+		if (!L_8)
 		{
-			goto IL_003d;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:432>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = ___0_callback;
-		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 28), L_7, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_6);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_9 = ___0_callback;
+		ConstrainedActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 28), L_10, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_9);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:433>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0051;
 	}
 
-IL_003d:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:436>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0051;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:437>
+		bool L_11 = V_1;
+		return L_11;
 	}
 }
-// Method Definition Index: 45769
+// Method Definition Index: 37826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBePurchased_mE8C4CDEEF6971E5A78B8FDA074DEB5849D236253_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:445>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
 		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0019;
 		}
 	}
 	{
 		bool L_2 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		G_B3_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		goto IL_001a;
 	}
 
-IL_0017:
+IL_0019:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_001a:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_001d;
+	}
+
+IL_001d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:446>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 45770
+// Method Definition Index: 37827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorHavePurhcasePoint_mE08867B1178E81A35C6C75B65A4E2B24DFF2E823_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:450>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
 		bool L_2 = L_1;
-		return L_2;
+		V_0 = L_2;
+		goto IL_0012;
+	}
+
+IL_0012:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:451>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 45771
+// Method Definition Index: 37828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBeConstructed_m48B6C5E01A0992B8FA5A7B961FE84ACDA186C417_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25385,12 +23740,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBeCon
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:455>
 		bool L_0 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
 		if (L_0)
 		{
-			goto IL_0018;
+			goto IL_001a;
 		}
 	}
 	{
@@ -25398,15 +23755,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_EditorCanBeCon
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		G_B3_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		goto IL_001b;
 	}
 
-IL_0018:
+IL_001a:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_001b:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:456>
+		bool L_3 = V_0;
+		return L_3;
 	}
 }
-// Method Definition Index: 45772
+// Method Definition Index: 37829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_UpdatePurchaseCostInEditor_m7AF3933E2786865B2534ABBB0B88DD7187006B4F_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25416,51 +23787,58 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_UpdatePurchase
 		s_Il2CppMethodInitialized = true;
 	}
 	const uint32_t SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	void* L_3 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
+	void* L_5 = alloca(Il2CppFakeBoxBuffer::SizeNeededFor(il2cpp_rgctx_data(method->klass->rgctx_data, 1)));
 	const Il2CppFullySharedGenericAny L_0 = alloca(SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:460>
 		il2cpp_codegen_memcpy(L_0, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)), SizeOf_K_tA91130F1C7966E8AE99CD89B6E790238CEFB5F72);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1), L_0);
-		if (!L_1)
+		bool L_2 = L_1;
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0024;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:461>
-		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_2 = *(List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		ConstrainedActionInvoker1< List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 31), L_3, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_2);
+		List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* L_4 = *(List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
+		ConstrainedActionInvoker1< List_1_t23C6C1DD1194C9DCB4959B2EA6E206FAFDB6066E* >::Invoke(il2cpp_rgctx_data(method->klass->rgctx_data, 1), il2cpp_rgctx_method(method->klass->rgctx_data, 31), L_5, (void*)(((Il2CppFullySharedGenericAny*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),2)))), L_4);
 	}
 
-IL_0024:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:463>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_4 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_6 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_5;
-		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_5)
+		bool L_7;
+		L_7 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_7;
+		bool L_8 = V_1;
+		if (!L_8)
 		{
-			goto IL_0043;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:464>
-		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_6 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
-		int32_t L_7;
-		L_7 = ((  int32_t (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 32)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 32));
-		NullCheck(L_6);
-		ConstructionPointBehavior_UpdateCostInEditor_mA4793F1DC4082FDD956E028A010E456D6E623C41(L_6, L_7, NULL);
+		ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3* L_9 = *(ConstructionPointBehavior_tF8246FAABE24BE0224B9AE3A5C745C21AD95B7B3**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),3));
+		int32_t L_10;
+		L_10 = ((  int32_t (*) (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 32)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 32));
+		NullCheck(L_9);
+		ConstructionPointBehavior_UpdateCostInEditor_mA4793F1DC4082FDD956E028A010E456D6E623C41(L_9, L_10, NULL);
 	}
 
-IL_0043:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/Buildings/Buildings/AbstractComplexBehavior.cs:465>
 		return;
 	}
 }
-// Method Definition Index: 45773
+// Method Definition Index: 37830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2__ctor_m402C7D9D75855701C8B91B6E314FAFE9FBDA7EBA_gshared (AbstractComplexBehavior_2_t9A01966DB1C0593D2CF0FEEB32532EBF129DD564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25476,7 +23854,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2__ctor_m402C7D9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48973
+// Method Definition Index: 41051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25485,7 +23863,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractStateMachine_1_get_CurrentSta
 		return L_0;
 	}
 }
-// Method Definition Index: 48974
+// Method Definition Index: 41052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_CurrentState_m2FAF12B22560BADFFADC79EE08E0A54755E7F069_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25495,7 +23873,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_CurrentState_
 		return;
 	}
 }
-// Method Definition Index: 48975
+// Method Definition Index: 41053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25504,7 +23882,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractStateMachine_1_get_IsPlaying_mE8
 		return L_0;
 	}
 }
-// Method Definition Index: 48976
+// Method Definition Index: 41054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_IsPlaying_mAECE7A3520F408BDCB3AFA94CFB0520951DA5E41_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -25514,16 +23892,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_IsPlaying_mAE
 		return;
 	}
 }
-// Method Definition Index: 48977
+// Method Definition Index: 41055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartMachine_m1BF810A08F508E9EE5747A24658976F9B4B06884_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:47>
 		bool L_0;
 		L_0 = AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0012;
 		}
 	}
 	{
@@ -25531,21 +23912,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartMachine_m1BF
 		AbstractStateMachine_1_StopMachine_m4B6B3CB790323DC026E1F14A95091DCFB4F03259(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
 	}
 
-IL_000e:
+IL_0012:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:50>
 		AbstractStateMachine_1_set_IsPlaying_mAECE7A3520F408BDCB3AFA94CFB0520951DA5E41_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:52>
-		int32_t L_1;
-		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(7, __this);
-		AbstractStateMachine_1_set_CurrentState_m2FAF12B22560BADFFADC79EE08E0A54755E7F069_inline(__this, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
+		int32_t L_2;
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(7, __this);
+		AbstractStateMachine_1_set_CurrentState_m2FAF12B22560BADFFADC79EE08E0A54755E7F069_inline(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:53>
 		AbstractStateMachine_1_StartState_m9EAA832590943CD878423A658CF271DD5B3CC425(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 48978
+// Method Definition Index: 41056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractStateMachine_1_ResolveInitialState_m900D2DDE3CF1ACC1F4E9A32E7FEC676C2C81D15E_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25554,7 +23935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AbstractStateMachine_1_ResolveInitial
 		return L_0;
 	}
 }
-// Method Definition Index: 48979
+// Method Definition Index: 41057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartState_m9EAA832590943CD878423A658CF271DD5B3CC425_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25564,6 +23945,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartState_m9EAA8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	RuntimeObject* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:63>
 		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_0 = __this->___states;
@@ -25574,20 +23956,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartState_m9EAA8
 		L_2 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		NullCheck(L_2);
 		RuntimeObject* L_3 = L_2->___state;
+		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:65>
-		RuntimeObject* L_4 = L_3;
+		RuntimeObject* L_4 = V_0;
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_5 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_5, (RuntimeObject*)__this, (intptr_t)((void*)il2cpp_rgctx_method(method->klass->rgctx_data, 12)), NULL);
 		NullCheck(L_4);
 		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(3, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4, L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:66>
-		NullCheck(L_4);
-		InterfaceActionInvoker0::Invoke(2, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4);
+		RuntimeObject* L_6 = V_0;
+		NullCheck(L_6);
+		InterfaceActionInvoker0::Invoke(2, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_6);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 48980
+// Method Definition Index: 41058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_EndState_mF831DA6DD2A460DB35CFDDBD9DAF5623ED8A15C7_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25597,6 +23981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_EndState_mF831DA6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	RuntimeObject* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:74>
 		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_0 = __this->___states;
@@ -25607,204 +23992,242 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_EndState_mF831DA6
 		L_2 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		NullCheck(L_2);
 		RuntimeObject* L_3 = L_2->___state;
+		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:76>
-		RuntimeObject* L_4 = L_3;
+		RuntimeObject* L_4 = V_0;
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_5 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_5, (RuntimeObject*)__this, (intptr_t)((void*)il2cpp_rgctx_method(method->klass->rgctx_data, 12)), NULL);
 		NullCheck(L_4);
 		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(4, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4, L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:77>
-		NullCheck(L_4);
-		InterfaceActionInvoker0::Invoke(1, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4);
+		RuntimeObject* L_6 = V_0;
+		NullCheck(L_6);
+		InterfaceActionInvoker0::Invoke(1, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_6);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 48981
+// Method Definition Index: 41059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StopMachine_m4B6B3CB790323DC026E1F14A95091DCFB4F03259_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:85>
 		bool L_0;
 		L_0 = AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:86>
-		return;
+		goto IL_001f;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:88>
 		AbstractStateMachine_1_set_IsPlaying_mAECE7A3520F408BDCB3AFA94CFB0520951DA5E41_inline(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:90>
 		AbstractStateMachine_1_EndState_mF831DA6DD2A460DB35CFDDBD9DAF5623ED8A15C7(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 13));
+	}
+
+IL_001f:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 48982
+// Method Definition Index: 41060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_TransitionTo_m771B54CDEE58EE6D5BE70D0BB5202101D509A62F_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, int32_t ___0_nextState, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:95>
 		bool L_0 = __this->___isTransitioning;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_001c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:97>
-		int32_t L_1 = ___0_nextState;
-		__this->___pendingState = L_1;
+		int32_t L_2 = ___0_nextState;
+		__this->___pendingState = L_2;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:98>
 		__this->___hasPendingTransition = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:100>
-		return;
+		goto IL_0060;
 	}
 
-IL_0017:
+IL_001c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:103>
 		__this->___isTransitioning = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:105>
 		AbstractStateMachine_1_EndState_mF831DA6DD2A460DB35CFDDBD9DAF5623ED8A15C7(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 13));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:107>
-		int32_t L_2 = ___0_nextState;
-		AbstractStateMachine_1_set_CurrentState_m2FAF12B22560BADFFADC79EE08E0A54755E7F069_inline(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
+		int32_t L_3 = ___0_nextState;
+		AbstractStateMachine_1_set_CurrentState_m2FAF12B22560BADFFADC79EE08E0A54755E7F069_inline(__this, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:109>
 		AbstractStateMachine_1_StartState_m9EAA832590943CD878423A658CF271DD5B3CC425(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:111>
 		__this->___isTransitioning = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:113>
-		bool L_3 = __this->___hasPendingTransition;
-		if (!L_3)
+		bool L_4 = __this->___hasPendingTransition;
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0053;
+			goto IL_0060;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:115>
 		__this->___hasPendingTransition = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:117>
-		int32_t L_4 = __this->___pendingState;
-		AbstractStateMachine_1_TransitionTo_m771B54CDEE58EE6D5BE70D0BB5202101D509A62F(__this, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		int32_t L_6 = __this->___pendingState;
+		AbstractStateMachine_1_TransitionTo_m771B54CDEE58EE6D5BE70D0BB5202101D509A62F(__this, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
 	}
 
-IL_0053:
+IL_0060:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 48983
+// Method Definition Index: 41061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_OnStateFinished_mEA8BEC893DAEA9AE86FE69AD5E90DBA8E8413BE8_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* V_0 = NULL;
-	int32_t V_1 = 0;
-	StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* V_2 = NULL;
-	int32_t V_3 = 0;
+	bool V_1 = false;
+	int32_t V_2 = 0;
+	StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* V_3 = NULL;
+	int32_t V_4 = 0;
+	bool V_5 = false;
+	bool V_6 = false;
+	int32_t G_B6_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:129>
 		bool L_0;
 		L_0 = AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_0)
+		V_1 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:130>
-		return;
+		goto IL_0073;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:132>
-		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_1 = __this->___states;
-		int32_t L_2;
-		L_2 = AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		NullCheck(L_1);
-		StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9* L_3;
-		L_3 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_1, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
-		NullCheck(L_3);
-		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_4 = L_3->___transitions;
-		V_0 = L_4;
+		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_2 = __this->___states;
+		int32_t L_3;
+		L_3 = AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
+		NullCheck(L_2);
+		StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9* L_4;
+		L_4 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_2, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
+		NullCheck(L_4);
+		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_5 = L_4->___transitions;
+		V_0 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
-		V_1 = 0;
-		goto IL_0050;
+		V_2 = 0;
+		goto IL_0064;
 	}
 
-IL_0024:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:136>
-		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_5 = V_0;
-		int32_t L_6 = V_1;
-		NullCheck(L_5);
-		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_7;
-		L_7 = List_1_get_Item_m4D2764620AC886FE47C8A554B46C3918CD4C1868(L_5, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
-		V_2 = L_7;
+		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_6 = V_0;
+		int32_t L_7 = V_2;
+		NullCheck(L_6);
+		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_8;
+		L_8 = List_1_get_Item_m4D2764620AC886FE47C8A554B46C3918CD4C1868(L_6, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
+		V_3 = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:137>
-		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_8 = V_2;
-		NullCheck(L_8);
-		int32_t L_9 = L_8->___transitionType;
-		if ((!(((uint32_t)L_9) == ((uint32_t)1))))
+		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_9 = V_3;
+		NullCheck(L_9);
+		int32_t L_10 = L_9->___transitionType;
+		if ((!(((uint32_t)L_10) == ((uint32_t)1))))
 		{
 			goto IL_004c;
 		}
 	}
 	{
-		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_10 = V_2;
-		NullCheck(L_10);
-		EvaluateDelegate_t9A91FFDDDDBFDD8290ED12E9AA37C214DF91C0B6* L_11;
-		L_11 = StateTransition_1_get_Evaluate_mA9931205F4D7643C3BD1BDA14BCF6015FEEDC544_inline(L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_11 = V_3;
 		NullCheck(L_11);
-		bool L_12;
-		L_12 = EvaluateDelegate_Invoke_m51899F11E847B208ECBB224651BB32CC52A7409E_inline(L_11, (&V_3), il2cpp_rgctx_method(method->klass->rgctx_data, 20));
-		if (!L_12)
-		{
-			goto IL_004c;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:139>
-		int32_t L_13 = V_3;
-		AbstractStateMachine_1_TransitionTo_m771B54CDEE58EE6D5BE70D0BB5202101D509A62F(__this, L_13, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:141>
-		return;
+		EvaluateDelegate_t9A91FFDDDDBFDD8290ED12E9AA37C214DF91C0B6* L_12;
+		L_12 = StateTransition_1_get_Evaluate_mA9931205F4D7643C3BD1BDA14BCF6015FEEDC544_inline(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+		NullCheck(L_12);
+		bool L_13;
+		L_13 = EvaluateDelegate_Invoke_m51899F11E847B208ECBB224651BB32CC52A7409E_inline(L_12, (&V_4), il2cpp_rgctx_method(method->klass->rgctx_data, 20));
+		G_B6_0 = ((int32_t)(L_13));
+		goto IL_004d;
 	}
 
 IL_004c:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
-		int32_t L_14 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		G_B6_0 = 0;
 	}
 
-IL_0050:
+IL_004d:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
-		int32_t L_15 = V_1;
-		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_16 = V_0;
-		NullCheck(L_16);
-		int32_t L_17;
-		L_17 = List_1_get_Count_mA1B8A53036EA553EFAFE743B7F8D8C8E371D7BA2_inline(L_16, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
-		if ((((int32_t)L_15) < ((int32_t)L_17)))
+		V_5 = (bool)G_B6_0;
+		bool L_14 = V_5;
+		if (!L_14)
 		{
-			goto IL_0024;
+			goto IL_005f;
 		}
 	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:139>
+		int32_t L_15 = V_4;
+		AbstractStateMachine_1_TransitionTo_m771B54CDEE58EE6D5BE70D0BB5202101D509A62F(__this, L_15, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:141>
+		goto IL_0073;
+	}
+
+IL_005f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
+		int32_t L_16 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
+		int32_t L_17 = V_2;
+		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_18 = V_0;
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = List_1_get_Count_mA1B8A53036EA553EFAFE743B7F8D8C8E371D7BA2_inline(L_18, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
+		V_6 = (bool)((((int32_t)L_17) < ((int32_t)L_19))? 1 : 0);
+		bool L_20 = V_6;
+		if (L_20)
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0073:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:144>
 		return;
 	}
 }
-// Method Definition Index: 48984
+// Method Definition Index: 41062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_Update_mB59BD0D70995EAE2BE472C0DCF09F909A230A248_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25815,149 +24238,185 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_Update_mB59BD0D70
 	}
 	int32_t V_0 = 0;
 	List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* V_1 = NULL;
-	int32_t V_2 = 0;
-	StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* V_3 = NULL;
+	bool V_2 = false;
+	bool V_3 = false;
 	int32_t V_4 = 0;
+	StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* V_5 = NULL;
+	int32_t V_6 = 0;
+	bool V_7 = false;
+	bool V_8 = false;
+	int32_t G_B5_0 = 0;
+	int32_t G_B11_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:154>
 		bool L_0;
 		L_0 = AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_0)
+		V_2 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:155>
-		return;
+		goto IL_00bb;
 	}
 
-IL_0009:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:157>
-		int32_t L_1;
-		L_1 = AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		V_0 = L_1;
+		int32_t L_2;
+		L_2 = AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
+		V_0 = L_2;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:159>
-		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_2 = __this->___states;
-		int32_t L_3 = V_0;
-		NullCheck(L_2);
-		StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9* L_4;
-		L_4 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_2, L_3, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
-		NullCheck(L_4);
-		RuntimeObject* L_5 = L_4->___state;
+		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_3 = __this->___states;
+		int32_t L_4 = V_0;
+		NullCheck(L_3);
+		StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9* L_5;
+		L_5 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
 		NullCheck(L_5);
-		InterfaceActionInvoker0::Invoke(0, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_5);
+		RuntimeObject* L_6 = L_5->___state;
+		NullCheck(L_6);
+		InterfaceActionInvoker0::Invoke(0, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_6);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:161>
-		bool L_6;
-		L_6 = AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (!L_6)
+		bool L_7;
+		L_7 = AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
+		if (!L_7)
 		{
-			goto IL_0041;
+			goto IL_004f;
 		}
 	}
 	{
-		EqualityComparer_1_tECD5E5244542BCEA9946E4E9E894173EFA97E8DF* L_7;
-		L_7 = EqualityComparer_1_get_Default_mC9B367997D70B8B5F9167227471B3D82603739F4_inline(il2cpp_rgctx_method(method->klass->rgctx_data, 23));
-		int32_t L_8;
-		L_8 = AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
-		int32_t L_9 = V_0;
-		NullCheck(L_7);
-		bool L_10;
-		L_10 = VirtualFuncInvoker2< bool, int32_t, int32_t >::Invoke(8, L_7, L_8, L_9);
-		if (L_10)
-		{
-			goto IL_0042;
-		}
+		EqualityComparer_1_tECD5E5244542BCEA9946E4E9E894173EFA97E8DF* L_8;
+		L_8 = EqualityComparer_1_get_Default_mC9B367997D70B8B5F9167227471B3D82603739F4_inline(il2cpp_rgctx_method(method->klass->rgctx_data, 23));
+		int32_t L_9;
+		L_9 = AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 9));
+		int32_t L_10 = V_0;
+		NullCheck(L_8);
+		bool L_11;
+		L_11 = VirtualFuncInvoker2< bool, int32_t, int32_t >::Invoke(8, L_8, L_9, L_10);
+		G_B5_0 = ((((int32_t)L_11) == ((int32_t)0))? 1 : 0);
+		goto IL_0050;
 	}
 
-IL_0041:
+IL_004f:
+	{
+		G_B5_0 = 1;
+	}
+
+IL_0050:
+	{
+		V_3 = (bool)G_B5_0;
+		bool L_12 = V_3;
+		if (!L_12)
+		{
+			goto IL_0056;
+		}
+	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:162>
-		return;
+		goto IL_00bb;
 	}
 
-IL_0042:
+IL_0056:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:164>
-		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_11 = __this->___states;
-		int32_t L_12 = V_0;
-		NullCheck(L_11);
-		StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9* L_13;
-		L_13 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
+		Dictionary_2_t1035743BE25CC90EF532A7462E20918DD68F19AA* L_13 = __this->___states;
+		int32_t L_14 = V_0;
 		NullCheck(L_13);
-		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_14 = L_13->___transitions;
-		V_1 = L_14;
+		StateCase_t97DA840B60EE1586C10B00436E38BC2F72800DB9* L_15;
+		L_15 = Dictionary_2_get_Item_m8FDCD58C114C9B48112EA27130A4A5806A87E601(L_13, L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
+		NullCheck(L_15);
+		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_16 = L_15->___transitions;
+		V_1 = L_16;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:166>
-		V_2 = 0;
-		goto IL_0084;
+		V_4 = 0;
+		goto IL_00ab;
 	}
 
-IL_0058:
+IL_006d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:168>
-		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_15 = V_1;
-		int32_t L_16 = V_2;
-		NullCheck(L_15);
-		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_17;
-		L_17 = List_1_get_Item_m4D2764620AC886FE47C8A554B46C3918CD4C1868(L_15, L_16, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
-		V_3 = L_17;
+		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_17 = V_1;
+		int32_t L_18 = V_4;
+		NullCheck(L_17);
+		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_19;
+		L_19 = List_1_get_Item_m4D2764620AC886FE47C8A554B46C3918CD4C1868(L_17, L_18, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
+		V_5 = L_19;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:169>
-		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_18 = V_3;
-		NullCheck(L_18);
-		int32_t L_19 = L_18->___transitionType;
-		if (L_19)
+		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_20 = V_5;
+		NullCheck(L_20);
+		int32_t L_21 = L_20->___transitionType;
+		if (L_21)
 		{
-			goto IL_0080;
+			goto IL_0091;
 		}
 	}
 	{
-		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_20 = V_3;
-		NullCheck(L_20);
-		EvaluateDelegate_t9A91FFDDDDBFDD8290ED12E9AA37C214DF91C0B6* L_21;
-		L_21 = StateTransition_1_get_Evaluate_mA9931205F4D7643C3BD1BDA14BCF6015FEEDC544_inline(L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
-		NullCheck(L_21);
-		bool L_22;
-		L_22 = EvaluateDelegate_Invoke_m51899F11E847B208ECBB224651BB32CC52A7409E_inline(L_21, (&V_4), il2cpp_rgctx_method(method->klass->rgctx_data, 20));
-		if (!L_22)
+		StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* L_22 = V_5;
+		NullCheck(L_22);
+		EvaluateDelegate_t9A91FFDDDDBFDD8290ED12E9AA37C214DF91C0B6* L_23;
+		L_23 = StateTransition_1_get_Evaluate_mA9931205F4D7643C3BD1BDA14BCF6015FEEDC544_inline(L_22, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+		NullCheck(L_23);
+		bool L_24;
+		L_24 = EvaluateDelegate_Invoke_m51899F11E847B208ECBB224651BB32CC52A7409E_inline(L_23, (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 20));
+		G_B11_0 = ((int32_t)(L_24));
+		goto IL_0092;
+	}
+
+IL_0091:
+	{
+		G_B11_0 = 0;
+	}
+
+IL_0092:
+	{
+		V_7 = (bool)G_B11_0;
+		bool L_25 = V_7;
+		if (!L_25)
 		{
-			goto IL_0080;
+			goto IL_00a4;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:171>
-		int32_t L_23 = V_4;
-		AbstractStateMachine_1_TransitionTo_m771B54CDEE58EE6D5BE70D0BB5202101D509A62F(__this, L_23, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		int32_t L_26 = V_6;
+		AbstractStateMachine_1_TransitionTo_m771B54CDEE58EE6D5BE70D0BB5202101D509A62F(__this, L_26, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:173>
-		return;
+		goto IL_00bb;
 	}
 
-IL_0080:
+IL_00a4:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:166>
-		int32_t L_24 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_24, 1));
+		int32_t L_27 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
-IL_0084:
+IL_00ab:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:166>
-		int32_t L_25 = V_2;
-		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_26 = V_1;
-		NullCheck(L_26);
-		int32_t L_27;
-		L_27 = List_1_get_Count_mA1B8A53036EA553EFAFE743B7F8D8C8E371D7BA2_inline(L_26, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
-		if ((((int32_t)L_25) < ((int32_t)L_27)))
+		int32_t L_28 = V_4;
+		List_1_tD5527F032C9CCB8A34E287A19AE7B6EE3A325E30* L_29 = V_1;
+		NullCheck(L_29);
+		int32_t L_30;
+		L_30 = List_1_get_Count_mA1B8A53036EA553EFAFE743B7F8D8C8E371D7BA2_inline(L_29, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
+		V_8 = (bool)((((int32_t)L_28) < ((int32_t)L_30))? 1 : 0);
+		bool L_31 = V_8;
+		if (L_31)
 		{
-			goto IL_0058;
+			goto IL_006d;
 		}
 	}
+
+IL_00bb:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:176>
 		return;
 	}
 }
-// Method Definition Index: 48985
+// Method Definition Index: 41063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2* AbstractStateMachine_1_GetCurentState_m6D8A3DEE63E2988A4DA8625D5C089CFD390D3628_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25969,7 +24428,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E
 		return (Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)L_2;
 	}
 }
-// Method Definition Index: 48986
+// Method Definition Index: 41064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1__ctor_m7068579F5A4085C91CA634CB27A27BC6FE7E470B_gshared (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25990,7 +24449,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1__ctor_m7068579F5A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48973
+// Method Definition Index: 41051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_get_CurrentState_m7488B0D16C670D099C5ACB32060EF1B59CCE3D31_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, Il2CppFullySharedGenericStruct* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
@@ -26002,7 +24461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_get_CurrentState_
 		return;
 	}
 }
-// Method Definition Index: 48974
+// Method Definition Index: 41052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_CurrentState_m906FBD6F68A51253770AB3E03860948A7F8103D7_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, Il2CppFullySharedGenericStruct ___0_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
@@ -26014,7 +24473,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_CurrentState_
 		return;
 	}
 }
-// Method Definition Index: 48975
+// Method Definition Index: 41053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractStateMachine_1_get_IsPlaying_mCA59CE212265BDFBAB027E239CAA0417DDB8AAAC_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26023,7 +24482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AbstractStateMachine_1_get_IsPlaying_mCA
 		return L_0;
 	}
 }
-// Method Definition Index: 48976
+// Method Definition Index: 41054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_IsPlaying_m06DC1498A53C811575F1156B029CB1C841FA0C88_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26033,18 +24492,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_IsPlaying_m06
 		return;
 	}
 }
-// Method Definition Index: 48977
+// Method Definition Index: 41055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartMachine_m033E1EA46D9A87AFA68172312A459BD07259BC26_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	const Il2CppFullySharedGenericStruct L_1 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	const Il2CppFullySharedGenericStruct L_2 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:47>
 		bool L_0;
 		L_0 = ((  bool (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 2)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0012;
 		}
 	}
 	{
@@ -26052,20 +24514,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartMachine_m033
 		((  void (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 3)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 3));
 	}
 
-IL_000e:
+IL_0012:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:50>
 		((  void (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:52>
-		VirtualActionInvoker1Invoker< Il2CppFullySharedGenericStruct* >::Invoke(7, __this, (Il2CppFullySharedGenericStruct*)L_1);
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), __this, L_1);
+		VirtualActionInvoker1Invoker< Il2CppFullySharedGenericStruct* >::Invoke(7, __this, (Il2CppFullySharedGenericStruct*)L_2);
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), __this, L_2);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:53>
 		((  void (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 7)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 48978
+// Method Definition Index: 41056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_ResolveInitialState_m0A127BCD1D9B3E49CD9EB2336E24FED62A9BA3A1_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, Il2CppFullySharedGenericStruct* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
@@ -26077,7 +24539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_ResolveInitialSta
 		return;
 	}
 }
-// Method Definition Index: 48979
+// Method Definition Index: 41057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartState_m16DE1259D87DE1F2AA4BE62C926873025F7FC9F4_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26089,6 +24551,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartState_m16DE1
 	}
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
 	const Il2CppFullySharedGenericStruct L_1 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	RuntimeObject* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:63>
 		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_0 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
@@ -26098,20 +24561,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StartState_m16DE1
 		L_2 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_0, L_1);
 		NullCheck(L_2);
 		RuntimeObject* L_3 = L_2->___state;
+		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:65>
-		RuntimeObject* L_4 = L_3;
+		RuntimeObject* L_4 = V_0;
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_5 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_5, (RuntimeObject*)__this, (intptr_t)((void*)il2cpp_rgctx_method(method->klass->rgctx_data, 12)), NULL);
 		NullCheck(L_4);
 		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(3, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4, L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:66>
-		NullCheck(L_4);
-		InterfaceActionInvoker0::Invoke(2, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4);
+		RuntimeObject* L_6 = V_0;
+		NullCheck(L_6);
+		InterfaceActionInvoker0::Invoke(2, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_6);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 48980
+// Method Definition Index: 41058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_EndState_m37C2CA057EAF160CD1BC1A2053E8FC0E49259003_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26123,6 +24588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_EndState_m37C2CA0
 	}
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
 	const Il2CppFullySharedGenericStruct L_1 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	RuntimeObject* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:74>
 		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_0 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
@@ -26132,211 +24598,249 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_EndState_m37C2CA0
 		L_2 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_0, L_1);
 		NullCheck(L_2);
 		RuntimeObject* L_3 = L_2->___state;
+		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:76>
-		RuntimeObject* L_4 = L_3;
+		RuntimeObject* L_4 = V_0;
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_5 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
 		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_5, (RuntimeObject*)__this, (intptr_t)((void*)il2cpp_rgctx_method(method->klass->rgctx_data, 12)), NULL);
 		NullCheck(L_4);
 		InterfaceActionInvoker1< SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* >::Invoke(4, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4, L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:77>
-		NullCheck(L_4);
-		InterfaceActionInvoker0::Invoke(1, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_4);
+		RuntimeObject* L_6 = V_0;
+		NullCheck(L_6);
+		InterfaceActionInvoker0::Invoke(1, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_6);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 48981
+// Method Definition Index: 41059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_StopMachine_m48390635D6F24AA90A887423CED862FEC286E997_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:85>
 		bool L_0;
 		L_0 = ((  bool (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 2)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:86>
-		return;
+		goto IL_001f;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:88>
 		((  void (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, bool, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 4)))(__this, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 4));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:90>
 		((  void (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 13)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 13));
+	}
+
+IL_001f:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 48982
+// Method Definition Index: 41060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_TransitionTo_mDD59CE18D08FEFD76B305E5D60A42F1117EA10D5_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, Il2CppFullySharedGenericStruct ___0_nextState, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	const Il2CppFullySharedGenericStruct L_1 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-	const Il2CppFullySharedGenericStruct L_2 = L_1;
-	const Il2CppFullySharedGenericStruct L_4 = L_1;
+	const Il2CppFullySharedGenericStruct L_2 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	const Il2CppFullySharedGenericStruct L_3 = L_2;
+	const Il2CppFullySharedGenericStruct L_6 = L_2;
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:95>
 		bool L_0 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4));
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_001c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:97>
-		il2cpp_codegen_memcpy(L_1, ___0_nextState, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		il2cpp_codegen_write_instance_field_data(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6), L_1, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		il2cpp_codegen_memcpy(L_2, ___0_nextState, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		il2cpp_codegen_write_instance_field_data(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6), L_2, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:98>
 		il2cpp_codegen_write_instance_field_data<bool>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), (bool)1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:100>
-		return;
+		goto IL_0060;
 	}
 
-IL_0017:
+IL_001c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:103>
 		il2cpp_codegen_write_instance_field_data<bool>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4), (bool)1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:105>
 		((  void (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 13)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 13));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:107>
-		il2cpp_codegen_memcpy(L_2, ___0_nextState, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), __this, L_2);
+		il2cpp_codegen_memcpy(L_3, ___0_nextState, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 6)), il2cpp_rgctx_method(method->klass->rgctx_data, 6), __this, L_3);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:109>
 		((  void (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 7)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 7));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:111>
 		il2cpp_codegen_write_instance_field_data<bool>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),4), (bool)0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:113>
-		bool L_3 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
-		if (!L_3)
+		bool L_4 = *(bool*)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5));
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0053;
+			goto IL_0060;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:115>
 		il2cpp_codegen_write_instance_field_data<bool>(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),5), (bool)0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:117>
-		il2cpp_codegen_memcpy(L_4, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6)), SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 14)), il2cpp_rgctx_method(method->klass->rgctx_data, 14), __this, L_4);
+		il2cpp_codegen_memcpy(L_6, il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),6)), SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 14)), il2cpp_rgctx_method(method->klass->rgctx_data, 14), __this, L_6);
 	}
 
-IL_0053:
+IL_0060:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 48983
+// Method Definition Index: 41061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_OnStateFinished_mF348897320EDCE83FE5222BA4E928FD7A7C1FC41_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	const Il2CppFullySharedGenericStruct L_2 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-	const Il2CppFullySharedGenericStruct L_13 = L_2;
+	const Il2CppFullySharedGenericStruct L_3 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	const Il2CppFullySharedGenericStruct L_15 = L_3;
 	List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* V_0 = NULL;
-	int32_t V_1 = 0;
-	StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* V_2 = NULL;
-	Il2CppFullySharedGenericStruct V_3 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-	memset(V_3, 0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	bool V_1 = false;
+	int32_t V_2 = 0;
+	StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* V_3 = NULL;
+	Il2CppFullySharedGenericStruct V_4 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	memset(V_4, 0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	bool V_5 = false;
+	bool V_6 = false;
+	int32_t G_B6_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:129>
 		bool L_0;
 		L_0 = ((  bool (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 2)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_0)
+		V_1 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:130>
-		return;
+		goto IL_0073;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:132>
-		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_1 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)), il2cpp_rgctx_method(method->klass->rgctx_data, 9), __this, (Il2CppFullySharedGenericStruct*)L_2);
-		NullCheck(L_1);
-		StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1* L_3;
-		L_3 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_1, L_2);
-		NullCheck(L_3);
-		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_4 = L_3->___transitions;
-		V_0 = L_4;
+		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_2 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)), il2cpp_rgctx_method(method->klass->rgctx_data, 9), __this, (Il2CppFullySharedGenericStruct*)L_3);
+		NullCheck(L_2);
+		StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1* L_4;
+		L_4 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_2, L_3);
+		NullCheck(L_4);
+		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_5 = L_4->___transitions;
+		V_0 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
-		V_1 = 0;
-		goto IL_0050;
+		V_2 = 0;
+		goto IL_0064;
 	}
 
-IL_0024:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:136>
-		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_5 = V_0;
-		int32_t L_6 = V_1;
-		NullCheck(L_5);
-		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_7;
-		L_7 = InvokerFuncInvoker1< StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, int32_t >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)), il2cpp_rgctx_method(method->klass->rgctx_data, 16), L_5, L_6);
-		V_2 = L_7;
+		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_6 = V_0;
+		int32_t L_7 = V_2;
+		NullCheck(L_6);
+		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_8;
+		L_8 = InvokerFuncInvoker1< StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, int32_t >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)), il2cpp_rgctx_method(method->klass->rgctx_data, 16), L_6, L_7);
+		V_3 = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:137>
-		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_8 = V_2;
-		NullCheck(L_8);
-		int32_t L_9 = L_8->___transitionType;
-		if ((!(((uint32_t)L_9) == ((uint32_t)1))))
+		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_9 = V_3;
+		NullCheck(L_9);
+		int32_t L_10 = L_9->___transitionType;
+		if ((!(((uint32_t)L_10) == ((uint32_t)1))))
 		{
 			goto IL_004c;
 		}
 	}
 	{
-		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_10 = V_2;
-		NullCheck(L_10);
-		EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* L_11;
-		L_11 = ((  EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* (*) (StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 18)))(L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_11 = V_3;
 		NullCheck(L_11);
-		bool L_12;
-		L_12 = ((  bool (*) (EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678*, Il2CppFullySharedGenericStruct*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 20)))(L_11, (Il2CppFullySharedGenericStruct*)V_3, il2cpp_rgctx_method(method->klass->rgctx_data, 20));
-		if (!L_12)
-		{
-			goto IL_004c;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:139>
-		il2cpp_codegen_memcpy(L_13, V_3, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 14)), il2cpp_rgctx_method(method->klass->rgctx_data, 14), __this, L_13);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:141>
-		return;
+		EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* L_12;
+		L_12 = ((  EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* (*) (StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 18)))(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+		NullCheck(L_12);
+		bool L_13;
+		L_13 = ((  bool (*) (EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678*, Il2CppFullySharedGenericStruct*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 20)))(L_12, (Il2CppFullySharedGenericStruct*)V_4, il2cpp_rgctx_method(method->klass->rgctx_data, 20));
+		G_B6_0 = ((int32_t)(L_13));
+		goto IL_004d;
 	}
 
 IL_004c:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
-		int32_t L_14 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		G_B6_0 = 0;
 	}
 
-IL_0050:
+IL_004d:
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
-		int32_t L_15 = V_1;
-		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_16 = V_0;
-		NullCheck(L_16);
-		int32_t L_17;
-		L_17 = ((  int32_t (*) (List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 22)))(L_16, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
-		if ((((int32_t)L_15) < ((int32_t)L_17)))
+		V_5 = (bool)G_B6_0;
+		bool L_14 = V_5;
+		if (!L_14)
 		{
-			goto IL_0024;
+			goto IL_005f;
 		}
 	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:139>
+		il2cpp_codegen_memcpy(L_15, V_4, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 14)), il2cpp_rgctx_method(method->klass->rgctx_data, 14), __this, L_15);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:141>
+		goto IL_0073;
+	}
+
+IL_005f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
+		int32_t L_16 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:134>
+		int32_t L_17 = V_2;
+		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_18 = V_0;
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = ((  int32_t (*) (List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 22)))(L_18, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
+		V_6 = (bool)((((int32_t)L_17) < ((int32_t)L_19))? 1 : 0);
+		bool L_20 = V_6;
+		if (L_20)
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0073:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:144>
 		return;
 	}
 }
-// Method Definition Index: 48984
+// Method Definition Index: 41062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_Update_mA2B445435883836888048A9F3FD5CCFFD703442A_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26346,157 +24850,193 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1_Update_mA2B445435
 		s_Il2CppMethodInitialized = true;
 	}
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
-	const Il2CppFullySharedGenericStruct L_1 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-	const Il2CppFullySharedGenericStruct L_8 = L_1;
-	const Il2CppFullySharedGenericStruct L_12 = L_1;
-	const Il2CppFullySharedGenericStruct L_23 = L_1;
-	const Il2CppFullySharedGenericStruct L_3 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-	const Il2CppFullySharedGenericStruct L_9 = L_3;
+	const Il2CppFullySharedGenericStruct L_2 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	const Il2CppFullySharedGenericStruct L_9 = L_2;
+	const Il2CppFullySharedGenericStruct L_14 = L_2;
+	const Il2CppFullySharedGenericStruct L_26 = L_2;
+	const Il2CppFullySharedGenericStruct L_4 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	const Il2CppFullySharedGenericStruct L_10 = L_4;
 	Il2CppFullySharedGenericStruct V_0 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
 	memset(V_0, 0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
 	List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* V_1 = NULL;
-	int32_t V_2 = 0;
-	StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* V_3 = NULL;
-	Il2CppFullySharedGenericStruct V_4 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-	memset(V_4, 0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	bool V_2 = false;
+	bool V_3 = false;
+	int32_t V_4 = 0;
+	StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* V_5 = NULL;
+	Il2CppFullySharedGenericStruct V_6 = alloca(SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	memset(V_6, 0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+	bool V_7 = false;
+	bool V_8 = false;
+	int32_t G_B5_0 = 0;
+	int32_t G_B11_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:154>
 		bool L_0;
 		L_0 = ((  bool (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 2)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (L_0)
+		V_2 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_2;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:155>
-		return;
+		goto IL_00bb;
 	}
 
-IL_0009:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:157>
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)), il2cpp_rgctx_method(method->klass->rgctx_data, 9), __this, (Il2CppFullySharedGenericStruct*)L_1);
-		il2cpp_codegen_memcpy(V_0, L_1, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)), il2cpp_rgctx_method(method->klass->rgctx_data, 9), __this, (Il2CppFullySharedGenericStruct*)L_2);
+		il2cpp_codegen_memcpy(V_0, L_2, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:159>
-		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_2 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
-		il2cpp_codegen_memcpy(L_3, V_0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		NullCheck(L_2);
-		StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1* L_4;
-		L_4 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_2, L_3);
-		NullCheck(L_4);
-		RuntimeObject* L_5 = L_4->___state;
+		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_3 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
+		il2cpp_codegen_memcpy(L_4, V_0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		NullCheck(L_3);
+		StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1* L_5;
+		L_5 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_3, L_4);
 		NullCheck(L_5);
-		InterfaceActionInvoker0::Invoke(0, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_5);
+		RuntimeObject* L_6 = L_5->___state;
+		NullCheck(L_6);
+		InterfaceActionInvoker0::Invoke(0, IStateBehavior_t8B7E1740D45204F1F4B9016B15C0555ACA39A0CF_il2cpp_TypeInfo_var, L_6);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:161>
-		bool L_6;
-		L_6 = ((  bool (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 2)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
-		if (!L_6)
+		bool L_7;
+		L_7 = ((  bool (*) (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 2)))(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 2));
+		if (!L_7)
 		{
-			goto IL_0041;
+			goto IL_004f;
 		}
 	}
 	{
-		EqualityComparer_1_t458C8DC3748A89A213F4738B57D3742C4896ABE9* L_7;
-		L_7 = ((  EqualityComparer_1_t458C8DC3748A89A213F4738B57D3742C4896ABE9* (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 23)))(il2cpp_rgctx_method(method->klass->rgctx_data, 23));
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)), il2cpp_rgctx_method(method->klass->rgctx_data, 9), __this, (Il2CppFullySharedGenericStruct*)L_8);
-		il2cpp_codegen_memcpy(L_9, V_0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		NullCheck(L_7);
-		bool L_10;
-		L_10 = VirtualFuncInvoker2Invoker< bool, Il2CppFullySharedGenericStruct, Il2CppFullySharedGenericStruct >::Invoke(8, L_7, L_8, L_9);
-		if (L_10)
-		{
-			goto IL_0042;
-		}
+		EqualityComparer_1_t458C8DC3748A89A213F4738B57D3742C4896ABE9* L_8;
+		L_8 = ((  EqualityComparer_1_t458C8DC3748A89A213F4738B57D3742C4896ABE9* (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 23)))(il2cpp_rgctx_method(method->klass->rgctx_data, 23));
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 9)), il2cpp_rgctx_method(method->klass->rgctx_data, 9), __this, (Il2CppFullySharedGenericStruct*)L_9);
+		il2cpp_codegen_memcpy(L_10, V_0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		NullCheck(L_8);
+		bool L_11;
+		L_11 = VirtualFuncInvoker2Invoker< bool, Il2CppFullySharedGenericStruct, Il2CppFullySharedGenericStruct >::Invoke(8, L_8, L_9, L_10);
+		G_B5_0 = ((((int32_t)L_11) == ((int32_t)0))? 1 : 0);
+		goto IL_0050;
 	}
 
-IL_0041:
+IL_004f:
+	{
+		G_B5_0 = 1;
+	}
+
+IL_0050:
+	{
+		V_3 = (bool)G_B5_0;
+		bool L_12 = V_3;
+		if (!L_12)
+		{
+			goto IL_0056;
+		}
+	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:162>
-		return;
+		goto IL_00bb;
 	}
 
-IL_0042:
+IL_0056:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:164>
-		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_11 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
-		il2cpp_codegen_memcpy(L_12, V_0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		NullCheck(L_11);
-		StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1* L_13;
-		L_13 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_11, L_12);
+		Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6* L_13 = *(Dictionary_2_tAC439B7728F27D961C19DB57591C950A9C3A2BB6**)il2cpp_codegen_get_instance_field_data_pointer(__this, il2cpp_rgctx_field(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0),1));
+		il2cpp_codegen_memcpy(L_14, V_0, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
 		NullCheck(L_13);
-		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_14 = L_13->___transitions;
-		V_1 = L_14;
+		StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1* L_15;
+		L_15 = InvokerFuncInvoker1< StateCase_t81237F04CAB26DB8BCAFF47DA7663A556AD3F0D1*, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 10)), il2cpp_rgctx_method(method->klass->rgctx_data, 10), L_13, L_14);
+		NullCheck(L_15);
+		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_16 = L_15->___transitions;
+		V_1 = L_16;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:166>
-		V_2 = 0;
-		goto IL_0084;
+		V_4 = 0;
+		goto IL_00ab;
 	}
 
-IL_0058:
+IL_006d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:168>
-		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_15 = V_1;
-		int32_t L_16 = V_2;
-		NullCheck(L_15);
-		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_17;
-		L_17 = InvokerFuncInvoker1< StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, int32_t >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)), il2cpp_rgctx_method(method->klass->rgctx_data, 16), L_15, L_16);
-		V_3 = L_17;
+		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_17 = V_1;
+		int32_t L_18 = V_4;
+		NullCheck(L_17);
+		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_19;
+		L_19 = InvokerFuncInvoker1< StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, int32_t >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 16)), il2cpp_rgctx_method(method->klass->rgctx_data, 16), L_17, L_18);
+		V_5 = L_19;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:169>
-		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_18 = V_3;
-		NullCheck(L_18);
-		int32_t L_19 = L_18->___transitionType;
-		if (L_19)
+		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_20 = V_5;
+		NullCheck(L_20);
+		int32_t L_21 = L_20->___transitionType;
+		if (L_21)
 		{
-			goto IL_0080;
+			goto IL_0091;
 		}
 	}
 	{
-		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_20 = V_3;
-		NullCheck(L_20);
-		EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* L_21;
-		L_21 = ((  EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* (*) (StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 18)))(L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
-		NullCheck(L_21);
-		bool L_22;
-		L_22 = ((  bool (*) (EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678*, Il2CppFullySharedGenericStruct*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 20)))(L_21, (Il2CppFullySharedGenericStruct*)V_4, il2cpp_rgctx_method(method->klass->rgctx_data, 20));
-		if (!L_22)
+		StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882* L_22 = V_5;
+		NullCheck(L_22);
+		EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* L_23;
+		L_23 = ((  EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678* (*) (StateTransition_1_t6A8DA4AC3ED43FF2176D5A9E308552DA28162882*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 18)))(L_22, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+		NullCheck(L_23);
+		bool L_24;
+		L_24 = ((  bool (*) (EvaluateDelegate_t4E9C22FEB381F967C1CAE11CE24EFD9BEFC80678*, Il2CppFullySharedGenericStruct*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 20)))(L_23, (Il2CppFullySharedGenericStruct*)V_6, il2cpp_rgctx_method(method->klass->rgctx_data, 20));
+		G_B11_0 = ((int32_t)(L_24));
+		goto IL_0092;
+	}
+
+IL_0091:
+	{
+		G_B11_0 = 0;
+	}
+
+IL_0092:
+	{
+		V_7 = (bool)G_B11_0;
+		bool L_25 = V_7;
+		if (!L_25)
 		{
-			goto IL_0080;
+			goto IL_00a4;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:171>
-		il2cpp_codegen_memcpy(L_23, V_4, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
-		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 14)), il2cpp_rgctx_method(method->klass->rgctx_data, 14), __this, L_23);
+		il2cpp_codegen_memcpy(L_26, V_6, SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8);
+		InvokerActionInvoker1< Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 14)), il2cpp_rgctx_method(method->klass->rgctx_data, 14), __this, L_26);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:173>
-		return;
+		goto IL_00bb;
 	}
 
-IL_0080:
+IL_00a4:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:166>
-		int32_t L_24 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_24, 1));
+		int32_t L_27 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
-IL_0084:
+IL_00ab:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:166>
-		int32_t L_25 = V_2;
-		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_26 = V_1;
-		NullCheck(L_26);
-		int32_t L_27;
-		L_27 = ((  int32_t (*) (List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 22)))(L_26, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
-		if ((((int32_t)L_25) < ((int32_t)L_27)))
+		int32_t L_28 = V_4;
+		List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9* L_29 = V_1;
+		NullCheck(L_29);
+		int32_t L_30;
+		L_30 = ((  int32_t (*) (List_1_tBAC4E793AEA516730F3108B3BA99BCF8CC1E29A9*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 22)))(L_29, il2cpp_rgctx_method(method->klass->rgctx_data, 22));
+		V_8 = (bool)((((int32_t)L_28) < ((int32_t)L_30))? 1 : 0);
+		bool L_31 = V_8;
+		if (L_31)
 		{
-			goto IL_0058;
+			goto IL_006d;
 		}
 	}
+
+IL_00bb:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Game/Scripts/State System/AbstractStateMachine.cs:176>
 		return;
 	}
 }
-// Method Definition Index: 48985
+// Method Definition Index: 41063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2* AbstractStateMachine_1_GetCurentState_mFDF8F24AEF847FB1D898BA9D77F0B0DBD9763C44_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_tBAA8231EB0B210B3144C2FC74F866638DB15B6F8 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 1));
@@ -26508,7 +25048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E
 		return (Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)L_1;
 	}
 }
-// Method Definition Index: 48986
+// Method Definition Index: 41064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1__ctor_mF12C6CEC538B9C6496DA0C6805B03D2E886FD0B5_gshared (AbstractStateMachine_1_t36C4618A7AFD3E1B7BBFF91AAD7950D12AB30E18* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26528,7 +25068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AbstractStateMachine_1__ctor_mF12C6CEC53
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 26467
+// Method Definition Index: 26644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming_UpdateLastAverage_m5F8C733690821876BB538398654C7A93CBE3BB6B_gshared (AccumulatedTiming_t78D924B100AFECA7A3D66EFB522F58A5D657B471* __this, int32_t ___0_frameCount, const RuntimeMethod* method) 
 {
 	{
@@ -26542,10 +25082,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming_UpdateLastAverage_m5F8
 		return;
 	}
 }
-// Method Definition Index: 26468
+// Method Definition Index: 26645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming__ctor_m150D7126210D74D74423A32DA43ABBFDE213CBD8_gshared (AccumulatedTiming_t78D924B100AFECA7A3D66EFB522F58A5D657B471* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@beca2a4be9a2/Runtime/Debugging/DebugDisplayStats.cs:16>
+		__this->___accumulatedValue = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@beca2a4be9a2/Runtime/Debugging/DebugDisplayStats.cs:17>
+		__this->___lastAverage = (0.0f);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
@@ -26558,7 +25102,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming__ctor_m150D7126210D74D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 26467
+// Method Definition Index: 26644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming_UpdateLastAverage_m50DF5B244917C2D6F768B2BF733133962EA73900_gshared (AccumulatedTiming_t59D7024473DCBA6290C10A037E3A9D08C00B7576* __this, int32_t ___0_frameCount, const RuntimeMethod* method) 
 {
 	{
@@ -26572,10 +25116,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming_UpdateLastAverage_m50D
 		return;
 	}
 }
-// Method Definition Index: 26468
+// Method Definition Index: 26645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming__ctor_m7F9B01875D11FBB46421AE1E2CD6054BE26CF278_gshared (AccumulatedTiming_t59D7024473DCBA6290C10A037E3A9D08C00B7576* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@beca2a4be9a2/Runtime/Debugging/DebugDisplayStats.cs:16>
+		__this->___accumulatedValue = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@beca2a4be9a2/Runtime/Debugging/DebugDisplayStats.cs:17>
+		__this->___lastAverage = (0.0f);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
 		return;
 	}
@@ -26588,7 +25136,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccumulatedTiming__ctor_m7F9B01875D11FBB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 22552
+// Method Definition Index: 22716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ActionQueryMatcher_get_callBack_mD7FC05F1253E7D7B3376CCEADA074C45E5C8EB36_gshared (ActionQueryMatcher_tB76860A856401075A2CF71D45AC72A9C0F1BB99E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26596,7 +25144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_1_t6F9EB113EB3F16226AEF811A2744F4111C1
 		return L_0;
 	}
 }
-// Method Definition Index: 22553
+// Method Definition Index: 22717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActionQueryMatcher_set_callBack_m175C8336C81CDB9D580C2541BCDF515C010CB9D3_gshared (ActionQueryMatcher_tB76860A856401075A2CF71D45AC72A9C0F1BB99E* __this, Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26606,7 +25154,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActionQueryMatcher_set_callBack_m175C833
 		return;
 	}
 }
-// Method Definition Index: 22554
+// Method Definition Index: 22718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActionQueryMatcher_OnRuleMatchedElement_mC69AB1638DB68F29E2C8A055EDEEF795639C5F0F_gshared (ActionQueryMatcher_tB76860A856401075A2CF71D45AC72A9C0F1BB99E* __this, RuleMatcher_t327CFEB02C81AA20E639DE949DCBBAB5E92FF28E ___0_matcher, VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___1_element, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -26643,7 +25191,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 22555
+// Method Definition Index: 22719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActionQueryMatcher__ctor_mC55E3FF32B3E78B556201397D2DB1E484C2FB8D3_gshared (ActionQueryMatcher_tB76860A856401075A2CF71D45AC72A9C0F1BB99E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26659,7 +25207,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActionQueryMatcher__ctor_mC55E3FF32B3E78
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99587
+// Method Definition Index: 100128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m93651478826525F8A80D79F94CCB1161ECFA6D74_gshared (Action_1_t7959E252A2863A6B522DFE35BFBAFADCCFDA397A* __this, float ___0_startValue, float ___1_resultValue, Action_3_tF90A37B94256820313F23F3DF74A70B0A814E93E* ___2_action, const RuntimeMethod* method) 
 {
 	{
@@ -26679,15 +25227,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m93651478826525F8A80D79F9
 		return;
 	}
 }
-// Method Definition Index: 99588
+// Method Definition Index: 100129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Action_1_Validate_mFDCA4B9C482E9C0684D9F6B35A866648B00757A1_gshared (Action_1_t7959E252A2863A6B522DFE35BFBAFADCCFDA397A* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:98>
-		return (bool)1;
+		V_0 = (bool)1;
+		goto IL_0005;
+	}
+
+IL_0005:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:99>
+		bool L_0 = V_0;
+		return L_0;
 	}
 }
-// Method Definition Index: 99589
+// Method Definition Index: 100130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_DefaultComplete_m9C634010579140CD53C12474CB445AE16766B6C1_gshared (Action_1_t7959E252A2863A6B522DFE35BFBAFADCCFDA397A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26701,7 +25258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_DefaultComplete_m9C634010579140
 		return;
 	}
 }
-// Method Definition Index: 99590
+// Method Definition Index: 100131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m6F617F27846BC6CB02A46941FA6537317FF6E97E_gshared (Action_1_t7959E252A2863A6B522DFE35BFBAFADCCFDA397A* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -26727,7 +25284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m6F617F27846BC6CB02A4694
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99587
+// Method Definition Index: 100128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m1589F9DDFAFBF388678939911DC8B4577C3EE682_gshared (Action_1_t6B699D8D5CA909C34FC097E0C9250DB571D44F94* __this, Il2CppFullySharedGenericAny ___0_startValue, Il2CppFullySharedGenericAny ___1_resultValue, Action_3_tB478117EDA3705EFAAD12C01604B7B4512861FF5* ___2_action, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t7263D0EDDAE9C3124D46093076711A0AAF74190B = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0));
@@ -26749,15 +25306,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m1589F9DDFAFBF38867893991
 		return;
 	}
 }
-// Method Definition Index: 99588
+// Method Definition Index: 100129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Action_1_Validate_m3A927AB89C698A142CC70B4D96627873D48167EF_gshared (Action_1_t6B699D8D5CA909C34FC097E0C9250DB571D44F94* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:98>
-		return (bool)1;
+		V_0 = (bool)1;
+		goto IL_0005;
+	}
+
+IL_0005:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:99>
+		bool L_0 = V_0;
+		return L_0;
 	}
 }
-// Method Definition Index: 99589
+// Method Definition Index: 100130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_DefaultComplete_mE7672A22877728F70EC21331893CC229335DAD4E_gshared (Action_1_t6B699D8D5CA909C34FC097E0C9250DB571D44F94* __this, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t7263D0EDDAE9C3124D46093076711A0AAF74190B = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0));
@@ -26774,7 +25340,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_DefaultComplete_mE7672A22877728
 		return;
 	}
 }
-// Method Definition Index: 99590
+// Method Definition Index: 100131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m85C07854BA88F97AF405F46C7D392D9E1F834684_gshared (Action_1_t6B699D8D5CA909C34FC097E0C9250DB571D44F94* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_T_t7263D0EDDAE9C3124D46093076711A0AAF74190B = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 0));
@@ -26926,7 +25492,1879 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mA9712281A6BA6D71334B105
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 8381
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m5AFD9C8F65ABE8FBD3CA4750ED7303025002087C_Multicast(Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43* __this, KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43* currentDelegate = reinterpret_cast<Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m5AFD9C8F65ABE8FBD3CA4750ED7303025002087C_OpenInst(Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43* __this, KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m5AFD9C8F65ABE8FBD3CA4750ED7303025002087C_OpenStatic(Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43* __this, KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m4E606733D3FE28AFD7FAB48676B0D162679B1283_gshared (Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m5AFD9C8F65ABE8FBD3CA4750ED7303025002087C_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m5AFD9C8F65ABE8FBD3CA4750ED7303025002087C_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m5AFD9C8F65ABE8FBD3CA4750ED7303025002087C_gshared (Action_1_tFBCB1990A7771FEC61CA95B7B2C6D5885B8D9F43* __this, KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tDC26B09C26BA829DDE331BCB6AF7C508C763D7A3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mCFA770E39C25CD56F9F1DAFFD3D511898715E91F_Multicast(Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099* __this, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099* currentDelegate = reinterpret_cast<Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mCFA770E39C25CD56F9F1DAFFD3D511898715E91F_OpenInst(Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099* __this, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mCFA770E39C25CD56F9F1DAFFD3D511898715E91F_OpenStatic(Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099* __this, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m837E368441DD3CCBE12F2CF8D11983926A999A28_gshared (Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mCFA770E39C25CD56F9F1DAFFD3D511898715E91F_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mCFA770E39C25CD56F9F1DAFFD3D511898715E91F_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mCFA770E39C25CD56F9F1DAFFD3D511898715E91F_gshared (Action_1_tE3E694A2F100A2CF4074391F82A671EDA972F099* __this, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m93EEDFE798710C9C09DDC683B53F22A70EB1D1ED_Multicast(Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D* __this, KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D* currentDelegate = reinterpret_cast<Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m93EEDFE798710C9C09DDC683B53F22A70EB1D1ED_OpenInst(Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D* __this, KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m93EEDFE798710C9C09DDC683B53F22A70EB1D1ED_OpenStatic(Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D* __this, KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mA8E4ABE4B3FCE00498EB032DC254BC29AC1D2949_gshared (Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m93EEDFE798710C9C09DDC683B53F22A70EB1D1ED_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m93EEDFE798710C9C09DDC683B53F22A70EB1D1ED_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m93EEDFE798710C9C09DDC683B53F22A70EB1D1ED_gshared (Action_1_t53D7922743FED89BB0BF624390F95EE99CD57E3D* __this, KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tF857B1C753163D05D6CE5351B5146D32C33F0B0C, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m476EF3C91DAFE32206131BB0D363F5CE94D3EFE8_Multicast(Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C* __this, KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C* currentDelegate = reinterpret_cast<Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m476EF3C91DAFE32206131BB0D363F5CE94D3EFE8_OpenInst(Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C* __this, KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m476EF3C91DAFE32206131BB0D363F5CE94D3EFE8_OpenStatic(Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C* __this, KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m8F8B955853CA21E756699FBCC583ABF49B9752BE_gshared (Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m476EF3C91DAFE32206131BB0D363F5CE94D3EFE8_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m476EF3C91DAFE32206131BB0D363F5CE94D3EFE8_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m476EF3C91DAFE32206131BB0D363F5CE94D3EFE8_gshared (Action_1_tA7705DDC789E5736FDC3087FCE657E4FAF1BC46C* __this, KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tFF621EEED325EEE5DB37E2A6C234A1B694A6AB43, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m4EE15DD1AEA37C57A669BAE09E7AAF4A8161EB7C_Multicast(Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7* __this, KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7* currentDelegate = reinterpret_cast<Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m4EE15DD1AEA37C57A669BAE09E7AAF4A8161EB7C_OpenInst(Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7* __this, KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m4EE15DD1AEA37C57A669BAE09E7AAF4A8161EB7C_OpenStatic(Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7* __this, KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m9A65181E9C868D1E2B42675FE0EF228E716F2038_gshared (Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m4EE15DD1AEA37C57A669BAE09E7AAF4A8161EB7C_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m4EE15DD1AEA37C57A669BAE09E7AAF4A8161EB7C_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m4EE15DD1AEA37C57A669BAE09E7AAF4A8161EB7C_gshared (Action_1_t22011B993CF7F5F09858490AAC58D2E4915C22F7* __this, KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, KeyValuePair_2_tF57672B734F87478D3D304F7EE80400AD101232B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m9B30626523242F24814E0CE30C81118321991C9A_Multicast(Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460* __this, NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460* currentDelegate = reinterpret_cast<Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m9B30626523242F24814E0CE30C81118321991C9A_OpenInst(Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460* __this, NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m9B30626523242F24814E0CE30C81118321991C9A_OpenStatic(Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460* __this, NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m20ABCB1CA0B69224729163CC4C69ECA822F9F5F4_gshared (Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m9B30626523242F24814E0CE30C81118321991C9A_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m9B30626523242F24814E0CE30C81118321991C9A_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m9B30626523242F24814E0CE30C81118321991C9A_gshared (Action_1_t7B1D203A10BC18494E6B8B11E67CCF7034839460* __this, NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_tF9AAF96E0048E8B93F277A9EAD3955253C6B34C3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m5011A7E891A5F762FF859C2FA3BD809AE6408A2C_Multicast(Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61* __this, NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61* currentDelegate = reinterpret_cast<Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m5011A7E891A5F762FF859C2FA3BD809AE6408A2C_OpenInst(Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61* __this, NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m5011A7E891A5F762FF859C2FA3BD809AE6408A2C_OpenStatic(Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61* __this, NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m6C4D9D0023E53ED2852A8584EAC809D5E6FCEC0F_gshared (Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m5011A7E891A5F762FF859C2FA3BD809AE6408A2C_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m5011A7E891A5F762FF859C2FA3BD809AE6408A2C_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m5011A7E891A5F762FF859C2FA3BD809AE6408A2C_gshared (Action_1_t2926B7FACA780E651ACF5DF0181C9A36A8902B61* __this, NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_tDCB166A7D351D6EEDCDE6CB91075388DEEA5E3CD, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mE5289336D610235ED8725339FA1A4FC7500BCFF4_Multicast(Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC* __this, NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC* currentDelegate = reinterpret_cast<Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mE5289336D610235ED8725339FA1A4FC7500BCFF4_OpenInst(Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC* __this, NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mE5289336D610235ED8725339FA1A4FC7500BCFF4_OpenStatic(Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC* __this, NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mAE5F69F357B58AF3E172AFA9E161FC073895C273_gshared (Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mE5289336D610235ED8725339FA1A4FC7500BCFF4_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mE5289336D610235ED8725339FA1A4FC7500BCFF4_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mE5289336D610235ED8725339FA1A4FC7500BCFF4_gshared (Action_1_t6229EBC0BC91A204F5ACAA140EB4C232A42B17FC* __this, NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_t61CE5FDEC6BB75218352153E78207800402C1149, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mAD14C2508C5A106F8B92E94D8E4316C8B9E1D9D3_Multicast(Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75* __this, NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75* currentDelegate = reinterpret_cast<Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mAD14C2508C5A106F8B92E94D8E4316C8B9E1D9D3_OpenInst(Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75* __this, NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mAD14C2508C5A106F8B92E94D8E4316C8B9E1D9D3_OpenStatic(Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75* __this, NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mE96BB9213E5CA03A1BDB02BA216CA46E34C35D3E_gshared (Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mAD14C2508C5A106F8B92E94D8E4316C8B9E1D9D3_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mAD14C2508C5A106F8B92E94D8E4316C8B9E1D9D3_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mAD14C2508C5A106F8B92E94D8E4316C8B9E1D9D3_gshared (Action_1_tE836F13C82C9200F3D53E2D044EDE9C14F3E7D75* __this, NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m1ED2A5A630920E0C91114EA70B28D4A1EBC7DAF2_Multicast(Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998* __this, NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998* currentDelegate = reinterpret_cast<Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m1ED2A5A630920E0C91114EA70B28D4A1EBC7DAF2_OpenInst(Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998* __this, NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m1ED2A5A630920E0C91114EA70B28D4A1EBC7DAF2_OpenStatic(Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998* __this, NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m33BA2EEE008297C62FCC720C5B7DBEFE2BFD78A6_gshared (Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m1ED2A5A630920E0C91114EA70B28D4A1EBC7DAF2_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m1ED2A5A630920E0C91114EA70B28D4A1EBC7DAF2_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m1ED2A5A630920E0C91114EA70B28D4A1EBC7DAF2_gshared (Action_1_tA5DCC3A8A99D5C90A08E3C4A33AE2C06A4184998* __this, NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t1108006793B0D86DFCF2E4481CD5E5E32AFF591B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m5190D1E0647B8CE076F6FC2B939D6934A6A6388D_Multicast(Action_1_t04890841DB21A9BD561F85F02542B6597FA24122* __this, NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t04890841DB21A9BD561F85F02542B6597FA24122* currentDelegate = reinterpret_cast<Action_1_t04890841DB21A9BD561F85F02542B6597FA24122*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m5190D1E0647B8CE076F6FC2B939D6934A6A6388D_OpenInst(Action_1_t04890841DB21A9BD561F85F02542B6597FA24122* __this, NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m5190D1E0647B8CE076F6FC2B939D6934A6A6388D_OpenStatic(Action_1_t04890841DB21A9BD561F85F02542B6597FA24122* __this, NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m441832DD3F3507B50BD29D7CFFBE7087553049F4_gshared (Action_1_t04890841DB21A9BD561F85F02542B6597FA24122* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m5190D1E0647B8CE076F6FC2B939D6934A6A6388D_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m5190D1E0647B8CE076F6FC2B939D6934A6A6388D_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m5190D1E0647B8CE076F6FC2B939D6934A6A6388D_gshared (Action_1_t04890841DB21A9BD561F85F02542B6597FA24122* __this, NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t84638F9F5F454538786C27E8F639E0B602DB00D0, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m20CA383243A149DEF62431C1D5A4F31EEA444B3D_Multicast(Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0* __this, NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0* currentDelegate = reinterpret_cast<Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m20CA383243A149DEF62431C1D5A4F31EEA444B3D_OpenInst(Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0* __this, NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m20CA383243A149DEF62431C1D5A4F31EEA444B3D_OpenStatic(Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0* __this, NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m6BF2C6248D0DA56B8FC18BCE48AA112B0A7F1585_gshared (Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m20CA383243A149DEF62431C1D5A4F31EEA444B3D_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m20CA383243A149DEF62431C1D5A4F31EEA444B3D_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m20CA383243A149DEF62431C1D5A4F31EEA444B3D_gshared (Action_1_tFF8BE98EC4EE65AA333A0F01932913738D5D84E0* __this, NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t1B1546AEB20D09E65A620651F8A4C68DD5998882, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mCF599E293F2E97255BAEAD658295CA4B54EFED92_Multicast(Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056* __this, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056* currentDelegate = reinterpret_cast<Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mCF599E293F2E97255BAEAD658295CA4B54EFED92_OpenInst(Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056* __this, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mCF599E293F2E97255BAEAD658295CA4B54EFED92_OpenStatic(Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056* __this, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m77514E648F43F6EDFB7BFB9A4F466FB2461690D7_gshared (Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mCF599E293F2E97255BAEAD658295CA4B54EFED92_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mCF599E293F2E97255BAEAD658295CA4B54EFED92_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mCF599E293F2E97255BAEAD658295CA4B54EFED92_gshared (Action_1_tBC30B5B94A455951565301B6F0860CF6CB4D9056* __this, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t0D1A1AB7A9C4768B84EB7420D04A90920533C78A, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m3E0E20611097CC50AAAD1D1C24E64566B7CA7227_Multicast(Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575* __this, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575* currentDelegate = reinterpret_cast<Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m3E0E20611097CC50AAAD1D1C24E64566B7CA7227_OpenInst(Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575* __this, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m3E0E20611097CC50AAAD1D1C24E64566B7CA7227_OpenStatic(Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575* __this, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m6DF65B81684A372EEF3610501C40436CC0DAD7C1_gshared (Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m3E0E20611097CC50AAAD1D1C24E64566B7CA7227_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m3E0E20611097CC50AAAD1D1C24E64566B7CA7227_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m3E0E20611097CC50AAAD1D1C24E64566B7CA7227_gshared (Action_1_tC641B64FDCD1300C5C20A8C95131915FDFA5B575* __this, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t66375568C4FF313931F4D2F646D64FE6A406BAD2, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m30BD44291197D96755943E5848B7A47C12A444A0_Multicast(Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E* __this, NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E* currentDelegate = reinterpret_cast<Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m30BD44291197D96755943E5848B7A47C12A444A0_OpenInst(Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E* __this, NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m30BD44291197D96755943E5848B7A47C12A444A0_OpenStatic(Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E* __this, NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mE0E14CC88CDFA6EC5F802E6EB5D941DBC8FD5395_gshared (Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m30BD44291197D96755943E5848B7A47C12A444A0_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m30BD44291197D96755943E5848B7A47C12A444A0_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m30BD44291197D96755943E5848B7A47C12A444A0_gshared (Action_1_t7CE956432A80D98E4AF419C13A8B83B0E2F3F76E* __this, NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, NativeSlice_1_t8E27FA1E73FC8A04E990C238360882D58A2DB2F9, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mB540A36189255DE8DF6CEF738FDFDD0A0D28B044_Multicast(Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB* __this, Page_t00291F75278697336C2012AEC6F5682758487EAE ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB* currentDelegate = reinterpret_cast<Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, Page_t00291F75278697336C2012AEC6F5682758487EAE, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mB540A36189255DE8DF6CEF738FDFDD0A0D28B044_OpenInst(Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB* __this, Page_t00291F75278697336C2012AEC6F5682758487EAE ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (Page_t00291F75278697336C2012AEC6F5682758487EAE, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mB540A36189255DE8DF6CEF738FDFDD0A0D28B044_OpenStatic(Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB* __this, Page_t00291F75278697336C2012AEC6F5682758487EAE ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (Page_t00291F75278697336C2012AEC6F5682758487EAE, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m692E8B26B5901FAD754BE9907F3D2DEE073CBDDC_gshared (Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mB540A36189255DE8DF6CEF738FDFDD0A0D28B044_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mB540A36189255DE8DF6CEF738FDFDD0A0D28B044_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mB540A36189255DE8DF6CEF738FDFDD0A0D28B044_gshared (Action_1_t20FBD52C0830B88CB8584EB65327EB99ED7F5BBB* __this, Page_t00291F75278697336C2012AEC6F5682758487EAE ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, Page_t00291F75278697336C2012AEC6F5682758487EAE, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mE22C491D68E41FDF8B4A1A0D5C5A0F592CE49D86_Multicast(Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF* __this, Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF* currentDelegate = reinterpret_cast<Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mE22C491D68E41FDF8B4A1A0D5C5A0F592CE49D86_OpenInst(Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF* __this, Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mE22C491D68E41FDF8B4A1A0D5C5A0F592CE49D86_OpenStatic(Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF* __this, Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m95D06E7F10E02336F480F16396A023476257960D_gshared (Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mE22C491D68E41FDF8B4A1A0D5C5A0F592CE49D86_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mE22C491D68E41FDF8B4A1A0D5C5A0F592CE49D86_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mE22C491D68E41FDF8B4A1A0D5C5A0F592CE49D86_gshared (Action_1_t3873C20B1174B1249417EA5AE09C3BAEF2F4FBDF* __this, Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, Page_tD28926EC9C906A8FCC66851C6D35FFC01F537A80, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m3819946B1AC176D1143AB92344261DAF74FB823C_Multicast(Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6* __this, ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6* currentDelegate = reinterpret_cast<Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m3819946B1AC176D1143AB92344261DAF74FB823C_OpenInst(Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6* __this, ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m3819946B1AC176D1143AB92344261DAF74FB823C_OpenStatic(Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6* __this, ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mD4A6FDBD1D2288374CC5F0E230845D503D54DA5B_gshared (Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m3819946B1AC176D1143AB92344261DAF74FB823C_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m3819946B1AC176D1143AB92344261DAF74FB823C_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m3819946B1AC176D1143AB92344261DAF74FB823C_gshared (Action_1_t7E6D82C1BFD2B438E63D628D58D9320D73ADFAF6* __this, ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t07863DFDFEA4384FC4406E25BA4992578C082EBE, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mD0A44616EEBE0644845281F9AF9CF87D6D838748_Multicast(Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04* __this, ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04* currentDelegate = reinterpret_cast<Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mD0A44616EEBE0644845281F9AF9CF87D6D838748_OpenInst(Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04* __this, ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mD0A44616EEBE0644845281F9AF9CF87D6D838748_OpenStatic(Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04* __this, ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mF37A22E8ECCED098BA12577810F3A92573B5A887_gshared (Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mD0A44616EEBE0644845281F9AF9CF87D6D838748_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mD0A44616EEBE0644845281F9AF9CF87D6D838748_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mD0A44616EEBE0644845281F9AF9CF87D6D838748_gshared (Action_1_t05D6E55830C79707B25F5BAC516A02128443DC04* __this, ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t25546609D75B4D129E8700EEDF262E1CEA5E6568, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m080DA7D0CD1EBCD65EEFA0B7BA891A36C4FDA6D1_Multicast(Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6* __this, ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6* currentDelegate = reinterpret_cast<Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m080DA7D0CD1EBCD65EEFA0B7BA891A36C4FDA6D1_OpenInst(Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6* __this, ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m080DA7D0CD1EBCD65EEFA0B7BA891A36C4FDA6D1_OpenStatic(Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6* __this, ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m8E80ED81A4D20A50C44C1A3607CD6870BF61C535_gshared (Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m080DA7D0CD1EBCD65EEFA0B7BA891A36C4FDA6D1_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m080DA7D0CD1EBCD65EEFA0B7BA891A36C4FDA6D1_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m080DA7D0CD1EBCD65EEFA0B7BA891A36C4FDA6D1_gshared (Action_1_t76883081C364D7402DEF31434ECA64487CCD31A6* __this, ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t619BCFB08806AE4C024E59D870F9FE0AC032F76D, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m9EFB288CBD8F1BA69F3634DA9AFD72461C2427A5_Multicast(Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637* __this, ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637* currentDelegate = reinterpret_cast<Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m9EFB288CBD8F1BA69F3634DA9AFD72461C2427A5_OpenInst(Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637* __this, ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m9EFB288CBD8F1BA69F3634DA9AFD72461C2427A5_OpenStatic(Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637* __this, ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m4711897534A3B41467F01EB9B05567096BB33FD9_gshared (Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m9EFB288CBD8F1BA69F3634DA9AFD72461C2427A5_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m9EFB288CBD8F1BA69F3634DA9AFD72461C2427A5_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m9EFB288CBD8F1BA69F3634DA9AFD72461C2427A5_gshared (Action_1_tD1B6D09807A09FF3FAE619468175D778A0D50637* __this, ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_tAACE1D9F6E9AFC2DCF0A75BECAF72C7E98F1F88B, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m15C89BC244F30FE41765ED00C71C1C0D9BC2DC48_Multicast(Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB* __this, ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB* currentDelegate = reinterpret_cast<Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m15C89BC244F30FE41765ED00C71C1C0D9BC2DC48_OpenInst(Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB* __this, ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m15C89BC244F30FE41765ED00C71C1C0D9BC2DC48_OpenStatic(Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB* __this, ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m3B0390D10FFFA0FC745C18D0C673185E3503C9E9_gshared (Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m15C89BC244F30FE41765ED00C71C1C0D9BC2DC48_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m15C89BC244F30FE41765ED00C71C1C0D9BC2DC48_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m15C89BC244F30FE41765ED00C71C1C0D9BC2DC48_gshared (Action_1_tD6FD2C3D2CCEEB0980F5081B26F131D6FB9FEBAB* __this, ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t9545EC034CCB9408887000F20DAE64D87A3EE028, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m9686E3EC0A3C5395CFBA9694728E206795B6DA2E_Multicast(Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F* __this, ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F* currentDelegate = reinterpret_cast<Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m9686E3EC0A3C5395CFBA9694728E206795B6DA2E_OpenInst(Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F* __this, ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m9686E3EC0A3C5395CFBA9694728E206795B6DA2E_OpenStatic(Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F* __this, ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m7D9F5317FA28A2278A3972C009903F55667C5DD7_gshared (Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m9686E3EC0A3C5395CFBA9694728E206795B6DA2E_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m9686E3EC0A3C5395CFBA9694728E206795B6DA2E_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m9686E3EC0A3C5395CFBA9694728E206795B6DA2E_gshared (Action_1_tD872885889254A62B9F8F63F2896C8328E8EE48F* __this, ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t69059D5AF71906BEE262AC84F84216CE2B908C04, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m197153EB3F57625D253517C17089BEDFA46F0F3F_Multicast(Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE* __this, ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE* currentDelegate = reinterpret_cast<Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m197153EB3F57625D253517C17089BEDFA46F0F3F_OpenInst(Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE* __this, ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m197153EB3F57625D253517C17089BEDFA46F0F3F_OpenStatic(Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE* __this, ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m0E05850B9256F695816BC1C367A1939CE7323C09_gshared (Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m197153EB3F57625D253517C17089BEDFA46F0F3F_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m197153EB3F57625D253517C17089BEDFA46F0F3F_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m197153EB3F57625D253517C17089BEDFA46F0F3F_gshared (Action_1_tF1624C9CADE185584375CE5C1FA33A7DE2E523CE* __this, ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t55599C6A279CB9A52546F7C999231E9A5FC047E5, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m4B47A48A7CCDF1AF2B8C7640F34C6A4D491BEB8F_Multicast(Action_1_tD7912365230427D8A0620C52A248708D6736AEF9* __this, ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tD7912365230427D8A0620C52A248708D6736AEF9* currentDelegate = reinterpret_cast<Action_1_tD7912365230427D8A0620C52A248708D6736AEF9*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m4B47A48A7CCDF1AF2B8C7640F34C6A4D491BEB8F_OpenInst(Action_1_tD7912365230427D8A0620C52A248708D6736AEF9* __this, ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m4B47A48A7CCDF1AF2B8C7640F34C6A4D491BEB8F_OpenStatic(Action_1_tD7912365230427D8A0620C52A248708D6736AEF9* __this, ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mE6A2AC729626916BE31A411C1E49E786B9F4938F_gshared (Action_1_tD7912365230427D8A0620C52A248708D6736AEF9* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m4B47A48A7CCDF1AF2B8C7640F34C6A4D491BEB8F_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m4B47A48A7CCDF1AF2B8C7640F34C6A4D491BEB8F_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m4B47A48A7CCDF1AF2B8C7640F34C6A4D491BEB8F_gshared (Action_1_tD7912365230427D8A0620C52A248708D6736AEF9* __this, ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t2544FD207AB15714430C542FF9FCFED2F2FAA4A9, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mAC78A0B8B030FD113190733342B3AC93C9C72BEA_Multicast(Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE* __this, ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE* currentDelegate = reinterpret_cast<Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mAC78A0B8B030FD113190733342B3AC93C9C72BEA_OpenInst(Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE* __this, ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mAC78A0B8B030FD113190733342B3AC93C9C72BEA_OpenStatic(Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE* __this, ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mDBDC2E2994EFC4DE22AE43E20F68FF0E998D5A56_gshared (Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mAC78A0B8B030FD113190733342B3AC93C9C72BEA_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mAC78A0B8B030FD113190733342B3AC93C9C72BEA_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mAC78A0B8B030FD113190733342B3AC93C9C72BEA_gshared (Action_1_t5468F69178C92822FDAB123B6048E8CF48A48CEE* __this, ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t45ED47015333A46094832595BD2FB85103EEA906, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_m51E2B11FD54FAEAE7081072E08D10582EA22B09D_Multicast(Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7* __this, ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7* currentDelegate = reinterpret_cast<Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_m51E2B11FD54FAEAE7081072E08D10582EA22B09D_OpenInst(Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7* __this, ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_m51E2B11FD54FAEAE7081072E08D10582EA22B09D_OpenStatic(Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7* __this, ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m73EDB7787A58CA1674A5F10A46065E366B4942D5_gshared (Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_m51E2B11FD54FAEAE7081072E08D10582EA22B09D_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_m51E2B11FD54FAEAE7081072E08D10582EA22B09D_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_m51E2B11FD54FAEAE7081072E08D10582EA22B09D_gshared (Action_1_tB38D8CDB9CD17BE6D67E7C60A99810F5D6368DE7* __this, ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t8F667A8031C48C96854626193E89D2DAEDDCB6B5, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mA1975DBA7E35378E5884C9372965C62210F92C8E_Multicast(Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D* __this, ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D* currentDelegate = reinterpret_cast<Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mA1975DBA7E35378E5884C9372965C62210F92C8E_OpenInst(Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D* __this, ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mA1975DBA7E35378E5884C9372965C62210F92C8E_OpenStatic(Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D* __this, ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m19B6907F1197DB846CF612C9034209C88316E883_gshared (Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mA1975DBA7E35378E5884C9372965C62210F92C8E_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mA1975DBA7E35378E5884C9372965C62210F92C8E_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mA1975DBA7E35378E5884C9372965C62210F92C8E_gshared (Action_1_t398B1CBD7B13DF6D95F8FBBC82214A97F609899D* __this, ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t2ED164AF9AF2C050C29ACC3C871640A0D1DBD051, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_1_Invoke_mA17D59488807CA00800F0CE210E9282637FF9D73_Multicast(Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC* __this, ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3 ___0_obj, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC* currentDelegate = reinterpret_cast<Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void Action_1_Invoke_mA17D59488807CA00800F0CE210E9282637FF9D73_OpenInst(Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC* __this, ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+void Action_1_Invoke_mA17D59488807CA00800F0CE210E9282637FF9D73_OpenStatic(Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC* __this, ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3 ___0_obj, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_obj, method);
+}
+// Method Definition Index: 921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m1434A4D7F7C15CFBA66D001FD909386902B1E9FD_gshared (Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+			__this->___invoke_impl = (intptr_t)&Action_1_Invoke_mA17D59488807CA00800F0CE210E9282637FF9D73_OpenStatic;
+		else
+			{
+				__this->___invoke_impl = __this->___method_ptr;
+				__this->___method_code = (intptr_t)__this->___m_target;
+			}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl = __this->___method_ptr;
+		__this->___method_code = (intptr_t)__this->___m_target;
+	}
+	__this->___extra_arg = (intptr_t)&Action_1_Invoke_mA17D59488807CA00800F0CE210E9282637FF9D73_Multicast;
+}
+// Method Definition Index: 922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1_Invoke_mA17D59488807CA00800F0CE210E9282637FF9D73_gshared (Action_1_t9D528A2A51A6266E31E3CA06BFE4C2DD16ACEDDC* __this, ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3 ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, ResolvedMember_t36BB51C9B82EE1028699FADD5EDD78B5BBDA64F3, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 5092
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 ValueTask_ConfigureAwait_mD017BB90D0662BB49334B6F21DECDFB2A1FEB3DB_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->____obj;
+		int16_t L_1 = __this->____token;
+		bool L_2 = ___0_continueOnCapturedContext;
+		ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		ValueTask__ctor_m82EE965BA61F399181B8414BB6ABB146C3332D7B_inline((&L_3), L_0, L_1, L_2, NULL);
+		ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		ConfiguredValueTaskAwaitable__ctor_mD9583661A0F3E2D6A23C37313CC015A30097CA31_inline((&L_4), L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 8476
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D ConfiguredValueTaskAwaitable_GetAwaiter_m6395546B9B8DB9CD2D906C5D8A72D0EF29BC245A_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26937,7 +27375,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t3F734
 		return L_1;
 	}
 }
-// Method Definition Index: 8383
+// Method Definition Index: 8478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mE5548FD86A673E6C1D2BD6E9A0B0A964C7EC60BC_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26954,7 +27392,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_g
 		return L_1;
 	}
 }
-// Method Definition Index: 8384
+// Method Definition Index: 8479
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter_GetResult_mFBB47FD039A0362C444BFD04E190031DE6CFC182_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26970,64 +27408,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter_G
 		return;
 	}
 }
-// Method Definition Index: 2360
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED OperationCanceledException_get_CancellationToken_m01589226730DFB64F0850198F867614F5A21CCBE_inline (OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* __this, const RuntimeMethod* method) 
-{
-	{
-		CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_0 = __this->____cancellationToken;
-		return L_0;
-	}
-}
-// Method Definition Index: 8436
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTaskAwaiter_get_IsCompleted_m91A22F2D04E2154E443BEED30D65ED57D2F516D7_inline (ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* L_0 = (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F*)(&__this->____value);
-		il2cpp_codegen_runtime_class_init_inline(ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		bool L_1;
-		L_1 = ValueTask_get_IsCompleted_mC9BF7154FF125E1B49DF8D06804DBED4CBC364D9_inline(L_0, NULL);
-		return L_1;
-	}
-}
-// Method Definition Index: 8437
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTaskAwaiter_GetResult_mBBB0A3A59DE0066AAB1A73785D40CB3E62CB8EDD_inline (ValueTaskAwaiter_t8A53759F995F1786E132CA010D1D215B55F3101A* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* L_0 = (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F*)(&__this->____value);
-		il2cpp_codegen_runtime_class_init_inline(ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F_il2cpp_TypeInfo_var);
-		ValueTask_ThrowIfCompletedUnsuccessfully_mE62D61EB45AF96000EE4EDBB47991C7A1E62BBB1_inline(L_0, NULL);
-		return;
-	}
-}
-// Method Definition Index: 5032
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 ValueTask_ConfigureAwait_mD017BB90D0662BB49334B6F21DECDFB2A1FEB3DB_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject* L_0 = __this->____obj;
-		int16_t L_1 = __this->____token;
-		bool L_2 = ___0_continueOnCapturedContext;
-		ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_3;
-		memset((&L_3), 0, sizeof(L_3));
-		ValueTask__ctor_m82EE965BA61F399181B8414BB6ABB146C3332D7B_inline((&L_3), L_0, L_1, L_2, NULL);
-		ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 L_4;
-		memset((&L_4), 0, sizeof(L_4));
-		ConfiguredValueTaskAwaitable__ctor_mD9583661A0F3E2D6A23C37313CC015A30097CA31_inline((&L_4), L_3, NULL);
-		return L_4;
-	}
-}
-// Method Definition Index: 66682
+// Method Definition Index: 67028
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* ObservableSystem_GetUnhandledExceptionHandler_mABD5FA2181B4365ED37D6813295F874BFEC6A77F_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27048,25 +27429,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 88088
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ColorTween_get_ignoreTimeScale_mEDB15A4ADE3A0B9487D240964A7571247F974708_inline (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:66>
-		bool L_0 = __this->___m_IgnoreTimeScale;
-		return L_0;
-	}
-}
-// Method Definition Index: 88086
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ColorTween_get_duration_m40D8F08C13FF2FE7583746934C6A017A93398548_inline (ColorTween_t15AEF379B51AC7DF9B23C440A938DCF32DA3FBB7* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:60>
-		float L_0 = __this->___m_Duration;
-		return L_0;
-	}
-}
-// Method Definition Index: 52985
+// Method Definition Index: 62736
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -27114,43 +27477,15 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 75629
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FloatTween_get_ignoreTimeScale_m8FE31080B4800A6CFB89918E0803BB1BE21FDA4B_inline (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, const RuntimeMethod* method) 
+// Method Definition Index: 2379
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED OperationCanceledException_get_CancellationToken_m01589226730DFB64F0850198F867614F5A21CCBE_inline (OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:150>
-		bool L_0 = __this->___m_IgnoreTimeScale;
+		CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED L_0 = __this->____cancellationToken;
 		return L_0;
 	}
 }
-// Method Definition Index: 75627
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FloatTween_get_duration_mE71CD40934ED69FDD7CDA8D5438E9897E6E9FE7A_inline (FloatTween_t4C6604C5D2B0B4B634B53D545A74431BAE3A98BE* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_CoroutineTween.cs:144>
-		float L_0 = __this->___m_Duration;
-		return L_0;
-	}
-}
-// Method Definition Index: 88102
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool FloatTween_get_ignoreTimeScale_m6F6BDCBD59C19E68572370F9FE3D7373B4212B3B_inline (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:148>
-		bool L_0 = __this->___m_IgnoreTimeScale;
-		return L_0;
-	}
-}
-// Method Definition Index: 88100
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FloatTween_get_duration_mB1496D38A618FF8282205FD3AA14CA9C6D76454D_inline (FloatTween_t11548A42FCB3B005DD83D77A529119381B2BB64A* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Animation/CoroutineTween.cs:142>
-		float L_0 = __this->___m_Duration;
-		return L_0;
-	}
-}
-// Method Definition Index: 8467
+// Method Definition Index: 8562
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t6D4C5E6B82017ED33DAFA1EFC33B0EFBE3137618 ConfiguredTaskAwaitable_GetAwaiter_m3F163D24211147E68FC5799A7D2D2BE7C07A60B5_inline (ConfiguredTaskAwaitable_tABE012B321A51A20F0D34F8122B9EAE3A054875C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27158,75 +27493,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t6D4C5E6B82
 		return L_0;
 	}
 }
-// Method Definition Index: 101953
+// Method Definition Index: 101855
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 8388
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_gshared_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_0 = __this->____value;
-		ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		ConfiguredValueTaskAwaiter__ctor_m4ECB561E0B6D905D70A95E3395999474CB7421B9_inline((&L_1), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
-		return L_1;
-	}
-}
-// Method Definition Index: 8390
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* L_0 = (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*)(&__this->____value);
-		bool L_1;
-		L_1 = ValueTask_1_get_IsCompleted_m529E2EC3E02F40CA6C47B2AB6C3F3E1407B33CCC_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 8391
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* L_0 = (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*)(&__this->____value);
-		bool L_1;
-		L_1 = ValueTask_1_get_Result_m3BE8C3D7E387729724AA74F8E6D7850B49BE4BE4_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 4));
-		return L_1;
-	}
-}
-// Method Definition Index: 5051
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE ValueTask_1_GetAwaiter_mBF69E2298D66CED26D4B512042DCDD2D8DFEB0C1_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_0 = (*(ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*)__this);
-		ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		ValueTaskAwaiter_1__ctor_m0EF6D8990A5D903F76356C59F1E8A797E3FA5924_inline((&L_1), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
-		return L_1;
-	}
-}
-// Method Definition Index: 8445
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTaskAwaiter_1_get_IsCompleted_m71B9B6F3B9E8228CF5B991C32936F6FE41E6C5A4_gshared_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* L_0 = (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*)(&__this->____value);
-		bool L_1;
-		L_1 = ValueTask_1_get_IsCompleted_m529E2EC3E02F40CA6C47B2AB6C3F3E1407B33CCC_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 8446
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTaskAwaiter_1_GetResult_m13018FBBA73E338FB49D01AD63939F10D59E1698_gshared_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* L_0 = (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*)(&__this->____value);
-		bool L_1;
-		L_1 = ValueTask_1_get_Result_m3BE8C3D7E387729724AA74F8E6D7850B49BE4BE4_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 4));
-		return L_1;
-	}
-}
-// Method Definition Index: 5052
+// Method Definition Index: 5112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589 ValueTask_1_ConfigureAwait_m296799767E82128060D1D4CF2CDEA6E92310F395_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -27243,12 +27516,35 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t6
 		return L_5;
 	}
 }
-// Method Definition Index: 105235
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* Channel_2_get_Reader_mDADA54C82A3EF9B560A4E4A2F493791D6499C098_gshared_inline (Channel_2_t2D6DC39D13DFD380AFC4D25C810E599E98F2F3BB* __this, const RuntimeMethod* method) 
+// Method Definition Index: 8483
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 ConfiguredValueTaskAwaitable_1_GetAwaiter_m3F9DCA70C8C4C76DF4846AA0D43113AAA80260E1_gshared_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, const RuntimeMethod* method) 
 {
 	{
-		ChannelReader_1_t0A20F971D88D0D3E0E2E10FDB2FEB98A4F242D49* L_0 = __this->___U3CReaderU3Ek__BackingField;
-		return L_0;
+		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_0 = __this->____value;
+		ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		ConfiguredValueTaskAwaiter__ctor_m4ECB561E0B6D905D70A95E3395999474CB7421B9_inline((&L_1), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 3));
+		return L_1;
+	}
+}
+// Method Definition Index: 8485
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mE6228D8067E4825ED34C6264D9162E4D0999E66D_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, const RuntimeMethod* method) 
+{
+	{
+		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* L_0 = (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*)(&__this->____value);
+		bool L_1;
+		L_1 = ValueTask_1_get_IsCompleted_m529E2EC3E02F40CA6C47B2AB6C3F3E1407B33CCC_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 2));
+		return L_1;
+	}
+}
+// Method Definition Index: 8486
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_GetResult_m64479FA9B25B006E2373C070BAB14BE2812F59AF_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, const RuntimeMethod* method) 
+{
+	{
+		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* L_0 = (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D*)(&__this->____value);
+		bool L_1;
+		L_1 = ValueTask_1_get_Result_m3BE8C3D7E387729724AA74F8E6D7850B49BE4BE4_inline(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 4));
+		return L_1;
 	}
 }
 // Method Definition Index: 922
@@ -27257,7 +27553,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 8474
+// Method Definition Index: 8569
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_tADFEF9AE6CB4E22E17B1DFA386EE3D86DB8955E4 ConfiguredTaskAwaitable_1_GetAwaiter_m3D8C463996184A1FE94D1B59A379F3ACB425C7CF_gshared_inline (ConfiguredTaskAwaitable_1_t8CD88E253ADEFD17912937E545828FCB7A2F079C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27277,7 +27573,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Func_2_Invoke_mDBA
 	typedef RuntimeObject* (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11588
+// Method Definition Index: 11712
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m22F20A169080DB61F7FC605A48546C8CED32D3CF_gshared_inline (Queue_1_t3FDA4808215BA63C01FE3DAEFD5FCE72D0FE70A5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27285,7 +27581,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m22F20A
 		return L_0;
 	}
 }
-// Method Definition Index: 8474
+// Method Definition Index: 8569
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t28A5A60199BBE7F1F31159301DD211EFDCF955E2 ConfiguredTaskAwaitable_1_GetAwaiter_m10364C3B0A904803E890B2D75674665F986BDAB2_gshared_inline (ConfiguredTaskAwaitable_1_t97C129EA63015240E6F9E767F4A120CC9122FEF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27293,7 +27589,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t28A5A60199
 		return L_0;
 	}
 }
-// Method Definition Index: 11546
+// Method Definition Index: 11670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 Enumerator_get_Current_m2E99DFD369025C91E4B23FA90EE17A41271106A4_gshared_inline (Enumerator_t81E3046D0BB629D86FAC325CBBF319731C3E36A4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27301,7 +27597,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D250721629385
 		return L_0;
 	}
 }
-// Method Definition Index: 11476
+// Method Definition Index: 11600
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27309,7 +27605,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 11477
+// Method Definition Index: 11601
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27317,7 +27613,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get
 		return L_0;
 	}
 }
-// Method Definition Index: 4995
+// Method Definition Index: 5055
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* TaskCompletionSource_1_get_Task_mF44990297C25C7DBE1E65241C03D0120CB551552_gshared_inline (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27325,7 +27621,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218
 		return L_0;
 	}
 }
-// Method Definition Index: 43347
+// Method Definition Index: 59296
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Result_get_Status_m40F359230C3EF5DB41ACAFE4F0E1D3107C6BCB29_gshared_inline (Result_t9F723A00486BDFA09EDCB0A97E42BEBF4208D975* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27333,7 +27629,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Result_get_Status_m40F359
 		return L_0;
 	}
 }
-// Method Definition Index: 43350
+// Method Definition Index: 59299
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueTuple_2_t307FF872C9931F811F5573093B923498C2EFC798 Result_get_Argument_m30970989A7E224928EDE82D80FB4E115D61B4683_gshared_inline (Result_t9F723A00486BDFA09EDCB0A97E42BEBF4208D975* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27341,7 +27637,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueTuple_2_t307FF872C9931F811F5
 		return L_0;
 	}
 }
-// Method Definition Index: 43349
+// Method Definition Index: 59298
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* Result_get_Error_m9FAFA1989A80151A01E339FC1D2586F73C9D4C77_gshared_inline (Result_t9F723A00486BDFA09EDCB0A97E42BEBF4208D975* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27349,7 +27645,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExceptionDispatchInfo_tD7AF19E75F
 		return L_0;
 	}
 }
-// Method Definition Index: 43347
+// Method Definition Index: 59296
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Result_get_Status_m2E3CDFB12A300935DCD19F66FF7D78E4BCC292CA_gshared_inline (Result_t420EC3DB7CBFF98E377E8BC8AEC581F7FCD7A141* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27357,7 +27653,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Result_get_Status_m2E3CDF
 		return L_0;
 	}
 }
-// Method Definition Index: 43350
+// Method Definition Index: 59299
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Result_get_Argument_mC52827584236381750B4A8A425115FB53016A3CD_gshared_inline (Result_t420EC3DB7CBFF98E377E8BC8AEC581F7FCD7A141* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27365,7 +27661,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Result_get_Argumen
 		return L_0;
 	}
 }
-// Method Definition Index: 43349
+// Method Definition Index: 59298
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ExceptionDispatchInfo_tD7AF19E75FEC22F4A8329FD1E9EDF96615CB2757* Result_get_Error_m0378037255A6BEB508BB56911DB6C30742D1E57D_gshared_inline (Result_t420EC3DB7CBFF98E377E8BC8AEC581F7FCD7A141* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27391,7 +27687,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Func_3_Invoke_mC786FD8356E25
 	typedef bool (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 45731
+// Method Definition Index: 37788
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_Cost_m66E2DC161FEAE7AE1F54E5D70F2AFD525ADBFD6B_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, ResourcesList_t82E47F0A68F9E7554C6BD1CADE435FC696D3B45F* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27402,7 +27698,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_se
 		return;
 	}
 }
-// Method Definition Index: 45739
+// Method Definition Index: 37796
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_IsOpen_m4942D5BE2A77C997458E6324D68F054B42287CCE_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27411,7 +27707,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 45736
+// Method Definition Index: 37793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBePurchased_mFE23C02848ED764FD4CD1FFF3721D0FBBFF984B4_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27421,7 +27717,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_se
 		return;
 	}
 }
-// Method Definition Index: 45738
+// Method Definition Index: 37795
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_CanBeConstructed_m9F7DE30FFAB4A21A0651EE1E3D0878C45F58F7C4_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27431,7 +27727,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_se
 		return;
 	}
 }
-// Method Definition Index: 45740
+// Method Definition Index: 37797
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_set_IsOpen_mF4D9F14EDF36DFEDC2B5D04775355E4A1EB83BB6_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27441,7 +27737,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractComplexBehavior_2_se
 		return;
 	}
 }
-// Method Definition Index: 45735
+// Method Definition Index: 37792
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBePurchased_m5F638B27125A5C3AEB52AB6AC4588803679141C2_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27450,7 +27746,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 45737
+// Method Definition Index: 37794
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_get_CanBeConstructed_mDFD94AC2091BCAC9BAE196382D0AC8FCCBB5634F_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27459,7 +27755,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractComplexBehavior_2_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 45732
+// Method Definition Index: 37789
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2_get_ConstructionHitsRequired_m27A1337D66D7FD65993D6A98409FAFE03F043E5A_gshared_inline (AbstractComplexBehavior_2_t62CD51AE072D043D7B32A9D02B13D683E643474E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27468,7 +27764,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AbstractComplexBehavior_2
 		return L_0;
 	}
 }
-// Method Definition Index: 48975
+// Method Definition Index: 41053
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractStateMachine_1_get_IsPlaying_mE864D87CCBF5ACB81C4EBC8418870DE9DE048DF9_gshared_inline (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27477,7 +27773,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AbstractStateMachine_1_get_I
 		return L_0;
 	}
 }
-// Method Definition Index: 48976
+// Method Definition Index: 41054
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_IsPlaying_mAECE7A3520F408BDCB3AFA94CFB0520951DA5E41_gshared_inline (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27487,7 +27783,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_I
 		return;
 	}
 }
-// Method Definition Index: 48974
+// Method Definition Index: 41052
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_CurrentState_m2FAF12B22560BADFFADC79EE08E0A54755E7F069_gshared_inline (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27497,7 +27793,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AbstractStateMachine_1_set_C
 		return;
 	}
 }
-// Method Definition Index: 48973
+// Method Definition Index: 41051
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AbstractStateMachine_1_get_CurrentState_mFD3A16115C3F9C551050175F8A83E083CB9F0F8E_gshared_inline (AbstractStateMachine_1_tF12396BE24609C42762A6972FD83C639FC13FA8C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27506,7 +27802,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AbstractStateMachine_1_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 49002
+// Method Definition Index: 41080
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EvaluateDelegate_t9A91FFDDDDBFDD8290ED12E9AA37C214DF91C0B6* StateTransition_1_get_Evaluate_mA9931205F4D7643C3BD1BDA14BCF6015FEEDC544_gshared_inline (StateTransition_1_tD2C948A0EEA9FE03AE625BF8E44D857452B75491* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27515,13 +27811,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EvaluateDelegate_t9A91FFDDDDBFDD8
 		return L_0;
 	}
 }
-// Method Definition Index: 49006
+// Method Definition Index: 41084
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool EvaluateDelegate_Invoke_m51899F11E847B208ECBB224651BB32CC52A7409E_gshared_inline (EvaluateDelegate_t9A91FFDDDDBFDD8290ED12E9AA37C214DF91C0B6* __this, int32_t* ___0_nextState, const RuntimeMethod* method) 
 {
 	typedef bool (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_nextState, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11485
+// Method Definition Index: 11609
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27529,7 +27825,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 11715
+// Method Definition Index: 11844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EqualityComparer_1_tECD5E5244542BCEA9946E4E9E894173EFA97E8DF* EqualityComparer_1_get_Default_mC9B367997D70B8B5F9167227471B3D82603739F4_gshared_inline (const RuntimeMethod* method) 
 {
 	EqualityComparer_1_tECD5E5244542BCEA9946E4E9E894173EFA97E8DF* V_0 = NULL;
@@ -27559,7 +27855,7 @@ IL_0019:
 		return L_4;
 	}
 }
-// Method Definition Index: 22552
+// Method Definition Index: 22716
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ActionQueryMatcher_get_callBack_mD7FC05F1253E7D7B3376CCEADA074C45E5C8EB36_gshared_inline (ActionQueryMatcher_tB76860A856401075A2CF71D45AC72A9C0F1BB99E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27573,7 +27869,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mE34104DFE93
 	typedef void (*FunctionPointerType) (RuntimeObject*, float, float, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 8382
+// Method Definition Index: 5082
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask__ctor_m82EE965BA61F399181B8414BB6ABB146C3332D7B_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, RuntimeObject* ___0_obj, int16_t ___1_token, bool ___2_continueOnCapturedContext, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		__this->____obj = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____obj), (void*)L_0);
+		int16_t L_1 = ___1_token;
+		__this->____token = L_1;
+		bool L_2 = ___2_continueOnCapturedContext;
+		__this->____continueOnCapturedContext = L_2;
+		return;
+	}
+}
+// Method Definition Index: 8475
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable__ctor_mD9583661A0F3E2D6A23C37313CC015A30097CA31_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) 
+{
+	{
+		ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_0 = ___0_value;
+		__this->____value = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->____value))->____obj), (void*)NULL);
+		return;
+	}
+}
+// Method Definition Index: 8477
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_m063C936DEC3C86E2F3F1CB8B2C629084A95E91A1_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27583,7 +27903,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__
 		return;
 	}
 }
-// Method Definition Index: 5028
+// Method Definition Index: 5088
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_get_IsCompleted_mC9BF7154FF125E1B49DF8D06804DBED4CBC364D9_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27638,7 +27958,7 @@ IL_001d:
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 5030
+// Method Definition Index: 5090
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_ThrowIfCompletedUnsuccessfully_mE62D61EB45AF96000EE4EDBB47991C7A1E62BBB1_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27689,31 +28009,33 @@ IL_002c:
 		return;
 	}
 }
-// Method Definition Index: 5022
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask__ctor_m82EE965BA61F399181B8414BB6ABB146C3332D7B_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, RuntimeObject* ___0_obj, int16_t ___1_token, bool ___2_continueOnCapturedContext, const RuntimeMethod* method) 
+// Method Definition Index: 5102
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, RuntimeObject* ___0_obj, bool ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
 		RuntimeObject* L_0 = ___0_obj;
 		__this->____obj = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____obj), (void*)L_0);
-		int16_t L_1 = ___1_token;
-		__this->____token = L_1;
-		bool L_2 = ___2_continueOnCapturedContext;
-		__this->____continueOnCapturedContext = L_2;
+		bool L_1 = ___1_result;
+		__this->____result = L_1;
+		int16_t L_2 = ___2_token;
+		__this->____token = L_2;
+		bool L_3 = ___3_continueOnCapturedContext;
+		__this->____continueOnCapturedContext = L_3;
 		return;
 	}
 }
-// Method Definition Index: 8380
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable__ctor_mD9583661A0F3E2D6A23C37313CC015A30097CA31_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) 
+// Method Definition Index: 8482
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_gshared_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) 
 {
 	{
-		ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F L_0 = ___0_value;
+		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_0 = ___0_value;
 		__this->____value = L_0;
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->____value))->____obj), (void*)NULL);
 		return;
 	}
 }
-// Method Definition Index: 8389
+// Method Definition Index: 8484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_m4ECB561E0B6D905D70A95E3395999474CB7421B9_gshared_inline (ConfiguredValueTaskAwaiter_tC1332AC78BCFC9414EDFF2662325B989C8A8B745* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -27723,7 +28045,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__
 		return;
 	}
 }
-// Method Definition Index: 5048
+// Method Definition Index: 5108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_IsCompleted_m529E2EC3E02F40CA6C47B2AB6C3F3E1407B33CCC_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -27771,7 +28093,7 @@ IL_001d:
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 5050
+// Method Definition Index: 5110
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_Result_m3BE8C3D7E387729724AA74F8E6D7850B49BE4BE4_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -27822,43 +28144,7 @@ IL_0028:
 		return L_11;
 	}
 }
-// Method Definition Index: 8444
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTaskAwaiter_1__ctor_m0EF6D8990A5D903F76356C59F1E8A797E3FA5924_gshared_inline (ValueTaskAwaiter_1_t509B7E6A21AE554CF61410C4AD7ACF0D3F0FF1AE* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_0 = ___0_value;
-		__this->____value = L_0;
-		Il2CppCodeGenWriteBarrier((void**)&(((&__this->____value))->____obj), (void*)NULL);
-		return;
-	}
-}
-// Method Definition Index: 5042
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_m5811957565B09599F98627E16CB42708D2CDE9AE_gshared_inline (ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D* __this, RuntimeObject* ___0_obj, bool ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject* L_0 = ___0_obj;
-		__this->____obj = L_0;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->____obj), (void*)L_0);
-		bool L_1 = ___1_result;
-		__this->____result = L_1;
-		int16_t L_2 = ___2_token;
-		__this->____token = L_2;
-		bool L_3 = ___3_continueOnCapturedContext;
-		__this->____continueOnCapturedContext = L_3;
-		return;
-	}
-}
-// Method Definition Index: 8387
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_mCB2649D4F0A959ED4CC7CCBEFECAE29C5E77A45B_gshared_inline (ConfiguredValueTaskAwaitable_1_t634E9E18B61C8E4964A37F291C155CE60C54F589* __this, ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D ___0_value, const RuntimeMethod* method) 
-{
-	{
-		ValueTask_1_t6C11772369DAED1304F29D047B2ED0A540F4650D L_0 = ___0_value;
-		__this->____value = L_0;
-		Il2CppCodeGenWriteBarrier((void**)&(((&__this->____value))->____obj), (void*)NULL);
-		return;
-	}
-}
-// Method Definition Index: 5089
+// Method Definition Index: 5151
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Task_1_get_ResultOnSuccess_m15F655DF9F8EE6F8388A9432454900F07EFC57BB_gshared_inline (Task_1_t824317F4B958F7512E8F7300511752937A6C6043* __this, const RuntimeMethod* method) 
 {
 	{

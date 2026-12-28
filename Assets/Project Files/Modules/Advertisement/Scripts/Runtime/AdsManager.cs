@@ -12,6 +12,9 @@ namespace Watermelon
         private const int DEFAULT_BANNER_HEIGHT = 110;
         private const int INIT_ATTEMPTS_AMOUNT = 30;
 
+        private const int PROVIDER_INIT_RETRY_DELAY = 5; // seconds
+        private const int PROVIDER_INIT_RETRY_MAX_DELAY = 60; // seconds
+
         private const double FORCED_AD_DISABLED_FOREVER = -1;
         private const string FIRST_LAUNCH_PREFS = "FIRST_LAUNCH";
 
@@ -150,16 +153,27 @@ namespace Watermelon
 
             LogManager.Log($"[AdsManager]: {activeHandler.ProviderName} is trying to initialize!", LogCategory.Services);
 
-            bool isInitialized = await activeHandler.InitAsync();
+            AdsManager currentInstance = instance;
+            AdProviderHandler handler = activeHandler;
 
-            if (isInitialized)
+            int retryDelay = PROVIDER_INIT_RETRY_DELAY;
+            while (!await handler.InitAsync())
             {
-                LogManager.Log($"[AdsManager]: {activeHandler.ProviderName} initialized successfully.", LogCategory.Services);
+                Debug.LogError($"[AdsManager]: {handler.ProviderName} failed to initialize. Next attempt in {retryDelay} seconds.");
+
+                await System.Threading.Tasks.Task.Delay(retryDelay * 1000);
+
+                // The module was unloaded while waiting
+                if (instance != currentInstance)
+                    return;
+
+                retryDelay = Mathf.Min(retryDelay * 2, PROVIDER_INIT_RETRY_MAX_DELAY);
             }
-            else
-            {
-                Debug.LogError($"[AdsManager]: {activeHandler.ProviderName} failed to initialize.");
-            }
+
+            if (instance != currentInstance)
+                return;
+
+            LogManager.Log($"[AdsManager]: {handler.ProviderName} initialized successfully.", LogCategory.Services);
 
             if (loadAds)
             {

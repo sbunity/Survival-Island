@@ -12,6 +12,7 @@ Library: /Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Te
 --float-mode=Fast
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Temp/Burst
+--debug=Full
 --key-folder=/Applications/Unity/Hub/Editor/6000.3.13f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Library/Burst
 --output=/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Temp/BurstOutput/tempburstlibs/arm64-v8a/lib_burst_generated
@@ -30,6 +31,7 @@ Library: /Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Te
 --target-framework=NetFramework
 --generate-link-xml=Temp/burst.link.xml
 --temp-folder=/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Temp/Burst
+--debug=Full
 --key-folder=/Applications/Unity/Hub/Editor/6000.3.13f1/PlaybackEngines/AndroidPlayer
 --decode-folder=/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Library/Burst
 --output=/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Temp/BurstOutput/tempburstlibs/arm64-v8a/lib_burst_generated

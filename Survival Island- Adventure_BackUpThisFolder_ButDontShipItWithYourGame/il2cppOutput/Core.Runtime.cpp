@@ -349,7 +349,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m08904D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109658
+// Method Definition Index: 110679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t152A28415F5FCBC0EC2C264E4427A585EA6CF41F UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m0D52A923EC9DBF846473C75E57EFB1B71DE32599 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -362,6 +362,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t152A28415F5FCBC0EC2C264E4427A
 	}
 	MonoScriptData_t152A28415F5FCBC0EC2C264E4427A585EA6CF41F V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	MonoScriptData_t152A28415F5FCBC0EC2C264E4427A585EA6CF41F V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t152A28415F5FCBC0EC2C264E4427A585EA6CF41F));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)318));
@@ -380,10 +382,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t152A28415F5FCBC0EC2C264E4427A
 		(&V_0)->___TotalTypes = 5;
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t152A28415F5FCBC0EC2C264E4427A585EA6CF41F L_6 = V_0;
-		return L_6;
+		V_1 = L_6;
+		goto IL_005d;
+	}
+
+IL_005d:
+	{
+		MonoScriptData_t152A28415F5FCBC0EC2C264E4427A585EA6CF41F L_7 = V_1;
+		return L_7;
 	}
 }
-// Method Definition Index: 109659
+// Method Definition Index: 110680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mAB1D9592B09B1620BF43DE512A42051BFFE1B787 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t30F74E5355550A1853C2C4E08ADC753B58285FAC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -469,7 +478,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t152A28415F5FCBC0EC2C264E4427A585EA6CF41F_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109660
+// Method Definition Index: 110681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DefineAttribute_get_Define_mC92AC4AF4F91757E0C9C47F7FC0095534946B601 (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -478,7 +487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DefineAttribute_get_Define_mC92AC4A
 		return L_0;
 	}
 }
-// Method Definition Index: 109661
+// Method Definition Index: 110682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute_set_Define_m2CA6D19E3D916C31C8377F8E076AEEA8DB3AB6E5 (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -489,7 +498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute_set_Define_m2CA6D19E3D91
 		return;
 	}
 }
-// Method Definition Index: 109662
+// Method Definition Index: 110683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DefineAttribute_get_AssemblyType_m0354EA05BEA1A5A6E904B787AA2965E10D2A768F (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -498,7 +507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DefineAttribute_get_AssemblyType_m0
 		return L_0;
 	}
 }
-// Method Definition Index: 109663
+// Method Definition Index: 110684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute_set_AssemblyType_mC47CCE55026F7767FC9112D19DF430E335A45520 (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -509,7 +518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute_set_AssemblyType_mC47CCE
 		return;
 	}
 }
-// Method Definition Index: 109664
+// Method Definition Index: 110685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DefineAttribute_get_FilePath_m49F890C17A22246D20EF82946F679BE6C9ADB234 (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -518,7 +527,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DefineAttribute_get_FilePath_m49F89
 		return L_0;
 	}
 }
-// Method Definition Index: 109665
+// Method Definition Index: 110686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute_set_FilePath_m60B865F8057E7714BB9F2FDC9F4BDC299A036485 (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -529,7 +538,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute_set_FilePath_m60B865F805
 		return;
 	}
 }
-// Method Definition Index: 109666
+// Method Definition Index: 110687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute__ctor_mF6EB1DFF1F086F0DA85A23B46139787EE7CFA663 (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, String_t* ___0_define, String_t* ___1_assemblyType, String_t* ___2_filePath, const RuntimeMethod* method) 
 {
 	{
@@ -556,7 +565,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefineAttribute__ctor_mF6EB1DFF1F086F0DA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109669
+// Method Definition Index: 110690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_get_LocalId_m2F8F872F249CE668DB13499B4FF25C12DD6F49AE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -592,7 +601,7 @@ IL_0014:
 		return G_B2_0;
 	}
 }
-// Method Definition Index: 109670
+// Method Definition Index: 110691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_get_CustomId_m0BAF551D08141CA4FB935CEEEBAB93D440A99F6B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -607,7 +616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_get_CustomId_m0BAF551D08141CA4
 		return L_0;
 	}
 }
-// Method Definition Index: 109671
+// Method Definition Index: 110692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool User_get_HasCustomId_mBC37D9C811292C3F23F6C9279A9906E528EFE39B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -624,7 +633,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool User_get_HasCustomId_mBC37D9C811292C3F23
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 109672
+// Method Definition Index: 110693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_GetId_m6B7AF0A032D7988360A204322529CEBC74C94C9C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -633,28 +642,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_GetId_m6B7AF0A032D7988360A2043
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&User_tA9D3F33A8F4A7D1EBE72D31A335F08D4BD00ACE7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	String_t* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:25>
 		bool L_0;
 		L_0 = User_get_HasCustomId_mBC37D9C811292C3F23F6C9279A9906E528EFE39B(NULL);
 		if (L_0)
 		{
-			goto IL_000d;
+			goto IL_000e;
 		}
 	}
 	{
 		String_t* L_1;
 		L_1 = User_get_LocalId_m2F8F872F249CE668DB13499B4FF25C12DD6F49AE(NULL);
-		return L_1;
+		G_B3_0 = L_1;
+		goto IL_0013;
 	}
 
-IL_000d:
+IL_000e:
 	{
 		String_t* L_2 = ((User_tA9D3F33A8F4A7D1EBE72D31A335F08D4BD00ACE7_StaticFields*)il2cpp_codegen_static_fields_for(User_tA9D3F33A8F4A7D1EBE72D31A335F08D4BD00ACE7_il2cpp_TypeInfo_var))->___customId;
-		return L_2;
+		G_B3_0 = L_2;
+	}
+
+IL_0013:
+	{
+		return G_B3_0;
 	}
 }
-// Method Definition Index: 109673
+// Method Definition Index: 110694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void User_SetCustomId_m68F7801DF61EE011BD5AE2FFCCF8B0C4D0327DDB (String_t* ___0_customId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -674,7 +690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void User_SetCustomId_m68F7801DF61EE011BD5AE2
 		return;
 	}
 }
-// Method Definition Index: 109674
+// Method Definition Index: 110695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_GetIdSha256Hex_mA10AE4E4B8FADB3E88F761616F7184D16B82A2B7 (const RuntimeMethod* method) 
 {
 	{
@@ -686,7 +702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_GetIdSha256Hex_mA10AE4E4B8FADB
 		return L_1;
 	}
 }
-// Method Definition Index: 109675
+// Method Definition Index: 110696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t User_GetIdAsGuidFromSha256_mBBD624FC1B60D612709BD10657893255E92AEAB0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -699,8 +715,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t User_GetIdAsGuidFromSha256_mBBD624FC1B
 	}
 	SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* V_0 = NULL;
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
-	Guid_t V_2;
-	memset((&V_2), 0, sizeof(V_2));
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	Guid_t V_3;
+	memset((&V_3), 0, sizeof(V_3));
 	String_t* G_B3_0 = NULL;
 	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* G_B3_1 = NULL;
 	SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* G_B3_2 = NULL;
@@ -717,13 +734,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t User_GetIdAsGuidFromSha256_mBBD624FC1B
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_003f:
+FINALLY_0044:
 			{
 				{
 					SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* L_1 = V_0;
 					if (!L_1)
 					{
-						goto IL_0048;
+						goto IL_004e;
 					}
 				}
 				{
@@ -732,7 +749,7 @@ FINALLY_003f:
 					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
 				}
 
-IL_0048:
+IL_004e:
 				{
 					return;
 				}
@@ -753,7 +770,7 @@ IL_0048:
 					G_B3_0 = L_6;
 					G_B3_1 = L_4;
 					G_B3_2 = L_3;
-					goto IL_001a_1;
+					goto IL_001c_1;
 				}
 				G_B2_0 = L_6;
 				G_B2_1 = L_4;
@@ -765,7 +782,7 @@ IL_0048:
 				G_B3_2 = G_B2_2;
 			}
 
-IL_001a_1:
+IL_001c_1:
 			{
 				NullCheck(G_B3_1);
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7;
@@ -773,19 +790,21 @@ IL_001a_1:
 				NullCheck(G_B3_2);
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8;
 				L_8 = HashAlgorithm_ComputeHash_mC9CD24714D75A8D61F12509BF952A26347FF22FB(G_B3_2, L_7, NULL);
+				V_1 = L_8;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:43>
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
-				V_1 = L_9;
+				V_2 = L_9;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:45>
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_1;
-				Buffer_BlockCopy_m2F7BC0C5BA97C500E3F87D5008718F797E02B358((RuntimeArray*)L_8, 0, (RuntimeArray*)L_10, 0, ((int32_t)16), NULL);
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_2;
+				Buffer_BlockCopy_m2F7BC0C5BA97C500E3F87D5008718F797E02B358((RuntimeArray*)L_10, 0, (RuntimeArray*)L_11, 0, ((int32_t)16), NULL);
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:47>
-				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_1;
-				Guid_t L_12;
-				memset((&L_12), 0, sizeof(L_12));
-				Guid__ctor_m9BEFD9FC285BE9ACEC2EB97FC76C0E35E14D725C((&L_12), L_11, NULL);
-				V_2 = L_12;
-				goto IL_0049;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_2;
+				Guid_t L_13;
+				memset((&L_13), 0, sizeof(L_13));
+				Guid__ctor_m9BEFD9FC285BE9ACEC2EB97FC76C0E35E14D725C((&L_13), L_12, NULL);
+				V_3 = L_13;
+				goto IL_004f;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -794,14 +813,14 @@ IL_001a_1:
 		}
 	}
 
-IL_0049:
+IL_004f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:49>
-		Guid_t L_13 = V_2;
-		return L_13;
+		Guid_t L_14 = V_3;
+		return L_14;
 	}
 }
-// Method Definition Index: 109676
+// Method Definition Index: 110697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_LoadOrCreateLocalId_mDE157D7DE2E77F7BB15DAD3EE4BE783EA04C9876 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -812,8 +831,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_LoadOrCreateLocalId_mDE157D7DE
 		s_Il2CppMethodInitialized = true;
 	}
 	String_t* V_0 = NULL;
-	Guid_t V_1;
-	memset((&V_1), 0, sizeof(V_1));
+	bool V_1 = false;
+	Guid_t V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	String_t* V_3 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:53>
 		String_t* L_0;
@@ -823,51 +844,63 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_LoadOrCreateLocalId_mDE157D7DE
 		String_t* L_1 = V_0;
 		bool L_2;
 		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
-		if (!L_2)
+		V_1 = L_2;
+		bool L_3 = V_1;
+		if (!L_3)
 		{
-			goto IL_0037;
+			goto IL_003e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:56>
-		Guid_t L_3;
-		L_3 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
-		V_1 = L_3;
-		String_t* L_4;
-		L_4 = Guid_ToString_mDAA91A4A993E3A7AD8339665E3F0CC35FE00E833((&V_1), _stringLiteralE42E8BB820D4F7550A0F04619F4E15FDC56943B9, NULL);
-		V_0 = L_4;
+		Guid_t L_4;
+		L_4 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
+		V_2 = L_4;
+		String_t* L_5;
+		L_5 = Guid_ToString_mDAA91A4A993E3A7AD8339665E3F0CC35FE00E833((&V_2), _stringLiteralE42E8BB820D4F7550A0F04619F4E15FDC56943B9, NULL);
+		V_0 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:58>
-		String_t* L_5 = V_0;
-		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(_stringLiteral697750E0847F72D97A01BD10BEBBA5216F29CF91, L_5, NULL);
+		String_t* L_6 = V_0;
+		PlayerPrefs_SetString_mF4F457C81BB75F0213547C6287BA36E15E1F0256(_stringLiteral697750E0847F72D97A01BD10BEBBA5216F29CF91, L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:59>
 		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
 	}
 
-IL_0037:
+IL_003e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:62>
-		String_t* L_6 = V_0;
-		return L_6;
+		String_t* L_7 = V_0;
+		V_3 = L_7;
+		goto IL_0042;
+	}
+
+IL_0042:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:63>
+		String_t* L_8 = V_3;
+		return L_8;
 	}
 }
-// Method Definition Index: 109677
+// Method Definition Index: 110698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_Sanitize_mD371BC1B640BBBF28EA6B249A4F827E748B19598 (String_t* ___0_s, const RuntimeMethod* method) 
 {
+	String_t* V_0 = NULL;
 	String_t* G_B3_0 = NULL;
+	String_t* G_B6_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:67>
 		String_t* L_0 = ___0_s;
 		if (L_0)
 		{
-			goto IL_0006;
+			goto IL_0007;
 		}
 	}
 	{
 		G_B3_0 = ((String_t*)(NULL));
-		goto IL_000c;
+		goto IL_000d;
 	}
 
-IL_0006:
+IL_0007:
 	{
 		String_t* L_1 = ___0_s;
 		NullCheck(L_1);
@@ -876,7 +909,7 @@ IL_0006:
 		G_B3_0 = L_2;
 	}
 
-IL_000c:
+IL_000d:
 	{
 		___0_s = G_B3_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:69>
@@ -885,20 +918,34 @@ IL_000c:
 		L_4 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_3, NULL);
 		if (L_4)
 		{
-			goto IL_0018;
+			goto IL_001a;
 		}
 	}
 	{
 		String_t* L_5 = ___0_s;
-		return L_5;
+		G_B6_0 = L_5;
+		goto IL_001b;
 	}
 
-IL_0018:
+IL_001a:
 	{
-		return (String_t*)NULL;
+		G_B6_0 = ((String_t*)(NULL));
+	}
+
+IL_001b:
+	{
+		V_0 = G_B6_0;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:70>
+		String_t* L_6 = V_0;
+		return L_6;
 	}
 }
-// Method Definition Index: 109678
+// Method Definition Index: 110699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_Sha256Hex_mB2E0F222C9896224AA9F421DE35EB4F7F3F3CA1B (String_t* ___0_s, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -912,11 +959,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_Sha256Hex_mB2E0F222C9896224AA9
 	}
 	SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* V_0 = NULL;
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
-	StringBuilder_t* V_2 = NULL;
-	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
-	int32_t V_4 = 0;
-	uint8_t V_5 = 0x0;
-	String_t* V_6 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	StringBuilder_t* V_3 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_4 = NULL;
+	int32_t V_5 = 0;
+	uint8_t V_6 = 0x0;
+	String_t* V_7 = NULL;
 	String_t* G_B3_0 = NULL;
 	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* G_B3_1 = NULL;
 	String_t* G_B2_0 = NULL;
@@ -931,13 +979,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* User_Sha256Hex_mB2E0F222C9896224AA9
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0063:
+FINALLY_006b:
 			{
 				{
 					SHA256_t6FEDD761EE6301127DAAF13320E8FD63296837F9* L_1 = V_0;
 					if (!L_1)
 					{
-						goto IL_006c;
+						goto IL_0075;
 					}
 				}
 				{
@@ -946,7 +994,7 @@ FINALLY_0063:
 					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
 				}
 
-IL_006c:
+IL_0075:
 				{
 					return;
 				}
@@ -964,7 +1012,7 @@ IL_006c:
 				{
 					G_B3_0 = L_5;
 					G_B3_1 = L_3;
-					goto IL_0015_1;
+					goto IL_0017_1;
 				}
 				G_B2_0 = L_5;
 				G_B2_1 = L_3;
@@ -974,7 +1022,7 @@ IL_006c:
 				G_B3_1 = G_B2_1;
 			}
 
-IL_0015_1:
+IL_0017_1:
 			{
 				NullCheck(G_B3_1);
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
@@ -986,57 +1034,59 @@ IL_0015_1:
 				NullCheck(L_7);
 				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9;
 				L_9 = HashAlgorithm_ComputeHash_mC9CD24714D75A8D61F12509BF952A26347FF22FB(L_7, L_8, NULL);
+				V_2 = L_9;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:79>
-				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = L_9;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_2;
 				NullCheck(L_10);
 				StringBuilder_t* L_11 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 				StringBuilder__ctor_m2619CA8D2C3476DF1A302D9D941498BB1C6164C5(L_11, ((int32_t)il2cpp_codegen_multiply(((int32_t)(((RuntimeArray*)L_10)->max_length)), 2)), NULL);
-				V_2 = L_11;
+				V_3 = L_11;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:80>
-				V_3 = L_10;
-				V_4 = 0;
-				goto IL_0052_1;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_2;
+				V_4 = L_12;
+				V_5 = 0;
+				goto IL_0059_1;
 			}
 
-IL_0033_1:
+IL_0039_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:80>
-				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_3;
-				int32_t L_13 = V_4;
-				NullCheck(L_12);
-				int32_t L_14 = L_13;
-				uint8_t L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
-				V_5 = L_15;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = V_4;
+				int32_t L_14 = V_5;
+				NullCheck(L_13);
+				int32_t L_15 = L_14;
+				uint8_t L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+				V_6 = L_16;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:80>
-				StringBuilder_t* L_16 = V_2;
-				String_t* L_17;
-				L_17 = Byte_ToString_m793A41EEEB7B422F6FE658E99D2F7683F59EE310((&V_5), _stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260, NULL);
-				NullCheck(L_16);
-				StringBuilder_t* L_18;
-				L_18 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_16, L_17, NULL);
-				int32_t L_19 = V_4;
-				V_4 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+				StringBuilder_t* L_17 = V_3;
+				String_t* L_18;
+				L_18 = Byte_ToString_m793A41EEEB7B422F6FE658E99D2F7683F59EE310((&V_6), _stringLiteral65A0F9B64ACE7C859A284EA54B1190CBF83E1260, NULL);
+				NullCheck(L_17);
+				StringBuilder_t* L_19;
+				L_19 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_17, L_18, NULL);
+				int32_t L_20 = V_5;
+				V_5 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 			}
 
-IL_0052_1:
+IL_0059_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:80>
-				int32_t L_20 = V_4;
-				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = V_3;
-				NullCheck(L_21);
-				if ((((int32_t)L_20) < ((int32_t)((int32_t)(((RuntimeArray*)L_21)->max_length)))))
+				int32_t L_21 = V_5;
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = V_4;
+				NullCheck(L_22);
+				if ((((int32_t)L_21) < ((int32_t)((int32_t)(((RuntimeArray*)L_22)->max_length)))))
 				{
-					goto IL_0033_1;
+					goto IL_0039_1;
 				}
 			}
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:82>
-				StringBuilder_t* L_22 = V_2;
-				NullCheck(L_22);
-				String_t* L_23;
-				L_23 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_22);
-				V_6 = L_23;
-				goto IL_006d;
+				StringBuilder_t* L_23 = V_3;
+				NullCheck(L_23);
+				String_t* L_24;
+				L_24 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_23);
+				V_7 = L_24;
+				goto IL_0076;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1045,11 +1095,11 @@ IL_0052_1:
 		}
 	}
 
-IL_006d:
+IL_0076:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Watermelon Core/Runtime/User.cs:84>
-		String_t* L_24 = V_6;
-		return L_24;
+		String_t* L_25 = V_7;
+		return L_25;
 	}
 }
 #ifdef __clang__
@@ -1079,7 +1129,7 @@ IL_006d:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 109661
+// Method Definition Index: 110682
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DefineAttribute_set_Define_m2CA6D19E3D916C31C8377F8E076AEEA8DB3AB6E5_inline (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1090,7 +1140,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DefineAttribute_set_Define_m
 		return;
 	}
 }
-// Method Definition Index: 109663
+// Method Definition Index: 110684
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DefineAttribute_set_AssemblyType_mC47CCE55026F7767FC9112D19DF430E335A45520_inline (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1101,7 +1151,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DefineAttribute_set_Assembly
 		return;
 	}
 }
-// Method Definition Index: 109665
+// Method Definition Index: 110686
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void DefineAttribute_set_FilePath_m60B865F8057E7714BB9F2FDC9F4BDC299A036485_inline (DefineAttribute_tAB547F1BFF5C4F5666A164567312CEBF26A2542E* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	{

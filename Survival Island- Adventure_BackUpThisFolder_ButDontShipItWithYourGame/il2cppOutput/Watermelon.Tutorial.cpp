@@ -224,8 +224,8 @@ struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
 };
 struct U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923  : public RuntimeObject
 {
-	TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* ___U3CU3E4__this;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___dummyRectTransform;
+	TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* ___U3CU3E4__this;
 };
 struct Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A 
 {
@@ -970,8 +970,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_sizeDelta_m822A8493F2035677384F1540A2E9E5ACE63010BB (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transform_get_localRotation_mD53D37611A5DAE93EC6C7BBCAC337408C5CACA77 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0__ctor_mFF684E9125C9317462DF2A9D849172B702FBF863 (U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, bool ___1_worldPositionStays, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0__ctor_mFF684E9125C9317462DF2A9D849172B702FBF863 (U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject__ctor_m721D643351E55308EA4F5F41B67D5446D11C61F0 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_name, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___1_components, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
@@ -1030,7 +1030,7 @@ inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109433
+// Method Definition Index: 110422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D27D97B26912 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m61552C0460CA9B921777485322BCA98F032FCDC3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1043,6 +1043,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D
 	}
 	MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D27D97B26912 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D27D97B26912 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D27D97B26912));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)414));
@@ -1061,10 +1063,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D
 		(&V_0)->___TotalTypes = 6;
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D27D97B26912 L_6 = V_0;
-		return L_6;
+		V_1 = L_6;
+		goto IL_005d;
+	}
+
+IL_005d:
+	{
+		MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D27D97B26912 L_7 = V_1;
+		return L_7;
 	}
 }
-// Method Definition Index: 109434
+// Method Definition Index: 110423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m0B0F76AF479B87A7901E00D1C8B905A9E3DA28AF (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t7B23542CDF36B22068D18D68B71352978BD42C3C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1150,7 +1159,7 @@ IL2CPP_EXTERN_C void MonoScriptData_tBCF0490A7E887F8BFFE3E4468BE1D27D97B26912_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109435
+// Method Definition Index: 110424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsActive_m300EDB30E54363EC3230E7EBDB87096F71B95776 (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1159,7 +1168,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsActive_m300EDB30E5436
 		return L_0;
 	}
 }
-// Method Definition Index: 109436
+// Method Definition Index: 110425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsFinished_mDCAEAD0AF1732940B414D4B8259EE2AB3AFD5BA0 (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1168,7 +1177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsFinished_mDCAEAD0AF17
 		return L_0;
 	}
 }
-// Method Definition Index: 109437
+// Method Definition Index: 110426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsInitialised_mCACC65BFA13612A247822BA8CF58BF19CA5F535C (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1177,7 +1186,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsInitialised_mCACC65BF
 		return L_0;
 	}
 }
-// Method Definition Index: 109438
+// Method Definition Index: 110427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_Init_mE6AFE8F3536556CD0FC0BA59599015CAEF401E85 (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1187,47 +1196,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_Init_mE6AFE8F3536556CD0FC0B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral80ABAC1BAB128D263B45AF5C6DD6F5B596AB76F4);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:21>
 		bool L_0 = __this->___isInitialised;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_000d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:21>
-		return;
+		goto IL_004c;
 	}
 
-IL_0009:
+IL_000d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:23>
 		__this->___isInitialised = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:25>
-		Type_t* L_1;
-		L_1 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_1);
-		String_t* L_2;
-		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_1);
+		Type_t* L_2;
+		L_2 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_2);
 		String_t* L_3;
-		L_3 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral80ABAC1BAB128D263B45AF5C6DD6F5B596AB76F4, L_2, NULL);
-		TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* L_4;
-		L_4 = SaveController_GetSaveObject_TisTutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF_m6CD8D5BDDC90B849C7AD07D835871F6F0C1DD646(L_3, SaveController_GetSaveObject_TisTutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF_m6CD8D5BDDC90B849C7AD07D835871F6F0C1DD646_RuntimeMethod_var);
-		__this->___save = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___save), (void*)L_4);
+		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_2);
+		String_t* L_4;
+		L_4 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral80ABAC1BAB128D263B45AF5C6DD6F5B596AB76F4, L_3, NULL);
+		TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* L_5;
+		L_5 = SaveController_GetSaveObject_TisTutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF_m6CD8D5BDDC90B849C7AD07D835871F6F0C1DD646(L_4, SaveController_GetSaveObject_TisTutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF_m6CD8D5BDDC90B849C7AD07D835871F6F0C1DD646_RuntimeMethod_var);
+		__this->___save = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___save), (void*)L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:26>
-		TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* L_5 = __this->___save;
-		NullCheck(L_5);
-		bool L_6 = L_5->___isFinished;
-		__this->___isFinished = L_6;
+		TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* L_6 = __this->___save;
+		NullCheck(L_6);
+		bool L_7 = L_6->___isFinished;
+		__this->___isFinished = L_7;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:28>
 		VirtualActionInvoker0::Invoke(4, __this);
+	}
+
+IL_004c:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:29>
 		return;
 	}
 }
-// Method Definition Index: 109439
+// Method Definition Index: 110428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_StartTutorial_m036709DA82B112E2DA01F312A8CD09DF492AE2F6 (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1236,12 +1252,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_StartTutorial_m036709DA82B1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3C23BE76D25AAB1B28B042B402B3916E1B122F31);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B5_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:33>
 		bool L_0 = __this->___isInitialised;
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0015;
 		}
 	}
 	{
@@ -1249,51 +1270,66 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_StartTutorial_m036709DA82B1
 		BaseTutorial_Init_mE6AFE8F3536556CD0FC0BA59599015CAEF401E85(__this, NULL);
 	}
 
-IL_000e:
+IL_0015:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:34>
-		bool L_1 = __this->___isActive;
-		if (L_1)
+		bool L_2 = __this->___isActive;
+		if (L_2)
 		{
-			goto IL_001e;
+			goto IL_0025;
 		}
 	}
 	{
-		bool L_2 = __this->___isFinished;
-		if (!L_2)
+		bool L_3 = __this->___isFinished;
+		G_B5_0 = ((int32_t)(L_3));
+		goto IL_0026;
+	}
+
+IL_0025:
+	{
+		G_B5_0 = 1;
+	}
+
+IL_0026:
+	{
+		V_1 = (bool)G_B5_0;
+		bool L_4 = V_1;
+		if (!L_4)
 		{
-			goto IL_001f;
+			goto IL_002c;
 		}
 	}
-
-IL_001e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:34>
-		return;
+		goto IL_005b;
 	}
 
-IL_001f:
+IL_002c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:36>
 		__this->___isActive = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:37>
-		Type_t* L_3;
-		L_3 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_3);
-		String_t* L_4;
-		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_3);
-		String_t* L_5;
-		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral3C23BE76D25AAB1B28B042B402B3916E1B122F31, L_4, NULL);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
-		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
-		Checkpoint_Log_m40871D8D1DA11C607EB42253558716A31706491F(L_5, L_6, NULL);
+		Type_t* L_5;
+		L_5 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_5);
+		String_t* L_6;
+		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_5);
+		String_t* L_7;
+		L_7 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral3C23BE76D25AAB1B28B042B402B3916E1B122F31, L_6, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8;
+		L_8 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		Checkpoint_Log_m40871D8D1DA11C607EB42253558716A31706491F(L_7, L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:38>
 		VirtualActionInvoker0::Invoke(5, __this);
+	}
+
+IL_005b:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:39>
 		return;
 	}
 }
-// Method Definition Index: 109440
+// Method Definition Index: 110429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_FinishTutorial_m086B83AEF68111C3AF3CA77C9B253EF46E005508 (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1302,49 +1338,56 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_FinishTutorial_m086B83AEF68
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2E3C3138F980CE2AB682F49AFF5B0D272025339B);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:43>
 		bool L_0 = __this->___isActive;
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:43>
-		return;
+		goto IL_0058;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:45>
 		__this->___isActive = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:46>
 		__this->___isFinished = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:47>
-		TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* L_1 = __this->___save;
-		NullCheck(L_1);
-		L_1->___isFinished = (bool)1;
+		TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* L_2 = __this->___save;
+		NullCheck(L_2);
+		L_2->___isFinished = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:48>
 		SaveController_MarkAsSaveIsRequired_mC43B6B31B2FF7F8FED774FB1D5DE5D0CFC752928(NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:50>
-		Type_t* L_2;
-		L_2 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
-		NullCheck(L_2);
-		String_t* L_3;
-		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_2);
+		Type_t* L_3;
+		L_3 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(__this, NULL);
+		NullCheck(L_3);
 		String_t* L_4;
-		L_4 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral2E3C3138F980CE2AB682F49AFF5B0D272025339B, L_3, NULL);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
-		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
-		Checkpoint_Log_m40871D8D1DA11C607EB42253558716A31706491F(L_4, L_5, NULL);
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_3);
+		String_t* L_5;
+		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral2E3C3138F980CE2AB682F49AFF5B0D272025339B, L_4, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		Checkpoint_Log_m40871D8D1DA11C607EB42253558716A31706491F(L_5, L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:52>
 		VirtualActionInvoker0::Invoke(6, __this);
+	}
+
+IL_0058:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/BaseTutorial.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 109444
+// Method Definition Index: 110433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_Unload_mCAEACF9C3B9FC3C6547193F0FD8852504C9B371E (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1356,7 +1399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_Unload_mCAEACF9C3B9FC3C6547
 		return;
 	}
 }
-// Method Definition Index: 109445
+// Method Definition Index: 110434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_OnUnloaded_m5B2DC897BAEC0F2CC819BE47FB16264631D0F4E5 (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1364,7 +1407,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial_OnUnloaded_m5B2DC897BAEC0F2
 		return;
 	}
 }
-// Method Definition Index: 109446
+// Method Definition Index: 110435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial__ctor_mB020CB4CC621E7FFC2BA73403ADEB47E3E45935F (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1380,7 +1423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseTutorial__ctor_mB020CB4CC621E7FFC2BA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109447
+// Method Definition Index: 110436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialBaseSave_OnBeforeSave_mF9EA80B512C9D862DCD0DD7B437E447E37F2D898 (TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1388,7 +1431,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialBaseSave_OnBeforeSave_mF9EA80B51
 		return;
 	}
 }
-// Method Definition Index: 109448
+// Method Definition Index: 110437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialBaseSave__ctor_m15287CC6C2D848D5D2A98802BBD02F8C495CE100 (TutorialBaseSave_t82BFC01E965B100D99DA1A40E318163FA37A54DF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1404,7 +1447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialBaseSave__ctor_m15287CC6C2D848D5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109449
+// Method Definition Index: 110438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_Init_m8C444F2CE1BEF91EFC62893582AA718260D6146E (TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1439,7 +1482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_Init_m8C444F2CE
 		return;
 	}
 }
-// Method Definition Index: 109450
+// Method Definition Index: 110439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_OnDestroy_mB7ED470DCB8ADEC332EC0F3904F984D1D5F7356C (TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1455,6 +1498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_OnDestroy_mB7ED
 	}
 	Enumerator_tC514F9E76F393AD6C1CDE9EFCFD67B27CCD96D94 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:40>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
@@ -1468,7 +1512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_OnDestroy_mB7ED
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0024:
+FINALLY_002b:
 			{
 				Enumerator_Dispose_m23DAC0FF28361DC54FCE242874C38A28D8A817A4((&V_0), Enumerator_Dispose_m23DAC0FF28361DC54FCE242874C38A28D8A817A4_RuntimeMethod_var);
 				return;
@@ -1477,31 +1521,33 @@ FINALLY_0024:
 		try
 		{
 			{
-				goto IL_0019_1;
+				goto IL_0020_1;
 			}
 
-IL_000d_1:
+IL_000f_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:40>
 				TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* L_2;
 				L_2 = Enumerator_get_Current_m25C910BC1A82B3BD297C4496F30DF493495B29E8_inline((&V_0), Enumerator_get_Current_m25C910BC1A82B3BD297C4496F30DF493495B29E8_RuntimeMethod_var);
+				V_1 = L_2;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:42>
-				NullCheck(L_2);
-				TransformCase_Destroy_m67EA0B15B71A20C0919AE825575A74D82CC6257D(L_2, NULL);
+				TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* L_3 = V_1;
+				NullCheck(L_3);
+				TransformCase_Destroy_m67EA0B15B71A20C0919AE825575A74D82CC6257D(L_3, NULL);
 			}
 
-IL_0019_1:
+IL_0020_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:40>
-				bool L_3;
-				L_3 = Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1((&V_0), Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1_RuntimeMethod_var);
-				if (L_3)
+				bool L_4;
+				L_4 = Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1((&V_0), Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1_RuntimeMethod_var);
+				if (L_4)
 				{
-					goto IL_000d_1;
+					goto IL_000f_1;
 				}
 			}
 			{
-				goto IL_0032;
+				goto IL_003a;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1510,22 +1556,22 @@ IL_0019_1:
 		}
 	}
 
-IL_0032:
+IL_003a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:44>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
-		List_1_t242B261FC25387650B44C05A606FC9EBFC4261D2* L_4 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___activeTransformCases;
-		NullCheck(L_4);
-		List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_inline(L_4, List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_RuntimeMethod_var);
+		List_1_t242B261FC25387650B44C05A606FC9EBFC4261D2* L_5 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___activeTransformCases;
+		NullCheck(L_5);
+		List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_inline(L_5, List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:46>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase;
-		bool L_6;
-		L_6 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_5, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase;
+		bool L_7;
+		L_7 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 109451
+// Method Definition Index: 110440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ActivatePointer_m421B2075A4617E9F2269BA409BC84B5463BF228B (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, int32_t ___1_animationHash, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1544,8 +1590,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ActivatePointer
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* V_2 = NULL;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
 	memset((&V_3), 0, sizeof(V_3));
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_4;
-	memset((&V_4), 0, sizeof(V_4));
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* V_4 = NULL;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	bool V_6 = false;
+	bool V_7 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:51>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
@@ -1580,73 +1629,83 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ActivatePointer
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_9;
 		L_9 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_9)
+		V_6 = L_9;
+		bool L_10 = V_6;
+		if (!L_10)
 		{
-			goto IL_003d;
+			goto IL_0046;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:59>
-		return;
+		goto IL_009e;
 	}
 
-IL_003d:
+IL_0046:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:61>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_0;
-		V_2 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_10, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = V_0;
+		V_2 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_11, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:63>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_11 = V_1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = ___0_position;
-		NullCheck(L_11);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
-		L_13 = Camera_WorldToScreenPoint_m26B4C8945C3B5731F1CC5944CFD96BF17126BAA3(L_11, L_12, NULL);
-		V_3 = L_13;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_12 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___0_position;
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Camera_WorldToScreenPoint_m26B4C8945C3B5731F1CC5944CFD96BF17126BAA3(L_12, L_13, NULL);
+		V_3 = L_14;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:65>
 		il2cpp_codegen_runtime_class_init_inline(UIController_t59D959ED1F3F6E6172666A2AC6486681A98B0EEA_il2cpp_TypeInfo_var);
-		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_14;
-		L_14 = UIController_get_MainCanvas_mF8490D4A254D69AB5F7524641F19EFF7D8CD1252_inline(NULL);
-		NullCheck(L_14);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15;
-		L_15 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_14, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_15;
+		L_15 = UIController_get_MainCanvas_mF8490D4A254D69AB5F7524641F19EFF7D8CD1252_inline(NULL);
+		NullCheck(L_15);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16;
+		L_16 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_15, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		V_4 = L_16;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:68>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_3;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17;
-		L_17 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_16, NULL);
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_18 = V_1;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_17 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19;
+		L_19 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_18, NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_20 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
-		bool L_19;
-		L_19 = RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195(L_15, L_17, L_18, (&V_4), NULL);
-		if (!L_19)
+		bool L_21;
+		L_21 = RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195(L_17, L_19, L_20, (&V_5), NULL);
+		V_7 = L_21;
+		bool L_22 = V_7;
+		if (!L_22)
 		{
-			goto IL_0073;
+			goto IL_0087;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:70>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_20 = V_2;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21 = V_4;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
-		L_22 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_21, NULL);
-		NullCheck(L_20);
-		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_20, L_22, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_23 = V_2;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_24 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
+		L_25 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_24, NULL);
+		NullCheck(L_23);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_23, L_25, NULL);
 	}
 
-IL_0073:
+IL_0087:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:73>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_23 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_23);
-		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_24 = L_23->___pointerAnimator;
-		int32_t L_25 = ___1_animationHash;
-		NullCheck(L_24);
-		Animator_Play_m3011727F1A3F331EE7F5D7CF9B98EFEADE547BBD(L_24, L_25, (-1), (0.0f), NULL);
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_26 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_26);
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_27 = L_26->___pointerAnimator;
+		int32_t L_28 = ___1_animationHash;
+		NullCheck(L_27);
+		Animator_Play_m3011727F1A3F331EE7F5D7CF9B98EFEADE547BBD(L_27, L_28, (-1), (0.0f), NULL);
+	}
+
+IL_009e:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 109452
+// Method Definition Index: 110441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_RepositionPointer_m2CB3FED119281E4B4C654F47EFF66312AF7FB94C (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1662,10 +1721,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_RepositionPoint
 	}
 	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
 	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* V_1 = NULL;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_3;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* V_2 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
 	memset((&V_3), 0, sizeof(V_3));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	bool V_5 = false;
+	bool V_6 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:78>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0;
@@ -1676,71 +1738,77 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_RepositionPoint
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		V_5 = L_2;
+		bool L_3 = V_5;
+		if (!L_3)
 		{
-			goto IL_0010;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:80>
-		return;
+		goto IL_0063;
 	}
 
-IL_0010:
+IL_0016:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:82>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_3 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_3);
-		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_4 = L_3->___pointerAnimator;
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_4 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_4);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
-		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_4, NULL);
-		V_1 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_5, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_5 = L_4->___pointerAnimator;
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_5, NULL);
+		V_1 = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_6, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:83>
 		il2cpp_codegen_runtime_class_init_inline(UIController_t59D959ED1F3F6E6172666A2AC6486681A98B0EEA_il2cpp_TypeInfo_var);
-		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_6;
-		L_6 = UIController_get_MainCanvas_mF8490D4A254D69AB5F7524641F19EFF7D8CD1252_inline(NULL);
-		NullCheck(L_6);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7;
-		L_7 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_6, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_7;
+		L_7 = UIController_get_MainCanvas_mF8490D4A254D69AB5F7524641F19EFF7D8CD1252_inline(NULL);
+		NullCheck(L_7);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8;
+		L_8 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(L_7, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		V_2 = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:85>
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_8 = V_0;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_worldPosition;
-		NullCheck(L_8);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
-		L_10 = Camera_WorldToScreenPoint_m26B4C8945C3B5731F1CC5944CFD96BF17126BAA3(L_8, L_9, NULL);
-		V_2 = L_10;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_9 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___0_worldPosition;
+		NullCheck(L_9);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Camera_WorldToScreenPoint_m26B4C8945C3B5731F1CC5944CFD96BF17126BAA3(L_9, L_10, NULL);
+		V_3 = L_11;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:88>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_2;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12;
-		L_12 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_11, NULL);
-		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_13 = V_0;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+		L_14 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_13, NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_15 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
-		bool L_14;
-		L_14 = RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195(L_7, L_12, L_13, (&V_3), NULL);
-		if (!L_14)
+		bool L_16;
+		L_16 = RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195(L_12, L_14, L_15, (&V_4), NULL);
+		V_6 = L_16;
+		bool L_17 = V_6;
+		if (!L_17)
 		{
-			goto IL_0053;
+			goto IL_0063;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:90>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_15 = V_1;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16 = V_3;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
-		L_17 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_16, NULL);
-		NullCheck(L_15);
-		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_15, L_17, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_18 = V_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_19, NULL);
+		NullCheck(L_18);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_18, L_20, NULL);
 	}
 
-IL_0053:
+IL_0063:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:92>
 		return;
 	}
 }
-// Method Definition Index: 109453
+// Method Definition Index: 110442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ActivateTutorialCanvas_mF61DF5D413721A51AAC3F408E2DCC15CE161C085 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_element, bool ___1_createDummy, bool ___2_fadeImage, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1752,6 +1820,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ActivateTutoria
 		s_Il2CppMethodInitialized = true;
 	}
 	TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:96>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_element;
@@ -1779,66 +1849,74 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ActivateTutoria
 		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_8, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:103>
 		bool L_9 = ___2_fadeImage;
-		if (!L_9)
+		V_1 = L_9;
+		bool L_10 = V_1;
+		if (!L_10)
 		{
-			goto IL_00a0;
+			goto IL_00b1;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:105>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_10 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_10);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_11 = L_10->___fadeCanvasGroup;
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_11 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_11);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12;
-		L_12 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_11, NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_12 = L_11->___fadeCanvasGroup;
 		NullCheck(L_12);
-		bool L_13;
-		L_13 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_12, NULL);
-		if (L_13)
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13;
+		L_13 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_12, NULL);
+		NullCheck(L_13);
+		bool L_14;
+		L_14 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_13, NULL);
+		V_2 = (bool)((((int32_t)L_14) == ((int32_t)0))? 1 : 0);
+		bool L_15 = V_2;
+		if (!L_15)
 		{
-			goto IL_00a0;
+			goto IL_00b0;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:107>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase;
-		bool L_15;
-		L_15 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_14, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase;
+		bool L_17;
+		L_17 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_16, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:109>
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_16 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_16);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_17 = L_16->___fadeCanvasGroup;
-		NullCheck(L_17);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18;
-		L_18 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_17, NULL);
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_18 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_18);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_18, (bool)1, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:110>
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_19 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_19 = L_18->___fadeCanvasGroup;
 		NullCheck(L_19);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_20 = L_19->___fadeCanvasGroup;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20;
+		L_20 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_19, NULL);
 		NullCheck(L_20);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_20, (0.0f), NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:112>
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_20, (bool)1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:110>
 		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_21 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_21);
 		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_22 = L_21->___fadeCanvasGroup;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_23;
-		L_23 = UITweenCases_DOFade_m32CDAEE523008748068E100D855F8BE7DA72F5BE(L_22, (1.0f), (0.300000012f), (0.0f), (bool)0, 0, NULL);
-		((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase = L_23;
-		Il2CppCodeGenWriteBarrier((void**)(&((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase), (void*)L_23);
+		NullCheck(L_22);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_22, (0.0f), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:112>
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_23 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_23);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_24 = L_23->___fadeCanvasGroup;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_25;
+		L_25 = UITweenCases_DOFade_m32CDAEE523008748068E100D855F8BE7DA72F5BE(L_24, (1.0f), (0.300000012f), (0.0f), (bool)0, 0, NULL);
+		((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase = L_25;
+		Il2CppCodeGenWriteBarrier((void**)(&((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase), (void*)L_25);
 	}
 
-IL_00a0:
+IL_00b0:
+	{
+	}
+
+IL_00b1:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:115>
 		return;
 	}
 }
-// Method Definition Index: 109454
+// Method Definition Index: 110443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ResetTutorialCanvas_m35CA259CCAA10002D4F3AAA99E75B40CE7F29EFD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1854,6 +1932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ResetTutorialCa
 	}
 	Enumerator_tC514F9E76F393AD6C1CDE9EFCFD67B27CCD96D94 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:119>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
@@ -1867,7 +1946,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ResetTutorialCa
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0024:
+FINALLY_002b:
 			{
 				Enumerator_Dispose_m23DAC0FF28361DC54FCE242874C38A28D8A817A4((&V_0), Enumerator_Dispose_m23DAC0FF28361DC54FCE242874C38A28D8A817A4_RuntimeMethod_var);
 				return;
@@ -1876,31 +1955,33 @@ FINALLY_0024:
 		try
 		{
 			{
-				goto IL_0019_1;
+				goto IL_0020_1;
 			}
 
-IL_000d_1:
+IL_000f_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:119>
 				TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* L_2;
 				L_2 = Enumerator_get_Current_m25C910BC1A82B3BD297C4496F30DF493495B29E8_inline((&V_0), Enumerator_get_Current_m25C910BC1A82B3BD297C4496F30DF493495B29E8_RuntimeMethod_var);
+				V_1 = L_2;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:121>
-				NullCheck(L_2);
-				TransformCase_Reset_m926D61A98D95793BD8BF2291594631A5EE895991(L_2, NULL);
+				TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* L_3 = V_1;
+				NullCheck(L_3);
+				TransformCase_Reset_m926D61A98D95793BD8BF2291594631A5EE895991(L_3, NULL);
 			}
 
-IL_0019_1:
+IL_0020_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:119>
-				bool L_3;
-				L_3 = Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1((&V_0), Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1_RuntimeMethod_var);
-				if (L_3)
+				bool L_4;
+				L_4 = Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1((&V_0), Enumerator_MoveNext_mE590EE9ED89400535A81EC5F5488CF80822518B1_RuntimeMethod_var);
+				if (L_4)
 				{
-					goto IL_000d_1;
+					goto IL_000f_1;
 				}
 			}
 			{
-				goto IL_0032;
+				goto IL_003a;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1909,50 +1990,50 @@ IL_0019_1:
 		}
 	}
 
-IL_0032:
+IL_003a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:123>
 		il2cpp_codegen_runtime_class_init_inline(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var);
-		List_1_t242B261FC25387650B44C05A606FC9EBFC4261D2* L_4 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___activeTransformCases;
-		NullCheck(L_4);
-		List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_inline(L_4, List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_RuntimeMethod_var);
+		List_1_t242B261FC25387650B44C05A606FC9EBFC4261D2* L_5 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___activeTransformCases;
+		NullCheck(L_5);
+		List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_inline(L_5, List_1_Clear_m72A67D8F4DF641F55888D92D40B9B281BB3ED722_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:125>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase;
-		bool L_6;
-		L_6 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_5, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___fadeTweenCase;
+		bool L_7;
+		L_7 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:127>
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_7 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_7);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_8 = L_7->___fadeCanvasGroup;
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_8 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_8);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_8, (0.0f), NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:128>
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_9 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_9 = L_8->___fadeCanvasGroup;
 		NullCheck(L_9);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_10 = L_9->___fadeCanvasGroup;
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_9, (0.0f), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:128>
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_10 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_10);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
-		L_11 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_10, NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_11 = L_10->___fadeCanvasGroup;
 		NullCheck(L_11);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_11, (bool)0, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:130>
-		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_12 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12;
+		L_12 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_11, NULL);
 		NullCheck(L_12);
-		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_13 = L_12->___pointerAnimator;
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_12, (bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:130>
+		TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* L_13 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_13);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14;
-		L_14 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_13, NULL);
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_14 = L_13->___pointerAnimator;
 		NullCheck(L_14);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_14, (bool)0, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:132>
-		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_15 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___tutorialCanvas;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15;
+		L_15 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_14, NULL);
 		NullCheck(L_15);
-		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_15, (bool)0, NULL);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_15, (bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:132>
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_16 = ((TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_StaticFields*)il2cpp_codegen_static_fields_for(TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8_il2cpp_TypeInfo_var))->___tutorialCanvas;
+		NullCheck(L_16);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_16, (bool)0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:133>
 		return;
 	}
 }
-// Method Definition Index: 109455
+// Method Definition Index: 110444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ResetPointer_m058E0C5B2931E022650A8458DD55080362E474B6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1980,13 +2061,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_ResetPointer_m0
 		return;
 	}
 }
-// Method Definition Index: 109456
+// Method Definition Index: 110445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_AlignToCorner_m5457E497AF911CB982A25A24F6867BFDD5E7BC29 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_rectTransform, int32_t ___1_corner, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_anchoredPosition, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:144>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
@@ -1996,166 +2079,173 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController_AlignToCorner_m
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
 		L_1 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
 		V_1 = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:147>
 		int32_t L_2 = ___1_corner;
-		switch (L_2)
+		V_3 = L_2;
+		int32_t L_3 = V_3;
+		V_2 = L_3;
+		int32_t L_4 = V_2;
+		switch (L_4)
 		{
 			case 0:
 			{
-				goto IL_003b;
+				goto IL_0040;
 			}
 			case 1:
 			{
-				goto IL_0062;
+				goto IL_0067;
 			}
 			case 2:
 			{
-				goto IL_0089;
+				goto IL_008e;
 			}
 			case 3:
 			{
-				goto IL_00b0;
+				goto IL_00b5;
 			}
 			case 4:
 			{
-				goto IL_00d7;
+				goto IL_00dc;
 			}
 			case 5:
 			{
-				goto IL_00fe;
+				goto IL_0103;
 			}
 			case 6:
 			{
-				goto IL_0122;
+				goto IL_0127;
 			}
 			case 7:
 			{
-				goto IL_0146;
+				goto IL_014b;
 			}
 			case 8:
 			{
-				goto IL_016a;
+				goto IL_016f;
 			}
 		}
 	}
 	{
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_003b:
+IL_0040:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:150>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.0f), (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:151>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (0.0f), (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:152>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_0062:
+IL_0067:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:154>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.5f), (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:155>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (0.5f), (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:156>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_0089:
+IL_008e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:158>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (1.0f), (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:159>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (1.0f), (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:160>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_00b0:
+IL_00b5:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:162>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.0f), (0.5f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:163>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (0.0f), (0.5f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:164>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_00d7:
+IL_00dc:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:166>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.5f), (0.5f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:167>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (0.5f), (0.5f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:168>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_00fe:
+IL_0103:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:170>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (1.0f), (0.5f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:171>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (1.0f), (0.5f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:172>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_0122:
+IL_0127:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:174>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.0f), (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:175>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (0.0f), (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:176>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_0146:
+IL_014b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:178>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.5f), (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:179>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (0.5f), (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:180>
-		goto IL_018c;
+		goto IL_0193;
 	}
 
-IL_016a:
+IL_016f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:182>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (1.0f), (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:183>
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_1), (1.0f), (0.0f), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:184>
+		goto IL_0193;
 	}
 
-IL_018c:
+IL_0193:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:187>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_3 = ___0_rectTransform;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_0;
-		NullCheck(L_3);
-		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_3, L_4, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:188>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = ___0_rectTransform;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_0;
 		NullCheck(L_5);
-		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_5, L_6, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:189>
+		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_5, L_6, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:188>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = ___0_rectTransform;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
 		NullCheck(L_7);
-		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_7, L_8, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:190>
+		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_7, L_8, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:189>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = ___0_rectTransform;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10 = ___2_anchoredPosition;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10 = V_1;
 		NullCheck(L_9);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_9, L_10, NULL);
+		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_9, L_10, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:190>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_11 = ___0_rectTransform;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = ___2_anchoredPosition;
+		NullCheck(L_11);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_11, L_12, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:191>
 		return;
 	}
 }
-// Method Definition Index: 109457
+// Method Definition Index: 110446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController__ctor_m5E9552CA14424CBE574BA79A39184B2AE7ADC0FF (TutorialCanvasController_t25B72AC31AAFEA78E11422D18DD41F43F6B7D5D8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2163,7 +2253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController__ctor_m5E9552CA
 		return;
 	}
 }
-// Method Definition Index: 109458
+// Method Definition Index: 110447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController__cctor_mC17D4215075C2727BBE3489082D73C28565FB025 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2209,7 +2299,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialCanvasController__cctor_mC17D421
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109459
+// Method Definition Index: 110448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase__ctor_mA94340510835E4E9FD7FF7846D2CEC47A10EFE04 (TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_element, const RuntimeMethod* method) 
 {
 	{
@@ -2268,7 +2358,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase__ctor_mA94340510835E4E9FD7
 		return;
 	}
 }
-// Method Definition Index: 109460
+// Method Definition Index: 110449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase_SetNewParent_m348A8CA2599D39DD9CBFC8E3B49F11B399940FA4 (TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, bool ___1_createDummy, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2286,151 +2376,166 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase_SetNewParent_m348A8CA2599D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4C2271C1AA06B07CEB1D4E67FB6B244FE7DF9C41);
 		s_Il2CppMethodInitialized = true;
 	}
-	U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* V_0 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
-	memset((&V_2), 0, sizeof(V_2));
+	bool V_2 = false;
+	U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* V_3 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	bool V_5 = false;
+	HorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E* V_6 = NULL;
+	bool V_7 = false;
 	{
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_0 = (U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923_il2cpp_TypeInfo_var);
-		U3CU3Ec__DisplayClass12_0__ctor_mFF684E9125C9317462DF2A9D849172B702FBF863(L_0, NULL);
-		V_0 = L_0;
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_1 = V_0;
-		NullCheck(L_1);
-		L_1->___U3CU3E4__this = __this;
-		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:232>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___rectTransform;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:233>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = __this->___rectTransform;
 		NullCheck(L_2);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
-		L_3 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_2, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:233>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = __this->___rectTransform;
-		NullCheck(L_4);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
-		L_5 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_4, NULL);
-		V_1 = L_5;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_2, NULL);
+		V_1 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:235>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = __this->___rectTransform;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = ___0_transform;
-		NullCheck(L_6);
-		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_6, L_7, (bool)1, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = __this->___rectTransform;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = ___0_transform;
+		NullCheck(L_4);
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_4, L_5, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:237>
-		bool L_8 = ___1_createDummy;
-		if (!L_8)
+		bool L_6 = ___1_createDummy;
+		V_2 = L_6;
+		bool L_7 = V_2;
+		if (!L_7)
 		{
-			goto IL_0142;
+			goto IL_016b;
 		}
 	}
 	{
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_8 = (U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass12_0__ctor_mFF684E9125C9317462DF2A9D849172B702FBF863(L_8, NULL);
+		V_3 = L_8;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_9 = V_3;
+		NullCheck(L_9);
+		L_9->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_9->___U3CU3E4__this), (void*)__this);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:239>
-		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_9 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)1);
-		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_10 = L_9;
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_11 = { reinterpret_cast<intptr_t> (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_0_var) };
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_10 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)1);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_11 = L_10;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_12 = { reinterpret_cast<intptr_t> (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_0_0_0_var) };
 		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
-		Type_t* L_12;
-		L_12 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_11, NULL);
-		NullCheck(L_10);
-		ArrayElementTypeCheck (L_10, L_12);
-		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(0), (Type_t*)L_12);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
-		GameObject__ctor_m721D643351E55308EA4F5F41B67D5446D11C61F0(L_13, _stringLiteral4C2271C1AA06B07CEB1D4E67FB6B244FE7DF9C41, L_10, NULL);
-		__this->___dummyObject = L_13;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___dummyObject), (void*)L_13);
+		Type_t* L_13;
+		L_13 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_12, NULL);
+		NullCheck(L_11);
+		ArrayElementTypeCheck (L_11, L_13);
+		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(0), (Type_t*)L_13);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m721D643351E55308EA4F5F41B67D5446D11C61F0(L_14, _stringLiteral4C2271C1AA06B07CEB1D4E67FB6B244FE7DF9C41, L_11, NULL);
+		__this->___dummyObject = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___dummyObject), (void*)L_14);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:241>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_14 = V_0;
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = __this->___dummyObject;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_15 = V_3;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16 = __this->___dummyObject;
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_16, NULL);
 		NullCheck(L_15);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
-		L_16 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_15, NULL);
-		NullCheck(L_14);
-		L_14->___dummyRectTransform = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_16, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&L_14->___dummyRectTransform), (void*)((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_16, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var)));
+		L_15->___dummyRectTransform = ((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_17, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&L_15->___dummyRectTransform), (void*)((RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5*)CastclassSealed((RuntimeObject*)L_17, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_il2cpp_TypeInfo_var)));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:242>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_17 = V_0;
-		NullCheck(L_17);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_18 = L_17->___dummyRectTransform;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = V_1;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_18 = V_3;
 		NullCheck(L_18);
-		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_18, L_19, (bool)1, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_19 = L_18->___dummyRectTransform;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = V_1;
+		NullCheck(L_19);
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_19, L_20, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:243>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_20 = V_0;
-		NullCheck(L_20);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_21 = L_20->___dummyRectTransform;
-		int32_t L_22 = __this->___siblingIndex;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_21 = V_3;
 		NullCheck(L_21);
-		Transform_SetSiblingIndex_m8A3B81F08B93991C05BFA89ADA2146836C4FC4B2(L_21, L_22, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_22 = L_21->___dummyRectTransform;
+		int32_t L_23 = __this->___siblingIndex;
+		NullCheck(L_22);
+		Transform_SetSiblingIndex_m8A3B81F08B93991C05BFA89ADA2146836C4FC4B2(L_22, L_23, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:245>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_23 = V_0;
-		NullCheck(L_23);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_24 = L_23->___dummyRectTransform;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_24 = V_3;
 		NullCheck(L_24);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
-		L_25 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_24, NULL);
-		V_2 = L_25;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_25 = L_24->___dummyRectTransform;
+		NullCheck(L_25);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+		L_26 = Transform_get_localPosition_mA9C86B990DF0685EA1061A120218993FDCC60A95(L_25, NULL);
+		V_4 = L_26;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:246>
-		(&V_2)->___z = (0.0f);
+		(&V_4)->___z = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:248>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_26 = V_0;
-		NullCheck(L_26);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_27 = L_26->___dummyRectTransform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = V_2;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_27 = V_3;
 		NullCheck(L_27);
-		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_27, L_28, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_28 = L_27->___dummyRectTransform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_4;
+		NullCheck(L_28);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_28, L_29, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:249>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_29 = V_0;
-		NullCheck(L_29);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_30 = L_29->___dummyRectTransform;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31 = __this->___anchoredPosition;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_30 = V_3;
 		NullCheck(L_30);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_30, L_31, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_31 = L_30->___dummyRectTransform;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32 = __this->___anchoredPosition;
+		NullCheck(L_31);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_31, L_32, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:250>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_32 = V_0;
-		NullCheck(L_32);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_33 = L_32->___dummyRectTransform;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_34 = __this->___size;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_33 = V_3;
 		NullCheck(L_33);
-		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_33, L_34, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_34 = L_33->___dummyRectTransform;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_35 = __this->___size;
+		NullCheck(L_34);
+		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_34, L_35, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:251>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_35 = V_0;
-		NullCheck(L_35);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_36 = L_35->___dummyRectTransform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37 = __this->___scale;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_36 = V_3;
 		NullCheck(L_36);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_36, L_37, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_37 = L_36->___dummyRectTransform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38 = __this->___scale;
+		NullCheck(L_37);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_37, L_38, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:252>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_38 = V_0;
-		NullCheck(L_38);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_39 = L_38->___dummyRectTransform;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_40 = __this->___rotation;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_39 = V_3;
 		NullCheck(L_39);
-		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_39, L_40, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_40 = L_39->___dummyRectTransform;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_41 = __this->___rotation;
+		NullCheck(L_40);
+		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_40, L_41, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:254>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_41 = __this->___dummyObject;
-		NullCheck(L_41);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_41, (bool)1, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_42 = __this->___dummyObject;
+		NullCheck(L_42);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_42, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:256>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_42 = V_1;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_43 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_43;
-		L_43 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_42, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_43)
+		bool L_44;
+		L_44 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_43, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_5 = L_44;
+		bool L_45 = V_5;
+		if (!L_45)
 		{
-			goto IL_013c;
+			goto IL_0160;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:258>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_44 = V_1;
-		NullCheck(L_44);
-		HorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E* L_45;
-		L_45 = Component_GetComponent_TisHorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E_m65D141B4A15249538919DC3E5A3EE3893617FE88(L_44, Component_GetComponent_TisHorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E_m65D141B4A15249538919DC3E5A3EE3893617FE88_RuntimeMethod_var);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_46 = V_1;
+		NullCheck(L_46);
+		HorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E* L_47;
+		L_47 = Component_GetComponent_TisHorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E_m65D141B4A15249538919DC3E5A3EE3893617FE88(L_46, Component_GetComponent_TisHorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E_m65D141B4A15249538919DC3E5A3EE3893617FE88_RuntimeMethod_var);
+		V_6 = L_47;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:259>
+		HorizontalOrVerticalLayoutGroup_tF1A06BC885BD6E7F38A8C43815549C111EEDEF2E* L_48 = V_6;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_46;
-		L_46 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_45, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_46)
+		bool L_49;
+		L_49 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_48, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_7 = L_49;
+		bool L_50 = V_7;
+		if (!L_50)
 		{
-			goto IL_0135;
+			goto IL_0154;
 		}
 	}
 	{
@@ -2438,40 +2543,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase_SetNewParent_m348A8CA2599D
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:262>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:263>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:264>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_47 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_48 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_48, L_47, (intptr_t)((void*)U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eb__1_mEDF08724A0759F6B61485DFC99328A64D641D399_RuntimeMethod_var), NULL);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_49;
-		L_49 = Tween_NextFrame_mA8B68D3D9CDC32ADD9F498C3E86E7297D2BA54C8(L_48, 1, (bool)1, 0, NULL);
-		__this->___tweenCase = L_49;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___tweenCase), (void*)L_49);
-		return;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_51 = V_3;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_52 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_52, L_51, (intptr_t)((void*)U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eb__1_mEDF08724A0759F6B61485DFC99328A64D641D399_RuntimeMethod_var), NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_53;
+		L_53 = Tween_NextFrame_mA8B68D3D9CDC32ADD9F498C3E86E7297D2BA54C8(L_52, 1, (bool)1, 0, NULL);
+		__this->___tweenCase = L_53;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tweenCase), (void*)L_53);
+		goto IL_015d;
 	}
 
-IL_0135:
+IL_0154:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:268>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_50 = V_0;
-		NullCheck(L_50);
-		U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eg__ApplyNewPositionU7C0_m6F278CDEE1AEA5FC609F14CC0F908DA94142F8AA(L_50, NULL);
-		return;
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_54 = V_3;
+		NullCheck(L_54);
+		U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eg__ApplyNewPositionU7C0_m6F278CDEE1AEA5FC609F14CC0F908DA94142F8AA(L_54, NULL);
 	}
 
-IL_013c:
+IL_015d:
+	{
+		goto IL_0169;
+	}
+
+IL_0160:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:273>
-		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_51 = V_0;
-		NullCheck(L_51);
-		U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eg__ApplyNewPositionU7C0_m6F278CDEE1AEA5FC609F14CC0F908DA94142F8AA(L_51, NULL);
+		U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* L_55 = V_3;
+		NullCheck(L_55);
+		U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eg__ApplyNewPositionU7C0_m6F278CDEE1AEA5FC609F14CC0F908DA94142F8AA(L_55, NULL);
 	}
 
-IL_0142:
+IL_0169:
+	{
+	}
+
+IL_016b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:282>
 		return;
 	}
 }
-// Method Definition Index: 109461
+// Method Definition Index: 110450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase_Reset_m926D61A98D95793BD8BF2291594631A5EE895991 (TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2480,77 +2593,87 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase_Reset_m926D61A98D95793BD8B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:286>
 		bool L_0 = __this->___isActive;
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:286>
-		return;
+		goto IL_00a3;
 	}
 
-IL_0009:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:288>
 		__this->___isActive = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:290>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___dummyObject;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___dummyObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_2;
-		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_3;
+		bool L_4 = V_1;
+		if (!L_4)
 		{
-			goto IL_0029;
+			goto IL_0036;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:291>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___dummyObject;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___dummyObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_3, NULL);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_5, NULL);
 	}
 
-IL_0029:
+IL_0036:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:293>
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = __this->___rectTransform;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___parentTransform;
-		NullCheck(L_4);
-		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_4, L_5, (bool)1, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:294>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = __this->___rectTransform;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = __this->___anchoredPosition;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___parentTransform;
 		NullCheck(L_6);
-		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_6, L_7, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:295>
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_6, L_7, (bool)1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:294>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = __this->___rectTransform;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = __this->___size;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = __this->___anchoredPosition;
 		NullCheck(L_8);
-		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_8, L_9, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:296>
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_8, L_9, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:295>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_10 = __this->___rectTransform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = __this->___scale;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = __this->___size;
 		NullCheck(L_10);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_10, L_11, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:297>
+		RectTransform_set_sizeDelta_mC9A980EA6036E6725EF24CEDF3EE80A9B2B50EE5(L_10, L_11, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:296>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = __this->___rectTransform;
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_13 = __this->___rotation;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = __this->___scale;
 		NullCheck(L_12);
-		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_12, L_13, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:299>
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_12, L_13, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:297>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_14 = __this->___rectTransform;
-		int32_t L_15 = __this->___siblingIndex;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15 = __this->___rotation;
 		NullCheck(L_14);
-		Transform_SetSiblingIndex_m8A3B81F08B93991C05BFA89ADA2146836C4FC4B2(L_14, L_15, NULL);
+		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_14, L_15, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:299>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_16 = __this->___rectTransform;
+		int32_t L_17 = __this->___siblingIndex;
+		NullCheck(L_16);
+		Transform_SetSiblingIndex_m8A3B81F08B93991C05BFA89ADA2146836C4FC4B2(L_16, L_17, NULL);
+	}
+
+IL_00a3:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialCanvasController.cs:300>
 		return;
 	}
 }
-// Method Definition Index: 109462
+// Method Definition Index: 110451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase_Destroy_m67EA0B15B71A20C0919AE825575A74D82CC6257D (TransformCase_tB1C7B49C876E06E01FFEEF884C11912DC177F1A3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2572,7 +2695,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformCase_Destroy_m67EA0B15B71A20C09
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109463
+// Method Definition Index: 110452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0__ctor_mFF684E9125C9317462DF2A9D849172B702FBF863 (U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2580,7 +2703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0__ctor_mFF684E9
 		return;
 	}
 }
-// Method Definition Index: 109464
+// Method Definition Index: 110453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eb__1_mEDF08724A0759F6B61485DFC99328A64D641D399 (U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2590,7 +2713,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0_U3CSetNewParen
 		return;
 	}
 }
-// Method Definition Index: 109465
+// Method Definition Index: 110454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0_U3CSetNewParentU3Eg__ApplyNewPositionU7C0_m6F278CDEE1AEA5FC609F14CC0F908DA94142F8AA (U3CU3Ec__DisplayClass12_0_tB56BABA250C12F8A9E8F9CE4FFFFA3CB0F9BB923* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2624,7 +2747,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass12_0_U3CSetNewParen
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109466
+// Method Definition Index: 110455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController_Init_m4708A784DA3C3FAFFE48ED8438C699B9D28400D1 (TutorialController_t36C4A47C23328B7E441027E6C5B7CC82DFAAF3B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2636,6 +2759,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController_Init_m4708A784DA3C3FA
 	BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* V_0 = NULL;
 	int32_t V_1 = 0;
 	BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* V_2 = NULL;
+	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:19>
 		((TutorialController_t36C4A47C23328B7E441027E6C5B7CC82DFAAF3B5_StaticFields*)il2cpp_codegen_static_fields_for(TutorialController_t36C4A47C23328B7E441027E6C5B7CC82DFAAF3B5_il2cpp_TypeInfo_var))->___instance = __this;
@@ -2652,10 +2776,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController_Init_m4708A784DA3C3FA
 		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_2 = __this->___tutorials;
 		V_0 = L_2;
 		V_1 = 0;
-		goto IL_003c;
+		goto IL_0047;
 	}
 
-IL_0026:
+IL_0029:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:25>
 		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_3 = V_0;
@@ -2669,33 +2793,35 @@ IL_0026:
 		NullCheck(L_7);
 		bool L_8;
 		L_8 = BaseTutorial_get_IsInitialised_mCACC65BFA13612A247822BA8CF58BF19CA5F535C_inline(L_7, NULL);
-		if (L_8)
+		V_3 = (bool)((((int32_t)L_8) == ((int32_t)0))? 1 : 0);
+		bool L_9 = V_3;
+		if (!L_9)
 		{
-			goto IL_0038;
+			goto IL_0042;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:28>
-		BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* L_9 = V_2;
-		NullCheck(L_9);
-		BaseTutorial_Init_mE6AFE8F3536556CD0FC0BA59599015CAEF401E85(L_9, NULL);
+		BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* L_10 = V_2;
+		NullCheck(L_10);
+		BaseTutorial_Init_mE6AFE8F3536556CD0FC0BA59599015CAEF401E85(L_10, NULL);
 	}
 
-IL_0038:
+IL_0042:
 	{
-		int32_t L_10 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
-IL_003c:
+IL_0047:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:25>
-		int32_t L_11 = V_1;
-		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_12 = V_0;
-		NullCheck(L_12);
-		if ((((int32_t)L_11) < ((int32_t)((int32_t)(((RuntimeArray*)L_12)->max_length)))))
+		int32_t L_12 = V_1;
+		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_13 = V_0;
+		NullCheck(L_13);
+		if ((((int32_t)L_12) < ((int32_t)((int32_t)(((RuntimeArray*)L_13)->max_length)))))
 		{
-			goto IL_0026;
+			goto IL_0029;
 		}
 	}
 	{
@@ -2703,7 +2829,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 109467
+// Method Definition Index: 110456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController_OnDestroy_mD4C694B2E39E71398AD03023CDA8E57CB2602BF1 (TutorialController_t36C4A47C23328B7E441027E6C5B7CC82DFAAF3B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2715,15 +2841,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController_OnDestroy_mD4C694B2E3
 	BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* V_0 = NULL;
 	int32_t V_1 = 0;
 	BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* V_2 = NULL;
+	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:34>
 		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_0 = __this->___tutorials;
 		V_0 = L_0;
 		V_1 = 0;
-		goto IL_0021;
+		goto IL_0028;
 	}
 
-IL_000b:
+IL_000d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:34>
 		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_1 = V_0;
@@ -2737,33 +2864,35 @@ IL_000b:
 		NullCheck(L_5);
 		bool L_6;
 		L_6 = BaseTutorial_get_IsInitialised_mCACC65BFA13612A247822BA8CF58BF19CA5F535C_inline(L_5, NULL);
-		if (!L_6)
+		V_3 = L_6;
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_001d;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:37>
-		BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* L_7 = V_2;
-		NullCheck(L_7);
-		BaseTutorial_Unload_mCAEACF9C3B9FC3C6547193F0FD8852504C9B371E(L_7, NULL);
+		BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* L_8 = V_2;
+		NullCheck(L_8);
+		BaseTutorial_Unload_mCAEACF9C3B9FC3C6547193F0FD8852504C9B371E(L_8, NULL);
 	}
 
-IL_001d:
+IL_0023:
 	{
-		int32_t L_8 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		int32_t L_9 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
-IL_0021:
+IL_0028:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:34>
-		int32_t L_9 = V_1;
-		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_10 = V_0;
-		NullCheck(L_10);
-		if ((((int32_t)L_9) < ((int32_t)((int32_t)(((RuntimeArray*)L_10)->max_length)))))
+		int32_t L_10 = V_1;
+		BaseTutorialU5BU5D_t2058346A9016CCED2AB2C4EE84A06DC01DA12661* L_11 = V_0;
+		NullCheck(L_11);
+		if ((((int32_t)L_10) < ((int32_t)((int32_t)(((RuntimeArray*)L_11)->max_length)))))
 		{
-			goto IL_000b;
+			goto IL_000d;
 		}
 	}
 	{
@@ -2774,7 +2903,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 109470
+// Method Definition Index: 110459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController_OnSceneSaving_mF98545F7397EFDC7C1344BB8DE8A1974F1FDBDBE (TutorialController_t36C4A47C23328B7E441027E6C5B7CC82DFAAF3B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2809,10 +2938,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController_OnSceneSaving_mF98545
 		L_3 = Scene_GetRootGameObjects_mFDE0BF9EA926F30EC9AE71F33E0AE4D5D4EC5C5B((&V_3), NULL);
 		V_1 = L_3;
 		V_2 = 0;
-		goto IL_0035;
+		goto IL_0038;
 	}
 
-IL_001e:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:94>
 		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_4 = V_1;
@@ -2833,7 +2962,7 @@ IL_001e:
 		V_2 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
-IL_0035:
+IL_0038:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialController.cs:94>
 		int32_t L_12 = V_2;
@@ -2841,7 +2970,7 @@ IL_0035:
 		NullCheck(L_13);
 		if ((((int32_t)L_12) < ((int32_t)((int32_t)(((RuntimeArray*)L_13)->max_length)))))
 		{
-			goto IL_001e;
+			goto IL_0020;
 		}
 	}
 	{
@@ -2856,7 +2985,7 @@ IL_0035:
 		return;
 	}
 }
-// Method Definition Index: 109471
+// Method Definition Index: 110460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController__ctor_m51FF358BC46BB98E0F78E17E5528854613DADD30 (TutorialController_t36C4A47C23328B7E441027E6C5B7CC82DFAAF3B5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2872,12 +3001,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TutorialController__ctor_m51FF358BC46BB9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109472
+// Method Definition Index: 110461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TutorialHelper_IsTutorialSkipped_m49EB946DE8186A751F6374F932A73F396C0BEB66 (const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialHelper.cs:16>
-		return (bool)0;
+		V_0 = (bool)0;
+		goto IL_0005;
+	}
+
+IL_0005:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tutorial/Scripts/Runtime/TutorialHelper.cs:18>
+		bool L_0 = V_0;
+		return L_0;
 	}
 }
 #ifdef __clang__
@@ -2907,7 +3045,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TutorialHelper_IsTutorialSkipped_m49EB94
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 107509
+// Method Definition Index: 108220
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* UIController_get_MainCanvas_mF8490D4A254D69AB5F7524641F19EFF7D8CD1252_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2923,7 +3061,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Canvas_t2DB4CEFDFF732884866C83F11
 		return L_0;
 	}
 }
-// Method Definition Index: 53034
+// Method Definition Index: 62785
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -2940,7 +3078,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 53035
+// Method Definition Index: 62786
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -2958,7 +3096,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_4;
 	}
 }
-// Method Definition Index: 53036
+// Method Definition Index: 62787
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2972,7 +3110,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 53006
+// Method Definition Index: 62757
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -2983,7 +3121,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 109437
+// Method Definition Index: 110426
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsInitialised_mCACC65BFA13612A247822BA8CF58BF19CA5F535C_inline (BaseTutorial_tF9B9994EAA3E0E3E27829E4F17D302AE1F511EC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2992,7 +3130,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BaseTutorial_get_IsInitialis
 		return L_0;
 	}
 }
-// Method Definition Index: 11546
+// Method Definition Index: 11670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3000,7 +3138,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 11503
+// Method Definition Index: 11627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -3030,7 +3168,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11495
+// Method Definition Index: 11619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;

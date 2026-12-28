@@ -316,19 +316,23 @@ struct U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89  : public 
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___owner;
 	AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* ___U3CU3E4__this;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CglobalMusicSourceObjectU3E5__1;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___U3CaudioSourceU3E5__2;
+	MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* ___U3CmusicSourceU3E5__3;
 };
 struct U3CFadeRoutineU3Ed__21_t740A68226AF37212174A39D4AE891120B432D93A  : public RuntimeObject
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
-	float ___delay;
-	MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* ___U3CU3E4__this;
 	float ___target;
 	float ___duration;
+	float ___delay;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___onComplete;
-	float ___U3CstartU3E5__2;
-	float ___U3CelapsedU3E5__3;
+	MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* ___U3CU3E4__this;
+	float ___U3CstartU3E5__1;
+	float ___U3CelapsedU3E5__2;
 };
 struct Enumerator_t2DD73B7B79610730B60CDB02E7367DB0445A3F88 
 {
@@ -1329,7 +1333,7 @@ inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107868
+// Method Definition Index: 108801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t432C49A981A0B1572AF72674226EAD2222BAD0D2 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBDF0E7BC55F367B831A399357ABFD1BBD85B0CEE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1342,6 +1346,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t432C49A981A0B1572AF72674226EA
 	}
 	MonoScriptData_t432C49A981A0B1572AF72674226EAD2222BAD0D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	MonoScriptData_t432C49A981A0B1572AF72674226EAD2222BAD0D2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t432C49A981A0B1572AF72674226EAD2222BAD0D2));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)607));
@@ -1360,10 +1366,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t432C49A981A0B1572AF72674226EA
 		(&V_0)->___TotalTypes = ((int32_t)10);
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t432C49A981A0B1572AF72674226EAD2222BAD0D2 L_6 = V_0;
-		return L_6;
+		V_1 = L_6;
+		goto IL_005e;
+	}
+
+IL_005e:
+	{
+		MonoScriptData_t432C49A981A0B1572AF72674226EAD2222BAD0D2 L_7 = V_1;
+		return L_7;
 	}
 }
-// Method Definition Index: 107869
+// Method Definition Index: 108802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m4A3A90EE60699E5E6F6894AC0146A799164A97EC (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tB693BEDD236838FF293D27621D626BA1EF9E0B12* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1449,7 +1462,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t432C49A981A0B1572AF72674226EAD2222BAD0D2_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107870
+// Method Definition Index: 108803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase__ctor_m1C226A12289A75A7CC3C2FCF43B0FE08F7271CAB (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___1_source, int32_t ___2_type, AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* ___3_callback, const RuntimeMethod* method) 
 {
 	{
@@ -1475,9 +1488,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase__ctor_m1C226A12289A75A7CC3C2FC
 		return;
 	}
 }
-// Method Definition Index: 107871
+// Method Definition Index: 108804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* AudioCase_OnComplete_m49BC9AC5462A3DF23AD6E6F92754EEFE9E5D7122 (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* ___0_callback, const RuntimeMethod* method) 
 {
+	AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:27>
 		AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* L_0 = ___0_callback;
@@ -1498,10 +1512,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioCase_t140CFDA0517A46AEAF782D71F630D6F768
 		__this->___endCoroutine = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___endCoroutine), (void*)L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:31>
-		return __this;
+		V_0 = __this;
+		goto IL_002d;
+	}
+
+IL_002d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:32>
+		AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* L_6 = V_0;
+		return L_6;
 	}
 }
-// Method Definition Index: 107872
+// Method Definition Index: 108805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_Play_mFA7228BA6F29A9B233AA4D3F112BADAEA6E2ECD4 (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1513,9 +1535,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_Play_mFA7228BA6F29A9B233AA4D3F
 		return;
 	}
 }
-// Method Definition Index: 107873
+// Method Definition Index: 108806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_Stop_m77E3FF47AAE73155F29B287AF39936FC08F15784 (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:41>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = __this->___Source;
@@ -1523,24 +1546,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_Stop_m77E3FF47AAE73155F29B287A
 		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:43>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___endCoroutine;
-		if (!L_1)
+		V_0 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_1) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_001e;
+			goto IL_0026;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:44>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2 = __this->___endCoroutine;
-		Tween_StopCustomCoroutine_m7D855745676BD6961C4EE0502B655F2946C1D95C(L_2, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3 = __this->___endCoroutine;
+		Tween_StopCustomCoroutine_m7D855745676BD6961C4EE0502B655F2946C1D95C(L_3, NULL);
 	}
 
-IL_001e:
+IL_0026:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 107874
+// Method Definition Index: 108807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_FadeOut_mB18F09CE338A8A60F6D04F1A3E7E24CC4FC643F6 (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, float ___0_value, float ___1_time, bool ___2_stop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1551,6 +1576,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_FadeOut_mB18F09CE338A8A60F6D04
 		s_Il2CppMethodInitialized = true;
 	}
 	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:49>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = __this->___Source;
@@ -1561,9 +1587,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_FadeOut_mB18F09CE338A8A60F6D04
 		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:51>
 		bool L_4 = ___2_stop;
-		if (!L_4)
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_002b;
+			goto IL_0030;
 		}
 	}
 	{
@@ -1571,21 +1599,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_FadeOut_mB18F09CE338A8A60F6D04
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:54>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:55>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:56>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_6, __this, (intptr_t)((void*)AudioCase_U3CFadeOutU3Eb__8_0_m5D268CA2B5D719BF98D4FCEB16E4D56549556A03_RuntimeMethod_var), NULL);
-		NullCheck(L_5);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7;
-		L_7 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_5, L_6, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_0;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_7, __this, (intptr_t)((void*)AudioCase_U3CFadeOutU3Eb__8_0_m5D268CA2B5D719BF98D4FCEB16E4D56549556A03_RuntimeMethod_var), NULL);
+		NullCheck(L_6);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8;
+		L_8 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_6, L_7, NULL);
 	}
 
-IL_002b:
+IL_0030:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 107875
+// Method Definition Index: 108808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_FadeIn_mA6FAF01407299A5CE2C76D9EF96FD4ECAE85972D (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, float ___0_value, float ___1_time, const RuntimeMethod* method) 
 {
 	{
@@ -1599,7 +1627,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_FadeIn_mA6FAF01407299A5CE2C76D
 		return;
 	}
 }
-// Method Definition Index: 107876
+// Method Definition Index: 108809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioCase_OnAudioEndCoroutine_mB43CAA0E96868157BF64660730FED28FD2390A19 (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, float ___0_clipDuration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1622,7 +1650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioCase_OnAudioEndCoroutine_
 		return L_2;
 	}
 }
-// Method Definition Index: 107877
+// Method Definition Index: 108810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCase_U3CFadeOutU3Eb__8_0_m5D268CA2B5D719BF98D4FCEB16E4D56549556A03 (AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1670,7 +1698,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_AudioCallback_tF359B2BCD9283CC4834A
 	il2cppPInvokeFunc();
 
 }
-// Method Definition Index: 107878
+// Method Definition Index: 108811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCallback__ctor_m4447D1F4BB83EB1A735D8CA2ACAC9BD0044CBC8E (AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -1699,19 +1727,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCallback__ctor_m4447D1F4BB83EB1A735
 	}
 	__this->___extra_arg = (intptr_t)&AudioCallback_Invoke_m64ED9786B91A837AC004D76A6C119BEFD8B02850_Multicast;
 }
-// Method Definition Index: 107879
+// Method Definition Index: 108812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCallback_Invoke_m64ED9786B91A837AC004D76A6C119BEFD8B02850 (AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 107880
+// Method Definition Index: 108813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioCallback_BeginInvoke_m497A321D3D0252DBD14415C58B1C8BCDB4B10124 (AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* __this, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___0_callback, RuntimeObject* ___1_object, const RuntimeMethod* method) 
 {
 	void *__d_args[1] = {0};
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___0_callback, (RuntimeObject*)___1_object);
 }
-// Method Definition Index: 107881
+// Method Definition Index: 108814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCallback_EndInvoke_mC808688CC7A7AAAC51935E652C748C7BDF3B2783 (AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -1724,7 +1752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioCallback_EndInvoke_mC808688CC7A7AAA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107882
+// Method Definition Index: 108815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnAudioEndCoroutineU3Ed__10__ctor_m5F083C6F5711F3289D88D00F4E9E6926052495FE (U3COnAudioEndCoroutineU3Ed__10_tF91841E945E7E75335138782281338398E522024* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -1734,14 +1762,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnAudioEndCoroutineU3Ed__10__ctor_m5F
 		return;
 	}
 }
-// Method Definition Index: 107883
+// Method Definition Index: 108816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnAudioEndCoroutineU3Ed__10_System_IDisposable_Dispose_m310822CDBFE4EFE24F34F817FFA5024CD9E39E9D (U3COnAudioEndCoroutineU3Ed__10_tF91841E945E7E75335138782281338398E522024* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 107884
+// Method Definition Index: 108817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3COnAudioEndCoroutineU3Ed__10_MoveNext_m738CFA874886456DCD8183CF534E26B7B6851060 (U3COnAudioEndCoroutineU3Ed__10_tF91841E945E7E75335138782281338398E522024* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1751,56 +1779,73 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3COnAudioEndCoroutineU3Ed__10_MoveNext_
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* V_1 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0012;
 		}
 	}
 	{
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_3) == ((int32_t)1)))
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)1)))
 		{
-			goto IL_0038;
+			goto IL_0014;
 		}
 	}
+	{
+		goto IL_0016;
+	}
+
+IL_0012:
+	{
+		goto IL_0018;
+	}
+
+IL_0014:
+	{
+		goto IL_003a;
+	}
+
+IL_0016:
 	{
 		return (bool)0;
 	}
 
-IL_0017:
+IL_0018:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:67>
-		float L_4 = __this->___clipDuration;
-		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_5 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
-		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_5, L_4, NULL);
-		__this->___U3CU3E2__current = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_5);
+		float L_3 = __this->___clipDuration;
+		WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3* L_4 = (WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3*)il2cpp_codegen_object_new(WaitForSeconds_tF179DF251655B8DF044952E70A60DF4B358A3DD3_il2cpp_TypeInfo_var);
+		WaitForSeconds__ctor_m579F95BADEDBAB4B3A7E302C6EE3995926EF2EFC(L_4, L_3, NULL);
+		__this->___U3CU3E2__current = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_4);
 		__this->___U3CU3E1__state = 1;
 		return (bool)1;
 	}
 
-IL_0038:
+IL_003a:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:69>
-		AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* L_6 = V_1;
+		AudioCase_t140CFDA0517A46AEAF782D71F630D6F7689CBD3B* L_5 = __this->___U3CU3E4__this;
+		NullCheck(L_5);
+		AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* L_6 = L_5->___onAudioEnded;
 		NullCheck(L_6);
-		AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* L_7 = L_6->___onAudioEnded;
-		NullCheck(L_7);
-		AudioCallback_Invoke_m64ED9786B91A837AC004D76A6C119BEFD8B02850_inline(L_7, NULL);
+		AudioCallback_Invoke_m64ED9786B91A837AC004D76A6C119BEFD8B02850_inline(L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioCase.cs:70>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 107885
+// Method Definition Index: 108818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3COnAudioEndCoroutineU3Ed__10_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m83AAD9F83B588237690E4CC0B67E87F4F662C3A1 (U3COnAudioEndCoroutineU3Ed__10_tF91841E945E7E75335138782281338398E522024* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1808,7 +1853,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3COnAudioEndCoroutineU3Ed__10
 		return L_0;
 	}
 }
-// Method Definition Index: 107886
+// Method Definition Index: 108819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnAudioEndCoroutineU3Ed__10_System_Collections_IEnumerator_Reset_m732E331119E22D53874BFD257EE2A54F98DA3A97 (U3COnAudioEndCoroutineU3Ed__10_tF91841E945E7E75335138782281338398E522024* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1817,7 +1862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3COnAudioEndCoroutineU3Ed__10_System_Co
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3COnAudioEndCoroutineU3Ed__10_System_Collections_IEnumerator_Reset_m732E331119E22D53874BFD257EE2A54F98DA3A97_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 107887
+// Method Definition Index: 108820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3COnAudioEndCoroutineU3Ed__10_System_Collections_IEnumerator_get_Current_mCD80C2C05955C87EDF8D8DD926E3DE88456670F9 (U3COnAudioEndCoroutineU3Ed__10_tF91841E945E7E75335138782281338398E522024* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1833,7 +1878,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3COnAudioEndCoroutineU3Ed__10
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107888
+// Method Definition Index: 108821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler__ctor_mFC7FC9D212AB6B57A9B95C9381166F185D55B6E9 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, int32_t ___0_audioType, float ___1_clipVolume, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1872,7 +1917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler__ctor_mFC7FC9D212AB6B57
 		return;
 	}
 }
-// Method Definition Index: 107889
+// Method Definition Index: 108822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler__ctor_m1C60F9C9A98EC10CC642EADC1DF13C173EF009A4 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, int32_t ___0_audioType, float ___1_clipVolume, float ___2_minDelay, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___3_customAudioSource, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1918,7 +1963,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler__ctor_m1C60F9C9A98EC10C
 		return;
 	}
 }
-// Method Definition Index: 107890
+// Method Definition Index: 108823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler__ctor_m16F63104F9D430651534EE43FCFD961766A79B2D (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, int32_t ___0_audioType, float ___1_clipVolume, float ___2_minDelay, DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* ___3_pitchRange, int32_t ___4_pitchSteps, float ___5_pitchResetTime, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___6_customAudioSource, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1976,7 +2021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler__ctor_m16F63104F9D43065
 		return;
 	}
 }
-// Method Definition Index: 107891
+// Method Definition Index: 108824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Init_m3247A29C14459BA3385C43BF816A9E6DE9F9E070 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1997,7 +2042,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Init_m3247A29C14459BA33
 		return;
 	}
 }
-// Method Definition Index: 107892
+// Method Definition Index: 108825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Unload_mDCEC0FBEEDBFC6B2A407C08F79BC2A67F6EC8AD8 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2020,7 +2065,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Unload_mDCEC0FBEEDBFC6B
 		return;
 	}
 }
-// Method Definition Index: 107893
+// Method Definition Index: 108826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_OnVolumeChanged_m11D993ABD8B9E45315BCD6626F5D966B82F980E3 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, int32_t ___0_type, float ___1_volume, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2029,64 +2074,77 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_OnVolumeChanged_m11D993
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:93>
 		bool L_0 = __this->___advancedSettings;
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:93>
-		return;
+		goto IL_0048;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:94>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = __this->___customAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2 = __this->___customAudioSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_2;
-		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
-		{
-			goto IL_0018;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:94>
-		return;
-	}
-
-IL_0018:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:95>
-		int32_t L_3 = __this->___audioType;
-		int32_t L_4 = ___0_type;
-		if ((((int32_t)L_3) == ((int32_t)L_4)))
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_3;
+		bool L_4 = V_1;
+		if (!L_4)
 		{
 			goto IL_0022;
 		}
 	}
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:95>
-		return;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:94>
+		goto IL_0048;
 	}
 
 IL_0022:
 	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:95>
+		int32_t L_5 = __this->___audioType;
+		int32_t L_6 = ___0_type;
+		V_2 = (bool)((((int32_t)((((int32_t)L_5) == ((int32_t)L_6))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_7 = V_2;
+		if (!L_7)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:95>
+		goto IL_0048;
+	}
+
+IL_0034:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:97>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___customAudioSource;
-		float L_6 = ___1_volume;
-		float L_7 = __this->___clipVolume;
-		NullCheck(L_5);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_5, ((float)il2cpp_codegen_multiply(L_6, L_7)), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_8 = __this->___customAudioSource;
+		float L_9 = ___1_volume;
+		float L_10 = __this->___clipVolume;
+		NullCheck(L_8);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_8, ((float)il2cpp_codegen_multiply(L_9, L_10)), NULL);
+	}
+
+IL_0048:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:98>
 		return;
 	}
 }
-// Method Definition Index: 107894
+// Method Definition Index: 108827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Play_mCD6074364E4ED51245D07E5B8CFF35EC83AEB32E (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_audioClip, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2096,65 +2154,90 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Play_mCD6074364E4ED5124
 		s_Il2CppMethodInitialized = true;
 	}
 	float V_0 = 0.0f;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
+	int32_t G_B4_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:102>
 		V_0 = (1.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:104>
 		bool L_0 = __this->___advancedSettings;
-		if (!L_0)
+		V_1 = L_0;
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_00e4;
+			goto IL_010c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:106>
-		float L_1;
-		L_1 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_2 = __this->___lastPlayedTime;
-		float L_3 = __this->___minDelay;
-		if ((!(((float)L_1) < ((float)((float)il2cpp_codegen_add(L_2, L_3))))))
+		float L_2;
+		L_2 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_3 = __this->___lastPlayedTime;
+		float L_4 = __this->___minDelay;
+		if ((!(((float)L_2) < ((float)((float)il2cpp_codegen_add(L_3, L_4))))))
 		{
-			goto IL_0033;
+			goto IL_003b;
 		}
 	}
 	{
-		float L_4;
-		L_4 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_5 = __this->___lastPlayedTime;
-		if ((!(((float)L_4) >= ((float)L_5))))
+		float L_5;
+		L_5 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_6 = __this->___lastPlayedTime;
+		G_B4_0 = ((((int32_t)((!(((float)L_5) >= ((float)L_6)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_003c;
+	}
+
+IL_003b:
+	{
+		G_B4_0 = 0;
+	}
+
+IL_003c:
+	{
+		V_2 = (bool)G_B4_0;
+		bool L_7 = V_2;
+		if (!L_7)
 		{
-			goto IL_0033;
+			goto IL_0046;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:108>
-		return;
+		goto IL_011f;
 	}
 
-IL_0033:
+IL_0046:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:111>
-		float L_6;
-		L_6 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		__this->___lastPlayedTime = L_6;
+		float L_8;
+		L_8 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		__this->___lastPlayedTime = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:113>
-		bool L_7 = __this->___dynamicPitch;
-		if (!L_7)
+		bool L_9 = __this->___dynamicPitch;
+		V_3 = L_9;
+		bool L_10 = V_3;
+		if (!L_10)
 		{
-			goto IL_0095;
+			goto IL_00b2;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:115>
-		int32_t L_8 = __this->___currentPitchStep;
-		__this->___currentPitchStep = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		int32_t L_11 = __this->___currentPitchStep;
+		__this->___currentPitchStep = ((int32_t)il2cpp_codegen_add(L_11, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:117>
-		float L_9;
-		L_9 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_10 = __this->___lastPitchStepTime;
-		if ((!(((float)L_9) > ((float)L_10))))
+		float L_12;
+		L_12 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_13 = __this->___lastPitchStepTime;
+		V_4 = (bool)((((float)L_12) > ((float)L_13))? 1 : 0);
+		bool L_14 = V_4;
+		if (!L_14)
 		{
-			goto IL_0068;
+			goto IL_0084;
 		}
 	}
 	{
@@ -2162,74 +2245,84 @@ IL_0033:
 		__this->___currentPitchStep = 0;
 	}
 
-IL_0068:
+IL_0084:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:120>
-		float L_11;
-		L_11 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_12 = __this->___pitchResetTime;
-		__this->___lastPitchStepTime = ((float)il2cpp_codegen_add(L_11, L_12));
+		float L_15;
+		L_15 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_16 = __this->___pitchResetTime;
+		__this->___lastPitchStepTime = ((float)il2cpp_codegen_add(L_15, L_16));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:122>
-		DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* L_13 = __this->___pitchRange;
-		int32_t L_14 = __this->___currentPitchStep;
-		int32_t L_15 = __this->___pitchSteps;
-		NullCheck(L_13);
-		float L_16;
-		L_16 = DuoFloat_Lerp_m204D01E4E8D19C3C9998CB9282499935FA67AB34(L_13, ((float)(((float)L_14)/((float)L_15))), NULL);
-		V_0 = L_16;
+		DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* L_17 = __this->___pitchRange;
+		int32_t L_18 = __this->___currentPitchStep;
+		int32_t L_19 = __this->___pitchSteps;
+		NullCheck(L_17);
+		float L_20;
+		L_20 = DuoFloat_Lerp_m204D01E4E8D19C3C9998CB9282499935FA67AB34(L_17, ((float)(((float)L_18)/((float)L_19))), NULL);
+		V_0 = L_20;
 	}
 
-IL_0095:
+IL_00b2:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:125>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_17 = __this->___customAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_21 = __this->___customAudioSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_18;
-		L_18 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_18)
+		bool L_22;
+		L_22 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_21, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_5 = L_22;
+		bool L_23 = V_5;
+		if (!L_23)
 		{
-			goto IL_00e4;
+			goto IL_010b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:127>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_19 = __this->___customAudioSource;
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_20 = ___0_audioClip;
-		NullCheck(L_19);
-		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_19, L_20, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_24 = __this->___customAudioSource;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_25 = ___0_audioClip;
+		NullCheck(L_24);
+		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_24, L_25, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:128>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_21 = __this->___customAudioSource;
-		int32_t L_22 = __this->___audioType;
-		float L_23;
-		L_23 = AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551(L_22, NULL);
-		float L_24 = __this->___clipVolume;
-		NullCheck(L_21);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_21, ((float)il2cpp_codegen_multiply(L_23, L_24)), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_26 = __this->___customAudioSource;
+		int32_t L_27 = __this->___audioType;
+		float L_28;
+		L_28 = AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551(L_27, NULL);
+		float L_29 = __this->___clipVolume;
+		NullCheck(L_26);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_26, ((float)il2cpp_codegen_multiply(L_28, L_29)), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:129>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_25 = __this->___customAudioSource;
-		float L_26 = V_0;
-		NullCheck(L_25);
-		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_25, L_26, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_30 = __this->___customAudioSource;
+		float L_31 = V_0;
+		NullCheck(L_30);
+		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_30, L_31, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:131>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_27 = __this->___customAudioSource;
-		NullCheck(L_27);
-		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_27, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_32 = __this->___customAudioSource;
+		NullCheck(L_32);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_32, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:133>
-		return;
+		goto IL_011f;
 	}
 
-IL_00e4:
+IL_010b:
+	{
+	}
+
+IL_010c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:137>
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_28 = ___0_audioClip;
-		float L_29 = __this->___clipVolume;
-		float L_30 = V_0;
-		AudioController_PlaySound_mE397E8983DC71AB9649159CE9CD7A916267ADBCA(L_28, L_29, L_30, (0.0f), NULL);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_33 = ___0_audioClip;
+		float L_34 = __this->___clipVolume;
+		float L_35 = V_0;
+		AudioController_PlaySound_mE397E8983DC71AB9649159CE9CD7A916267ADBCA(L_33, L_34, L_35, (0.0f), NULL);
+	}
+
+IL_011f:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:138>
 		return;
 	}
 }
-// Method Definition Index: 107895
+// Method Definition Index: 108828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Play_m325D23572E26C5BD0D597340635A4FB702D7A4A3 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_audioClip, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2239,56 +2332,69 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_Play_m325D23572E26C5BD0
 		s_Il2CppMethodInitialized = true;
 	}
 	float V_0 = 0.0f;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:142>
 		V_0 = (1.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:144>
 		bool L_0 = __this->___advancedSettings;
-		if (!L_0)
+		V_1 = L_0;
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_00d7;
+			goto IL_00f8;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:146>
-		float L_1;
-		L_1 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_2 = __this->___lastPlayedTime;
-		float L_3 = __this->___minDelay;
-		if ((!(((float)L_1) < ((float)((float)il2cpp_codegen_add(L_2, L_3))))))
-		{
-			goto IL_0026;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:146>
-		return;
-	}
-
-IL_0026:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:148>
-		float L_4;
-		L_4 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		__this->___lastPlayedTime = L_4;
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:150>
-		bool L_5 = __this->___dynamicPitch;
+		float L_2;
+		L_2 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_3 = __this->___lastPlayedTime;
+		float L_4 = __this->___minDelay;
+		V_2 = (bool)((((float)L_2) < ((float)((float)il2cpp_codegen_add(L_3, L_4))))? 1 : 0);
+		bool L_5 = V_2;
 		if (!L_5)
 		{
-			goto IL_0088;
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:146>
+		goto IL_010c;
+	}
+
+IL_0032:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:148>
+		float L_6;
+		L_6 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		__this->___lastPlayedTime = L_6;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:150>
+		bool L_7 = __this->___dynamicPitch;
+		V_3 = L_7;
+		bool L_8 = V_3;
+		if (!L_8)
+		{
+			goto IL_009e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:152>
-		int32_t L_6 = __this->___currentPitchStep;
-		__this->___currentPitchStep = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		int32_t L_9 = __this->___currentPitchStep;
+		__this->___currentPitchStep = ((int32_t)il2cpp_codegen_add(L_9, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:154>
-		float L_7;
-		L_7 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_8 = __this->___lastPitchStepTime;
-		if ((!(((float)L_7) > ((float)L_8))))
+		float L_10;
+		L_10 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_11 = __this->___lastPitchStepTime;
+		V_4 = (bool)((((float)L_10) > ((float)L_11))? 1 : 0);
+		bool L_12 = V_4;
+		if (!L_12)
 		{
-			goto IL_005b;
+			goto IL_0070;
 		}
 	}
 	{
@@ -2296,75 +2402,85 @@ IL_0026:
 		__this->___currentPitchStep = 0;
 	}
 
-IL_005b:
+IL_0070:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:157>
-		float L_9;
-		L_9 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_10 = __this->___pitchResetTime;
-		__this->___lastPitchStepTime = ((float)il2cpp_codegen_add(L_9, L_10));
+		float L_13;
+		L_13 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_14 = __this->___pitchResetTime;
+		__this->___lastPitchStepTime = ((float)il2cpp_codegen_add(L_13, L_14));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:159>
-		DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* L_11 = __this->___pitchRange;
-		int32_t L_12 = __this->___currentPitchStep;
-		int32_t L_13 = __this->___pitchSteps;
-		NullCheck(L_11);
-		float L_14;
-		L_14 = DuoFloat_Lerp_m204D01E4E8D19C3C9998CB9282499935FA67AB34(L_11, ((float)(((float)L_12)/((float)L_13))), NULL);
-		V_0 = L_14;
+		DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* L_15 = __this->___pitchRange;
+		int32_t L_16 = __this->___currentPitchStep;
+		int32_t L_17 = __this->___pitchSteps;
+		NullCheck(L_15);
+		float L_18;
+		L_18 = DuoFloat_Lerp_m204D01E4E8D19C3C9998CB9282499935FA67AB34(L_15, ((float)(((float)L_16)/((float)L_17))), NULL);
+		V_0 = L_18;
 	}
 
-IL_0088:
+IL_009e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:162>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_15 = __this->___customAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_19 = __this->___customAudioSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_16;
-		L_16 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_16)
+		bool L_20;
+		L_20 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_19, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_5 = L_20;
+		bool L_21 = V_5;
+		if (!L_21)
 		{
-			goto IL_00d7;
+			goto IL_00f7;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:164>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_17 = __this->___customAudioSource;
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_18 = ___0_audioClip;
-		NullCheck(L_17);
-		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_17, L_18, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_22 = __this->___customAudioSource;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_23 = ___0_audioClip;
+		NullCheck(L_22);
+		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_22, L_23, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:165>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_19 = __this->___customAudioSource;
-		int32_t L_20 = __this->___audioType;
-		float L_21;
-		L_21 = AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551(L_20, NULL);
-		float L_22 = __this->___clipVolume;
-		NullCheck(L_19);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_19, ((float)il2cpp_codegen_multiply(L_21, L_22)), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_24 = __this->___customAudioSource;
+		int32_t L_25 = __this->___audioType;
+		float L_26;
+		L_26 = AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551(L_25, NULL);
+		float L_27 = __this->___clipVolume;
+		NullCheck(L_24);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_24, ((float)il2cpp_codegen_multiply(L_26, L_27)), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:166>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_23 = __this->___customAudioSource;
-		float L_24 = V_0;
-		NullCheck(L_23);
-		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_23, L_24, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_28 = __this->___customAudioSource;
+		float L_29 = V_0;
+		NullCheck(L_28);
+		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_28, L_29, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:168>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_25 = __this->___customAudioSource;
-		NullCheck(L_25);
-		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_25, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_30 = __this->___customAudioSource;
+		NullCheck(L_30);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_30, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:170>
-		return;
+		goto IL_010c;
 	}
 
-IL_00d7:
+IL_00f7:
+	{
+	}
+
+IL_00f8:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:174>
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_26 = ___0_audioClip;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27 = ___1_position;
-		float L_28 = __this->___clipVolume;
-		float L_29 = V_0;
-		AudioController_PlaySound_m2CC26C407B4FCA2BE282D485C09C22AE9CF6E071(L_26, L_27, L_28, L_29, (0.0f), NULL);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_31 = ___0_audioClip;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = ___1_position;
+		float L_33 = __this->___clipVolume;
+		float L_34 = V_0;
+		AudioController_PlaySound_m2CC26C407B4FCA2BE282D485C09C22AE9CF6E071(L_31, L_32, L_33, L_34, (0.0f), NULL);
+	}
+
+IL_010c:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:175>
 		return;
 	}
 }
-// Method Definition Index: 107896
+// Method Definition Index: 108829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* AudioClipHandler_DoVolume_mA24993EFA537F6EDCC7B911D7A102C148C3EC898 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, float ___0_volume, float ___1_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2375,12 +2491,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:179>
 		bool L_0 = __this->___advancedSettings;
 		if (!L_0)
 		{
-			goto IL_004f;
+			goto IL_0017;
 		}
 	}
 	{
@@ -2388,42 +2507,64 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		G_B3_0 = ((int32_t)(L_2));
+		goto IL_0018;
+	}
+
+IL_0017:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0018:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_004f;
+			goto IL_0058;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:181>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3 = __this->___volumeCase;
-		bool L_4;
-		L_4 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_3, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = __this->___volumeCase;
+		bool L_5;
+		L_5 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:182>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:183>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:184>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:185>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:186>
-		float L_5 = __this->___clipVolume;
-		float L_6 = ___0_volume;
-		float L_7 = ___1_duration;
-		TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* L_8 = (TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7*)il2cpp_codegen_object_new(TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7_il2cpp_TypeInfo_var);
-		TweenFloatCallback__ctor_m613F566925FDED01A03C93273CBC137C1E5D051E(L_8, __this, (intptr_t)((void*)AudioClipHandler_U3CDoVolumeU3Eb__21_0_mDB3A1F2315F55C0BF05E5A82D915DF99669F39D3_RuntimeMethod_var), NULL);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9;
-		L_9 = Tween_DoFloat_m15914A3517E46EC94AC1E261AF78EBC9084A701E(L_5, L_6, L_7, L_8, (0.0f), (bool)0, 0, NULL);
-		__this->___volumeCase = L_9;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___volumeCase), (void*)L_9);
+		float L_6 = __this->___clipVolume;
+		float L_7 = ___0_volume;
+		float L_8 = ___1_duration;
+		TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* L_9 = (TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7*)il2cpp_codegen_object_new(TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7_il2cpp_TypeInfo_var);
+		TweenFloatCallback__ctor_m613F566925FDED01A03C93273CBC137C1E5D051E(L_9, __this, (intptr_t)((void*)AudioClipHandler_U3CDoVolumeU3Eb__21_0_mDB3A1F2315F55C0BF05E5A82D915DF99669F39D3_RuntimeMethod_var), NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10;
+		L_10 = Tween_DoFloat_m15914A3517E46EC94AC1E261AF78EBC9084A701E(L_6, L_7, L_8, L_9, (0.0f), (bool)0, 0, NULL);
+		__this->___volumeCase = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___volumeCase), (void*)L_10);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:188>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10 = __this->___volumeCase;
-		return L_10;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11 = __this->___volumeCase;
+		V_1 = L_11;
+		goto IL_005c;
 	}
 
-IL_004f:
+IL_0058:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:191>
-		return (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
+		V_1 = (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
+		goto IL_005c;
+	}
+
+IL_005c:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:192>
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_1;
+		return L_12;
 	}
 }
-// Method Definition Index: 107897
+// Method Definition Index: 108830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_StopPlaying_m8FC85F74B8370948CE1FE21F30B36875CCEB86A1 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2432,12 +2573,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_StopPlaying_m8FC85F74B8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:196>
 		bool L_0 = __this->___advancedSettings;
 		if (!L_0)
 		{
-			goto IL_0021;
+			goto IL_0017;
 		}
 	}
 	{
@@ -2445,25 +2588,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_StopPlaying_m8FC85F74B8
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_2)
+		G_B3_0 = ((int32_t)(L_2));
+		goto IL_0018;
+	}
+
+IL_0017:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0018:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0021;
+			goto IL_002a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:198>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_3 = __this->___customAudioSource;
-		NullCheck(L_3);
-		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_3, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = __this->___customAudioSource;
+		NullCheck(L_4);
+		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_4, NULL);
 	}
 
-IL_0021:
+IL_002a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioClipHandler.cs:200>
 		return;
 	}
 }
-// Method Definition Index: 107898
+// Method Definition Index: 108831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_U3CDoVolumeU3Eb__21_0_mDB3A1F2315F55C0BF05E5A82D915DF99669F39D3 (AudioClipHandler_t227FCD0884EBB4A856B7EDC5C2437026025937B5* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -2490,7 +2646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipHandler_U3CDoVolumeU3Eb__21_0_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107899
+// Method Definition Index: 108832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_add_volumeChanged_mA1B5891B2726B533A284527120B4FD12663F0DB6 (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2533,7 +2689,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 107900
+// Method Definition Index: 108833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_remove_volumeChanged_mCD127353ACBEB821B4F88512CD1D021BB8A211A4 (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2576,7 +2732,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 107901
+// Method Definition Index: 108834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController__ctor_m06DD3A5F655529B216837847A3E6E5C899059CEE (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, int32_t ___0_poolSize, AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* ___1_registry, float ___2_maxDistance, float ___3_spread, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___4_rolloffCurve, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2599,10 +2755,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController__ctor_m06DD3A5F655529B21
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCE997756AE28DA8CED1FA1160227AA74FACA2C68);
 		s_Il2CppMethodInitialized = true;
 	}
-	VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* V_0 = NULL;
-	int32_t V_1 = 0;
-	VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* V_2 = NULL;
+	bool V_0 = false;
+	bool V_1 = false;
+	VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* V_2 = NULL;
 	int32_t V_3 = 0;
+	VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* V_4 = NULL;
+	int32_t V_5 = 0;
+	bool V_6 = false;
 	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* G_B4_0 = NULL;
 	AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* G_B4_1 = NULL;
 	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* G_B3_0 = NULL;
@@ -2617,9 +2776,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController__ctor_m06DD3A5F655529B21
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:42>
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_0 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_001f;
 		}
 	}
 	{
@@ -2628,177 +2789,188 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController__ctor_m06DD3A5F655529B21
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral2FE42AC0F0F0B8F3F615802909248EC1729B6882, NULL);
 	}
 
-IL_0017:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:45>
 		((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance), (void*)__this);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:47>
-		float L_1 = ___2_maxDistance;
-		__this->___maxDistance = L_1;
+		float L_2 = ___2_maxDistance;
+		__this->___maxDistance = L_2;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:48>
-		float L_2 = ___3_spread;
-		__this->___spread = L_2;
+		float L_3 = ___3_spread;
+		__this->___spread = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:49>
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_3 = ___4_rolloffCurve;
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_4 = L_3;
-		if (L_4)
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_4 = ___4_rolloffCurve;
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_5 = L_4;
+		if (L_5)
 		{
-			G_B4_0 = L_4;
+			G_B4_0 = L_5;
 			G_B4_1 = __this;
-			goto IL_006a;
+			goto IL_0072;
 		}
-		G_B3_0 = L_4;
+		G_B3_0 = L_5;
 		G_B3_1 = __this;
 	}
 	{
-		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_5 = (KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)SZArrayNew(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var, (uint32_t)2);
-		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_6 = L_5;
-		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_7;
-		memset((&L_7), 0, sizeof(L_7));
-		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_7), (0.0f), (1.0f), NULL);
-		NullCheck(L_6);
-		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_7);
-		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_8 = L_6;
-		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_9;
-		memset((&L_9), 0, sizeof(L_9));
-		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_9), (1.0f), (0.0f), NULL);
-		NullCheck(L_8);
-		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(1), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_9);
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_10 = (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354*)il2cpp_codegen_object_new(AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
-		AnimationCurve__ctor_mEABC98C03805713354D61E50D9340766BD5B717E(L_10, L_8, NULL);
-		G_B4_0 = L_10;
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_6 = (KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)SZArrayNew(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var, (uint32_t)2);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_7 = L_6;
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_8), (0.0f), (1.0f), NULL);
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(0), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_8);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_9 = L_7;
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_10;
+		memset((&L_10), 0, sizeof(L_10));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_10), (1.0f), (0.0f), NULL);
+		NullCheck(L_9);
+		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(1), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_10);
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_11 = (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354*)il2cpp_codegen_object_new(AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
+		AnimationCurve__ctor_mEABC98C03805713354D61E50D9340766BD5B717E(L_11, L_9, NULL);
+		G_B4_0 = L_11;
 		G_B4_1 = G_B3_1;
 	}
 
-IL_006a:
+IL_0072:
 	{
 		NullCheck(G_B4_1);
 		G_B4_1->___rolloffCurve = G_B4_0;
 		Il2CppCodeGenWriteBarrier((void**)(&G_B4_1->___rolloffCurve), (void*)G_B4_0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:50>
-		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_11 = ___1_registry;
-		__this->___registry = L_11;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___registry), (void*)L_11);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:52>
 		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_12 = ___1_registry;
-		if (!L_12)
+		__this->___registry = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___registry), (void*)L_12);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:52>
+		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_13 = ___1_registry;
+		if (L_13)
 		{
-			goto IL_007f;
+			goto IL_0083;
 		}
 	}
 	{
-		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_13 = ___1_registry;
-		NullCheck(L_13);
-		AudioRegistry_BuildRuntimeLookup_mAB9981A4B6DE182520155273BE1CD6CBA68EE32B(L_13, NULL);
+		goto IL_008a;
 	}
 
-IL_007f:
+IL_0083:
+	{
+		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_14 = ___1_registry;
+		NullCheck(L_14);
+		AudioRegistry_BuildRuntimeLookup_mAB9981A4B6DE182520155273BE1CD6CBA68EE32B(L_14, NULL);
+	}
+
+IL_008a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:54>
-		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_14;
-		L_14 = SaveController_GetSaveObject_TisAudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB_m5EE19AF18B617A88476626226558A1D7CBA1D7A4(_stringLiteralCE997756AE28DA8CED1FA1160227AA74FACA2C68, SaveController_GetSaveObject_TisAudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB_m5EE19AF18B617A88476626226558A1D7CBA1D7A4_RuntimeMethod_var);
-		__this->___save = L_14;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___save), (void*)L_14);
+		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_15;
+		L_15 = SaveController_GetSaveObject_TisAudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB_m5EE19AF18B617A88476626226558A1D7CBA1D7A4(_stringLiteralCE997756AE28DA8CED1FA1160227AA74FACA2C68, SaveController_GetSaveObject_TisAudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB_m5EE19AF18B617A88476626226558A1D7CBA1D7A4_RuntimeMethod_var);
+		__this->___save = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___save), (void*)L_15);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:56>
-		AudioTypeU5BU5D_t7CC9FC0720186E8BAB9B3E45B6AB9555DCC6BE86* L_15;
-		L_15 = EnumUtils_GetEnumArray_TisAudioType_tE662F2698D967BE8E6E4A7ABFA21CBCBF1B04028_m61A0794596290598540CB936F45212789737EAB8(EnumUtils_GetEnumArray_TisAudioType_tE662F2698D967BE8E6E4A7ABFA21CBCBF1B04028_m61A0794596290598540CB936F45212789737EAB8_RuntimeMethod_var);
-		__this->___audioTypes = L_15;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioTypes), (void*)L_15);
+		AudioTypeU5BU5D_t7CC9FC0720186E8BAB9B3E45B6AB9555DCC6BE86* L_16;
+		L_16 = EnumUtils_GetEnumArray_TisAudioType_tE662F2698D967BE8E6E4A7ABFA21CBCBF1B04028_m61A0794596290598540CB936F45212789737EAB8(EnumUtils_GetEnumArray_TisAudioType_tE662F2698D967BE8E6E4A7ABFA21CBCBF1B04028_m61A0794596290598540CB936F45212789737EAB8_RuntimeMethod_var);
+		__this->___audioTypes = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioTypes), (void*)L_16);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:57>
-		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_16 = (Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664*)il2cpp_codegen_object_new(Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664_il2cpp_TypeInfo_var);
-		Dictionary_2__ctor_m39CA5E02917D362561696DE1DA4AE4E236AE7675(L_16, Dictionary_2__ctor_m39CA5E02917D362561696DE1DA4AE4E236AE7675_RuntimeMethod_var);
-		__this->___volumeDictionary = L_16;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___volumeDictionary), (void*)L_16);
+		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_17 = (Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664*)il2cpp_codegen_object_new(Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m39CA5E02917D362561696DE1DA4AE4E236AE7675(L_17, Dictionary_2__ctor_m39CA5E02917D362561696DE1DA4AE4E236AE7675_RuntimeMethod_var);
+		__this->___volumeDictionary = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___volumeDictionary), (void*)L_17);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:58>
-		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_17 = __this->___save;
-		NullCheck(L_17);
-		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_18 = L_17->___VolumeDatas;
-		if (!L_18)
+		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_18 = __this->___save;
+		NullCheck(L_18);
+		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_19 = L_18->___VolumeDatas;
+		V_1 = (bool)((!(((RuntimeObject*)(VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6*)L_19) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_20 = V_1;
+		if (!L_20)
 		{
-			goto IL_00e7;
+			goto IL_0100;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:60>
-		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_19 = __this->___save;
-		NullCheck(L_19);
-		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_20 = L_19->___VolumeDatas;
-		V_0 = L_20;
-		V_1 = 0;
-		goto IL_00e1;
-	}
-
-IL_00c2:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:60>
-		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_21 = V_0;
-		int32_t L_22 = V_1;
+		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_21 = __this->___save;
 		NullCheck(L_21);
-		int32_t L_23 = L_22;
-		VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* L_24 = (L_21)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
-		V_2 = L_24;
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:62>
-		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_25 = __this->___volumeDictionary;
-		VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* L_26 = V_2;
-		NullCheck(L_26);
-		int32_t L_27 = L_26->___AudioType;
-		VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* L_28 = V_2;
-		NullCheck(L_28);
-		float L_29 = L_28->___Volume;
-		NullCheck(L_25);
-		Dictionary_2_Add_mC94F64C4969F543F3DD58CDD31D473957F31DE98(L_25, L_27, L_29, Dictionary_2_Add_mC94F64C4969F543F3DD58CDD31D473957F31DE98_RuntimeMethod_var);
-		int32_t L_30 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_30, 1));
+		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_22 = L_21->___VolumeDatas;
+		V_2 = L_22;
+		V_3 = 0;
+		goto IL_00f9;
 	}
 
-IL_00e1:
+IL_00d4:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:60>
-		int32_t L_31 = V_1;
-		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_32 = V_0;
-		NullCheck(L_32);
-		if ((((int32_t)L_31) < ((int32_t)((int32_t)(((RuntimeArray*)L_32)->max_length)))))
-		{
-			goto IL_00c2;
-		}
+		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_23 = V_2;
+		int32_t L_24 = V_3;
+		NullCheck(L_23);
+		int32_t L_25 = L_24;
+		VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* L_26 = (L_23)->GetAt(static_cast<il2cpp_array_size_t>(L_25));
+		V_4 = L_26;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:62>
+		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_27 = __this->___volumeDictionary;
+		VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* L_28 = V_4;
+		NullCheck(L_28);
+		int32_t L_29 = L_28->___AudioType;
+		VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* L_30 = V_4;
+		NullCheck(L_30);
+		float L_31 = L_30->___Volume;
+		NullCheck(L_27);
+		Dictionary_2_Add_mC94F64C4969F543F3DD58CDD31D473957F31DE98(L_27, L_29, L_31, Dictionary_2_Add_mC94F64C4969F543F3DD58CDD31D473957F31DE98_RuntimeMethod_var);
+		int32_t L_32 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_32, 1));
 	}
 
-IL_00e7:
+IL_00f9:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:60>
+		int32_t L_33 = V_3;
+		VolumeDataU5BU5D_tD6A6B81406CF2AFF458BCA304FBB13AFF0A212B6* L_34 = V_2;
+		NullCheck(L_34);
+		if ((((int32_t)L_33) < ((int32_t)((int32_t)(((RuntimeArray*)L_34)->max_length)))))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+	}
+
+IL_0100:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:66>
 		AudioController_CreateAudioListener_m220543939192114CE86F4959C780D3ADD6683C17(__this, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:68>
-		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_33 = (List_1_t4501376E92E2003A7007D92A61469BB9862D6C85*)il2cpp_codegen_object_new(List_1_t4501376E92E2003A7007D92A61469BB9862D6C85_il2cpp_TypeInfo_var);
-		List_1__ctor_mCC51BE47184AF67777779C3C2F87B3B437447EE8(L_33, List_1__ctor_mCC51BE47184AF67777779C3C2F87B3B437447EE8_RuntimeMethod_var);
-		__this->___audioSourcesPool = L_33;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioSourcesPool), (void*)L_33);
+		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_35 = (List_1_t4501376E92E2003A7007D92A61469BB9862D6C85*)il2cpp_codegen_object_new(List_1_t4501376E92E2003A7007D92A61469BB9862D6C85_il2cpp_TypeInfo_var);
+		List_1__ctor_mCC51BE47184AF67777779C3C2F87B3B437447EE8(L_35, List_1__ctor_mCC51BE47184AF67777779C3C2F87B3B437447EE8_RuntimeMethod_var);
+		__this->___audioSourcesPool = L_35;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioSourcesPool), (void*)L_35);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:69>
-		V_3 = 0;
-		goto IL_0110;
+		V_5 = 0;
+		goto IL_0130;
 	}
 
-IL_00fc:
+IL_0117:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:71>
-		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_34 = __this->___audioSourcesPool;
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_35 = (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8*)il2cpp_codegen_object_new(AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8_il2cpp_TypeInfo_var);
-		AudioSourceCase__ctor_mEB3F12644091601BD2FB48BECF459B22DCD4C6C4(L_35, NULL);
-		NullCheck(L_34);
-		List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_inline(L_34, L_35, List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_RuntimeMethod_var);
+		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_36 = __this->___audioSourcesPool;
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_37 = (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8*)il2cpp_codegen_object_new(AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8_il2cpp_TypeInfo_var);
+		AudioSourceCase__ctor_mEB3F12644091601BD2FB48BECF459B22DCD4C6C4(L_37, NULL);
+		NullCheck(L_36);
+		List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_inline(L_36, L_37, List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:69>
-		int32_t L_36 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_36, 1));
+		int32_t L_38 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_38, 1));
 	}
 
-IL_0110:
+IL_0130:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:69>
-		int32_t L_37 = V_3;
-		int32_t L_38 = ___0_poolSize;
-		if ((((int32_t)L_37) < ((int32_t)L_38)))
+		int32_t L_39 = V_5;
+		int32_t L_40 = ___0_poolSize;
+		V_6 = (bool)((((int32_t)L_39) < ((int32_t)L_40))? 1 : 0);
+		bool L_41 = V_6;
+		if (L_41)
 		{
-			goto IL_00fc;
+			goto IL_0117;
 		}
 	}
 	{
@@ -2808,7 +2980,7 @@ IL_0110:
 		return;
 	}
 }
-// Method Definition Index: 107902
+// Method Definition Index: 108835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* AudioController_get_AudioListener_mB7382D30AE847D11BC768C813FBFDF780195A0A1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2819,6 +2991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioListener_t1D629CE9BC079C8ECDE8F822616E8A
 	}
 	AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* G_B2_0 = NULL;
 	AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* G_B1_0 = NULL;
+	AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:79>
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_0 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
@@ -2826,22 +2999,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioListener_t1D629CE9BC079C8ECDE8F822616E8A
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000c;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		return (AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35*)NULL;
+		G_B3_0 = ((AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35*)(NULL));
+		goto IL_0011;
 	}
 
-IL_000b:
+IL_000c:
 	{
 		NullCheck(G_B2_0);
 		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_2 = G_B2_0->___audioListener;
-		return L_2;
+		G_B3_0 = L_2;
+	}
+
+IL_0011:
+	{
+		return G_B3_0;
 	}
 }
-// Method Definition Index: 107903
+// Method Definition Index: 108836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioController_get_IsInitialized_mCB82521F168001EEAFA43A71F6185295139D845D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2850,27 +3029,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioController_get_IsInitialized_mCB825
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:81>
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_0 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
 		if (!L_0)
 		{
-			goto IL_0012;
+			goto IL_0013;
 		}
 	}
 	{
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_1);
 		bool L_2 = L_1->___isInitialized;
-		return L_2;
+		G_B3_0 = ((int32_t)(L_2));
+		goto IL_0014;
 	}
 
-IL_0012:
+IL_0013:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_0014:
+	{
+		return (bool)G_B3_0;
 	}
 }
-// Method Definition Index: 107904
+// Method Definition Index: 108837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_add_VolumeChanged_m273796D86693FD31271FC8A43DCB3DA7E7866E7B (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2880,32 +3066,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_add_VolumeChanged_m27379
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4CE086457123F7800C81E9FDC21F850E7CB434AC);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:89>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral4CE086457123F7800C81E9FDC21F850E7CB434AC, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000d;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:89>
-		return;
+		goto IL_0020;
 	}
 
-IL_000d:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:90>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_2 = ___0_value;
-		NullCheck(L_1);
-		AudioController_add_volumeChanged_mA1B5891B2726B533A284527120B4FD12663F0DB6(L_1, L_2, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_3 = ___0_value;
+		NullCheck(L_2);
+		AudioController_add_volumeChanged_mA1B5891B2726B533A284527120B4FD12663F0DB6(L_2, L_3, NULL);
+	}
+
+IL_0020:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 107905
+// Method Definition Index: 108838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_remove_VolumeChanged_m79B5A3ED5AC295F2DCDBE0DDC6BC1F84828AA01A (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2914,29 +3107,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_remove_VolumeChanged_m79
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:94>
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_0 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0012;
+			goto IL_0019;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:95>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_2 = ___0_value;
-		NullCheck(L_1);
-		AudioController_remove_volumeChanged_mCD127353ACBEB821B4F88512CD1D021BB8A211A4(L_1, L_2, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_3 = ___0_value;
+		NullCheck(L_2);
+		AudioController_remove_volumeChanged_mCD127353ACBEB821B4F88512CD1D021BB8A211A4(L_2, L_3, NULL);
 	}
 
-IL_0012:
+IL_0019:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:96>
 		return;
 	}
 }
-// Method Definition Index: 107906
+// Method Definition Index: 108839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySound_mE397E8983DC71AB9649159CE9CD7A916267ADBCA (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, float ___1_volumePercentage, float ___2_pitch, float ___3_minDelay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2946,34 +3142,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySound_mE397E8983DC71
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral93E28A6403D9F4604B07F787F5F349E06CE636F0);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:103>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral93E28A6403D9F4604B07F787F5F349E06CE636F0, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000d;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:103>
-		return;
+		goto IL_0022;
 	}
 
-IL_000d:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:104>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___0_clip;
-		float L_3 = ___1_volumePercentage;
-		float L_4 = ___2_pitch;
-		NullCheck(L_1);
-		AudioController_PlaySoundInternal_m4A236881F8F500C1CBB2232D6633CA6DBEF0CCFE(L_1, L_2, L_3, L_4, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_3 = ___0_clip;
+		float L_4 = ___1_volumePercentage;
+		float L_5 = ___2_pitch;
+		NullCheck(L_2);
+		AudioController_PlaySoundInternal_m4A236881F8F500C1CBB2232D6633CA6DBEF0CCFE(L_2, L_3, L_4, L_5, NULL);
+	}
+
+IL_0022:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:105>
 		return;
 	}
 }
-// Method Definition Index: 107907
+// Method Definition Index: 108840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySound_m2CC26C407B4FCA2BE282D485C09C22AE9CF6E071 (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, float ___2_volumePercentage, float ___3_pitch, float ___4_minDelay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2983,35 +3186,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySound_m2CC26C407B4FC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral93E28A6403D9F4604B07F787F5F349E06CE636F0);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:109>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral93E28A6403D9F4604B07F787F5F349E06CE636F0, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000d;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:109>
-		return;
+		goto IL_0023;
 	}
 
-IL_000d:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:110>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___0_clip;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___1_position;
-		float L_4 = ___2_volumePercentage;
-		float L_5 = ___3_pitch;
-		NullCheck(L_1);
-		AudioController_PlaySoundInternal_m9AD9765883F9A0E19E73990F80EDB395DF83ADFE(L_1, L_2, L_3, L_4, L_5, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_3 = ___0_clip;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___1_position;
+		float L_5 = ___2_volumePercentage;
+		float L_6 = ___3_pitch;
+		NullCheck(L_2);
+		AudioController_PlaySoundInternal_m9AD9765883F9A0E19E73990F80EDB395DF83ADFE(L_2, L_3, L_4, L_5, L_6, NULL);
+	}
+
+IL_0023:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:111>
 		return;
 	}
 }
-// Method Definition Index: 107908
+// Method Definition Index: 108841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioController_GetClip_m45E4AB205FC9FD95F3DFA6E35EA0563E7E356935 (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3024,32 +3234,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDEAD8CC71BA9ACE38953E84EDCA4146583B86632);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_1 = NULL;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:117>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteralDEAD8CC71BA9ACE38953E84EDCA4146583B86632, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:117>
-		return (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+		V_1 = (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+		goto IL_004d;
 	}
 
-IL_000e:
+IL_0016:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:119>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_1);
-		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_2 = L_1->___registry;
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_2);
+		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_3 = L_2->___registry;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		bool L_4;
+		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_2 = L_4;
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_002c;
+			goto IL_003a;
 		}
 	}
 	{
@@ -3057,23 +3275,32 @@ IL_000e:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralD2F04BCCE9966A51E5775FDBFF14426585364E2E, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:122>
-		return (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+		V_1 = (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+		goto IL_004d;
 	}
 
-IL_002c:
+IL_003a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:125>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_4 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_4);
-		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_5 = L_4->___registry;
-		String_t* L_6 = ___0_name;
-		NullCheck(L_5);
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_7;
-		L_7 = AudioRegistry_GetClip_m4FD75C142036CF06F813F52E6E7D13E37C3BDB4E(L_5, L_6, NULL);
-		return L_7;
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_6 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_6);
+		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_7 = L_6->___registry;
+		String_t* L_8 = ___0_name;
+		NullCheck(L_7);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_9;
+		L_9 = AudioRegistry_GetClip_m4FD75C142036CF06F813F52E6E7D13E37C3BDB4E(L_7, L_8, NULL);
+		V_1 = L_9;
+		goto IL_004d;
+	}
+
+IL_004d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:126>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_10 = V_1;
+		return L_10;
 	}
 }
-// Method Definition Index: 107909
+// Method Definition Index: 108842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551 (int32_t ___0_audioType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3083,32 +3310,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioController_GetVolume_m976775FE92AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9F49B6C011B56C676624616FE1CC4620FB0EFAE0);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:132>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral9F49B6C011B56C676624616FE1CC4620FB0EFAE0, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0012;
+			goto IL_001a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:132>
-		return (1.0f);
+		V_1 = (1.0f);
+		goto IL_0028;
 	}
 
-IL_0012:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:133>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		int32_t L_2 = ___0_audioType;
-		NullCheck(L_1);
-		float L_3;
-		L_3 = AudioController_GetVolumeInternal_m9F87820CAAF0AE714742C107EBA312631B85C11C(L_1, L_2, NULL);
-		return L_3;
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		int32_t L_3 = ___0_audioType;
+		NullCheck(L_2);
+		float L_4;
+		L_4 = AudioController_GetVolumeInternal_m9F87820CAAF0AE714742C107EBA312631B85C11C(L_2, L_3, NULL);
+		V_1 = L_4;
+		goto IL_0028;
+	}
+
+IL_0028:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:134>
+		float L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 107910
+// Method Definition Index: 108843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_SetVolume_mC4D34BA8673134AAE83A422A79BDBF32EF1B0848 (int32_t ___0_audioType, float ___1_volume, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3118,33 +3358,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_SetVolume_mC4D34BA867313
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4BC40A28628C4E4745969E329633551068A0ECD7);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:138>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral4BC40A28628C4E4745969E329633551068A0ECD7, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000d;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:138>
-		return;
+		goto IL_0021;
 	}
 
-IL_000d:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:139>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		int32_t L_2 = ___0_audioType;
-		float L_3 = ___1_volume;
-		NullCheck(L_1);
-		AudioController_SetVolumeInternal_mA0A2173208C3010FD50F8D1CD19BF667C0EBE815(L_1, L_2, L_3, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		int32_t L_3 = ___0_audioType;
+		float L_4 = ___1_volume;
+		NullCheck(L_2);
+		AudioController_SetVolumeInternal_mA0A2173208C3010FD50F8D1CD19BF667C0EBE815(L_2, L_3, L_4, NULL);
+	}
+
+IL_0021:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:140>
 		return;
 	}
 }
-// Method Definition Index: 107911
+// Method Definition Index: 108844
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioController_IsAudioTypeActive_m50741CF42FB0F2D8F2D88D7D17C112076292B84F (int32_t ___0_audioType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3154,32 +3401,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioController_IsAudioTypeActive_m50741
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral249F686B7589D83FFC30728500D88A85E533F15F);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:144>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral249F686B7589D83FFC30728500D88A85E533F15F, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:144>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_002b;
 	}
 
-IL_000e:
+IL_0016:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:145>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		int32_t L_2 = ___0_audioType;
-		NullCheck(L_1);
-		float L_3;
-		L_3 = AudioController_GetVolumeInternal_m9F87820CAAF0AE714742C107EBA312631B85C11C(L_1, L_2, NULL);
-		return (bool)((((float)L_3) == ((float)(1.0f)))? 1 : 0);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		int32_t L_3 = ___0_audioType;
+		NullCheck(L_2);
+		float L_4;
+		L_4 = AudioController_GetVolumeInternal_m9F87820CAAF0AE714742C107EBA312631B85C11C(L_2, L_3, NULL);
+		V_1 = (bool)((((float)L_4) == ((float)(1.0f)))? 1 : 0);
+		goto IL_002b;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:146>
+		bool L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 107912
+// Method Definition Index: 108845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ReleaseSources_mB9400B5083C2EBF92428962EDA8C11CD673C1073 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3189,31 +3449,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ReleaseSources_mB9400B50
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBAB76C87D9314DA95B9449E8DFAEDA8B0F40BB7E);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:152>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteralBAB76C87D9314DA95B9449E8DFAEDA8B0F40BB7E, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000d;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:152>
-		return;
+		goto IL_001f;
 	}
 
-IL_000d:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:153>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_1);
-		AudioController_ReleaseSourcesInternal_mBBD72604138D756DAEC4AF09459738B97FE0BF8C(L_1, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_2);
+		AudioController_ReleaseSourcesInternal_mBBD72604138D756DAEC4AF09459738B97FE0BF8C(L_2, NULL);
+	}
+
+IL_001f:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:154>
 		return;
 	}
 }
-// Method Definition Index: 107913
+// Method Definition Index: 108846
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ApplyDefaultSettings_mD10C7C95632445FC0D222CD7870230C70700486E (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299** ___0_audioSource, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3222,31 +3489,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ApplyDefaultSettings_mD1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:159>
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_0 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		if (L_0)
+		V_0 = (bool)((((RuntimeObject*)(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0008;
+			goto IL_000f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:159>
-		return;
+		goto IL_001b;
 	}
 
-IL_0008:
+IL_000f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:160>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299** L_2 = ___0_audioSource;
-		NullCheck(L_1);
-		AudioController_ApplyDefaultSettingsInternal_m60177F98A12A6EF7BBCCA038C0451CD605FEB13F(L_1, L_2, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299** L_3 = ___0_audioSource;
+		NullCheck(L_2);
+		AudioController_ApplyDefaultSettingsInternal_m60177F98A12A6EF7BBCCA038C0451CD605FEB13F(L_2, L_3, NULL);
+	}
+
+IL_001b:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:161>
 		return;
 	}
 }
-// Method Definition Index: 107914
+// Method Definition Index: 108847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* AudioController_AttachAudioListener_mC5DABD4696F466ABD6B9DF5153233ED6939FFAC1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parentObject, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3256,32 +3530,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0A28A969955664DDA111112830036195FCC4B0A5);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:165>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral0A28A969955664DDA111112830036195FCC4B0A5, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:165>
-		return (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
+		V_1 = (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
+		goto IL_0024;
 	}
 
-IL_000e:
+IL_0016:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:166>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = ___0_parentObject;
-		NullCheck(L_1);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
-		L_3 = AudioController_AttachAudioListenerInternal_mB683426FEF6B330E37DA73B9B5CBF524EB3B52A3(L_1, L_2, NULL);
-		return L_3;
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = ___0_parentObject;
+		NullCheck(L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = AudioController_AttachAudioListenerInternal_mB683426FEF6B330E37DA73B9B5CBF524EB3B52A3(L_2, L_3, NULL);
+		V_1 = L_4;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:167>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 107915
+// Method Definition Index: 108848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ResetAudioListenerParent_mAA5A181D5BA4AB08CD84319FDC4B6F11CF35FB94 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3291,31 +3578,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ResetAudioListenerParent
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5FCEB7EFCECAEBD5E9A3AD169900A4D6C22DA63F);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:171>
 		bool L_0;
 		L_0 = AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88(_stringLiteral5FCEB7EFCECAEBD5E9A3AD169900A4D6C22DA63F, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_000d;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:171>
-		return;
+		goto IL_001f;
 	}
 
-IL_000d:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:172>
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_1);
-		AudioController_ResetAudioListenerParentInternal_m20EC41A0D6A0FBEF11BB6B8A2CD26BB3E5A2BD31(L_1, NULL);
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_2 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_2);
+		AudioController_ResetAudioListenerParentInternal_m20EC41A0D6A0FBEF11BB6B8A2CD26BB3E5A2BD31(L_2, NULL);
+	}
+
+IL_001f:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:173>
 		return;
 	}
 }
-// Method Definition Index: 107916
+// Method Definition Index: 108849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioController_CheckInitialized_m2E3280A9AFD8F8DF1D300EB86CF8B365D8DD7E88 (String_t* ___0_caller, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3327,43 +3621,66 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioController_CheckInitialized_m2E3280
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA860A3BA2F51C33F848ED5EF262CBE18DA71CA1F);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:179>
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_0 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
 		if (!L_0)
 		{
-			goto IL_0013;
+			goto IL_0017;
 		}
 	}
 	{
 		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_1 = ((AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_StaticFields*)il2cpp_codegen_static_fields_for(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_1);
 		bool L_2 = L_1->___isInitialized;
-		if (L_2)
+		G_B3_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		goto IL_0018;
+	}
+
+IL_0017:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0018:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_002a;
+			goto IL_0037;
 		}
 	}
-
-IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:181>
-		String_t* L_3 = ___0_caller;
-		String_t* L_4;
-		L_4 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralA860A3BA2F51C33F848ED5EF262CBE18DA71CA1F, L_3, _stringLiteral9826BBD2DEB9086ED09B3C5E4B681DA7E422E95D, NULL);
+		String_t* L_4 = ___0_caller;
+		String_t* L_5;
+		L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralA860A3BA2F51C33F848ED5EF262CBE18DA71CA1F, L_4, _stringLiteral9826BBD2DEB9086ED09B3C5E4B681DA7E422E95D, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_4, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_5, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:182>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_003b;
 	}
 
-IL_002a:
+IL_0037:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:185>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_003b;
+	}
+
+IL_003b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:186>
+		bool L_6 = V_1;
+		return L_6;
 	}
 }
-// Method Definition Index: 107917
+// Method Definition Index: 108850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ApplyDefaultSettingsInternal_m60177F98A12A6EF7BBCCA038C0451CD605FEB13F (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299** ___0_audioSource, const RuntimeMethod* method) 
 {
 	{
@@ -3394,7 +3711,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ApplyDefaultSettingsInte
 		return;
 	}
 }
-// Method Definition Index: 107918
+// Method Definition Index: 108851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_CreateAudioListener_m220543939192114CE86F4959C780D3ADD6683C17 (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3407,53 +3724,60 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_CreateAudioListener_m220
 		s_Il2CppMethodInitialized = true;
 	}
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:200>
 		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_0 = __this->___audioListener;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_1 = L_1;
+		bool L_2 = V_1;
+		if (!L_2)
 		{
-			goto IL_000f;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:201>
-		return;
+		goto IL_0042;
 	}
 
-IL_000f:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:203>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
-		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_2, _stringLiteral45C82765AFE6AB36D682375DA3A7755B208B07DA, NULL);
-		V_0 = L_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_3, _stringLiteral45C82765AFE6AB36D682375DA3A7755B208B07DA, NULL);
+		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:204>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = V_0;
-		NullCheck(L_3);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
-		L_4 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_3, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
-		L_5 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = V_0;
 		NullCheck(L_4);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_4, L_5, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_4, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_5);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_5, L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:206>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = V_0;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_6, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:208>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = V_0;
-		NullCheck(L_7);
-		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_8;
-		L_8 = GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E(L_7, GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E_RuntimeMethod_var);
-		__this->___audioListener = L_8;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioListener), (void*)L_8);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_7, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:208>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = V_0;
+		NullCheck(L_8);
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_9;
+		L_9 = GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E(L_8, GameObject_AddComponent_TisAudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35_mA30AC51FE6287A9D0057077D99F694600A3D844E_RuntimeMethod_var);
+		__this->___audioListener = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioListener), (void*)L_9);
+	}
+
+IL_0042:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:209>
 		return;
 	}
 }
-// Method Definition Index: 107919
+// Method Definition Index: 108852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* AudioController_AttachAudioListenerInternal_mB683426FEF6B330E37DA73B9B5CBF524EB3B52A3 (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parentObject, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3462,15 +3786,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	bool V_1 = false;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:213>
 		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_0 = __this->___audioListener;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_1 = L_1;
+		bool L_2 = V_1;
+		if (!L_2)
 		{
-			goto IL_0014;
+			goto IL_0018;
 		}
 	}
 	{
@@ -3478,31 +3807,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		AudioController_CreateAudioListener_m220543939192114CE86F4959C780D3ADD6683C17(__this, NULL);
 	}
 
-IL_0014:
+IL_0018:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:216>
-		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_2 = __this->___audioListener;
-		NullCheck(L_2);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
-		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_2, NULL);
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_3 = __this->___audioListener;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
+		V_0 = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:217>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = L_3;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = ___0_parentObject;
-		NullCheck(L_4);
-		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_4, L_5, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = V_0;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = ___0_parentObject;
+		NullCheck(L_5);
+		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_5, L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:218>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = L_4;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
-		L_7 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8;
-		L_8 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
-		NullCheck(L_6);
-		Transform_SetLocalPositionAndRotation_m0FB0FCF462AB7CD21880042918BCC372A59E734D(L_6, L_7, L_8, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_9;
+		L_9 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		NullCheck(L_7);
+		Transform_SetLocalPositionAndRotation_m0FB0FCF462AB7CD21880042918BCC372A59E734D(L_7, L_8, L_9, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:220>
-		return L_6;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_0;
+		V_2 = L_10;
+		goto IL_0041;
+	}
+
+IL_0041:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:221>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = V_2;
+		return L_11;
 	}
 }
-// Method Definition Index: 107920
+// Method Definition Index: 108853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ResetAudioListenerParentInternal_m20EC41A0D6A0FBEF11BB6B8A2CD26BB3E5A2BD31 (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3511,43 +3850,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ResetAudioListenerParent
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:225>
 		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_0 = __this->___audioListener;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000f;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:225>
-		return;
+		goto IL_0036;
 	}
 
-IL_000f:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:227>
-		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_2 = __this->___audioListener;
-		NullCheck(L_2);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
-		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_2, NULL);
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_3 = __this->___audioListener;
 		NullCheck(L_3);
-		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_3, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:229>
-		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_4 = __this->___audioListener;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
 		NullCheck(L_4);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
-		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_4, NULL);
+		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_4, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:229>
+		AudioListener_t1D629CE9BC079C8ECDE8F822616E8A8E319EAE35* L_5 = __this->___audioListener;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_5, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_5, NULL);
+		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_6, NULL);
+	}
+
+IL_0036:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:230>
 		return;
 	}
 }
-// Method Definition Index: 107921
+// Method Definition Index: 108854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ReleaseSourcesInternal_mBBD72604138D756DAEC4AF09459738B97FE0BF8C (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3562,6 +3908,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ReleaseSourcesInternal_m
 	Enumerator_t2DD73B7B79610730B60CDB02E7367DB0445A3F88 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* V_1 = NULL;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:234>
 		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_0 = __this->___audioSourcesPool;
@@ -3574,7 +3921,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_ReleaseSourcesInternal_m
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0034:
+FINALLY_003b:
 			{
 				Enumerator_Dispose_m0A042B3D8C0CA4EE1ADEB7C48BEA24179E4BA9C6((&V_0), Enumerator_Dispose_m0A042B3D8C0CA4EE1ADEB7C48BEA24179E4BA9C6_RuntimeMethod_var);
 				return;
@@ -3583,10 +3930,10 @@ FINALLY_0034:
 		try
 		{
 			{
-				goto IL_0029_1;
+				goto IL_0030_1;
 			}
 
-IL_000e_1:
+IL_0010_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:234>
 				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_2;
@@ -3597,33 +3944,39 @@ IL_000e_1:
 				NullCheck(L_3);
 				bool L_4;
 				L_4 = AudioSourceCase_get_IsPlaying_m93DA2DD16A95C26ECC87C0EC2DA664D9C84964B6(L_3, NULL);
-				if (!L_4)
+				V_2 = L_4;
+				bool L_5 = V_2;
+				if (!L_5)
 				{
-					goto IL_0029_1;
+					goto IL_002f_1;
 				}
 			}
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:237>
-				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_5 = V_1;
-				NullCheck(L_5);
-				AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6;
-				L_6 = AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453_inline(L_5, NULL);
+				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_6 = V_1;
 				NullCheck(L_6);
-				AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_6, NULL);
+				AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7;
+				L_7 = AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453_inline(L_6, NULL);
+				NullCheck(L_7);
+				AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_7, NULL);
 			}
 
-IL_0029_1:
+IL_002f_1:
+			{
+			}
+
+IL_0030_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:234>
-				bool L_7;
-				L_7 = Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B((&V_0), Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B_RuntimeMethod_var);
-				if (L_7)
+				bool L_8;
+				L_8 = Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B((&V_0), Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B_RuntimeMethod_var);
+				if (L_8)
 				{
-					goto IL_000e_1;
+					goto IL_0010_1;
 				}
 			}
 			{
-				goto IL_0042;
+				goto IL_004a;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -3632,13 +3985,13 @@ IL_0029_1:
 		}
 	}
 
-IL_0042:
+IL_004a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:239>
 		return;
 	}
 }
-// Method Definition Index: 107922
+// Method Definition Index: 108855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySoundInternal_m4A236881F8F500C1CBB2232D6633CA6DBEF0CCFE (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, float ___1_volumePercentage, float ___2_pitch, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3649,15 +4002,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySoundInternal_m4A236
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral51E97DFB38E92E699494F59E96273F7624179BF6);
 		s_Il2CppMethodInitialized = true;
 	}
+	AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* V_0 = NULL;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* V_1 = NULL;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:243>
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = ___0_clip;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_2 = L_1;
+		bool L_2 = V_2;
+		if (!L_2)
 		{
-			goto IL_0014;
+			goto IL_001a;
 		}
 	}
 	{
@@ -3665,37 +4023,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySoundInternal_m4A236
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral51E97DFB38E92E699494F59E96273F7624179BF6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:246>
-		return;
+		goto IL_0046;
 	}
 
-IL_0014:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:249>
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_2;
-		L_2 = AudioController_GetAudioSource_m433CABACBA6E5D9ADBC41C7D2321EF95AF1226B1(__this, NULL);
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_3;
+		L_3 = AudioController_GetAudioSource_m433CABACBA6E5D9ADBC41C7D2321EF95AF1226B1(__this, NULL);
+		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:251>
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_3 = L_2;
-		NullCheck(L_3);
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4;
-		L_4 = AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453_inline(L_3, NULL);
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_4 = V_0;
+		NullCheck(L_4);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453_inline(L_4, NULL);
+		V_1 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:252>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = L_4;
-		NullCheck(L_5);
-		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_5, (0.0f), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6 = V_1;
+		NullCheck(L_6);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_6, (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:253>
-		float L_6 = ___2_pitch;
-		NullCheck(L_5);
-		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_5, L_6, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7 = V_1;
+		float L_8 = ___2_pitch;
+		NullCheck(L_7);
+		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_7, L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:255>
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_7 = ___0_clip;
-		float L_8 = ___1_volumePercentage;
-		NullCheck(L_3);
-		AudioSourceCase_Play_m2F64854A2E549065F891167C74B02669227F2390(L_3, L_7, L_8, 1, NULL);
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_9 = V_0;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_10 = ___0_clip;
+		float L_11 = ___1_volumePercentage;
+		NullCheck(L_9);
+		AudioSourceCase_Play_m2F64854A2E549065F891167C74B02669227F2390(L_9, L_10, L_11, 1, NULL);
+	}
+
+IL_0046:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:256>
 		return;
 	}
 }
-// Method Definition Index: 107923
+// Method Definition Index: 108856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySoundInternal_m9AD9765883F9A0E19E73990F80EDB395DF83ADFE (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, float ___2_volumePercentage, float ___3_pitch, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3706,15 +4072,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySoundInternal_m9AD97
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral51E97DFB38E92E699494F59E96273F7624179BF6);
 		s_Il2CppMethodInitialized = true;
 	}
+	AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* V_0 = NULL;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* V_1 = NULL;
+	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:260>
 		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = ___0_clip;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_1)
+		V_2 = L_1;
+		bool L_2 = V_2;
+		if (!L_2)
 		{
-			goto IL_0014;
+			goto IL_001a;
 		}
 	}
 	{
@@ -3722,45 +4093,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_PlaySoundInternal_m9AD97
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral51E97DFB38E92E699494F59E96273F7624179BF6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:263>
-		return;
+		goto IL_0054;
 	}
 
-IL_0014:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:266>
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_2;
-		L_2 = AudioController_GetAudioSource_m433CABACBA6E5D9ADBC41C7D2321EF95AF1226B1(__this, NULL);
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_3;
+		L_3 = AudioController_GetAudioSource_m433CABACBA6E5D9ADBC41C7D2321EF95AF1226B1(__this, NULL);
+		V_0 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:268>
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_3 = L_2;
-		NullCheck(L_3);
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4;
-		L_4 = AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453_inline(L_3, NULL);
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_4 = V_0;
+		NullCheck(L_4);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453_inline(L_4, NULL);
+		V_1 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:269>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = L_4;
-		NullCheck(L_5);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_5, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___1_position;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6 = V_1;
 		NullCheck(L_6);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_6, L_7, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___1_position;
+		NullCheck(L_7);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_7, L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:270>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_8 = L_5;
-		NullCheck(L_8);
-		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_8, (1.0f), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = V_1;
+		NullCheck(L_9);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_9, (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:271>
-		float L_9 = ___3_pitch;
-		NullCheck(L_8);
-		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_8, L_9, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_10 = V_1;
+		float L_11 = ___3_pitch;
+		NullCheck(L_10);
+		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_10, L_11, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:273>
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_10 = ___0_clip;
-		float L_11 = ___2_volumePercentage;
-		NullCheck(L_3);
-		AudioSourceCase_Play_m2F64854A2E549065F891167C74B02669227F2390(L_3, L_10, L_11, 1, NULL);
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_12 = V_0;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_13 = ___0_clip;
+		float L_14 = ___2_volumePercentage;
+		NullCheck(L_12);
+		AudioSourceCase_Play_m2F64854A2E549065F891167C74B02669227F2390(L_12, L_13, L_14, 1, NULL);
+	}
+
+IL_0054:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:274>
 		return;
 	}
 }
-// Method Definition Index: 107924
+// Method Definition Index: 108857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* AudioController_GetAudioSource_m433CABACBA6E5D9ADBC41C7D2321EF95AF1226B1 (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3778,7 +4157,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7E
 	Enumerator_t2DD73B7B79610730B60CDB02E7367DB0445A3F88 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* V_2 = NULL;
-	AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* V_3 = NULL;
+	bool V_3 = false;
+	AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* V_4 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:278>
 		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_0 = __this->___audioSourcesPool;
@@ -3791,7 +4171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7E
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_002d:
+FINALLY_0037:
 			{
 				Enumerator_Dispose_m0A042B3D8C0CA4EE1ADEB7C48BEA24179E4BA9C6((&V_1), Enumerator_Dispose_m0A042B3D8C0CA4EE1ADEB7C48BEA24179E4BA9C6_RuntimeMethod_var);
 				return;
@@ -3800,10 +4180,10 @@ FINALLY_002d:
 		try
 		{
 			{
-				goto IL_0022_1;
+				goto IL_002c_1;
 			}
 
-IL_000e_1:
+IL_0010_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:278>
 				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_2;
@@ -3814,30 +4194,36 @@ IL_000e_1:
 				NullCheck(L_3);
 				bool L_4;
 				L_4 = AudioSourceCase_get_IsPlaying_m93DA2DD16A95C26ECC87C0EC2DA664D9C84964B6(L_3, NULL);
-				if (L_4)
+				V_3 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+				bool L_5 = V_3;
+				if (!L_5)
 				{
-					goto IL_0022_1;
+					goto IL_002b_1;
 				}
 			}
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:281>
-				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_5 = V_2;
-				V_3 = L_5;
-				goto IL_004f;
+				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_6 = V_2;
+				V_4 = L_6;
+				goto IL_005e;
 			}
 
-IL_0022_1:
+IL_002b_1:
+			{
+			}
+
+IL_002c_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:278>
-				bool L_6;
-				L_6 = Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B((&V_1), Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B_RuntimeMethod_var);
-				if (L_6)
+				bool L_7;
+				L_7 = Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B((&V_1), Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B_RuntimeMethod_var);
+				if (L_7)
 				{
-					goto IL_000e_1;
+					goto IL_0010_1;
 				}
 			}
 			{
-				goto IL_003b;
+				goto IL_0046;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -3846,30 +4232,31 @@ IL_0022_1:
 		}
 	}
 
-IL_003b:
+IL_0046:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:284>
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_7 = (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8*)il2cpp_codegen_object_new(AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8_il2cpp_TypeInfo_var);
-		AudioSourceCase__ctor_mEB3F12644091601BD2FB48BECF459B22DCD4C6C4(L_7, NULL);
-		V_0 = L_7;
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_8 = (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8*)il2cpp_codegen_object_new(AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8_il2cpp_TypeInfo_var);
+		AudioSourceCase__ctor_mEB3F12644091601BD2FB48BECF459B22DCD4C6C4(L_8, NULL);
+		V_0 = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:285>
-		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_8 = __this->___audioSourcesPool;
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_9 = V_0;
-		NullCheck(L_8);
-		List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_inline(L_8, L_9, List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_RuntimeMethod_var);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:287>
+		List_1_t4501376E92E2003A7007D92A61469BB9862D6C85* L_9 = __this->___audioSourcesPool;
 		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_10 = V_0;
-		return L_10;
+		NullCheck(L_9);
+		List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_inline(L_9, L_10, List_1_Add_mF0E6EEF81C0BD6BB30DCF9559E34613468E1D907_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:287>
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_11 = V_0;
+		V_4 = L_11;
+		goto IL_005e;
 	}
 
-IL_004f:
+IL_005e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:288>
-		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_11 = V_3;
-		return L_11;
+		AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_12 = V_4;
+		return L_12;
 	}
 }
-// Method Definition Index: 107925
+// Method Definition Index: 108858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioController_GetVolumeInternal_m9F87820CAAF0AE714742C107EBA312631B85C11C (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, int32_t ___0_audioType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3879,6 +4266,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioController_GetVolumeInternal_m9F87
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_m0BE32FAF650E18EE6F450B12C43E7751F1FFA00E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:292>
 		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_0 = __this->___volumeDictionary;
@@ -3886,28 +4275,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioController_GetVolumeInternal_m9F87
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = Dictionary_2_ContainsKey_mA82E201D6C6F4295E3BCDD89B2D4C485753709D3(L_0, L_1, Dictionary_2_ContainsKey_mA82E201D6C6F4295E3BCDD89B2D4C485753709D3_RuntimeMethod_var);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_001b;
+			goto IL_0020;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:293>
-		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_3 = __this->___volumeDictionary;
-		int32_t L_4 = ___0_audioType;
-		NullCheck(L_3);
-		float L_5;
-		L_5 = Dictionary_2_get_Item_m0BE32FAF650E18EE6F450B12C43E7751F1FFA00E(L_3, L_4, Dictionary_2_get_Item_m0BE32FAF650E18EE6F450B12C43E7751F1FFA00E_RuntimeMethod_var);
-		return L_5;
+		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_4 = __this->___volumeDictionary;
+		int32_t L_5 = ___0_audioType;
+		NullCheck(L_4);
+		float L_6;
+		L_6 = Dictionary_2_get_Item_m0BE32FAF650E18EE6F450B12C43E7751F1FFA00E(L_4, L_5, Dictionary_2_get_Item_m0BE32FAF650E18EE6F450B12C43E7751F1FFA00E_RuntimeMethod_var);
+		V_1 = L_6;
+		goto IL_0028;
 	}
 
-IL_001b:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:295>
-		return (1.0f);
+		V_1 = (1.0f);
+		goto IL_0028;
+	}
+
+IL_0028:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:296>
+		float L_7 = V_1;
+		return L_7;
 	}
 }
-// Method Definition Index: 107926
+// Method Definition Index: 108859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_SetVolumeInternal_mA0A2173208C3010FD50F8D1CD19BF667C0EBE815 (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, int32_t ___0_audioType, float ___1_volume, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3922,6 +4322,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_SetVolumeInternal_mA0A21
 	}
 	Enumerator_t2DD73B7B79610730B60CDB02E7367DB0445A3F88 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* V_1 = NULL;
 	OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* G_B8_0 = NULL;
 	OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* G_B7_0 = NULL;
 	{
@@ -3936,7 +4337,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_SetVolumeInternal_mA0A21
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0027:
+FINALLY_002e:
 			{
 				Enumerator_Dispose_m0A042B3D8C0CA4EE1ADEB7C48BEA24179E4BA9C6((&V_0), Enumerator_Dispose_m0A042B3D8C0CA4EE1ADEB7C48BEA24179E4BA9C6_RuntimeMethod_var);
 				return;
@@ -3945,33 +4346,35 @@ FINALLY_0027:
 		try
 		{
 			{
-				goto IL_001c_1;
+				goto IL_0023_1;
 			}
 
-IL_000e_1:
+IL_0010_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:300>
 				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_2;
 				L_2 = Enumerator_get_Current_m0F10C987C7BD4D2185E676B01335D057E834D72C_inline((&V_0), Enumerator_get_Current_m0F10C987C7BD4D2185E676B01335D057E834D72C_RuntimeMethod_var);
+				V_1 = L_2;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:302>
-				int32_t L_3 = ___0_audioType;
-				float L_4 = ___1_volume;
-				NullCheck(L_2);
-				AudioSourceCase_OverrideVolume_mBAE5FDDBD237EB70ED696EDA16F145E7D093A6D4(L_2, L_3, L_4, NULL);
+				AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* L_3 = V_1;
+				int32_t L_4 = ___0_audioType;
+				float L_5 = ___1_volume;
+				NullCheck(L_3);
+				AudioSourceCase_OverrideVolume_mBAE5FDDBD237EB70ED696EDA16F145E7D093A6D4(L_3, L_4, L_5, NULL);
 			}
 
-IL_001c_1:
+IL_0023_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:300>
-				bool L_5;
-				L_5 = Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B((&V_0), Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B_RuntimeMethod_var);
-				if (L_5)
+				bool L_6;
+				L_6 = Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B((&V_0), Enumerator_MoveNext_m4C8DD008526BB497CF878DC241D0C4FDD2898E2B_RuntimeMethod_var);
+				if (L_6)
 				{
-					goto IL_000e_1;
+					goto IL_0010_1;
 				}
 			}
 			{
-				goto IL_0035;
+				goto IL_003d;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -3980,43 +4383,47 @@ IL_001c_1:
 		}
 	}
 
-IL_0035:
+IL_003d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:305>
-		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_6 = __this->___volumeDictionary;
-		int32_t L_7 = ___0_audioType;
-		float L_8 = ___1_volume;
-		NullCheck(L_6);
-		Dictionary_2_set_Item_m78188AF7B9EDC2DE7BA2774C89B715FEA7296DED(L_6, L_7, L_8, Dictionary_2_set_Item_m78188AF7B9EDC2DE7BA2774C89B715FEA7296DED_RuntimeMethod_var);
+		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_7 = __this->___volumeDictionary;
+		int32_t L_8 = ___0_audioType;
+		float L_9 = ___1_volume;
+		NullCheck(L_7);
+		Dictionary_2_set_Item_m78188AF7B9EDC2DE7BA2774C89B715FEA7296DED(L_7, L_8, L_9, Dictionary_2_set_Item_m78188AF7B9EDC2DE7BA2774C89B715FEA7296DED_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:307>
 		AudioController_FlushVolumesToSave_m37C6D17347E25D5F73378242DB1E152EB48339ED(__this, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:308>
 		SaveController_MarkAsSaveIsRequired_mC43B6B31B2FF7F8FED774FB1D5DE5D0CFC752928(NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:310>
-		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_9 = __this->___volumeChanged;
-		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_10 = L_9;
-		if (L_10)
+		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_10 = __this->___volumeChanged;
+		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_11 = L_10;
+		if (L_11)
 		{
-			G_B8_0 = L_10;
-			goto IL_0058;
+			G_B8_0 = L_11;
+			goto IL_0064;
 		}
-		G_B7_0 = L_10;
+		G_B7_0 = L_11;
 	}
 	{
-		return;
+		goto IL_006c;
 	}
 
-IL_0058:
+IL_0064:
 	{
-		int32_t L_11 = ___0_audioType;
-		float L_12 = ___1_volume;
+		int32_t L_12 = ___0_audioType;
+		float L_13 = ___1_volume;
 		NullCheck(G_B8_0);
-		OnVolumeChangedCallback_Invoke_m5EB35E0001C01ECF8888E5182ED2FA02C3CD7D1C_inline(G_B8_0, L_11, L_12, NULL);
+		OnVolumeChangedCallback_Invoke_m5EB35E0001C01ECF8888E5182ED2FA02C3CD7D1C_inline(G_B8_0, L_12, L_13, NULL);
+	}
+
+IL_006c:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:311>
 		return;
 	}
 }
-// Method Definition Index: 107927
+// Method Definition Index: 108860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_FlushVolumesToSave_m37C6D17347E25D5F73378242DB1E152EB48339ED (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4027,6 +4434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_FlushVolumesToSave_m37C6
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:315>
 		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_0 = __this->___save;
@@ -4038,10 +4446,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_FlushVolumesToSave_m37C6
 		Il2CppCodeGenWriteBarrier((void**)(&L_0->___VolumeDatas), (void*)L_2);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:316>
 		V_0 = 0;
-		goto IL_0054;
+		goto IL_0055;
 	}
 
-IL_001c:
+IL_001d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:317>
 		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_3 = __this->___save;
@@ -4076,15 +4484,17 @@ IL_001c:
 		V_0 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
-IL_0054:
+IL_0055:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:316>
 		int32_t L_19 = V_0;
 		AudioTypeU5BU5D_t7CC9FC0720186E8BAB9B3E45B6AB9555DCC6BE86* L_20 = __this->___audioTypes;
 		NullCheck(L_20);
-		if ((((int32_t)L_19) < ((int32_t)((int32_t)(((RuntimeArray*)L_20)->max_length)))))
+		V_1 = (bool)((((int32_t)L_19) < ((int32_t)((int32_t)(((RuntimeArray*)L_20)->max_length))))? 1 : 0);
+		bool L_21 = V_1;
+		if (L_21)
 		{
-			goto IL_001c;
+			goto IL_001d;
 		}
 	}
 	{
@@ -4092,7 +4502,7 @@ IL_0054:
 		return;
 	}
 }
-// Method Definition Index: 107928
+// Method Definition Index: 108861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_Unload_m436477A60EB08E331A3663B5442B679C1E41B45F (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4101,19 +4511,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_Unload_m436477A60EB08E33
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:322>
 		AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* L_0 = __this->___save;
 		if (!L_0)
 		{
-			goto IL_0016;
+			goto IL_0014;
 		}
 	}
 	{
 		Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664* L_1 = __this->___volumeDictionary;
-		if (!L_1)
+		G_B3_0 = ((!(((RuntimeObject*)(Dictionary_2_t2C967B05519C66C28265393233836FB2F8704664*)L_1) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		goto IL_0015;
+	}
+
+IL_0014:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0015:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0016;
+			goto IL_0020;
 		}
 	}
 	{
@@ -4121,7 +4546,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioController_Unload_m436477A60EB08E33
 		AudioController_FlushVolumesToSave_m37C6D17347E25D5F73378242DB1E152EB48339ED(__this, NULL);
 	}
 
-IL_0016:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioController.cs:325>
 		__this->___audioSourcesPool = (List_1_t4501376E92E2003A7007D92A61469BB9862D6C85*)NULL;
@@ -4189,7 +4614,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_OnVolumeChangedCallback_t8C2AD44AD4
 	il2cppPInvokeFunc(___0_audioType, ___1_volume);
 
 }
-// Method Definition Index: 107929
+// Method Definition Index: 108862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnVolumeChangedCallback__ctor_mEE04238BB079D851B720A8E13817FDC547BFB2B5 (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -4218,13 +4643,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnVolumeChangedCallback__ctor_mEE04238BB
 	}
 	__this->___extra_arg = (intptr_t)&OnVolumeChangedCallback_Invoke_m5EB35E0001C01ECF8888E5182ED2FA02C3CD7D1C_Multicast;
 }
-// Method Definition Index: 107930
+// Method Definition Index: 108863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnVolumeChangedCallback_Invoke_m5EB35E0001C01ECF8888E5182ED2FA02C3CD7D1C (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* __this, int32_t ___0_audioType, float ___1_volume, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_audioType, ___1_volume, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 107931
+// Method Definition Index: 108864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnVolumeChangedCallback_BeginInvoke_mCF167D370D9D34ACC4B03B9DC5E5C83E31BC2660 (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* __this, int32_t ___0_audioType, float ___1_volume, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4238,7 +4663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OnVolumeChangedCallback_BeginI
 	__d_args[1] = Box(il2cpp_defaults.single_class, &___1_volume);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 107932
+// Method Definition Index: 108865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnVolumeChangedCallback_EndInvoke_m96B9D14FE24C0A9FA3427C543DB164B4712ABE7B (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -4259,7 +4684,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnVolumeChangedCallback_EndInvoke_m96B9D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107933
+// Method Definition Index: 108866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AudioInitModule_get_ModuleName_m02242FFE26AEFFB3D075F861AA789C0496A3354A (AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4273,7 +4698,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AudioInitModule_get_ModuleName_m022
 		return _stringLiteralCD1E92415C8D2F407D18D8F13E94417652866F04;
 	}
 }
-// Method Definition Index: 107934
+// Method Definition Index: 108867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioInitModule_InitAsync_m1CD1BE59F515D80FFE39351C9DF37B010988F080 (AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_owner, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4289,10 +4714,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioInitModule_InitAsync_m1CD
 		NullCheck(L_1);
 		L_1->___U3CU3E4__this = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		return L_1;
+		U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89* L_2 = L_1;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_owner;
+		NullCheck(L_2);
+		L_2->___owner = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___owner), (void*)L_3);
+		return L_2;
 	}
 }
-// Method Definition Index: 107935
+// Method Definition Index: 108868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioInitModule_Unload_m46DCCA87E4D37D232A6A735E22534646458E9E77 (AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4307,7 +4737,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioInitModule_Unload_m46DCCA87E4D37D23
 		return;
 	}
 }
-// Method Definition Index: 107936
+// Method Definition Index: 108869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioInitModule__ctor_m711A282BA6BD3A70D0F87B704D06B801C6C36392 (AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4356,7 +4786,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioInitModule__ctor_m711A282BA6BD3A70D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107937
+// Method Definition Index: 108870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__10__ctor_m986AC6A87104427E7E1919A44A93F2A265EAD66A (U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -4366,14 +4796,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__10__ctor_m986AC6A87104
 		return;
 	}
 }
-// Method Definition Index: 107938
+// Method Definition Index: 108871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__10_System_IDisposable_Dispose_m6FD95E110264C28060EF15E40AEA9FE3D811DD68 (U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 107939
+// Method Definition Index: 108872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CInitAsyncU3Ed__10_MoveNext_mC2F3A4726C359A793B1DF860D9AC93B5A507D3B0 (U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4388,102 +4818,127 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CInitAsyncU3Ed__10_MoveNext_mC2F3A4726
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* V_1 = NULL;
+	bool V_1 = false;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		if (!L_2)
+		int32_t L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0013;
+			goto IL_000c;
 		}
 	}
+	{
+		goto IL_000e;
+	}
+
+IL_000c:
+	{
+		goto IL_0010;
+	}
+
+IL_000e:
 	{
 		return (bool)0;
 	}
 
-IL_0013:
+IL_0010:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:31>
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_3 = V_1;
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_4 = V_1;
-		NullCheck(L_4);
-		int32_t L_5 = L_4->___audioSourcesPoolSize;
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_6 = V_1;
-		NullCheck(L_6);
-		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_7 = L_6->___audioRegistry;
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_8 = V_1;
-		NullCheck(L_8);
-		float L_9 = L_8->___maxDistance;
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_10 = V_1;
-		NullCheck(L_10);
-		float L_11 = L_10->___spread;
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_12 = V_1;
-		NullCheck(L_12);
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_13 = L_12->___rolloffCurve;
-		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_14 = (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7*)il2cpp_codegen_object_new(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var);
-		AudioController__ctor_m06DD3A5F655529B216837847A3E6E5C899059CEE(L_14, L_5, L_7, L_9, L_11, L_13, NULL);
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_2 = __this->___U3CU3E4__this;
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_3 = __this->___U3CU3E4__this;
 		NullCheck(L_3);
-		L_3->___audioController = L_14;
-		Il2CppCodeGenWriteBarrier((void**)(&L_3->___audioController), (void*)L_14);
+		int32_t L_4 = L_3->___audioSourcesPoolSize;
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_5 = __this->___U3CU3E4__this;
+		NullCheck(L_5);
+		AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* L_6 = L_5->___audioRegistry;
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_7 = __this->___U3CU3E4__this;
+		NullCheck(L_7);
+		float L_8 = L_7->___maxDistance;
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_9 = __this->___U3CU3E4__this;
+		NullCheck(L_9);
+		float L_10 = L_9->___spread;
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_11 = __this->___U3CU3E4__this;
+		NullCheck(L_11);
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_12 = L_11->___rolloffCurve;
+		AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7* L_13 = (AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7*)il2cpp_codegen_object_new(AudioController_tA661877F1771DFC17D8A4227AD076811A55305C7_il2cpp_TypeInfo_var);
+		AudioController__ctor_m06DD3A5F655529B216837847A3E6E5C899059CEE(L_13, L_4, L_6, L_8, L_10, L_12, NULL);
+		NullCheck(L_2);
+		L_2->___audioController = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___audioController), (void*)L_13);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:33>
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_15 = V_1;
-		NullCheck(L_15);
-		bool L_16 = L_15->___spawnGlobalMusicSource;
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_14 = __this->___U3CU3E4__this;
+		NullCheck(L_14);
+		bool L_15 = L_14->___spawnGlobalMusicSource;
+		V_1 = L_15;
+		bool L_16 = V_1;
 		if (!L_16)
 		{
-			goto IL_0088;
+			goto IL_0106;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:35>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
 		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_17, _stringLiteralB74A8FE69D830B429EF876DBC56FF27B6FFC4B6A, NULL);
+		__this->___U3CglobalMusicSourceObjectU3E5__1 = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CglobalMusicSourceObjectU3E5__1), (void*)L_17);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:36>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18 = L_17;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18 = __this->___U3CglobalMusicSourceObjectU3E5__1;
 		NullCheck(L_18);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
 		L_19 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_18, NULL);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
 		L_20 = CoreExtensions_ResetGlobal_mB2381AEC863BB3950BEBCD26B8D12A5E06FE8F83(L_19, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:38>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21 = L_18;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21 = __this->___U3CglobalMusicSourceObjectU3E5__1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_21, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:40>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22 = L_21;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22 = __this->___U3CglobalMusicSourceObjectU3E5__1;
 		NullCheck(L_22);
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_23;
 		L_23 = GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14(L_22, GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var);
+		__this->___U3CaudioSourceU3E5__2 = L_23;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CaudioSourceU3E5__2), (void*)L_23);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:41>
-		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_24 = V_1;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_24 = __this->___U3CaudioSourceU3E5__2;
+		AudioInitModule_t2835C9BBE71C08B42BE97260E71F5773DB5438E7* L_25 = __this->___U3CU3E4__this;
+		NullCheck(L_25);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_26 = L_25->___globalMusicClip;
 		NullCheck(L_24);
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_25 = L_24->___globalMusicClip;
-		NullCheck(L_23);
-		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_23, L_25, NULL);
+		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_24, L_26, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:43>
-		NullCheck(L_22);
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_26;
-		L_26 = GameObject_AddComponent_TisMusicSource_t901B96561102D7ECF64A870A33679B7336070B60_mBF13E16E7DB99760916A845780A0F0CE4C33D4AB(L_22, GameObject_AddComponent_TisMusicSource_t901B96561102D7ECF64A870A33679B7336070B60_mBF13E16E7DB99760916A845780A0F0CE4C33D4AB_RuntimeMethod_var);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_27 = __this->___U3CglobalMusicSourceObjectU3E5__1;
+		NullCheck(L_27);
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_28;
+		L_28 = GameObject_AddComponent_TisMusicSource_t901B96561102D7ECF64A870A33679B7336070B60_mBF13E16E7DB99760916A845780A0F0CE4C33D4AB(L_27, GameObject_AddComponent_TisMusicSource_t901B96561102D7ECF64A870A33679B7336070B60_mBF13E16E7DB99760916A845780A0F0CE4C33D4AB_RuntimeMethod_var);
+		__this->___U3CmusicSourceU3E5__3 = L_28;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CmusicSourceU3E5__3), (void*)L_28);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:44>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_27 = L_26;
-		NullCheck(L_27);
-		MusicSource_Init_m6B9E019052E8FAF7877EA7C1E3B112425C25DBC5(L_27, NULL);
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_29 = __this->___U3CmusicSourceU3E5__3;
+		NullCheck(L_29);
+		MusicSource_Init_m6B9E019052E8FAF7877EA7C1E3B112425C25DBC5(L_29, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:45>
-		NullCheck(L_27);
-		MusicSource_Activate_mBC820060D0790DDAFCB2D799BC2D72EF070430FB(L_27, NULL);
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_30 = __this->___U3CmusicSourceU3E5__3;
+		NullCheck(L_30);
+		MusicSource_Activate_mBC820060D0790DDAFCB2D799BC2D72EF070430FB(L_30, NULL);
+		__this->___U3CglobalMusicSourceObjectU3E5__1 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CglobalMusicSourceObjectU3E5__1), (void*)(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL);
+		__this->___U3CaudioSourceU3E5__2 = (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CaudioSourceU3E5__2), (void*)(AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)NULL);
+		__this->___U3CmusicSourceU3E5__3 = (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CmusicSourceU3E5__3), (void*)(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60*)NULL);
 	}
 
-IL_0088:
+IL_0106:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioInitModule.cs:48>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 107940
+// Method Definition Index: 108873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__10_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m8FAB60F774BC7B4DB0D493AA174C7D15C33686D2 (U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4491,7 +4946,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__10_System_Co
 		return L_0;
 	}
 }
-// Method Definition Index: 107941
+// Method Definition Index: 108874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__10_System_Collections_IEnumerator_Reset_m445C2840277147171D3DA290FB6F09B7DDD7BA61 (U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4500,7 +4955,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__10_System_Collections_
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitAsyncU3Ed__10_System_Collections_IEnumerator_Reset_m445C2840277147171D3DA290FB6F09B7DDD7BA61_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 107942
+// Method Definition Index: 108875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__10_System_Collections_IEnumerator_get_Current_m839D25A41B07D0E4B56531CD4FFBF8BD07847C32 (U3CInitAsyncU3Ed__10_tE4F8E8900259D31FDF3FE70794D19574376BEC89* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4516,7 +4971,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__10_System_Co
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107943
+// Method Definition Index: 108876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioRegistry_get_IgnorePatterns_m8A87DD767759DCA3AEEE7BC6D23CD7F0383B515C (AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4525,7 +4980,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioRegistry_get_IgnorePatter
 		return (RuntimeObject*)L_0;
 	}
 }
-// Method Definition Index: 107944
+// Method Definition Index: 108877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioRegistry_get_Entries_mDAD55256F524D9FA6AEDCC2BB991FEE1D340978B (AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4534,7 +4989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AudioRegistry_get_Entries_mDAD
 		return (RuntimeObject*)L_0;
 	}
 }
-// Method Definition Index: 107945
+// Method Definition Index: 108878
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistry_OnEnable_m1C56513ED2C96826FCC203BA1C286840A2A52D33 (AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4544,7 +4999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistry_OnEnable_m1C56513ED2C96826
 		return;
 	}
 }
-// Method Definition Index: 107946
+// Method Definition Index: 108879
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistry_BuildRuntimeLookup_mAB9981A4B6DE182520155273BE1CD6CBA68EE32B (AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4556,30 +5011,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistry_BuildRuntimeLookup_mAB9981
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* V_0 = NULL;
-	int32_t V_1 = 0;
-	AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* V_2 = NULL;
+	bool V_0 = false;
+	AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* V_1 = NULL;
+	int32_t V_2 = 0;
+	AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* V_3 = NULL;
+	bool V_4 = false;
 	AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* G_B2_0 = NULL;
 	AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* G_B1_0 = NULL;
 	int32_t G_B3_0 = 0;
 	AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* G_B3_1 = NULL;
+	int32_t G_B9_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:33>
 		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_0 = __this->___entries;
 		if (L_0)
 		{
 			G_B2_0 = __this;
-			goto IL_000c;
+			goto IL_000d;
 		}
 		G_B1_0 = __this;
 	}
 	{
 		G_B3_0 = 0;
 		G_B3_1 = G_B1_0;
-		goto IL_0014;
+		goto IL_0015;
 	}
 
-IL_000c:
+IL_000d:
 	{
 		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_1 = __this->___entries;
 		NullCheck(L_1);
@@ -4587,7 +5045,7 @@ IL_000c:
 		G_B3_1 = G_B2_0;
 	}
 
-IL_0014:
+IL_0015:
 	{
 		Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24* L_2 = (Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24*)il2cpp_codegen_object_new(Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m17E8F71EF5A4AEB51E5F811976C8AEE28CC30092(L_2, G_B3_0, Dictionary_2__ctor_m17E8F71EF5A4AEB51E5F811976C8AEE28CC30092_RuntimeMethod_var);
@@ -4596,92 +5054,115 @@ IL_0014:
 		Il2CppCodeGenWriteBarrier((void**)(&G_B3_1->___lookup), (void*)L_2);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:35>
 		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_3 = __this->___entries;
-		if (L_3)
+		V_0 = (bool)((((RuntimeObject*)(AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB*)L_3) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_0027;
+			goto IL_002e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:35>
-		return;
+		goto IL_007c;
 	}
 
-IL_0027:
+IL_002e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:37>
-		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_4 = __this->___entries;
-		V_0 = L_4;
-		V_1 = 0;
-		goto IL_0062;
+		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_5 = __this->___entries;
+		V_1 = L_5;
+		V_2 = 0;
+		goto IL_0076;
 	}
 
-IL_0032:
+IL_003a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:37>
-		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_5 = V_0;
-		int32_t L_6 = V_1;
-		NullCheck(L_5);
-		int32_t L_7 = L_6;
-		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
-		V_2 = L_8;
+		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_6 = V_1;
+		int32_t L_7 = V_2;
+		NullCheck(L_6);
+		int32_t L_8 = L_7;
+		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		V_3 = L_9;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:39>
-		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_9 = V_2;
-		if (!L_9)
+		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_10 = V_3;
+		if (!L_10)
 		{
-			goto IL_005e;
+			goto IL_0050;
 		}
 	}
 	{
-		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_10 = V_2;
-		NullCheck(L_10);
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_11;
-		L_11 = AudioRegistryEntry_get_Clip_m66CDC074EB6A9C609E0E5CAA5DFF13A27247D06D_inline(L_10, NULL);
+		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_11 = V_3;
+		NullCheck(L_11);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_12;
+		L_12 = AudioRegistryEntry_get_Clip_m66CDC074EB6A9C609E0E5CAA5DFF13A27247D06D_inline(L_11, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_12;
-		L_12 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_12)
+		bool L_13;
+		L_13 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		G_B9_0 = ((int32_t)(L_13));
+		goto IL_0051;
+	}
+
+IL_0050:
+	{
+		G_B9_0 = 1;
+	}
+
+IL_0051:
+	{
+		V_4 = (bool)G_B9_0;
+		bool L_14 = V_4;
+		if (!L_14)
 		{
-			goto IL_005e;
+			goto IL_0059;
 		}
 	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:39>
+		goto IL_0072;
+	}
+
+IL_0059:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:40>
-		Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24* L_13 = __this->___lookup;
-		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_14 = V_2;
-		NullCheck(L_14);
-		String_t* L_15;
-		L_15 = AudioRegistryEntry_get_ClipName_mC0B4EEFB09F0AD64D99A5EBCE36F032DEDE1F2CD_inline(L_14, NULL);
-		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_16 = V_2;
+		Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24* L_15 = __this->___lookup;
+		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_16 = V_3;
 		NullCheck(L_16);
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_17;
-		L_17 = AudioRegistryEntry_get_Clip_m66CDC074EB6A9C609E0E5CAA5DFF13A27247D06D_inline(L_16, NULL);
-		NullCheck(L_13);
-		Dictionary_2_set_Item_m6D8159C91FE4513E3489D7B8D777DBB0044FEBED(L_13, L_15, L_17, Dictionary_2_set_Item_m6D8159C91FE4513E3489D7B8D777DBB0044FEBED_RuntimeMethod_var);
+		String_t* L_17;
+		L_17 = AudioRegistryEntry_get_ClipName_mC0B4EEFB09F0AD64D99A5EBCE36F032DEDE1F2CD_inline(L_16, NULL);
+		AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* L_18 = V_3;
+		NullCheck(L_18);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_19;
+		L_19 = AudioRegistryEntry_get_Clip_m66CDC074EB6A9C609E0E5CAA5DFF13A27247D06D_inline(L_18, NULL);
+		NullCheck(L_15);
+		Dictionary_2_set_Item_m6D8159C91FE4513E3489D7B8D777DBB0044FEBED(L_15, L_17, L_19, Dictionary_2_set_Item_m6D8159C91FE4513E3489D7B8D777DBB0044FEBED_RuntimeMethod_var);
 	}
 
-IL_005e:
+IL_0072:
 	{
-		int32_t L_18 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_18, 1));
+		int32_t L_20 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
-IL_0062:
+IL_0076:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:37>
-		int32_t L_19 = V_1;
-		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_20 = V_0;
-		NullCheck(L_20);
-		if ((((int32_t)L_19) < ((int32_t)((int32_t)(((RuntimeArray*)L_20)->max_length)))))
+		int32_t L_21 = V_2;
+		AudioRegistryEntryU5BU5D_t61D0CD0B057B98FBEF6048A7843BC44F3B6189BB* L_22 = V_1;
+		NullCheck(L_22);
+		if ((((int32_t)L_21) < ((int32_t)((int32_t)(((RuntimeArray*)L_22)->max_length)))))
 		{
-			goto IL_0032;
+			goto IL_003a;
 		}
 	}
+
+IL_007c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:42>
 		return;
 	}
 }
-// Method Definition Index: 107947
+// Method Definition Index: 108880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioRegistry_GetClip_m4FD75C142036CF06F813F52E6E7D13E37C3BDB4E (AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4694,12 +5175,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D
 		s_Il2CppMethodInitialized = true;
 	}
 	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_3 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:46>
 		Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24* L_0 = __this->___lookup;
-		if (L_0)
+		V_1 = (bool)((((RuntimeObject*)(Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_000e;
+			goto IL_0015;
 		}
 	}
 	{
@@ -4707,38 +5193,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D
 		AudioRegistry_BuildRuntimeLookup_mAB9981A4B6DE182520155273BE1CD6CBA68EE32B(__this, NULL);
 	}
 
-IL_000e:
+IL_0015:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:49>
-		Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24* L_1 = __this->___lookup;
-		String_t* L_2 = ___0_name;
-		NullCheck(L_1);
-		bool L_3;
-		L_3 = Dictionary_2_TryGetValue_m7A9A3006D46107F1E4D72685F31A6DEED8C27E02(L_1, L_2, (&V_0), Dictionary_2_TryGetValue_m7A9A3006D46107F1E4D72685F31A6DEED8C27E02_RuntimeMethod_var);
-		if (!L_3)
+		Dictionary_2_t3F562E9148A8E8AA20BC15F94541BEA78590DD24* L_2 = __this->___lookup;
+		String_t* L_3 = ___0_name;
+		NullCheck(L_2);
+		bool L_4;
+		L_4 = Dictionary_2_TryGetValue_m7A9A3006D46107F1E4D72685F31A6DEED8C27E02(L_2, L_3, (&V_0), Dictionary_2_TryGetValue_m7A9A3006D46107F1E4D72685F31A6DEED8C27E02_RuntimeMethod_var);
+		V_2 = L_4;
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_0020;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:50>
-		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_4 = V_0;
-		return L_4;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_6 = V_0;
+		V_3 = L_6;
+		goto IL_0045;
 	}
 
-IL_0020:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:52>
-		String_t* L_5 = ___0_name;
-		String_t* L_6;
-		L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralE4C40463C7DDB9F551D53CB094056DDF11A18F18, L_5, _stringLiteral7C8965D252A8F5BE786240409F81075F080ED53A, NULL);
+		String_t* L_7 = ___0_name;
+		String_t* L_8;
+		L_8 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralE4C40463C7DDB9F551D53CB094056DDF11A18F18, L_7, _stringLiteral7C8965D252A8F5BE786240409F81075F080ED53A, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_6, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:53>
-		return (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+		V_3 = (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+		goto IL_0045;
+	}
+
+IL_0045:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioRegistry.cs:54>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_9 = V_3;
+		return L_9;
 	}
 }
-// Method Definition Index: 107948
+// Method Definition Index: 108881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistry__ctor_mE687A85D3B0DE29F68C4F025A273E06E4ACD6E0A (AudioRegistry_tD70590F3217BCEA85A63F239FC53B851F74B9C86* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4769,7 +5266,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistry__ctor_mE687A85D3B0DE29F68C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107949
+// Method Definition Index: 108882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AudioRegistryEntry_get_ClipName_mC0B4EEFB09F0AD64D99A5EBCE36F032DEDE1F2CD (AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4778,7 +5275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AudioRegistryEntry_get_ClipName_mC0
 		return L_0;
 	}
 }
-// Method Definition Index: 107950
+// Method Definition Index: 108883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AudioRegistryEntry_get_AssetPath_mA9E32FCB6C71642EB8D6A4BEBB5100FBA87D0B92 (AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4787,7 +5284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AudioRegistryEntry_get_AssetPath_mA
 		return L_0;
 	}
 }
-// Method Definition Index: 107951
+// Method Definition Index: 108884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioRegistryEntry_get_Clip_m66CDC074EB6A9C609E0E5CAA5DFF13A27247D06D (AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4796,7 +5293,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D
 		return L_0;
 	}
 }
-// Method Definition Index: 107952
+// Method Definition Index: 108885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistryEntry__ctor_mD38F852EADE5FDE418564946A9BB0D69FB63C7D9 (AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* __this, String_t* ___0_clipName, String_t* ___1_assetPath, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___2_clip, const RuntimeMethod* method) 
 {
 	{
@@ -4826,7 +5323,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioRegistryEntry__ctor_mD38F852EADE5FD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107953
+// Method Definition Index: 108886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSave_OnBeforeSave_m7EEA0DDBFFA225AEA5FA65CC45E28B4A747685BA (AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4834,7 +5331,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSave_OnBeforeSave_m7EEA0DDBFFA225AE
 		return;
 	}
 }
-// Method Definition Index: 107954
+// Method Definition Index: 108887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSave__ctor_mC164AFC7247513723C00249571F199FE82C67682 (AudioSave_t21835F38E14FFF4B7BE9FBD3644AB5F5C013B6EB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4850,7 +5347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSave__ctor_mC164AFC7247513723C00249
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107955
+// Method Definition Index: 108888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeData__ctor_mFE095B8F2F1C36DA6E644B1E8894B6DA92DD5769 (VolumeData_tEFEDC5B3F4A20289BAEBECEC4D2320E27263DB4A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4866,7 +5363,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeData__ctor_mFE095B8F2F1C36DA6E644B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107956
+// Method Definition Index: 108889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453 (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4875,7 +5372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B
 		return L_0;
 	}
 }
-// Method Definition Index: 107957
+// Method Definition Index: 108890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSourceCase_get_IsPlaying_m93DA2DD16A95C26ECC87C0EC2DA664D9C84964B6 (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4887,7 +5384,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSourceCase_get_IsPlaying_m93DA2DD16
 		return L_1;
 	}
 }
-// Method Definition Index: 107958
+// Method Definition Index: 108891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* AudioSourceCase_get_GameObject_mBAF45043A488CCE91689B683B32D8480567B4F44 (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4896,7 +5393,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_0;
 	}
 }
-// Method Definition Index: 107959
+// Method Definition Index: 108892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourceCase__ctor_mEB3F12644091601BD2FB48BECF459B22DCD4C6C4 (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4938,7 +5435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourceCase__ctor_mEB3F12644091601BD
 		return;
 	}
 }
-// Method Definition Index: 107960
+// Method Definition Index: 108893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourceCase_Play_m2F64854A2E549065F891167C74B02669227F2390 (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_audioClip, float ___1_clipVolume, int32_t ___2_type, const RuntimeMethod* method) 
 {
 	{
@@ -4969,9 +5466,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourceCase_Play_m2F64854A2E549065F8
 		return;
 	}
 }
-// Method Definition Index: 107961
+// Method Definition Index: 108894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourceCase_OverrideVolume_mBAE5FDDBD237EB70ED696EDA16F145E7D093A6D4 (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* __this, int32_t ___0_type, float ___1_volume, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioSourceCase.cs:43>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = __this->___audioSource;
@@ -4980,32 +5479,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourceCase_OverrideVolume_mBAE5FDDB
 		L_1 = AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC(L_0, NULL);
 		if (!L_1)
 		{
-			goto IL_0016;
+			goto IL_001c;
 		}
 	}
 	{
 		int32_t L_2 = __this->___audioType;
 		int32_t L_3 = ___0_type;
-		if ((((int32_t)L_2) == ((int32_t)L_3)))
+		G_B3_0 = ((((int32_t)((((int32_t)L_2) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_001d;
+	}
+
+IL_001c:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_001d:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_0017;
+			goto IL_0023;
 		}
 	}
-
-IL_0016:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioSourceCase.cs:43>
-		return;
+		goto IL_0037;
 	}
 
-IL_0017:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioSourceCase.cs:45>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = __this->___audioSource;
-		float L_5 = ___1_volume;
-		float L_6 = __this->___clipVolume;
-		NullCheck(L_4);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_4, ((float)il2cpp_codegen_multiply(L_5, L_6)), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___audioSource;
+		float L_6 = ___1_volume;
+		float L_7 = __this->___clipVolume;
+		NullCheck(L_5);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_5, ((float)il2cpp_codegen_multiply(L_6, L_7)), NULL);
+	}
+
+IL_0037:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/AudioSourceCase.cs:46>
 		return;
 	}
@@ -5018,7 +5532,7 @@ IL_0017:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107962
+// Method Definition Index: 108895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* MusicSource_get_ActiveMusicSource_mB0D0A02BEFE01AC952272BE64D65104EE6CD5C71 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5033,7 +5547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MusicSource_t901B96561102D7ECF64A870A33679B73
 		return L_0;
 	}
 }
-// Method Definition Index: 107963
+// Method Definition Index: 108896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* MusicSource_get_AudioSource_m4F0A5784F6A41DD5EF1DC9923018BF93D49D9BD6 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5042,15 +5556,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B
 		return L_0;
 	}
 }
-// Method Definition Index: 107964
+// Method Definition Index: 108897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Start_m1E3681241953E8A85188325E5DB5A46F10AC3CAE (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:31>
 		bool L_0 = __this->___activateAutomatically;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0014;
+			goto IL_001b;
 		}
 	}
 	{
@@ -5060,13 +5577,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Start_m1E3681241953E8A851883
 		MusicSource_Activate_mBC820060D0790DDAFCB2D799BC2D72EF070430FB(__this, NULL);
 	}
 
-IL_0014:
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:36>
 		return;
 	}
 }
-// Method Definition Index: 107965
+// Method Definition Index: 108898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Init_m6B9E019052E8FAF7877EA7C1E3B112425C25DBC5 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5077,57 +5594,64 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Init_m6B9E019052E8FAF7877EA7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:40>
 		bool L_0 = __this->___isInitialized;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_000d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:40>
-		return;
+		goto IL_0079;
 	}
 
-IL_0009:
+IL_000d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:41>
 		__this->___isInitialized = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:43>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1;
-		L_1 = Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B(__this, Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B_RuntimeMethod_var);
-		__this->___audioSource = L_1;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioSource), (void*)L_1);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2;
+		L_2 = Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B(__this, Component_GetComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m42DA4DEA19EB60D80CBED7413ADEB27FA033C77B_RuntimeMethod_var);
+		__this->___audioSource = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___audioSource), (void*)L_2);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:44>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2 = __this->___audioSource;
-		NullCheck(L_2);
-		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_2, (bool)1, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:45>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_3 = __this->___audioSource;
 		NullCheck(L_3);
-		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_3, (bool)0, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:47>
+		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_3, (bool)1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:45>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = __this->___audioSource;
 		NullCheck(L_4);
-		float L_5;
-		L_5 = AudioSource_get_volume_m9CCF33BC636562EA282FDE07463B547D70134EE3(L_4, NULL);
-		__this->___volumeMultiplier = L_5;
+		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_4, (bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:47>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = __this->___audioSource;
+		NullCheck(L_5);
+		float L_6;
+		L_6 = AudioSource_get_volume_m9CCF33BC636562EA282FDE07463B547D70134EE3(L_5, NULL);
+		__this->___volumeMultiplier = L_6;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:48>
 		__this->___currentRawVolume = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:49>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6 = __this->___audioSource;
-		NullCheck(L_6);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_6, (0.0f), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7 = __this->___audioSource;
+		NullCheck(L_7);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_7, (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:51>
-		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_7 = (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841*)il2cpp_codegen_object_new(OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841_il2cpp_TypeInfo_var);
-		OnVolumeChangedCallback__ctor_mEE04238BB079D851B720A8E13817FDC547BFB2B5(L_7, __this, (intptr_t)((void*)MusicSource_OnVolumeChanged_m88D635F5AC3607AD858AEB59AFE9B740DEE0CB01_RuntimeMethod_var), NULL);
-		AudioController_add_VolumeChanged_m273796D86693FD31271FC8A43DCB3DA7E7866E7B(L_7, NULL);
+		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_8 = (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841*)il2cpp_codegen_object_new(OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841_il2cpp_TypeInfo_var);
+		OnVolumeChangedCallback__ctor_mEE04238BB079D851B720A8E13817FDC547BFB2B5(L_8, __this, (intptr_t)((void*)MusicSource_OnVolumeChanged_m88D635F5AC3607AD858AEB59AFE9B740DEE0CB01_RuntimeMethod_var), NULL);
+		AudioController_add_VolumeChanged_m273796D86693FD31271FC8A43DCB3DA7E7866E7B(L_8, NULL);
+	}
+
+IL_0079:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:52>
 		return;
 	}
 }
-// Method Definition Index: 107966
+// Method Definition Index: 108899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Unload_m2210F74862551E483AF51F49643E1E0298DC5097 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5137,50 +5661,60 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Unload_m2210F74862551E483AF5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:56>
 		bool L_0 = __this->___isInitialized;
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:56>
-		return;
+		goto IL_004c;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:58>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___fadeCoroutine;
-		if (!L_1)
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2 = __this->___fadeCoroutine;
+		V_1 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_2) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
 		{
-			goto IL_0024;
+			goto IL_0033;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:60>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2 = __this->___fadeCoroutine;
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_2, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4 = __this->___fadeCoroutine;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:61>
 		__this->___fadeCoroutine = (Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeCoroutine), (void*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL);
 	}
 
-IL_0024:
+IL_0033:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:64>
-		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_3 = (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841*)il2cpp_codegen_object_new(OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841_il2cpp_TypeInfo_var);
-		OnVolumeChangedCallback__ctor_mEE04238BB079D851B720A8E13817FDC547BFB2B5(L_3, __this, (intptr_t)((void*)MusicSource_OnVolumeChanged_m88D635F5AC3607AD858AEB59AFE9B740DEE0CB01_RuntimeMethod_var), NULL);
-		AudioController_remove_VolumeChanged_m79B5A3ED5AC295F2DCDBE0DDC6BC1F84828AA01A(L_3, NULL);
+		OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* L_5 = (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841*)il2cpp_codegen_object_new(OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841_il2cpp_TypeInfo_var);
+		OnVolumeChangedCallback__ctor_mEE04238BB079D851B720A8E13817FDC547BFB2B5(L_5, __this, (intptr_t)((void*)MusicSource_OnVolumeChanged_m88D635F5AC3607AD858AEB59AFE9B740DEE0CB01_RuntimeMethod_var), NULL);
+		AudioController_remove_VolumeChanged_m79B5A3ED5AC295F2DCDBE0DDC6BC1F84828AA01A(L_5, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:65>
 		__this->___isInitialized = (bool)0;
+	}
+
+IL_004c:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 107967
+// Method Definition Index: 108900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_OnDestroy_m947B744CD6C2AF0E658A972151306DF2EE26D53B (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5190,7 +5724,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_OnDestroy_m947B744CD6C2AF0E6
 		return;
 	}
 }
-// Method Definition Index: 107968
+// Method Definition Index: 108901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_SetAsDefault_m1B1A9B383F739334D8D845819544ED4F6873EAF3 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5207,7 +5741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_SetAsDefault_m1B1A9B383F7393
 		return;
 	}
 }
-// Method Definition Index: 107969
+// Method Definition Index: 108902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Activate_mBC820060D0790DDAFCB2D799BC2D72EF070430FB (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5217,69 +5751,79 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Activate_mBC820060D0790DDAFC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:80>
 		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_0 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, __this, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000e;
+			goto IL_0012;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:80>
-		return;
+		goto IL_0080;
 	}
 
-IL_000e:
+IL_0012:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:82>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_2 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_3 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_004d;
+			goto IL_0057;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:84>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_4 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
-		NullCheck(L_4);
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = L_4->___audioSource;
-		NullCheck(L_5);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_5, (0.0f), NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:85>
 		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_6 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
 		NullCheck(L_6);
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7 = L_6->___audioSource;
 		NullCheck(L_7);
-		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_7, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:86>
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_7, (0.0f), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:85>
 		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_8 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
 		NullCheck(L_8);
-		L_8->___currentRawVolume = (0.0f);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = L_8->___audioSource;
+		NullCheck(L_9);
+		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_9, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:86>
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_10 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
+		NullCheck(L_10);
+		L_10->___currentRawVolume = (0.0f);
 	}
 
-IL_004d:
+IL_0057:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:89>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = __this->___audioSource;
-		NullCheck(L_9);
-		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_9, NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_11 = __this->___audioSource;
+		NullCheck(L_11);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_11, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:91>
 		MusicSource_Fade_m5EF951C719D34E3F5FF245DF986DD4140C0E83A0(__this, (1.0f), (0.300000012f), (0.0f), (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)NULL, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:93>
 		((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource), (void*)__this);
+	}
+
+IL_0080:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 107970
+// Method Definition Index: 108903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_SetVolume_m9259D5B665CF56086039616E694C6C8262B3CA95 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, float ___0_volume, const RuntimeMethod* method) 
 {
 	{
@@ -5298,41 +5842,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_SetVolume_m9259D5B665CF56086
 		return;
 	}
 }
-// Method Definition Index: 107971
+// Method Definition Index: 108904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_Fade_m5EF951C719D34E3F5FF245DF986DD4140C0E83A0 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, float ___0_targetVolume, float ___1_duration, float ___2_delay, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___3_onComplete, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:104>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___fadeCoroutine;
-		if (!L_0)
+		V_0 = (bool)((!(((RuntimeObject*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0014;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:105>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___fadeCoroutine;
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_1, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_2 = __this->___fadeCoroutine;
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_2, NULL);
 	}
 
-IL_0014:
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:107>
-		float L_2 = ___0_targetVolume;
-		float L_3 = ___1_duration;
-		float L_4 = ___2_delay;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_5 = ___3_onComplete;
-		RuntimeObject* L_6;
-		L_6 = MusicSource_FadeRoutine_m4373964ED7B8E7F0E381CD97301196E25EC03FD3(__this, L_2, L_3, L_4, L_5, NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_7;
-		L_7 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_6, NULL);
-		__this->___fadeCoroutine = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeCoroutine), (void*)L_7);
+		float L_3 = ___0_targetVolume;
+		float L_4 = ___1_duration;
+		float L_5 = ___2_delay;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = ___3_onComplete;
+		RuntimeObject* L_7;
+		L_7 = MusicSource_FadeRoutine_m4373964ED7B8E7F0E381CD97301196E25EC03FD3(__this, L_3, L_4, L_5, L_6, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_8;
+		L_8 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_7, NULL);
+		__this->___fadeCoroutine = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeCoroutine), (void*)L_8);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:108>
 		return;
 	}
 }
-// Method Definition Index: 107972
+// Method Definition Index: 108905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MusicSource_FadeRoutine_m4373964ED7B8E7F0E381CD97301196E25EC03FD3 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, float ___0_target, float ___1_duration, float ___2_delay, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___3_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5368,36 +5915,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MusicSource_FadeRoutine_m43739
 		return L_8;
 	}
 }
-// Method Definition Index: 107973
+// Method Definition Index: 108906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_OnVolumeChanged_m88D635F5AC3607AD858AEB59AFE9B740DEE0CB01 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, int32_t ___0_audioType, float ___1_volume, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:135>
 		int32_t L_0 = ___0_audioType;
-		if (!L_0)
+		V_0 = (bool)((!(((uint32_t)L_0) <= ((uint32_t)0)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0004;
+			goto IL_000b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:135>
-		return;
+		goto IL_0026;
 	}
 
-IL_0004:
+IL_000b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:137>
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = __this->___audioSource;
-		float L_2 = __this->___currentRawVolume;
-		float L_3 = ___1_volume;
-		float L_4 = __this->___volumeMultiplier;
-		NullCheck(L_1);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_1, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_2, L_3)), L_4)), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2 = __this->___audioSource;
+		float L_3 = __this->___currentRawVolume;
+		float L_4 = ___1_volume;
+		float L_5 = __this->___volumeMultiplier;
+		NullCheck(L_2);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_2, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_3, L_4)), L_5)), NULL);
+	}
+
+IL_0026:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:138>
 		return;
 	}
 }
-// Method Definition Index: 107974
+// Method Definition Index: 108907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MusicSource_IsActive_mFC934B79BE5123694F5B207E18825791F5A31561 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5407,16 +5961,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MusicSource_IsActive_mFC934B79BE5123694F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:142>
 		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_0 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, __this, NULL);
-		return L_1;
+		V_0 = L_1;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:143>
+		bool L_2 = V_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 107975
+// Method Definition Index: 108908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_ActivateDefault_m222F9E1FC050C2C77221DEA7B563E80E93A972EC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5426,6 +5989,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_ActivateDefault_m222F9E1FC05
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:147>
 		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_0 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___activeMusicSource;
@@ -5433,45 +5998,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource_ActivateDefault_m222F9E1FC05
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, L_1, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0012;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:147>
-		return;
+		goto IL_0030;
 	}
 
-IL_0012:
+IL_0016:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:149>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_3 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___defaultMusicSource;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_4 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___defaultMusicSource;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_4)
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_5;
+		bool L_6 = V_1;
+		if (!L_6)
 		{
-			goto IL_0029;
+			goto IL_0030;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:150>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_5 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___defaultMusicSource;
-		NullCheck(L_5);
-		MusicSource_Activate_mBC820060D0790DDAFCB2D799BC2D72EF070430FB(L_5, NULL);
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_7 = ((MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_StaticFields*)il2cpp_codegen_static_fields_for(MusicSource_t901B96561102D7ECF64A870A33679B7336070B60_il2cpp_TypeInfo_var))->___defaultMusicSource;
+		NullCheck(L_7);
+		MusicSource_Activate_mBC820060D0790DDAFCB2D799BC2D72EF070430FB(L_7, NULL);
 	}
 
-IL_0029:
+IL_0030:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:151>
 		return;
 	}
 }
-// Method Definition Index: 107976
+// Method Definition Index: 108909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource__ctor_mA7DA36552145A62B4E84642176F2C0D24884D111 (MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:16>
+		__this->___activateAutomatically = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:22>
+		__this->___currentRawVolume = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:25>
 		__this->___volumeMultiplier = (1.0f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
@@ -5486,7 +6059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MusicSource__ctor_mA7DA36552145A62B4E846
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107977
+// Method Definition Index: 108910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeRoutineU3Ed__21__ctor_mDF7EFF2310D8ED6A7726A573811C1CBC1BBEE29B (U3CFadeRoutineU3Ed__21_t740A68226AF37212174A39D4AE891120B432D93A* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -5496,14 +6069,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeRoutineU3Ed__21__ctor_mDF7EFF2310
 		return;
 	}
 }
-// Method Definition Index: 107978
+// Method Definition Index: 108911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeRoutineU3Ed__21_System_IDisposable_Dispose_m24E6603122AFA3B5544A32B02A9A1EFFF113A170 (U3CFadeRoutineU3Ed__21_t740A68226AF37212174A39D4AE891120B432D93A* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 107979
+// Method Definition Index: 108912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CFadeRoutineU3Ed__21_MoveNext_mED98F1AE7543D27A38C76EB6DBA49E20837295A9 (U3CFadeRoutineU3Ed__21_t740A68226AF37212174A39D4AE891120B432D93A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5513,43 +6086,64 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CFadeRoutineU3Ed__21_MoveNext_mED98F1A
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* V_1 = NULL;
-	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B11_0 = NULL;
-	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B10_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B15_0 = NULL;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B14_0 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_1 = __this->___U3CU3E4__this;
-		V_1 = L_1;
-		int32_t L_2 = V_0;
-		switch (L_2)
+		int32_t L_1 = V_0;
+		switch (L_1)
 		{
 			case 0:
 			{
-				goto IL_0022;
+				goto IL_001b;
 			}
 			case 1:
 			{
-				goto IL_0050;
+				goto IL_001d;
 			}
 			case 2:
 			{
-				goto IL_00da;
+				goto IL_001f;
 			}
 		}
 	}
 	{
+		goto IL_0024;
+	}
+
+IL_001b:
+	{
+		goto IL_0026;
+	}
+
+IL_001d:
+	{
+		goto IL_0059;
+	}
+
+IL_001f:
+	{
+		goto IL_0101;
+	}
+
+IL_0024:
+	{
 		return (bool)0;
 	}
 
-IL_0022:
+IL_0026:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:112>
-		float L_3 = __this->___delay;
-		if ((!(((float)L_3) > ((float)(0.0f)))))
+		float L_2 = __this->___delay;
+		V_1 = (bool)((((float)L_2) > ((float)(0.0f)))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
 		{
-			goto IL_0057;
+			goto IL_0060;
 		}
 	}
 	{
@@ -5563,35 +6157,35 @@ IL_0022:
 		return (bool)1;
 	}
 
-IL_0050:
+IL_0059:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_0057:
+IL_0060:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:115>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_6 = V_1;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_6 = __this->___U3CU3E4__this;
 		NullCheck(L_6);
 		float L_7 = L_6->___currentRawVolume;
-		__this->___U3CstartU3E5__2 = L_7;
+		__this->___U3CstartU3E5__1 = L_7;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:116>
-		__this->___U3CelapsedU3E5__3 = (0.0f);
-		goto IL_00e1;
+		__this->___U3CelapsedU3E5__2 = (0.0f);
+		goto IL_0109;
 	}
 
-IL_0070:
+IL_0081:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:120>
-		float L_8 = __this->___U3CelapsedU3E5__3;
+		float L_8 = __this->___U3CelapsedU3E5__2;
 		float L_9;
 		L_9 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
-		__this->___U3CelapsedU3E5__3 = ((float)il2cpp_codegen_add(L_8, L_9));
+		__this->___U3CelapsedU3E5__2 = ((float)il2cpp_codegen_add(L_8, L_9));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:121>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_10 = V_1;
-		float L_11 = __this->___U3CstartU3E5__2;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_10 = __this->___U3CU3E4__this;
+		float L_11 = __this->___U3CstartU3E5__1;
 		float L_12 = __this->___target;
-		float L_13 = __this->___U3CelapsedU3E5__3;
+		float L_13 = __this->___U3CelapsedU3E5__2;
 		float L_14 = __this->___duration;
 		float L_15;
 		L_15 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_13/L_14)), NULL);
@@ -5600,15 +6194,15 @@ IL_0070:
 		NullCheck(L_10);
 		L_10->___currentRawVolume = L_16;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:122>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_17 = V_1;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_17 = __this->___U3CU3E4__this;
 		NullCheck(L_17);
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_18 = L_17->___audioSource;
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_19 = V_1;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_19 = __this->___U3CU3E4__this;
 		NullCheck(L_19);
 		float L_20 = L_19->___currentRawVolume;
 		float L_21;
 		L_21 = AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551(0, NULL);
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_22 = V_1;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_22 = __this->___U3CU3E4__this;
 		NullCheck(L_22);
 		float L_23 = L_22->___volumeMultiplier;
 		NullCheck(L_18);
@@ -5620,73 +6214,75 @@ IL_0070:
 		return (bool)1;
 	}
 
-IL_00da:
+IL_0101:
 	{
 		__this->___U3CU3E1__state = (-1);
 	}
 
-IL_00e1:
+IL_0109:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:118>
-		float L_24 = __this->___U3CelapsedU3E5__3;
+		float L_24 = __this->___U3CelapsedU3E5__2;
 		float L_25 = __this->___duration;
-		if ((((float)L_24) < ((float)L_25)))
+		V_2 = (bool)((((float)L_24) < ((float)L_25))? 1 : 0);
+		bool L_26 = V_2;
+		if (L_26)
 		{
-			goto IL_0070;
+			goto IL_0081;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:126>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_26 = V_1;
-		float L_27 = __this->___target;
-		NullCheck(L_26);
-		L_26->___currentRawVolume = L_27;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_27 = __this->___U3CU3E4__this;
+		float L_28 = __this->___target;
+		NullCheck(L_27);
+		L_27->___currentRawVolume = L_28;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:127>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_28 = V_1;
-		NullCheck(L_28);
-		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_29 = L_28->___audioSource;
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_30 = V_1;
-		NullCheck(L_30);
-		float L_31 = L_30->___currentRawVolume;
-		float L_32;
-		L_32 = AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551(0, NULL);
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_33 = V_1;
-		NullCheck(L_33);
-		float L_34 = L_33->___volumeMultiplier;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_29 = __this->___U3CU3E4__this;
 		NullCheck(L_29);
-		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_29, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_31, L_32)), L_34)), NULL);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_30 = L_29->___audioSource;
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_31 = __this->___U3CU3E4__this;
+		NullCheck(L_31);
+		float L_32 = L_31->___currentRawVolume;
+		float L_33;
+		L_33 = AudioController_GetVolume_m976775FE92ABF931B3C3D2C29CD2E45832017551(0, NULL);
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_34 = __this->___U3CU3E4__this;
+		NullCheck(L_34);
+		float L_35 = L_34->___volumeMultiplier;
+		NullCheck(L_30);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_30, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_32, L_33)), L_35)), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:129>
-		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_35 = V_1;
-		NullCheck(L_35);
-		L_35->___fadeCoroutine = (Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL;
-		Il2CppCodeGenWriteBarrier((void**)(&L_35->___fadeCoroutine), (void*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL);
+		MusicSource_t901B96561102D7ECF64A870A33679B7336070B60* L_36 = __this->___U3CU3E4__this;
+		NullCheck(L_36);
+		L_36->___fadeCoroutine = (Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&L_36->___fadeCoroutine), (void*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:130>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_36 = __this->___onComplete;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_37 = L_36;
-		if (L_37)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_37 = __this->___onComplete;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_38 = L_37;
+		if (L_38)
 		{
-			G_B11_0 = L_37;
-			goto IL_012d;
+			G_B15_0 = L_38;
+			goto IL_0176;
 		}
-		G_B10_0 = L_37;
+		G_B14_0 = L_38;
 	}
 	{
-		goto IL_0132;
+		goto IL_017c;
 	}
 
-IL_012d:
+IL_0176:
 	{
-		NullCheck(G_B11_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B11_0, NULL);
+		NullCheck(G_B15_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B15_0, NULL);
 	}
 
-IL_0132:
+IL_017c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Audio/Scripts/Runtime/MusicSource.cs:131>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 107980
+// Method Definition Index: 108913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeRoutineU3Ed__21_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m83FB64A292656FC37767B9E83FD081E1274533BD (U3CFadeRoutineU3Ed__21_t740A68226AF37212174A39D4AE891120B432D93A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5694,7 +6290,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeRoutineU3Ed__21_System_
 		return L_0;
 	}
 }
-// Method Definition Index: 107981
+// Method Definition Index: 108914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeRoutineU3Ed__21_System_Collections_IEnumerator_Reset_m5A4E817EF32E4C9526863C8910920661729085EC (U3CFadeRoutineU3Ed__21_t740A68226AF37212174A39D4AE891120B432D93A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5703,7 +6299,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CFadeRoutineU3Ed__21_System_Collection
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CFadeRoutineU3Ed__21_System_Collections_IEnumerator_Reset_m5A4E817EF32E4C9526863C8910920661729085EC_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 107982
+// Method Definition Index: 108915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeRoutineU3Ed__21_System_Collections_IEnumerator_get_Current_mCE85E303529CD07788FA98FA9A81570186B7935D (U3CFadeRoutineU3Ed__21_t740A68226AF37212174A39D4AE891120B432D93A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5738,13 +6334,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CFadeRoutineU3Ed__21_System_
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 107879
+// Method Definition Index: 108812
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioCallback_Invoke_m64ED9786B91A837AC004D76A6C119BEFD8B02850_inline (AudioCallback_tF359B2BCD9283CC4834A05347495BFEEABD9A2FD* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 52884
+// Method Definition Index: 62635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5758,7 +6354,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52923
+// Method Definition Index: 62674
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5772,7 +6368,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 107956
+// Method Definition Index: 108889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourceCase_get_AudioSource_mF6CF1F36ABB31AC71988526333DB91AF6DAFC453_inline (AudioSourceCase_t06F2FFF53AE0BB46A2E7C4A31E7ED35CA117EBF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5781,13 +6377,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F
 		return L_0;
 	}
 }
-// Method Definition Index: 107930
+// Method Definition Index: 108863
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void OnVolumeChangedCallback_Invoke_m5EB35E0001C01ECF8888E5182ED2FA02C3CD7D1C_inline (OnVolumeChangedCallback_t8C2AD44AD4D4A4335A57545D455284F1C4F54841* __this, int32_t ___0_audioType, float ___1_volume, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_audioType, ___1_volume, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 107951
+// Method Definition Index: 108884
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioRegistryEntry_get_Clip_m66CDC074EB6A9C609E0E5CAA5DFF13A27247D06D_inline (AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5796,7 +6392,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C3
 		return L_0;
 	}
 }
-// Method Definition Index: 107949
+// Method Definition Index: 108882
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AudioRegistryEntry_get_ClipName_mC0B4EEFB09F0AD64D99A5EBCE36F032DEDE1F2CD_inline (AudioRegistryEntry_t6628825326B862FF1FC9254D8B7D79EAF22F8C1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5805,7 +6401,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AudioRegistryEntry_get_
 		return L_0;
 	}
 }
-// Method Definition Index: 52985
+// Method Definition Index: 62736
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -5853,7 +6449,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 52986
+// Method Definition Index: 62737
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5874,13 +6470,13 @@ IL_0010:
 		return L_5;
 	}
 }
-// Method Definition Index: 101953
+// Method Definition Index: 101855
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11495
+// Method Definition Index: 11619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -5918,7 +6514,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11546
+// Method Definition Index: 11670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
 	{

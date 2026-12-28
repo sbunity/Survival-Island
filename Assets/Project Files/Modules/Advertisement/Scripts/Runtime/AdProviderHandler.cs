@@ -8,7 +8,7 @@ namespace Watermelon
     public abstract class AdProviderHandler
     {
         protected const int RETRY_ATTEMPT_DEFAULT_VALUE = 1;
-        protected const int MAX_RETRY_ATTEMPTS = 5;
+        protected const int MAX_RETRY_ATTEMPTS = 6; // The delay stops growing after this attempt (2^6 = 64 seconds)
 
         protected int interstitialRetryAttempt = RETRY_ATTEMPT_DEFAULT_VALUE;
         protected int rewardedRetryAttempt = RETRY_ATTEMPT_DEFAULT_VALUE;
@@ -65,16 +65,10 @@ namespace Watermelon
         {
             LogManager.LogError($"[AdsManager]: {adType} failed to load with error: {errorMessage}", LogCategory.Services);
 
-            retryAttempt++;
-            if (retryAttempt <= MAX_RETRY_ATTEMPTS)
-            {
-                float retryDelay = Mathf.Pow(2, retryAttempt);
-                Tween.DelayedCall(retryDelay, retryAction, true, UpdateMethod.Update);
-            }
-            else
-            {
-                Debug.LogError($"[AdsManager]: {adType} failed after {MAX_RETRY_ATTEMPTS} retries.");
-            }
+            retryAttempt = Mathf.Min(retryAttempt + 1, MAX_RETRY_ATTEMPTS);
+
+            float retryDelay = Mathf.Pow(2, retryAttempt);
+            Tween.DelayedCall(retryDelay, retryAction, true, UpdateMethod.Update);
         }
     }
 }

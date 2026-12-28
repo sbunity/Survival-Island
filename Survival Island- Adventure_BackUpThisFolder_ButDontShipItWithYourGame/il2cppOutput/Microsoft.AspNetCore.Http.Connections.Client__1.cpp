@@ -1578,7 +1578,7 @@ inline ReadResult_tD16C044BDE497136BE54CE0E6A2BDB1DAD127644 Task_1_get_ResultOnS
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95160
+// Method Definition Index: 96477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CProcessSocketAsyncU3Ed__25_MoveNext_m56926C1B471724DD764EE32F29A7E0C811539B6F (U3CProcessSocketAsyncU3Ed__25_tFB721289FFCD85345B1981C22CC31FDACB15BAEB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2340,7 +2340,7 @@ IL2CPP_EXTERN_C  void U3CProcessSocketAsyncU3Ed__25_MoveNext_m56926C1B471724DD76
 	_thisAdjusted = reinterpret_cast<U3CProcessSocketAsyncU3Ed__25_tFB721289FFCD85345B1981C22CC31FDACB15BAEB*>(__this + _offset);
 	U3CProcessSocketAsyncU3Ed__25_MoveNext_m56926C1B471724DD764EE32F29A7E0C811539B6F(_thisAdjusted, method);
 }
-// Method Definition Index: 95161
+// Method Definition Index: 96478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CProcessSocketAsyncU3Ed__25_SetStateMachine_m6A369B770A853922022C1AE858FEEF1BA0037A9D (U3CProcessSocketAsyncU3Ed__25_tFB721289FFCD85345B1981C22CC31FDACB15BAEB* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2372,7 +2372,7 @@ IL2CPP_EXTERN_C  void U3CProcessSocketAsyncU3Ed__25_SetStateMachine_m6A369B770A8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95162
+// Method Definition Index: 96479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__24_MoveNext_mDE81045ED93380034888B39E741EB13B4E5CE4FD (U3CStartAsyncU3Ed__24_tE4100C0F435C5B9CFEF40331B106E3D6C9129914* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2712,7 +2712,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__24_MoveNext_mDE81045ED93380034888B39E74
 	_thisAdjusted = reinterpret_cast<U3CStartAsyncU3Ed__24_tE4100C0F435C5B9CFEF40331B106E3D6C9129914*>(__this + _offset);
 	U3CStartAsyncU3Ed__24_MoveNext_mDE81045ED93380034888B39E741EB13B4E5CE4FD(_thisAdjusted, method);
 }
-// Method Definition Index: 95163
+// Method Definition Index: 96480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartAsyncU3Ed__24_SetStateMachine_m0BD3F858DBADA1A539119BDECA51FFD03A03CE07 (U3CStartAsyncU3Ed__24_tE4100C0F435C5B9CFEF40331B106E3D6C9129914* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2744,7 +2744,7 @@ IL2CPP_EXTERN_C  void U3CStartAsyncU3Ed__24_SetStateMachine_m0BD3F858DBADA1A5391
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95164
+// Method Definition Index: 96481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartReceivingU3Ed__26_MoveNext_m595B8D8AFCC10A2AC31B92EC5E8236103DC7BDAC (U3CStartReceivingU3Ed__26_tBB0AF924274C4F4E6AB4322BBF1D9C9E1E3251DF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3372,7 +3372,7 @@ IL2CPP_EXTERN_C  void U3CStartReceivingU3Ed__26_MoveNext_m595B8D8AFCC10A2AC31B92
 	_thisAdjusted = reinterpret_cast<U3CStartReceivingU3Ed__26_tBB0AF924274C4F4E6AB4322BBF1D9C9E1E3251DF*>(__this + _offset);
 	U3CStartReceivingU3Ed__26_MoveNext_m595B8D8AFCC10A2AC31B92EC5E8236103DC7BDAC(_thisAdjusted, method);
 }
-// Method Definition Index: 95165
+// Method Definition Index: 96482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartReceivingU3Ed__26_SetStateMachine_mD0852990C8396C5AFF1E01D20D458C6E86E05296 (U3CStartReceivingU3Ed__26_tBB0AF924274C4F4E6AB4322BBF1D9C9E1E3251DF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3404,7 +3404,7 @@ IL2CPP_EXTERN_C  void U3CStartReceivingU3Ed__26_SetStateMachine_mD0852990C8396C5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95166
+// Method Definition Index: 96483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartSendingU3Ed__27_MoveNext_m1B402BB643B3E4089481F1294E50F62F97F5BC8B (U3CStartSendingU3Ed__27_tCC8A4A07B02F949AFEEEA0B2CE064C2B03A53C97* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4258,7 +4258,7 @@ IL2CPP_EXTERN_C  void U3CStartSendingU3Ed__27_MoveNext_m1B402BB643B3E4089481F129
 	_thisAdjusted = reinterpret_cast<U3CStartSendingU3Ed__27_tCC8A4A07B02F949AFEEEA0B2CE064C2B03A53C97*>(__this + _offset);
 	U3CStartSendingU3Ed__27_MoveNext_m1B402BB643B3E4089481F1294E50F62F97F5BC8B(_thisAdjusted, method);
 }
-// Method Definition Index: 95167
+// Method Definition Index: 96484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStartSendingU3Ed__27_SetStateMachine_m25CB3F29CBB9AF3084D2C41265BA63D5A61AD76C (U3CStartSendingU3Ed__27_tCC8A4A07B02F949AFEEEA0B2CE064C2B03A53C97* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4290,7 +4290,7 @@ IL2CPP_EXTERN_C  void U3CStartSendingU3Ed__27_SetStateMachine_m25CB3F29CBB9AF308
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 95168
+// Method Definition Index: 96485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStopAsyncU3Ed__30_MoveNext_mA6625D544941E36A83C6BF2B2D73BC70EE59B2A6 (U3CStopAsyncU3Ed__30_t9075CB779A0751E4E1B2D40D8591EF08143CEAAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4586,7 +4586,7 @@ IL2CPP_EXTERN_C  void U3CStopAsyncU3Ed__30_MoveNext_mA6625D544941E36A83C6BF2B2D7
 	_thisAdjusted = reinterpret_cast<U3CStopAsyncU3Ed__30_t9075CB779A0751E4E1B2D40D8591EF08143CEAAF*>(__this + _offset);
 	U3CStopAsyncU3Ed__30_MoveNext_mA6625D544941E36A83C6BF2B2D73BC70EE59B2A6(_thisAdjusted, method);
 }
-// Method Definition Index: 95169
+// Method Definition Index: 96486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CStopAsyncU3Ed__30_SetStateMachine_m27DBE47B3E7FCD46581BE28B76E1FB189AF40D45 (U3CStopAsyncU3Ed__30_t9075CB779A0751E4E1B2D40D8591EF08143CEAAF* __this, RuntimeObject* ___0_stateMachine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4637,7 +4637,7 @@ IL2CPP_EXTERN_C  void U3CStopAsyncU3Ed__30_SetStateMachine_m27DBE47B3E7FCD46581B
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 8467
+// Method Definition Index: 8562
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t6D4C5E6B82017ED33DAFA1EFC33B0EFBE3137618 ConfiguredTaskAwaitable_GetAwaiter_m3F163D24211147E68FC5799A7D2D2BE7C07A60B5_inline (ConfiguredTaskAwaitable_tABE012B321A51A20F0D34F8122B9EAE3A054875C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4645,7 +4645,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t6D4C5E6B82
 		return L_0;
 	}
 }
-// Method Definition Index: 94940
+// Method Definition Index: 96257
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Func_3_tCDDF7096E730CD27B5E6CCCDF35FF31019EC323E* HttpConnectionOptions_get_WebSocketFactory_m609E783046A4394244900321C91B5E97F0CCF899_inline (HttpConnectionOptions_t5F775FF971DB8248A9972725DEBCD70FD81EFC6E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4653,7 +4653,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Func_3_tCDDF7096E730CD27B5E6CCCDF
 		return L_0;
 	}
 }
-// Method Definition Index: 94832
+// Method Definition Index: 96149
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* DuplexPipePair_get_Transport_m660B40B352AF157A1C2D5AD27C8261E664B4A95C_inline (DuplexPipePair_tC336DD4E80AF367311995AA3EE27F5613C772519* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4661,7 +4661,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* DuplexPipePair_get
 		return L_0;
 	}
 }
-// Method Definition Index: 94833
+// Method Definition Index: 96150
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* DuplexPipePair_get_Application_m476A3E57C4FF88D15B7107BE2E5A0D59907A3A75_inline (DuplexPipePair_tC336DD4E80AF367311995AA3EE27F5613C772519* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4669,7 +4669,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* DuplexPipePair_get
 		return L_0;
 	}
 }
-// Method Definition Index: 95116
+// Method Definition Index: 96433
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebSocketsTransport_set_Running_m901E390B81DDE808D6A6EDBE058A47834F851D5F_inline (WebSocketsTransport_tB451853E8373D175593D4870FBF202C064DDC3E4* __this, Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4679,7 +4679,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WebSocketsTransport_set_Runn
 		return;
 	}
 }
-// Method Definition Index: 44163
+// Method Definition Index: 60112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ValueWebSocketReceiveResult_get_MessageType_mFDD537ECD833A96E0B0783CA1AEFAEF1F09E9634_inline (ValueWebSocketReceiveResult_tF522CA3AD4EF7C410B08C77195408C5F82454E05* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4687,7 +4687,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ValueWebSocketReceiveResu
 		return L_0;
 	}
 }
-// Method Definition Index: 103046
+// Method Definition Index: 104009
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlySequence_1_t85097489C00952FC58DF9F3ACE926EAE9A51898A ReadResult_get_Buffer_m0D4097DA5018BAC20BD1FF7C5D86650F3E185A6E_inline (ReadResult_tD16C044BDE497136BE54CE0E6A2BDB1DAD127644* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4695,7 +4695,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlySequence_1_t85097489C0095
 		return L_0;
 	}
 }
-// Method Definition Index: 5032
+// Method Definition Index: 5092
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04 ValueTask_ConfigureAwait_mD017BB90D0662BB49334B6F21DECDFB2A1FEB3DB_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -4711,7 +4711,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_tF9B
 		return L_4;
 	}
 }
-// Method Definition Index: 8381
+// Method Definition Index: 8476
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D ConfiguredValueTaskAwaitable_GetAwaiter_m6395546B9B8DB9CD2D906C5D8A72D0EF29BC245A_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4722,7 +4722,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t3F734
 		return L_1;
 	}
 }
-// Method Definition Index: 8383
+// Method Definition Index: 8478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mE5548FD86A673E6C1D2BD6E9A0B0A964C7EC60BC_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4739,7 +4739,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_g
 		return L_1;
 	}
 }
-// Method Definition Index: 8384
+// Method Definition Index: 8479
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter_GetResult_mFBB47FD039A0362C444BFD04E190031DE6CFC182_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4755,7 +4755,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter_G
 		return;
 	}
 }
-// Method Definition Index: 94835
+// Method Definition Index: 96152
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool OperatingSystem_IsBrowser_m4BEB599F742A8F5CF1814B71B5605B6981F23FE5_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4770,7 +4770,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool OperatingSystem_IsBrowser_m4
 		return L_0;
 	}
 }
-// Method Definition Index: 95115
+// Method Definition Index: 96432
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* WebSocketsTransport_get_Running_m6948FB0E08717E3994BB3C9648529A86E1067FCA_inline (WebSocketsTransport_tB451853E8373D175593D4870FBF202C064DDC3E4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4784,7 +4784,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Func_2_Invoke_mDBA
 	typedef RuntimeObject* (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 8474
+// Method Definition Index: 8569
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredTaskAwaiter_t28A5A60199BBE7F1F31159301DD211EFDCF955E2 ConfiguredTaskAwaitable_1_GetAwaiter_m10364C3B0A904803E890B2D75674665F986BDAB2_gshared_inline (ConfiguredTaskAwaitable_1_t97C129EA63015240E6F9E767F4A120CC9122FEF8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4798,7 +4798,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueTask_1_t7C5C39AB5B4A0ABA07AC
 	typedef ValueTask_1_t7C5C39AB5B4A0ABA07AC934800D43DED916F9215 (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 5052
+// Method Definition Index: 5112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t415F5A25DDBFA0019A98D28A4E6DF1E1AE17AE98 ValueTask_1_ConfigureAwait_mDC7101E5C4BA5B023AA369E26B2EA37C1D22C1C5_gshared_inline (ValueTask_1_t7C5C39AB5B4A0ABA07AC934800D43DED916F9215* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -4815,7 +4815,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t4
 		return L_5;
 	}
 }
-// Method Definition Index: 8388
+// Method Definition Index: 8483
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t216B20C47AA404057B6F0010B556BEED4ACBCD99 ConfiguredValueTaskAwaitable_1_GetAwaiter_m7BECD774F029605B45F919BF7DEEC348B2B499B8_gshared_inline (ConfiguredValueTaskAwaitable_1_t415F5A25DDBFA0019A98D28A4E6DF1E1AE17AE98* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4826,7 +4826,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t216B2
 		return L_1;
 	}
 }
-// Method Definition Index: 8390
+// Method Definition Index: 8485
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_mA7BC89851224972805007D736DB02E2B7D4700F2_gshared_inline (ConfiguredValueTaskAwaiter_t216B20C47AA404057B6F0010B556BEED4ACBCD99* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4836,7 +4836,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_g
 		return L_1;
 	}
 }
-// Method Definition Index: 8391
+// Method Definition Index: 8486
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ConfiguredValueTaskAwaiter_GetResult_mBB2D627DF9F38F1113F367FF1ACE907F0A82D494_gshared_inline (ConfiguredValueTaskAwaiter_t216B20C47AA404057B6F0010B556BEED4ACBCD99* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4846,7 +4846,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ConfiguredValueTas
 		return L_1;
 	}
 }
-// Method Definition Index: 5052
+// Method Definition Index: 5112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_tA0344093871407E5990062DEE36EACFCE411A2CC ValueTask_1_ConfigureAwait_m4117D533E8D9504EA8C08D579697405C1FA11A27_gshared_inline (ValueTask_1_t17A48313E72CC0BA25340C6413AFEEA87DE49EE1* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -4863,7 +4863,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_tA
 		return L_5;
 	}
 }
-// Method Definition Index: 8388
+// Method Definition Index: 8483
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t55A67DE351688C3B1A92EBBFE19E31F34662F20B ConfiguredValueTaskAwaitable_1_GetAwaiter_m34E3BF6CB9055E157FD50CE7453A57EFCF551008_gshared_inline (ConfiguredValueTaskAwaitable_1_tA0344093871407E5990062DEE36EACFCE411A2CC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4874,7 +4874,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_t55A67
 		return L_1;
 	}
 }
-// Method Definition Index: 8390
+// Method Definition Index: 8485
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_m1D299359BAC36F07D0C18BE75F361345ACEFE246_gshared_inline (ConfiguredValueTaskAwaiter_t55A67DE351688C3B1A92EBBFE19E31F34662F20B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4884,7 +4884,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_g
 		return L_1;
 	}
 }
-// Method Definition Index: 8391
+// Method Definition Index: 8486
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueWebSocketReceiveResult_tF522CA3AD4EF7C410B08C77195408C5F82454E05 ConfiguredValueTaskAwaiter_GetResult_m35B11EC9C83020C2B452622DA97232247E752DE1_gshared_inline (ConfiguredValueTaskAwaiter_t55A67DE351688C3B1A92EBBFE19E31F34662F20B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4894,7 +4894,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueWebSocketReceiveResult_tF522
 		return L_1;
 	}
 }
-// Method Definition Index: 2244
+// Method Definition Index: 2263
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Nullable_1_GetValueOrDefault_m26287DBB36429B2E2FBCB3F96F439248F8CAA8BB_gshared_inline (Nullable_1_t163D49A1147F217B7BD43BE8ACC8A5CC6B846D14* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4902,7 +4902,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Nullable_1_GetValueOrDefa
 		return L_0;
 	}
 }
-// Method Definition Index: 2242
+// Method Definition Index: 2261
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mB1F55188CDD50D6D725D41F55D2F2540CD15FB20_gshared_inline (Nullable_1_t163D49A1147F217B7BD43BE8ACC8A5CC6B846D14* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4910,7 +4910,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Nullable_1_get_HasValue_mB1F
 		return L_0;
 	}
 }
-// Method Definition Index: 5052
+// Method Definition Index: 5112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t6AF9D8BB4CFD5733941834C24CB8636C6A4402F2 ValueTask_1_ConfigureAwait_m6DA2F0B153AE2FCF98206CC51F827EAC204FA3A7_gshared_inline (ValueTask_1_t783ACBFF10EDF26789EE6FF837AD72199FDC85D4* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -4927,7 +4927,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_t6
 		return L_5;
 	}
 }
-// Method Definition Index: 8388
+// Method Definition Index: 8483
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_tF9449EEADF5526E83788E7055A20D07AD31092AC ConfiguredValueTaskAwaitable_1_GetAwaiter_m6382A3A0B717FCD59AF8DF9A7FCD2A3DF329A0B3_gshared_inline (ConfiguredValueTaskAwaitable_1_t6AF9D8BB4CFD5733941834C24CB8636C6A4402F2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4938,7 +4938,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_tF9449
 		return L_1;
 	}
 }
-// Method Definition Index: 8390
+// Method Definition Index: 8485
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_m8B1A62A6918B6B53C878229B7A564131025B93CF_gshared_inline (ConfiguredValueTaskAwaiter_tF9449EEADF5526E83788E7055A20D07AD31092AC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4948,7 +4948,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_g
 		return L_1;
 	}
 }
-// Method Definition Index: 8391
+// Method Definition Index: 8486
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FlushResult_tAFD4CB255169BCE70CC802106311C6A2393A320E ConfiguredValueTaskAwaiter_GetResult_m9C041A1BEA4E2CC16C8E543EABE92A42A7F8041F_gshared_inline (ConfiguredValueTaskAwaiter_tF9449EEADF5526E83788E7055A20D07AD31092AC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4958,7 +4958,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FlushResult_tAFD4CB255169BCE70CC8
 		return L_1;
 	}
 }
-// Method Definition Index: 5052
+// Method Definition Index: 5112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_tE9BF905F982D7412586697E6B1F2D45F8232F8F3 ValueTask_1_ConfigureAwait_mB05FCDD861F66DBA95242D122850E7F184683396_gshared_inline (ValueTask_1_t5102E701BAD39A11A02E994DA3FECCC08BF0C0AA* __this, bool ___0_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -4975,7 +4975,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaitable_1_tE
 		return L_5;
 	}
 }
-// Method Definition Index: 8388
+// Method Definition Index: 8483
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_tB6A8D1EC5A390BFBB80AE93CD406A8D65EDA0116 ConfiguredValueTaskAwaitable_1_GetAwaiter_m82823A26112967E4D34A4D5899FD36C8C2F983A2_gshared_inline (ConfiguredValueTaskAwaitable_1_tE9BF905F982D7412586697E6B1F2D45F8232F8F3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4986,7 +4986,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ConfiguredValueTaskAwaiter_tB6A8D
 		return L_1;
 	}
 }
-// Method Definition Index: 8390
+// Method Definition Index: 8485
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_get_IsCompleted_m8113D382768D853ADDE3469BBC155CC04DF02E06_gshared_inline (ConfiguredValueTaskAwaiter_tB6A8D1EC5A390BFBB80AE93CD406A8D65EDA0116* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4996,7 +4996,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ConfiguredValueTaskAwaiter_g
 		return L_1;
 	}
 }
-// Method Definition Index: 8391
+// Method Definition Index: 8486
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadResult_tD16C044BDE497136BE54CE0E6A2BDB1DAD127644 ConfiguredValueTaskAwaiter_GetResult_m9E34206E6DF4E5A0034A83D5329F6E7FA108B86A_gshared_inline (ConfiguredValueTaskAwaiter_tB6A8D1EC5A390BFBB80AE93CD406A8D65EDA0116* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5006,7 +5006,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadResult_tD16C044BDE497136BE54C
 		return L_1;
 	}
 }
-// Method Definition Index: 11848
+// Method Definition Index: 11981
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SequencePosition_tF4FA2B48A1A5B3A50EFDA1174069C749D986EA14 ReadOnlySequence_1_get_End_m01CAEC794976CB4824183A24A908A84401BABFE0_gshared_inline (ReadOnlySequence_1_t85097489C00952FC58DF9F3ACE926EAE9A51898A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5018,7 +5018,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SequencePosition_tF4FA2B48A1A5B3A
 		return L_2;
 	}
 }
-// Method Definition Index: 5022
+// Method Definition Index: 5082
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask__ctor_m82EE965BA61F399181B8414BB6ABB146C3332D7B_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, RuntimeObject* ___0_obj, int16_t ___1_token, bool ___2_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -5032,7 +5032,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask__ctor_m82EE965BA61
 		return;
 	}
 }
-// Method Definition Index: 8380
+// Method Definition Index: 8475
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable__ctor_mD9583661A0F3E2D6A23C37313CC015A30097CA31_inline (ConfiguredValueTaskAwaitable_tF9BBD676A27C3E73D2C1EC20C515272804ED0D04* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5042,7 +5042,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable
 		return;
 	}
 }
-// Method Definition Index: 8382
+// Method Definition Index: 8477
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_m063C936DEC3C86E2F3F1CB8B2C629084A95E91A1_inline (ConfiguredValueTaskAwaiter_t3F734F5AAFC6D31B9F729DBA7322C9969C46606D* __this, ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5052,7 +5052,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__
 		return;
 	}
 }
-// Method Definition Index: 5028
+// Method Definition Index: 5088
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_get_IsCompleted_mC9BF7154FF125E1B49DF8D06804DBED4CBC364D9_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5107,7 +5107,7 @@ IL_001d:
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 5030
+// Method Definition Index: 5090
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_ThrowIfCompletedUnsuccessfully_mE62D61EB45AF96000EE4EDBB47991C7A1E62BBB1_inline (ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5158,7 +5158,7 @@ IL_002c:
 		return;
 	}
 }
-// Method Definition Index: 5042
+// Method Definition Index: 5102
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_mBA619ABF56CC29800A1964E6C5ED493E8E7D3D5B_gshared_inline (ValueTask_1_t7C5C39AB5B4A0ABA07AC934800D43DED916F9215* __this, RuntimeObject* ___0_obj, RuntimeObject* ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -5175,7 +5175,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_mBA619ABF5
 		return;
 	}
 }
-// Method Definition Index: 8387
+// Method Definition Index: 8482
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_mEAA2416875911A8D049C7F0FB4477D6AE4BC124B_gshared_inline (ConfiguredValueTaskAwaitable_1_t415F5A25DDBFA0019A98D28A4E6DF1E1AE17AE98* __this, ValueTask_1_t7C5C39AB5B4A0ABA07AC934800D43DED916F9215 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5188,7 +5188,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable
 		return;
 	}
 }
-// Method Definition Index: 8389
+// Method Definition Index: 8484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_m2119C5D2703D1D7748F0D5DAB18AA40C883229CF_gshared_inline (ConfiguredValueTaskAwaiter_t216B20C47AA404057B6F0010B556BEED4ACBCD99* __this, ValueTask_1_t7C5C39AB5B4A0ABA07AC934800D43DED916F9215 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5201,7 +5201,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__
 		return;
 	}
 }
-// Method Definition Index: 5048
+// Method Definition Index: 5108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_IsCompleted_mB5FE6398DBC9CBAECABB6AFC1B3F3A1F51D1479F_gshared_inline (ValueTask_1_t7C5C39AB5B4A0ABA07AC934800D43DED916F9215* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5249,7 +5249,7 @@ IL_001d:
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 5050
+// Method Definition Index: 5110
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ValueTask_1_get_Result_m3035DEA69E68AD985EDB5285416C94558C72B23D_gshared_inline (ValueTask_1_t7C5C39AB5B4A0ABA07AC934800D43DED916F9215* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5300,7 +5300,7 @@ IL_0028:
 		return L_11;
 	}
 }
-// Method Definition Index: 5042
+// Method Definition Index: 5102
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_m8BC6AEB644F370C86B5B41670079C827C7277629_gshared_inline (ValueTask_1_t17A48313E72CC0BA25340C6413AFEEA87DE49EE1* __this, RuntimeObject* ___0_obj, ValueWebSocketReceiveResult_tF522CA3AD4EF7C410B08C77195408C5F82454E05 ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -5316,7 +5316,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_m8BC6AEB64
 		return;
 	}
 }
-// Method Definition Index: 8387
+// Method Definition Index: 8482
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_mF21581F40AB218DA4146910769D0A99A6FD6A90D_gshared_inline (ConfiguredValueTaskAwaitable_1_tA0344093871407E5990062DEE36EACFCE411A2CC* __this, ValueTask_1_t17A48313E72CC0BA25340C6413AFEEA87DE49EE1 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5326,7 +5326,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable
 		return;
 	}
 }
-// Method Definition Index: 8389
+// Method Definition Index: 8484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_mA4D151E503E298D75B800EF8BB4C0AF9DC2FE6F3_gshared_inline (ConfiguredValueTaskAwaiter_t55A67DE351688C3B1A92EBBFE19E31F34662F20B* __this, ValueTask_1_t17A48313E72CC0BA25340C6413AFEEA87DE49EE1 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5336,7 +5336,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__
 		return;
 	}
 }
-// Method Definition Index: 5048
+// Method Definition Index: 5108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_IsCompleted_mE46BA5DF8B79E3DEBA71644C5201CC51D5D30F31_gshared_inline (ValueTask_1_t17A48313E72CC0BA25340C6413AFEEA87DE49EE1* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5384,7 +5384,7 @@ IL_001d:
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 5050
+// Method Definition Index: 5110
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueWebSocketReceiveResult_tF522CA3AD4EF7C410B08C77195408C5F82454E05 ValueTask_1_get_Result_m31481E99EDAAF2E0FEFF8A3EE86237662691ED88_gshared_inline (ValueTask_1_t17A48313E72CC0BA25340C6413AFEEA87DE49EE1* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5435,7 +5435,7 @@ IL_0028:
 		return L_11;
 	}
 }
-// Method Definition Index: 5042
+// Method Definition Index: 5102
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_mCBFF220F977C823EFC6B934BAD787BE9A8DA3CD5_gshared_inline (ValueTask_1_t783ACBFF10EDF26789EE6FF837AD72199FDC85D4* __this, RuntimeObject* ___0_obj, FlushResult_tAFD4CB255169BCE70CC802106311C6A2393A320E ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -5451,7 +5451,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_mCBFF220F9
 		return;
 	}
 }
-// Method Definition Index: 8387
+// Method Definition Index: 8482
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_mA084679DBB0D507F2B753D502D4565E4A1E8140A_gshared_inline (ConfiguredValueTaskAwaitable_1_t6AF9D8BB4CFD5733941834C24CB8636C6A4402F2* __this, ValueTask_1_t783ACBFF10EDF26789EE6FF837AD72199FDC85D4 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5461,7 +5461,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable
 		return;
 	}
 }
-// Method Definition Index: 8389
+// Method Definition Index: 8484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_m22F5B1100FCF06D7C16EE2DF8A378BF363F0BBDD_gshared_inline (ConfiguredValueTaskAwaiter_tF9449EEADF5526E83788E7055A20D07AD31092AC* __this, ValueTask_1_t783ACBFF10EDF26789EE6FF837AD72199FDC85D4 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5471,7 +5471,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__
 		return;
 	}
 }
-// Method Definition Index: 5048
+// Method Definition Index: 5108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_IsCompleted_m1F864E925834997465CE6740A1DBC58078B49592_gshared_inline (ValueTask_1_t783ACBFF10EDF26789EE6FF837AD72199FDC85D4* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5519,7 +5519,7 @@ IL_001d:
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 5050
+// Method Definition Index: 5110
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FlushResult_tAFD4CB255169BCE70CC802106311C6A2393A320E ValueTask_1_get_Result_m361D8158CF151662C6F57B1B68EF4AD4B80A1192_gshared_inline (ValueTask_1_t783ACBFF10EDF26789EE6FF837AD72199FDC85D4* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5570,7 +5570,7 @@ IL_0028:
 		return L_11;
 	}
 }
-// Method Definition Index: 5042
+// Method Definition Index: 5102
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_mBF975CB9EB7C9AE6EE14B83A63C0F75244846ABB_gshared_inline (ValueTask_1_t5102E701BAD39A11A02E994DA3FECCC08BF0C0AA* __this, RuntimeObject* ___0_obj, ReadResult_tD16C044BDE497136BE54CE0E6A2BDB1DAD127644 ___1_result, int16_t ___2_token, bool ___3_continueOnCapturedContext, const RuntimeMethod* method) 
 {
 	{
@@ -5590,7 +5590,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ValueTask_1__ctor_mBF975CB9E
 		return;
 	}
 }
-// Method Definition Index: 8387
+// Method Definition Index: 8482
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable_1__ctor_m60F77FB737FA88B28A2906F0A3FA011E1DCA7EF2_gshared_inline (ConfiguredValueTaskAwaitable_1_tE9BF905F982D7412586697E6B1F2D45F8232F8F3* __this, ValueTask_1_t5102E701BAD39A11A02E994DA3FECCC08BF0C0AA ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5606,7 +5606,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaitable
 		return;
 	}
 }
-// Method Definition Index: 8389
+// Method Definition Index: 8484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__ctor_mB4B44BF2669AB6ADD906DF219B26FD8CB16345EE_gshared_inline (ConfiguredValueTaskAwaiter_tB6A8D1EC5A390BFBB80AE93CD406A8D65EDA0116* __this, ValueTask_1_t5102E701BAD39A11A02E994DA3FECCC08BF0C0AA ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5622,7 +5622,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConfiguredValueTaskAwaiter__
 		return;
 	}
 }
-// Method Definition Index: 5048
+// Method Definition Index: 5108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ValueTask_1_get_IsCompleted_m7F0760C856A188C143EF45E67E0BD9EC7050FBDE_gshared_inline (ValueTask_1_t5102E701BAD39A11A02E994DA3FECCC08BF0C0AA* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5670,7 +5670,7 @@ IL_001d:
 		return (bool)((!(((uint32_t)L_9) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 5050
+// Method Definition Index: 5110
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadResult_tD16C044BDE497136BE54CE0E6A2BDB1DAD127644 ValueTask_1_get_Result_m2C75AACBE38B820EC4EBBDCA6387B5CD6B2AEA7B_gshared_inline (ValueTask_1_t5102E701BAD39A11A02E994DA3FECCC08BF0C0AA* __this, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -5721,7 +5721,7 @@ IL_0028:
 		return L_11;
 	}
 }
-// Method Definition Index: 5089
+// Method Definition Index: 5151
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Task_1_get_ResultOnSuccess_m747DDF25AF20D348F75409600C9943ED5ED92BA0_gshared_inline (Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5729,7 +5729,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Task_1_get_ResultO
 		return L_0;
 	}
 }
-// Method Definition Index: 5089
+// Method Definition Index: 5151
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueWebSocketReceiveResult_tF522CA3AD4EF7C410B08C77195408C5F82454E05 Task_1_get_ResultOnSuccess_m7D58B956BD9C07E326C9224EBDFBAC0A36E87AD7_gshared_inline (Task_1_t609852E573F3A2C6764915D4DDE70579701A22D1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5737,7 +5737,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueWebSocketReceiveResult_tF522
 		return L_0;
 	}
 }
-// Method Definition Index: 5089
+// Method Definition Index: 5151
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FlushResult_tAFD4CB255169BCE70CC802106311C6A2393A320E Task_1_get_ResultOnSuccess_m33546D75D03A993FBF48CAFD3A31EAFCEE610C4A_gshared_inline (Task_1_tB31D86779B7CCD322C7C37457181626B2C7CA5DB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5745,7 +5745,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FlushResult_tAFD4CB255169BCE70CC8
 		return L_0;
 	}
 }
-// Method Definition Index: 5089
+// Method Definition Index: 5151
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadResult_tD16C044BDE497136BE54CE0E6A2BDB1DAD127644 Task_1_get_ResultOnSuccess_m071EDDC90429862A5BDCF010BD73E912C81E807F_gshared_inline (Task_1_tEA8586AA037A5DCBF26DC92AD34434ED217FD187* __this, const RuntimeMethod* method) 
 {
 	{

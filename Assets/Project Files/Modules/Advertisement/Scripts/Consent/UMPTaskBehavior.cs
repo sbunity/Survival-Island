@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 #if MODULE_ADMOB
@@ -9,7 +10,12 @@ namespace Watermelon
 {
     public sealed class UMPTaskBehavior : MonoBehaviour, ISDKTaskBehavior, IConsentProvider
     {
-        public bool IsConsentGiven { get; private set; }
+        private const float UPDATE_TIMEOUT = 10.0f;
+
+        /// <summary>
+        /// UMP allows ad requests. It's also true when the user declined consent, so don't treat it as granted consent.
+        /// </summary>
+        public bool CanRequestAds { get; private set; }
 
         [SerializeField] bool isUMPEnabled = true;
         public bool IsUMPEnabled => isUMPEnabled;
@@ -49,6 +55,8 @@ namespace Watermelon
             private SDKInitializer initializer;
             private UMPTaskBehavior behavior;
 
+            private volatile bool isUpdateReceived;
+
             public UMPLoadingTask(SDKInitializer initializer, UMPTaskBehavior behavior) : base()
             {
                 this.initializer = initializer;
@@ -71,7 +79,7 @@ namespace Watermelon
                 {
                     LogManager.Log("[Loading]: UMP is already completed, ad can be loaded.", LogCategory.Services);
 
-                    behavior.IsConsentGiven = true;
+                    behavior.CanRequestAds = true;
 
                     CompleteTask(CompleteStatus.Completed);
 
@@ -80,8 +88,16 @@ namespace Watermelon
 
                 ConsentRequestParameters requestParameters = GetRequestParameters();
 
+                behavior.StartCoroutine(UpdateTimeoutCoroutine());
+
                 ConsentInformation.Update(requestParameters, (FormError updateError) =>
                 {
+                    // Timeout has already been reached and the game continued without waiting for UMP
+                    if (IsFinished) return;
+
+                    // UMP callbacks aren't guaranteed to run on the main thread, so don't use Unity API (e.g. StopCoroutine) here
+                    isUpdateReceived = true;
+
                     if (updateError != null)
                     {
                         Debug.LogError("[Loading]: Failed to gather consent: " + updateError.Message);
@@ -106,9 +122,15 @@ namespace Watermelon
                         {
                             LogManager.Log("[Loading]: UMP successfully completed.", LogCategory.Services);
 
-                            behavior.IsConsentGiven = true;
+                            behavior.CanRequestAds = true;
 
                             CompleteTask(CompleteStatus.Completed);
+                        }
+                        else
+                        {
+                            Debug.LogWarning("[Loading]: UMP is finished, but consent wasn't obtained.");
+
+                            CompleteTask(CompleteStatus.Failed);
                         }
                     });
 
@@ -133,6 +155,19 @@ namespace Watermelon
             }
 
 #if MODULE_ADMOB
+            private IEnumerator UpdateTimeoutCoroutine()
+            {
+                yield return new WaitForSecondsRealtime(UPDATE_TIMEOUT);
+
+                // After the update is received the consent form can be opened for as long as the player needs
+                if (!isUpdateReceived && !IsFinished)
+                {
+                    Debug.LogError("[Loading]: UMP didn't respond in time, continue without consent.");
+
+                    CompleteTask(CompleteStatus.Failed);
+                }
+            }
+
             private ConsentRequestParameters GetRequestParameters()
             {
                 ConsentRequestParameters requestParameters = new ConsentRequestParameters();

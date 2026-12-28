@@ -235,7 +235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109742
+// Method Definition Index: 110783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69EB434066021C UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mF287F6789933C53E8657F473779B43212DACAAFB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -248,6 +248,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69E
 	}
 	MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69EB434066021C V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69EB434066021C V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69EB434066021C));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)106));
@@ -266,10 +268,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69E
 		(&V_0)->___TotalTypes = 2;
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69EB434066021C L_6 = V_0;
-		return L_6;
+		V_1 = L_6;
+		goto IL_0057;
+	}
+
+IL_0057:
+	{
+		MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69EB434066021C L_7 = V_1;
+		return L_7;
 	}
 }
-// Method Definition Index: 109743
+// Method Definition Index: 110784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE17E2F881D6F7CC608C47CCCA44AC74E58AED7FA (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t24E104ACDF705EC88DF6A4B8E9A5CD9EDD85148D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -355,7 +364,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t21CF4F3CFFCD9AEA94B745A8AF69EB434066021C_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109744
+// Method Definition Index: 110785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Checkpoint_Log_mD0D64C395CC970A2041B97C1AEA2459A5E57B32D (String_t* ___0_label, const RuntimeMethod* method) 
 {
 	{
@@ -363,7 +372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Checkpoint_Log_mD0D64C395CC970A2041B97C1
 		return;
 	}
 }
-// Method Definition Index: 109745
+// Method Definition Index: 110786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Checkpoint_Log_m40871D8D1DA11C607EB42253558716A31706491F (String_t* ___0_label, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) 
 {
 	{
@@ -387,7 +396,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Checkpoint_Log_m40871D8D1DA11C607EB42253
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109746
+// Method Definition Index: 110787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogManager_Log_mB169A704597005B16580AE92FBE3FA5C30F19C1B (String_t* ___0_message, int32_t ___1_category, const RuntimeMethod* method) 
 {
 	{
@@ -395,7 +404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogManager_Log_mB169A704597005B16580AE92
 		return;
 	}
 }
-// Method Definition Index: 109747
+// Method Definition Index: 110788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogManager_LogWarning_m74B9AA83FBA81D70B4A3AE3F3482A5F496C157FF (String_t* ___0_message, int32_t ___1_category, const RuntimeMethod* method) 
 {
 	{
@@ -403,7 +412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogManager_LogWarning_m74B9AA83FBA81D70B
 		return;
 	}
 }
-// Method Definition Index: 109748
+// Method Definition Index: 110789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogManager_LogError_mFBD2791398FCD97A42DDC3C1BBB60CB02D2780B9 (String_t* ___0_message, int32_t ___1_category, const RuntimeMethod* method) 
 {
 	{

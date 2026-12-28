@@ -1277,8 +1277,8 @@ inline void List_1__ctor_m288FC21B31E219053CA47CA5FF84BF51766A9529 (List_1_tA7F0
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D NavMesh_GetSettingsByID_m43460012C35CBEDFED319636450B0E9E18DD9FF0 (int32_t ___0_agentTypeID, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshBuildSettings_get_agentTypeID_m248DC5380737E4AFF5F4004811EE164DD31CE018 (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshBuildSettings_get_agentRadius_mD3570B1F8064375B93E81829E7D67BFCDCCCD3DC (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_center_m36CF9AAC98D47E5FDB15B2C0F4F03DE0E7208EBD_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_size_m4AA7DDF48154989EA502AE9AB53BC5D1938CFE16_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_center_m36CF9AAC98D47E5FDB15B2C0F4F03DE0E7208EBD (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_size_m4AA7DDF48154989EA502AE9AB53BC5D1938CFE16 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Expand_m2A706601C441E430A6E1B8095C6007D8AC64311F_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_amount, const RuntimeMethod* method) ;
 inline void List_1_Clear_m762D4A9EF96B6211504AF7CEE8FD5AC36E71581C_inline (List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* __this, const RuntimeMethod* method)
@@ -1294,22 +1294,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04 NavMesh_AddNavMeshData_m8188DCC27586932B4243646F3982FB26EC4FDE41 (NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* ___0_navMeshData, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_rotation, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshDataInstance_set_owner_m09F05AD2057CA0058E74504143C95ED8E1AABC8D (NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04* __this, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshDataInstance_Remove_mDC57A2ABE926E61CC28E001EC9AA5A40B9CA7635 (NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_agentTypeID_mCD68CF70C2CE74AA3B741A536E135517AF21AA02_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_agentTypeID_mCD68CF70C2CE74AA3B741A536E135517AF21AA02 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB (RuntimeObject* ___0_message, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSettings_set_agentTypeID_mE091F1311BFBC749DA3BD83F66DD7E44ACF384D5 (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, int32_t ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideTileSize_m08BB2AC542B288D6D54197C4DD12EBA4C432CE86_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideTileSize_m08BB2AC542B288D6D54197C4DD12EBA4C432CE86 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSettings_set_overrideTileSize_m8451EB820C1A274972559C392C16193596A64B31 (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_tileSize_m53167900B530521137BB2EA0E531872DB8A09488_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_tileSize_m53167900B530521137BB2EA0E531872DB8A09488 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSettings_set_tileSize_mE1B92472E4DCAA121A64DC92949C872900DCC5A1 (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, int32_t ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideVoxelSize_mC509B55D5E82865B51ABA02A47C6473A1F900083_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideVoxelSize_mC509B55D5E82865B51ABA02A47C6473A1F900083 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSettings_set_overrideVoxelSize_m92AB126B5F429E7382E5F303D0C803D89B9D07A7 (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NavMeshSurface_get_voxelSize_m7B5BF3785C225F0234FE6E61FAD63E71C2AD3792_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshSurface_get_voxelSize_m7B5BF3785C225F0234FE6E61FAD63E71C2AD3792 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSettings_set_voxelSize_mDEF5908F6C7C94F5EAF879DF9F28AE0226438BCD (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, float ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NavMeshSurface_get_minRegionArea_m7183423BE73AA44D187EEE51D35075F60C68AB21_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshSurface_get_minRegionArea_m7183423BE73AA44D187EEE51D35075F60C68AB21 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSettings_set_minRegionArea_mFEB60CF0E31EDC38FE91480F0C29130313377064 (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, float ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshSurface_get_buildHeightMesh_mCB980543387739F3E827F79734EBBFC3C61FF1A1_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_buildHeightMesh_mCB980543387739F3E827F79734EBBFC3C61FF1A1 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSettings_set_buildHeightMesh_mF126A107EC00A2336BEEDB06E3F84AEADF905E1E (NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* NavMeshSurface_CollectSources_m639910D35DA3FB3F00852C9F911C70E82BC36F0F (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_Abs_m33DB514EF0C6F9D5C0AEA1AC429DC69584FE3659 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) ;
@@ -1356,7 +1356,7 @@ inline int32_t List_1_RemoveAll_m13217DB9766C37EC1F965C3946CB88EF8BAC1D3B (List_
 {
 	return ((  int32_t (*) (List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83*, Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B*, const RuntimeMethod*))List_1_RemoveAll_m1A8DE2A7640CC473609F3ADAC38FDB960520636D_gshared)(__this, ___0_match, method);
 }
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* NavMeshModifierVolume_get_activeModifiers_m2DF92F669C438B48EE8608250D2DB49C4F67913F_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* NavMeshModifierVolume_get_activeModifiers_m2DF92F669C438B48EE8608250D2DB49C4F67913F (const RuntimeMethod* method) ;
 inline Enumerator_tF085C0160EE1642083D02840F1F7DB09DC4A25D9 List_1_GetEnumerator_mE1B4096C265C8B00315A29786D099F21F7232718 (List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* __this, const RuntimeMethod* method)
 {
 	return ((  Enumerator_tF085C0160EE1642083D02840F1F7DB09DC4A25D9 (*) (List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83*, const RuntimeMethod*))List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared)(__this, method);
@@ -1372,14 +1372,14 @@ inline NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* Enumerat
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D (LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___0_mask, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GameObject_get_layer_m108902B9C89E9F837CE06B9942AA42307450FEAF (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifierVolume_AffectsAgentType_mEEDA355BCE1910351A5065844318E4309585A9D4 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, int32_t ___0_agentTypeID, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_center_m59FC246D6D84CDC8B3ED6AE006D47250C54B8986_inline (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_center_m59FC246D6D84CDC8B3ED6AE006D47250C54B8986 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_lossyScale_mFF740DA4BE1489C6882CD2F3A37B7321176E5D07 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734_inline (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSource_set_shape_mF78F14CE9B626D5279FD64B7E85D803808C14B42 (NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSource_set_transform_m7E9E224BFD798D20012492199BBD408D82AA9A00 (NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD* __this, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSource_set_size_m8BF0198CBE370CE89B9B29917E105ABA54F05762 (NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshModifierVolume_get_area_m631432C88F1C28A077778CF5D925FCC9A72D008E_inline (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshModifierVolume_get_area_m631432C88F1C28A077778CF5D925FCC9A72D008E (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildSource_set_area_m52BD5EFD88AF67F5065242DFCAEFF7AC924C2C0D (NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 inline void List_1_Add_m87952E47521DA421FAFF943934EAABDAD1E43A13_inline (List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* __this, NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD ___0_item, const RuntimeMethod* method)
 {
@@ -1428,17 +1428,17 @@ inline NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* Enumerator_get
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_AffectsAgentType_m64DD6F1B333DC3F196FA70726BC29419B7328630 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, int32_t ___0_agentTypeID, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildMarkup_set_root_m430AD3DD5F28A57488C195C85E80CBEA710F70EE (NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideArea_m46BCD4650AAB1ECD772B4D9D1ADAB0FBDD0F2E57_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideArea_m46BCD4650AAB1ECD772B4D9D1ADAB0FBDD0F2E57 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildMarkup_set_overrideArea_mFBD7DD020A6D6DA460DB1DF692AC40185FF7FA28 (NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshModifier_get_area_m1ED18AB2854F6256657BB71CD7E675E602C7808D_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshModifier_get_area_m1ED18AB2854F6256657BB71CD7E675E602C7808D (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildMarkup_set_area_m4CAB4DA0BF89093DA5D1958F561E36741A377ED1 (NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC* __this, int32_t ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_ignoreFromBuild_mDF320438480649ED981EBDFEE4E0A6B56D30DE55_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_ignoreFromBuild_mDF320438480649ED981EBDFEE4E0A6B56D30DE55 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildMarkup_set_ignoreFromBuild_mFC4CF4120B8A2A275D8578850249823C6AA0D73A (NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_applyToChildren_m288356302A448DA620653013A3C7E4A2ADB8EA09_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_applyToChildren_m288356302A448DA620653013A3C7E4A2ADB8EA09 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildMarkup_set_applyToChildren_m5222B30800362B1B3B3CC265D12B57829781D719 (NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideGenerateLinks_mEF46AA81C5C90AF161B7AFC76DDD30EABFC47A98_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideGenerateLinks_mEF46AA81C5C90AF161B7AFC76DDD30EABFC47A98 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildMarkup_set_overrideGenerateLinks_m4FAB7E7AC221EF979354B4941E65F3F55CB57DAA (NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_generateLinks_m36141E3757CE0D8E0F45A78534707E2D38D0A3D0_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_generateLinks_m36141E3757CE0D8E0F45A78534707E2D38D0A3D0 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshBuildMarkup_set_generateLinks_m9A4B621EA9193E8D7B334FC5D5A995D04D2BF580 (NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC* __this, bool ___0_value, const RuntimeMethod* method) ;
 inline void List_1_Add_m88383F473BFD4FA97E7C32A36EB37F41C1E3CCF7_inline (List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* __this, NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC ___0_item, const RuntimeMethod* method)
 {
@@ -1554,7 +1554,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107645
+// Method Definition Index: 108654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t0736467C6D00E95EFD226A1BBD59AD30D7EC2A8C UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m85BCF3A86ED7DCE200B9AF112A632B2867FE6C49 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1567,6 +1567,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t0736467C6D00E95EFD226A1BBD59A
 	}
 	MonoScriptData_t0736467C6D00E95EFD226A1BBD59AD30D7EC2A8C V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	MonoScriptData_t0736467C6D00E95EFD226A1BBD59AD30D7EC2A8C V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t0736467C6D00E95EFD226A1BBD59AD30D7EC2A8C));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)559));
@@ -1585,10 +1587,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t0736467C6D00E95EFD226A1BBD59A
 		(&V_0)->___TotalTypes = 6;
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t0736467C6D00E95EFD226A1BBD59AD30D7EC2A8C L_6 = V_0;
-		return L_6;
+		V_1 = L_6;
+		goto IL_005d;
+	}
+
+IL_005d:
+	{
+		MonoScriptData_t0736467C6D00E95EFD226A1BBD59AD30D7EC2A8C L_7 = V_1;
+		return L_7;
 	}
 }
-// Method Definition Index: 107646
+// Method Definition Index: 108655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mAC168302116DC0D05E6657980DA050466D7169D3 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t7F39D3B54A88A7B35E62A3257E241FBA0E113BE2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1682,7 +1691,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t0736467C6D00E95EFD226A1BBD59AD30D7EC2A8C_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107647
+// Method Definition Index: 108656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshLink_get_agentTypeID_m931B108630C19A4A83B10C86F2D53680ED426EEC (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1691,35 +1700,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshLink_get_agentTypeID_m931B1086
 		return L_0;
 	}
 }
-// Method Definition Index: 107648
+// Method Definition Index: 108657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_agentTypeID_m8E4701701D5BE4F0E101FBEFF24187698CEAD6E5 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:78>
 		int32_t L_0 = ___0_value;
 		int32_t L_1 = __this->___m_AgentTypeID;
-		if ((!(((uint32_t)L_0) == ((uint32_t)L_1))))
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000a;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:79>
-		return;
+		goto IL_001e;
 	}
 
-IL_000a:
+IL_0010:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:81>
-		int32_t L_2 = ___0_value;
-		__this->___m_AgentTypeID = L_2;
+		int32_t L_3 = ___0_value;
+		__this->___m_AgentTypeID = L_3;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:82>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_001e:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:83>
 		return;
 	}
 }
-// Method Definition Index: 107649
+// Method Definition Index: 108658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshLink_get_startPoint_m2EE4D00B6AC02BBDE240DA83EE9BABE67FB4D6F6 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1728,37 +1744,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 107650
+// Method Definition Index: 108659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_startPoint_mC527982A28A384CFB0AF0450AD151451C3AC9801 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:94>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = __this->___m_StartPoint;
 		bool L_2;
 		L_2 = Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline(L_0, L_1, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_000f;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:95>
-		return;
+		goto IL_0021;
 	}
 
-IL_000f:
+IL_0013:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:97>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_value;
-		__this->___m_StartPoint = L_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_value;
+		__this->___m_StartPoint = L_4;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:98>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_0021:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 107651
+// Method Definition Index: 108660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshLink_get_endPoint_mF5360146291987D129A4DCC38104157BEF603364 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1767,37 +1790,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_0;
 	}
 }
-// Method Definition Index: 107652
+// Method Definition Index: 108661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_endPoint_m1C0942B7FDB28BEA7B9DC8CC545BDFD6AD9F54BB (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:110>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = __this->___m_EndPoint;
 		bool L_2;
 		L_2 = Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline(L_0, L_1, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_000f;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:111>
-		return;
+		goto IL_0021;
 	}
 
-IL_000f:
+IL_0013:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:113>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_value;
-		__this->___m_EndPoint = L_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_value;
+		__this->___m_EndPoint = L_4;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:114>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_0021:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:115>
 		return;
 	}
 }
-// Method Definition Index: 107653
+// Method Definition Index: 108662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* NavMeshLink_get_startTransform_m6A3FAA4932509CF01DF0ABC3C851AD69B251212D (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1806,7 +1836,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		return L_0;
 	}
 }
-// Method Definition Index: 107654
+// Method Definition Index: 108663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_startTransform_mD90276B985C8700768513060813412552D880379 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1815,6 +1845,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_startTransform_mD90276B9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:125>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
@@ -1822,29 +1853,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_startTransform_mD90276B9
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, L_1, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_000f;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:126>
-		return;
+		goto IL_0021;
 	}
 
-IL_000f:
+IL_0013:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:128>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = ___0_value;
-		__this->___m_StartTransform = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StartTransform), (void*)L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___0_value;
+		__this->___m_StartTransform = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StartTransform), (void*)L_4);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:130>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_0021:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:131>
 		return;
 	}
 }
-// Method Definition Index: 107655
+// Method Definition Index: 108664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* NavMeshLink_get_endTransform_mE8A847A5A6E9305C6AD0BFAF3CBFC3CA8BD268B4 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1853,7 +1890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		return L_0;
 	}
 }
-// Method Definition Index: 107656
+// Method Definition Index: 108665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_endTransform_mEBF8B48FC76B761EAFF913CE8526546970B02B33 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1862,6 +1899,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_endTransform_mEBF8B48FC7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:141>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
@@ -1869,29 +1907,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_endTransform_mEBF8B48FC7
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_2;
 		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, L_1, NULL);
-		if (!L_2)
+		V_0 = L_2;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_000f;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:142>
-		return;
+		goto IL_0021;
 	}
 
-IL_000f:
+IL_0013:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:144>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = ___0_value;
-		__this->___m_EndTransform = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_EndTransform), (void*)L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___0_value;
+		__this->___m_EndTransform = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_EndTransform), (void*)L_4);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:146>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_0021:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:147>
 		return;
 	}
 }
-// Method Definition Index: 107657
+// Method Definition Index: 108666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshLink_get_width_m4E524B02B98AE513211596A32321998EADF9B2D0 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1900,61 +1944,77 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshLink_get_width_m4E524B02B98AE513
 		return L_0;
 	}
 }
-// Method Definition Index: 107658
+// Method Definition Index: 108667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_width_m544D082BD22023B931A00995ECA7BC20FA56E2AE (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, float ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:157>
 		float L_0 = __this->___m_Width;
 		bool L_1;
 		L_1 = Single_Equals_m97C79E2B80F39214DB3F7E714FF2BCA45A0A8BF9((&___0_value), L_0, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0010;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:158>
-		return;
+		goto IL_0022;
 	}
 
-IL_0010:
+IL_0014:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:160>
-		float L_2 = ___0_value;
-		__this->___m_Width = L_2;
+		float L_3 = ___0_value;
+		__this->___m_Width = L_3;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:161>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_0022:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:162>
 		return;
 	}
 }
-// Method Definition Index: 107659
+// Method Definition Index: 108668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshLink_get_costModifier_mB69374D7228461B035C96DDB72DB61341A074CB6 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
+	float G_B3_0 = 0.0f;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:170>
 		bool L_0 = __this->___m_IsOverridingCost;
 		if (L_0)
 		{
-			goto IL_0010;
+			goto IL_0011;
 		}
 	}
 	{
 		float L_1 = __this->___m_CostModifier;
-		return ((-L_1));
+		G_B3_0 = ((-L_1));
+		goto IL_0017;
 	}
 
-IL_0010:
+IL_0011:
 	{
 		float L_2 = __this->___m_CostModifier;
-		return L_2;
+		G_B3_0 = L_2;
+	}
+
+IL_0017:
+	{
+		return G_B3_0;
 	}
 }
-// Method Definition Index: 107660
+// Method Definition Index: 108669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_costModifier_mAEF9A6909F707B84456CF9BCCF4B57065E4BE889 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:173>
 		float L_0 = ___0_value;
@@ -1966,39 +2026,56 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_costModifier_mAEF9A6909F
 		L_2 = Single_Equals_m97C79E2B80F39214DB3F7E714FF2BCA45A0A8BF9((&___0_value), L_1, NULL);
 		if (!L_2)
 		{
-			goto IL_0025;
+			goto IL_0027;
 		}
 	}
 	{
 		bool L_3 = V_0;
 		bool L_4 = __this->___m_IsOverridingCost;
-		if ((!(((uint32_t)L_3) == ((uint32_t)L_4))))
+		G_B3_0 = ((((int32_t)L_3) == ((int32_t)L_4))? 1 : 0);
+		goto IL_0028;
+	}
+
+IL_0027:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0028:
+	{
+		V_1 = (bool)G_B3_0;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0025;
+			goto IL_002e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:175>
-		return;
+		goto IL_0048;
 	}
 
-IL_0025:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:177>
-		bool L_5 = V_0;
-		__this->___m_IsOverridingCost = L_5;
+		bool L_6 = V_0;
+		__this->___m_IsOverridingCost = L_6;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:178>
-		float L_6 = ___0_value;
-		float L_7;
-		L_7 = fabsf(L_6);
-		__this->___m_CostModifier = L_7;
+		float L_7 = ___0_value;
+		float L_8;
+		L_8 = fabsf(L_7);
+		__this->___m_CostModifier = L_8;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:179>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_0048:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:180>
 		return;
 	}
 }
-// Method Definition Index: 107661
+// Method Definition Index: 108670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_bidirectional_mFAE90A482A22D7C931FED296B530BDE1579566ED (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2007,35 +2084,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_bidirectional_mFAE90A482
 		return L_0;
 	}
 }
-// Method Definition Index: 107662
+// Method Definition Index: 108671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_bidirectional_mB12772692DE88C7C58E2F5B15E424108CE09BFE0 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, bool ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:190>
 		bool L_0 = ___0_value;
 		bool L_1 = __this->___m_Bidirectional;
-		if ((!(((uint32_t)L_0) == ((uint32_t)L_1))))
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000a;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:191>
-		return;
+		goto IL_001e;
 	}
 
-IL_000a:
+IL_0010:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:193>
-		bool L_2 = ___0_value;
-		__this->___m_Bidirectional = L_2;
+		bool L_3 = ___0_value;
+		__this->___m_Bidirectional = L_3;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:194>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_001e:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:195>
 		return;
 	}
 }
-// Method Definition Index: 107663
+// Method Definition Index: 108672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_autoUpdate_mADE7B76137121FD71127BE3C57245F3E87300652 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2044,7 +2128,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_autoUpdate_mADE7B7613712
 		return L_0;
 	}
 }
-// Method Definition Index: 107664
+// Method Definition Index: 108673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_autoUpdate_m655F6783E19146DF5071ED3FAB1F83818BA03424 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2053,49 +2137,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_autoUpdate_m655F6783E191
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:205>
 		bool L_0 = ___0_value;
 		bool L_1 = __this->___m_AutoUpdatePosition;
-		if ((!(((uint32_t)L_0) == ((uint32_t)L_1))))
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000a;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:206>
-		return;
+		goto IL_0031;
 	}
 
-IL_000a:
+IL_0010:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:208>
-		bool L_2 = ___0_value;
-		__this->___m_AutoUpdatePosition = L_2;
+		bool L_3 = ___0_value;
+		__this->___m_AutoUpdatePosition = L_3;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:210>
-		bool L_3 = __this->___m_AutoUpdatePosition;
-		if (!L_3)
+		bool L_4 = __this->___m_AutoUpdatePosition;
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_0020;
+			goto IL_002a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:211>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
 		NavMeshLink_AddTracking_m604F087E2D44AD4F9084E9E4BF585698E2D510CF(__this, NULL);
-		return;
+		goto IL_0031;
 	}
 
-IL_0020:
+IL_002a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:213>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
 		NavMeshLink_RemoveTracking_m6EC34EB3B5A40D7DF53330537B5270BCCD9946D3(__this, NULL);
+	}
+
+IL_0031:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:214>
 		return;
 	}
 }
-// Method Definition Index: 107665
+// Method Definition Index: 108674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshLink_get_area_m526EAB281D34E216E55A246A6C78A2648AB264D7 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2104,35 +2198,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshLink_get_area_m526EAB281D34E21
 		return L_0;
 	}
 }
-// Method Definition Index: 107666
+// Method Definition Index: 108675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_area_m8F34FE9539891AB2F904C421E70775B7A92FC7D5 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:223>
 		int32_t L_0 = ___0_value;
 		int32_t L_1 = __this->___m_Area;
-		if ((!(((uint32_t)L_0) == ((uint32_t)L_1))))
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)L_1))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000a;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:224>
-		return;
+		goto IL_001e;
 	}
 
-IL_000a:
+IL_0010:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:226>
-		int32_t L_2 = ___0_value;
-		__this->___m_Area = L_2;
+		int32_t L_3 = ___0_value;
+		__this->___m_Area = L_3;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:227>
 		NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(__this, NULL);
+	}
+
+IL_001e:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:228>
 		return;
 	}
 }
-// Method Definition Index: 107667
+// Method Definition Index: 108676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_activated_m4F079869F4BEA7EC2B02894CB889293FB93B1D2D (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2141,7 +2242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_activated_m4F079869F4BEA
 		return L_0;
 	}
 }
-// Method Definition Index: 107668
+// Method Definition Index: 108677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_activated_m5580258C54C08A2CFA3A43EEAEC92485CDFFB540 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -2156,7 +2257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_activated_m5580258C54C08
 		return;
 	}
 }
-// Method Definition Index: 107669
+// Method Definition Index: 108678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_occupied_mF558AB8DA52A3D67559B6B99086DCFC20302469B (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2167,7 +2268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_occupied_mF558AB8DA52A3D
 		return L_1;
 	}
 }
-// Method Definition Index: 107670
+// Method Definition Index: 108679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_ClearTrackedList_m3CE3DAF4D33E83641D1CCC36CCCBA585F1F4795F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2187,7 +2288,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_ClearTrackedList_m3CE3DAF4D3
 		return;
 	}
 }
-// Method Definition Index: 107671
+// Method Definition Index: 108680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpgradeSerializedVersion_m4968AA30D7CE705C57B2D7F2433CA78B5708291E (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2196,38 +2297,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpgradeSerializedVersion_m49
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:272>
 		uint8_t L_0 = __this->___m_SerializedVersion;
-		if ((((int32_t)L_0) >= ((int32_t)1)))
+		V_0 = (bool)((((int32_t)L_0) < ((int32_t)1))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0075;
+			goto IL_0080;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:278>
 		__this->___m_SerializedVersion = (uint8_t)1;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:279>
-		float L_1 = __this->___m_CostModifier;
-		__this->___m_IsOverridingCost = (bool)((((int32_t)((!(((float)L_1) >= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:280>
 		float L_2 = __this->___m_CostModifier;
-		float L_3;
-		L_3 = fabsf(L_2);
-		__this->___m_CostModifier = L_3;
+		__this->___m_IsOverridingCost = (bool)((((int32_t)((!(((float)L_2) >= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:280>
+		float L_3 = __this->___m_CostModifier;
+		float L_4;
+		L_4 = fabsf(L_3);
+		__this->___m_CostModifier = L_4;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:282>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___m_StartTransform;
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
-		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
-		NullCheck(L_5);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_5, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___m_StartTransform;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_6);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_6, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_7;
-		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, L_6, NULL);
-		if (!L_7)
+		bool L_8;
+		L_8 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, L_7, NULL);
+		V_1 = L_8;
+		bool L_9 = V_1;
+		if (!L_9)
 		{
-			goto IL_0056;
+			goto IL_005e;
 		}
 	}
 	{
@@ -2236,21 +2344,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpgradeSerializedVersion_m49
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_StartTransform), (void*)(Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL);
 	}
 
-IL_0056:
+IL_005e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:285>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = __this->___m_EndTransform;
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
-		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
-		NullCheck(L_9);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
-		L_10 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_9, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___m_EndTransform;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11;
+		L_11 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_11);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_11, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_11;
-		L_11 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_8, L_10, NULL);
-		if (!L_11)
+		bool L_13;
+		L_13 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_10, L_12, NULL);
+		V_2 = L_13;
+		bool L_14 = V_2;
+		if (!L_14)
 		{
-			goto IL_0075;
+			goto IL_007f;
 		}
 	}
 	{
@@ -2259,13 +2369,17 @@ IL_0056:
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_EndTransform), (void*)(Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL);
 	}
 
-IL_0075:
+IL_007f:
+	{
+	}
+
+IL_0080:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:288>
 		return;
 	}
 }
-// Method Definition Index: 107672
+// Method Definition Index: 108681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_Awake_mD1D9D291A1180690F2743F17846D146E01EEF62D (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2275,7 +2389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_Awake_mD1D9D291A1180690F2743
 		return;
 	}
 }
-// Method Definition Index: 107673
+// Method Definition Index: 108682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnEnable_m7EA27E0F75EDB583EBF264271CFE06104B3DAB6B (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2284,6 +2398,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnEnable_m7EA27E0F75EDB583EB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:301>
 		NavMeshLink_AddLink_m91B610EE15222EE6BDDF05A8C3766B53F681FDFF(__this, NULL);
@@ -2291,16 +2407,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnEnable_m7EA27E0F75EDB583EB
 		bool L_0 = __this->___m_AutoUpdatePosition;
 		if (!L_0)
 		{
-			goto IL_0021;
+			goto IL_001d;
 		}
 	}
 	{
 		NavMeshLinkInstance_t1D07C79CE26BF344078E6D4175353C2AC2DB6B49 L_1 = __this->___m_LinkInstance;
 		bool L_2;
 		L_2 = NavMesh_IsLinkValid_m1864822538FA48DCCDB399EC53A78631C174E0C3(L_1, NULL);
-		if (!L_2)
+		G_B3_0 = ((int32_t)(L_2));
+		goto IL_001e;
+	}
+
+IL_001d:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001e:
+	{
+		V_0 = (bool)G_B3_0;
+		bool L_3 = V_0;
+		if (!L_3)
 		{
-			goto IL_0021;
+			goto IL_0029;
 		}
 	}
 	{
@@ -2309,13 +2438,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnEnable_m7EA27E0F75EDB583EB
 		NavMeshLink_AddTracking_m604F087E2D44AD4F9084E9E4BF585698E2D510CF(__this, NULL);
 	}
 
-IL_0021:
+IL_0029:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:304>
 		return;
 	}
 }
-// Method Definition Index: 107674
+// Method Definition Index: 108683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnDisable_mAA7D72A71D0EEA2969C49732B3A642841211ED02 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2335,35 +2464,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnDisable_mAA7D72A71D0EEA296
 		return;
 	}
 }
-// Method Definition Index: 107675
+// Method Definition Index: 108684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:315>
 		bool L_0;
 		L_0 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(__this, NULL);
-		if (L_0)
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0009;
+			goto IL_0010;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:316>
-		return;
+		goto IL_0023;
 	}
 
-IL_0009:
+IL_0010:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:318>
-		NavMeshLinkInstance_t1D07C79CE26BF344078E6D4175353C2AC2DB6B49 L_1 = __this->___m_LinkInstance;
-		NavMesh_RemoveLink_m4AD6F76D113D4A1E076EF85A9A21C31DBC780208(L_1, NULL);
+		NavMeshLinkInstance_t1D07C79CE26BF344078E6D4175353C2AC2DB6B49 L_2 = __this->___m_LinkInstance;
+		NavMesh_RemoveLink_m4AD6F76D113D4A1E076EF85A9A21C31DBC780208(L_2, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:319>
 		NavMeshLink_AddLink_m91B610EE15222EE6BDDF05A8C3766B53F681FDFF(__this, NULL);
+	}
+
+IL_0023:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:320>
 		return;
 	}
 }
-// Method Definition Index: 107676
+// Method Definition Index: 108685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_AddTracking_m604F087E2D44AD4F9084E9E4BF585698E2D510CF (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* ___0_link, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2377,6 +2513,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_AddTracking_m604F087E2D44AD4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:331>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
@@ -2384,39 +2521,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_AddTracking_m604F087E2D44AD4
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = List_1_get_Count_m74CECDE9B2A46DC3536ED5072AE827BBD33A50C2_inline(L_0, List_1_get_Count_m74CECDE9B2A46DC3536ED5072AE827BBD33A50C2_RuntimeMethod_var);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_002c;
+			goto IL_0032;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:332>
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_2 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_3 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
-		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_3, NULL, (intptr_t)((void*)NavMeshLink_UpdateTrackedInstances_mE7567763E3A293C62EBFDD47AFB5ECB9B44AFAFF_RuntimeMethod_var), NULL);
-		Delegate_t* L_4;
-		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
-		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_4, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_4, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_3 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_4 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
+		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_4, NULL, (intptr_t)((void*)NavMeshLink_UpdateTrackedInstances_mE7567763E3A293C62EBFDD47AFB5ECB9B44AFAFF_RuntimeMethod_var), NULL);
+		Delegate_t* L_5;
+		L_5 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_3, L_4, NULL);
+		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_5, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_5, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
 	}
 
-IL_002c:
+IL_0032:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:334>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
-		List_1_t6CC2D3DFD4F1E68645A35B448FBED3A91B04A0C6* L_5 = ((NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var))->___s_Tracked;
-		NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* L_6 = ___0_link;
-		NullCheck(L_5);
-		List_1_Add_mC2795E500D38735E59B9D24ABB5418A26666C8E9_inline(L_5, L_6, List_1_Add_mC2795E500D38735E59B9D24ABB5418A26666C8E9_RuntimeMethod_var);
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:336>
+		List_1_t6CC2D3DFD4F1E68645A35B448FBED3A91B04A0C6* L_6 = ((NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var))->___s_Tracked;
 		NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* L_7 = ___0_link;
-		NullCheck(L_7);
-		NavMeshLink_RecordEndpointTransforms_mFC6D7A3A306DF53A6CAF1E5F8D24E30589F170D1(L_7, NULL);
+		NullCheck(L_6);
+		List_1_Add_mC2795E500D38735E59B9D24ABB5418A26666C8E9_inline(L_6, L_7, List_1_Add_mC2795E500D38735E59B9D24ABB5418A26666C8E9_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:336>
+		NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* L_8 = ___0_link;
+		NullCheck(L_8);
+		NavMeshLink_RecordEndpointTransforms_mFC6D7A3A306DF53A6CAF1E5F8D24E30589F170D1(L_8, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:337>
 		return;
 	}
 }
-// Method Definition Index: 107677
+// Method Definition Index: 108686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_RemoveTracking_m6EC34EB3B5A40D7DF53330537B5270BCCD9946D3 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* ___0_link, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2430,6 +2569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_RemoveTracking_m6EC34EB3B5A4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:341>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
@@ -2443,29 +2583,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_RemoveTracking_m6EC34EB3B5A4
 		NullCheck(L_3);
 		int32_t L_4;
 		L_4 = List_1_get_Count_m74CECDE9B2A46DC3536ED5072AE827BBD33A50C2_inline(L_3, List_1_get_Count_m74CECDE9B2A46DC3536ED5072AE827BBD33A50C2_RuntimeMethod_var);
-		if (L_4)
+		V_0 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_0;
+		if (!L_5)
 		{
-			goto IL_0038;
+			goto IL_003e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:344>
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_5 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_6 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
-		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_6, NULL, (intptr_t)((void*)NavMeshLink_UpdateTrackedInstances_mE7567763E3A293C62EBFDD47AFB5ECB9B44AFAFF_RuntimeMethod_var), NULL);
-		Delegate_t* L_7;
-		L_7 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_5, L_6, NULL);
-		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_7, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_7, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_6 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_7 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
+		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_7, NULL, (intptr_t)((void*)NavMeshLink_UpdateTrackedInstances_mE7567763E3A293C62EBFDD47AFB5ECB9B44AFAFF_RuntimeMethod_var), NULL);
+		Delegate_t* L_8;
+		L_8 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_6, L_7, NULL);
+		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_8, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_8, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
 	}
 
-IL_0038:
+IL_003e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:345>
 		return;
 	}
 }
-// Method Definition Index: 107678
+// Method Definition Index: 108687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_GetWorldPositions_m5B26FB0926B1F2EB19A66EFE3FAFB8DE982A7404 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_worldStartPosition, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_worldEndPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2507,24 +2649,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_GetWorldPositions_m5B26FB092
 		bool L_5 = V_1;
 		if (((int32_t)((int32_t)L_4|(int32_t)L_5)))
 		{
-			goto IL_0026;
+			goto IL_0027;
 		}
 	}
 	{
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_6;
 		L_6 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
 		G_B3_0 = L_6;
-		goto IL_002c;
+		goto IL_002d;
 	}
 
-IL_0026:
+IL_0027:
 	{
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_7;
 		L_7 = NavMeshLink_LocalToWorldUnscaled_mB2C82BAF9B770F738440CF3BF7DF80D6F13AD4BD(__this, NULL);
 		G_B3_0 = L_7;
 	}
 
-IL_002c:
+IL_002d:
 	{
 		V_2 = G_B3_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:358>
@@ -2533,7 +2675,7 @@ IL_002c:
 		if (L_9)
 		{
 			G_B5_0 = L_8;
-			goto IL_003e;
+			goto IL_003f;
 		}
 		G_B4_0 = L_8;
 	}
@@ -2544,10 +2686,10 @@ IL_002c:
 		L_11 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_10, NULL);
 		G_B6_0 = L_11;
 		G_B6_1 = G_B4_0;
-		goto IL_004b;
+		goto IL_004c;
 	}
 
-IL_003e:
+IL_003f:
 	{
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = __this->___m_StartPoint;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
@@ -2556,7 +2698,7 @@ IL_003e:
 		G_B6_1 = G_B5_0;
 	}
 
-IL_004b:
+IL_004c:
 	{
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)G_B6_1 = G_B6_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:359>
@@ -2565,7 +2707,7 @@ IL_004b:
 		if (L_15)
 		{
 			G_B8_0 = L_14;
-			goto IL_0061;
+			goto IL_0062;
 		}
 		G_B7_0 = L_14;
 	}
@@ -2576,10 +2718,10 @@ IL_004b:
 		L_17 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_16, NULL);
 		G_B9_0 = L_17;
 		G_B9_1 = G_B7_0;
-		goto IL_006e;
+		goto IL_006f;
 	}
 
-IL_0061:
+IL_0062:
 	{
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = __this->___m_EndPoint;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
@@ -2588,14 +2730,14 @@ IL_0061:
 		G_B9_1 = G_B8_0;
 	}
 
-IL_006e:
+IL_006f:
 	{
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)G_B9_1 = G_B9_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:360>
 		return;
 	}
 }
-// Method Definition Index: 107679
+// Method Definition Index: 108688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_GetLocalPositions_m50B3168A200CD242EB0ADB80ABD7B7EF7F3B29D5 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_localStartPosition, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_localEndPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2639,7 +2781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_GetLocalPositions_m50B3168A2
 		bool L_5 = V_1;
 		if (((int32_t)((int32_t)L_4&(int32_t)L_5)))
 		{
-			goto IL_002f;
+			goto IL_0030;
 		}
 	}
 	{
@@ -2649,17 +2791,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_GetLocalPositions_m50B3168A2
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_7;
 		L_7 = Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline((&V_3), NULL);
 		G_B3_0 = L_7;
-		goto IL_0034;
+		goto IL_0035;
 	}
 
-IL_002f:
+IL_0030:
 	{
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_8;
 		L_8 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
 		G_B3_0 = L_8;
 	}
 
-IL_0034:
+IL_0035:
 	{
 		V_2 = G_B3_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:373>
@@ -2668,7 +2810,7 @@ IL_0034:
 		if (L_10)
 		{
 			G_B5_0 = L_9;
-			goto IL_004d;
+			goto IL_004e;
 		}
 		G_B4_0 = L_9;
 	}
@@ -2681,17 +2823,17 @@ IL_0034:
 		L_13 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_2), L_12, NULL);
 		G_B6_0 = L_13;
 		G_B6_1 = G_B4_0;
-		goto IL_0053;
+		goto IL_0054;
 	}
 
-IL_004d:
+IL_004e:
 	{
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = __this->___m_StartPoint;
 		G_B6_0 = L_14;
 		G_B6_1 = G_B5_0;
 	}
 
-IL_0053:
+IL_0054:
 	{
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)G_B6_1 = G_B6_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:374>
@@ -2700,7 +2842,7 @@ IL_0053:
 		if (L_16)
 		{
 			G_B8_0 = L_15;
-			goto IL_0070;
+			goto IL_0071;
 		}
 		G_B7_0 = L_15;
 	}
@@ -2713,24 +2855,24 @@ IL_0053:
 		L_19 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_2), L_18, NULL);
 		G_B9_0 = L_19;
 		G_B9_1 = G_B7_0;
-		goto IL_0076;
+		goto IL_0077;
 	}
 
-IL_0070:
+IL_0071:
 	{
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = __this->___m_EndPoint;
 		G_B9_0 = L_20;
 		G_B9_1 = G_B8_0;
 	}
 
-IL_0076:
+IL_0077:
 	{
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)G_B9_1 = G_B9_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:375>
 		return;
 	}
 }
-// Method Definition Index: 107680
+// Method Definition Index: 108689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_AddLink_m91B610EE15222EE6BDDF05A8C3766B53F681FDFF (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -2741,6 +2883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_AddLink_m91B610EE15222EE6BDD
 	memset((&V_2), 0, sizeof(V_2));
 	NavMeshLinkData_tCD8AFA57392E548E3798FC92F93657B321B11830 V_3;
 	memset((&V_3), 0, sizeof(V_3));
+	bool V_4 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:386>
 		NavMeshLink_GetLocalPositions_m50B3168A200CD242EB0ADB80ABD7B7EF7F3B29D5(__this, (&V_0), (&V_1), NULL);
@@ -2791,48 +2934,50 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_AddLink_m91B610EE15222EE6BDD
 		NavMeshLinkInstance_t1D07C79CE26BF344078E6D4175353C2AC2DB6B49 L_14 = __this->___m_LinkInstance;
 		bool L_15;
 		L_15 = NavMesh_IsLinkValid_m1864822538FA48DCCDB399EC53A78631C174E0C3(L_14, NULL);
-		if (!L_15)
+		V_4 = L_15;
+		bool L_16 = V_4;
+		if (!L_16)
 		{
-			goto IL_00b1;
+			goto IL_00c2;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:400>
-		NavMeshLinkInstance_t1D07C79CE26BF344078E6D4175353C2AC2DB6B49 L_16 = __this->___m_LinkInstance;
-		NavMesh_SetLinkOwner_m6D40444490AD35B270E9B54F04154CDC5CA844BC(L_16, __this, NULL);
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:401>
 		NavMeshLinkInstance_t1D07C79CE26BF344078E6D4175353C2AC2DB6B49 L_17 = __this->___m_LinkInstance;
-		bool L_18 = __this->___m_Activated;
-		NavMesh_SetLinkActive_m223FC4225EBC84A504BF68DEB0BF36688F2E6F63(L_17, L_18, NULL);
+		NavMesh_SetLinkOwner_m6D40444490AD35B270E9B54F04154CDC5CA844BC(L_17, __this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:401>
+		NavMeshLinkInstance_t1D07C79CE26BF344078E6D4175353C2AC2DB6B49 L_18 = __this->___m_LinkInstance;
+		bool L_19 = __this->___m_Activated;
+		NavMesh_SetLinkActive_m223FC4225EBC84A504BF68DEB0BF36688F2E6F63(L_18, L_19, NULL);
 	}
 
-IL_00b1:
+IL_00c2:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:404>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
-		L_19 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_19);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
-		L_20 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_19, NULL);
-		__this->___m_LastPosition = L_20;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20;
+		L_20 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_20);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_20, NULL);
+		__this->___m_LastPosition = L_21;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:405>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
-		L_21 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_21);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_22;
-		L_22 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_21, NULL);
-		__this->___m_LastRotation = L_22;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22;
+		L_22 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_22);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_23;
+		L_23 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_22, NULL);
+		__this->___m_LastRotation = L_23;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:409>
 		NavMeshLink_RecordEndpointTransforms_mFC6D7A3A306DF53A6CAF1E5F8D24E30589F170D1(__this, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:411>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_23 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_LastStartWorldPosition);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_24 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_LastEndWorldPosition);
-		NavMeshLink_GetWorldPositions_m5B26FB0926B1F2EB19A66EFE3FAFB8DE982A7404(__this, L_23, L_24, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_24 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_LastStartWorldPosition);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_25 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_LastEndWorldPosition);
+		NavMeshLink_GetWorldPositions_m5B26FB0926B1F2EB19A66EFE3FAFB8DE982A7404(__this, L_24, L_25, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:412>
 		return;
 	}
 }
-// Method Definition Index: 107681
+// Method Definition Index: 108690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_RecordEndpointTransforms_mFC6D7A3A306DF53A6CAF1E5F8D24E30589F170D1 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2857,7 +3002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_RecordEndpointTransforms_mFC
 		return;
 	}
 }
-// Method Definition Index: 107682
+// Method Definition Index: 108691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_HaveTransformsChanged_mA48E6CF298B51228E875E59E12D3AAE1129A70DF (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2870,12 +3015,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_HaveTransformsChanged_mA48E6
 	bool V_1 = false;
 	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_2;
 	memset((&V_2), 0, sizeof(V_2));
-	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 G_B9_0;
-	memset((&G_B9_0), 0, sizeof(G_B9_0));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B12_0;
-	memset((&G_B12_0), 0, sizeof(G_B12_0));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B17_0;
-	memset((&G_B17_0), 0, sizeof(G_B17_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	bool V_5 = false;
+	bool V_6 = false;
+	bool V_7 = false;
+	int32_t G_B6_0 = 0;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 G_B11_0;
+	memset((&G_B11_0), 0, sizeof(G_B11_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B14_0;
+	memset((&G_B14_0), 0, sizeof(G_B14_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B19_0;
+	memset((&G_B19_0), 0, sizeof(G_B19_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:422>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_StartTransform;
@@ -2895,21 +3048,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_HaveTransformsChanged_mA48E6
 		bool L_5 = V_1;
 		if (!((int32_t)((int32_t)L_4&(int32_t)L_5)))
 		{
-			goto IL_0061;
+			goto IL_0060;
 		}
 	}
 	{
 		bool L_6 = __this->___m_StartTransformWasEmpty;
 		if (!L_6)
 		{
-			goto IL_0061;
+			goto IL_0060;
 		}
 	}
 	{
 		bool L_7 = __this->___m_EndTransformWasEmpty;
 		if (!L_7)
 		{
-			goto IL_0061;
+			goto IL_0060;
 		}
 	}
 	{
@@ -2923,7 +3076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_HaveTransformsChanged_mA48E6
 		L_11 = Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline(L_9, L_10, NULL);
 		if (!L_11)
 		{
-			goto IL_0061;
+			goto IL_0060;
 		}
 	}
 	{
@@ -2935,121 +3088,152 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_HaveTransformsChanged_mA48E6
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14 = __this->___m_LastRotation;
 		bool L_15;
 		L_15 = Quaternion_op_Equality_mE6F6B56FCED8478552BE02BBAF18C70B969217F9_inline(L_13, L_14, NULL);
-		if (!L_15)
-		{
-			goto IL_0061;
-		}
+		G_B6_0 = ((int32_t)(L_15));
+		goto IL_0061;
 	}
+
+IL_0060:
 	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:428>
-		return (bool)0;
+		G_B6_0 = 0;
 	}
 
 IL_0061:
 	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:430>
-		bool L_16 = V_0;
-		bool L_17 = V_1;
-		if (((int32_t)((int32_t)L_16|(int32_t)L_17)))
+		V_5 = (bool)G_B6_0;
+		bool L_16 = V_5;
+		if (!L_16)
 		{
-			goto IL_006d;
+			goto IL_006c;
 		}
 	}
 	{
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_18;
-		L_18 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
-		G_B9_0 = L_18;
-		goto IL_0073;
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:428>
+		V_6 = (bool)0;
+		goto IL_00e4;
 	}
 
-IL_006d:
+IL_006c:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:430>
+		bool L_17 = V_0;
+		bool L_18 = V_1;
+		if (((int32_t)((int32_t)L_17|(int32_t)L_18)))
+		{
+			goto IL_0078;
+		}
+	}
 	{
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_19;
-		L_19 = NavMeshLink_LocalToWorldUnscaled_mB2C82BAF9B770F738440CF3BF7DF80D6F13AD4BD(__this, NULL);
-		G_B9_0 = L_19;
+		L_19 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
+		G_B11_0 = L_19;
+		goto IL_007e;
 	}
 
-IL_0073:
+IL_0078:
 	{
-		V_2 = G_B9_0;
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_20;
+		L_20 = NavMeshLink_LocalToWorldUnscaled_mB2C82BAF9B770F738440CF3BF7DF80D6F13AD4BD(__this, NULL);
+		G_B11_0 = L_20;
+	}
+
+IL_007e:
+	{
+		V_2 = G_B11_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:432>
-		bool L_20 = V_0;
-		if (L_20)
+		bool L_21 = V_0;
+		if (L_21)
 		{
-			goto IL_0084;
+			goto IL_008f;
 		}
 	}
 	{
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21 = __this->___m_StartTransform;
-		NullCheck(L_21);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
-		L_22 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_21, NULL);
-		G_B12_0 = L_22;
-		goto IL_0091;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22 = __this->___m_StartTransform;
+		NullCheck(L_22);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_22, NULL);
+		G_B14_0 = L_23;
+		goto IL_009c;
 	}
 
-IL_0084:
+IL_008f:
 	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = __this->___m_StartPoint;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
-		L_24 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_2), L_23, NULL);
-		G_B12_0 = L_24;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = __this->___m_StartPoint;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
+		L_25 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_2), L_24, NULL);
+		G_B14_0 = L_25;
 	}
 
-IL_0091:
+IL_009c:
 	{
+		V_3 = G_B14_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:433>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = __this->___m_LastStartWorldPosition;
-		bool L_26;
-		L_26 = Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline(G_B12_0, L_25, NULL);
-		if (!L_26)
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27 = __this->___m_LastStartWorldPosition;
+		bool L_28;
+		L_28 = Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline(L_26, L_27, NULL);
+		V_7 = L_28;
+		bool L_29 = V_7;
+		if (!L_29)
 		{
-			goto IL_00a0;
+			goto IL_00b4;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:434>
-		return (bool)1;
+		V_6 = (bool)1;
+		goto IL_00e4;
 	}
 
-IL_00a0:
+IL_00b4:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:436>
-		bool L_27 = V_1;
-		if (L_27)
+		bool L_30 = V_1;
+		if (L_30)
 		{
-			goto IL_00b0;
+			goto IL_00c4;
 		}
 	}
 	{
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_28 = __this->___m_EndTransform;
-		NullCheck(L_28);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
-		L_29 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_28, NULL);
-		G_B17_0 = L_29;
-		goto IL_00bd;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31 = __this->___m_EndTransform;
+		NullCheck(L_31);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32;
+		L_32 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_31, NULL);
+		G_B19_0 = L_32;
+		goto IL_00d1;
 	}
 
-IL_00b0:
+IL_00c4:
 	{
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30 = __this->___m_EndPoint;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
-		L_31 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_2), L_30, NULL);
-		G_B17_0 = L_31;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = __this->___m_EndPoint;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+		L_34 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_2), L_33, NULL);
+		G_B19_0 = L_34;
 	}
 
-IL_00bd:
+IL_00d1:
 	{
+		V_4 = G_B19_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:437>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = __this->___m_LastEndWorldPosition;
-		bool L_33;
-		L_33 = Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline(G_B17_0, L_32, NULL);
-		return L_33;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = __this->___m_LastEndWorldPosition;
+		bool L_37;
+		L_37 = Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline(L_35, L_36, NULL);
+		V_6 = L_37;
+		goto IL_00e4;
+	}
+
+IL_00e4:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:438>
+		bool L_38 = V_6;
+		return L_38;
 	}
 }
-// Method Definition Index: 107683
+// Method Definition Index: 108692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 NavMeshLink_LocalToWorldUnscaled_mB2C82BAF9B770F738440CF3BF7DF80D6F13AD4BD (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:442>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
@@ -3066,10 +3250,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2
 		L_4 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_5;
 		L_5 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_1, L_3, L_4, NULL);
-		return L_5;
+		V_0 = L_5;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:443>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_6 = V_0;
+		return L_6;
 	}
 }
-// Method Definition Index: 107684
+// Method Definition Index: 108693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnDidApplyAnimationProperties_m99B28A03B409665DB94544B04CFB30205356E265 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3079,7 +3271,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_OnDidApplyAnimationPropertie
 		return;
 	}
 }
-// Method Definition Index: 107685
+// Method Definition Index: 108694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpdateTrackedInstances_mE7567763E3A293C62EBFDD47AFB5ECB9B44AFAFF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3095,6 +3287,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpdateTrackedInstances_mE756
 	Enumerator_tFC45D5DE5C5694E3AA1E3D7E6D0B6BD02E9B4A24 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* V_1 = NULL;
+	bool V_2 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:452>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269_il2cpp_TypeInfo_var);
@@ -3108,7 +3301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpdateTrackedInstances_mE756
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0034:
+FINALLY_003c:
 			{
 				Enumerator_Dispose_m388A886E769B300E68DC196256303EDF8D793C1A((&V_0), Enumerator_Dispose_m388A886E769B300E68DC196256303EDF8D793C1A_RuntimeMethod_var);
 				return;
@@ -3117,10 +3310,10 @@ FINALLY_0034:
 		try
 		{
 			{
-				goto IL_0029_1;
+				goto IL_0031_1;
 			}
 
-IL_000d_1:
+IL_000f_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:452>
 				NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* L_2;
@@ -3131,38 +3324,40 @@ IL_000d_1:
 				NullCheck(L_3);
 				bool L_4;
 				L_4 = NavMeshLink_HaveTransformsChanged_mA48E6CF298B51228E875E59E12D3AAE1129A70DF(L_3, NULL);
-				if (!L_4)
+				V_2 = L_4;
+				bool L_5 = V_2;
+				if (!L_5)
 				{
-					goto IL_0023_1;
+					goto IL_0029_1;
 				}
 			}
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:455>
-				NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* L_5 = V_1;
-				NullCheck(L_5);
-				NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(L_5, NULL);
-			}
-
-IL_0023_1:
-			{
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:457>
 				NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* L_6 = V_1;
 				NullCheck(L_6);
-				NavMeshLink_RecordEndpointTransforms_mFC6D7A3A306DF53A6CAF1E5F8D24E30589F170D1(L_6, NULL);
+				NavMeshLink_UpdateLink_m991ED3B8E2D1ACC225A7A57DC888D59AD37FDB75(L_6, NULL);
 			}
 
 IL_0029_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:457>
+				NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* L_7 = V_1;
+				NullCheck(L_7);
+				NavMeshLink_RecordEndpointTransforms_mFC6D7A3A306DF53A6CAF1E5F8D24E30589F170D1(L_7, NULL);
+			}
+
+IL_0031_1:
+			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:452>
-				bool L_7;
-				L_7 = Enumerator_MoveNext_mA37556DCC1F2B782B39A31713ADFEC6E2A992AE2((&V_0), Enumerator_MoveNext_mA37556DCC1F2B782B39A31713ADFEC6E2A992AE2_RuntimeMethod_var);
-				if (L_7)
+				bool L_8;
+				L_8 = Enumerator_MoveNext_mA37556DCC1F2B782B39A31713ADFEC6E2A992AE2((&V_0), Enumerator_MoveNext_mA37556DCC1F2B782B39A31713ADFEC6E2A992AE2_RuntimeMethod_var);
+				if (L_8)
 				{
-					goto IL_000d_1;
+					goto IL_000f_1;
 				}
 			}
 			{
-				goto IL_0042;
+				goto IL_004b;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -3171,13 +3366,13 @@ IL_0029_1:
 		}
 	}
 
-IL_0042:
+IL_004b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:459>
 		return;
 	}
 }
-// Method Definition Index: 107686
+// Method Definition Index: 108695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_autoUpdatePositions_m60903570513EFB76686FC951EBC70783485A4B03 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3187,7 +3382,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_autoUpdatePositions_m609
 		return L_0;
 	}
 }
-// Method Definition Index: 107687
+// Method Definition Index: 108696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_autoUpdatePositions_m5B724E97B895B3AB5EAD03B7E48EE156F06B129A (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3197,7 +3392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_autoUpdatePositions_m5B7
 		return;
 	}
 }
-// Method Definition Index: 107688
+// Method Definition Index: 108697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_biDirectional_m6E1CFC762E28AD52201BB05A0817EC6C598DA90A (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3207,7 +3402,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshLink_get_biDirectional_m6E1CFC762
 		return L_0;
 	}
 }
-// Method Definition Index: 107689
+// Method Definition Index: 108698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_biDirectional_mE415BBF60722D84821224666612A18A994B34E2C (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3217,7 +3412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_biDirectional_mE415BBF60
 		return;
 	}
 }
-// Method Definition Index: 107690
+// Method Definition Index: 108699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshLink_get_costOverride_m2BC8AD5DF040164F6A01EB5442282841659AB53C (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3227,7 +3422,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshLink_get_costOverride_m2BC8AD5DF
 		return L_0;
 	}
 }
-// Method Definition Index: 107691
+// Method Definition Index: 108700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_costOverride_m1CE69E0A841FB686700139F399211E00F493381E (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3237,7 +3432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_set_costOverride_m1CE69E0A84
 		return;
 	}
 }
-// Method Definition Index: 107692
+// Method Definition Index: 108701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpdatePositions_mA0AC7100B3434BE621002BF1AB6E86EB7962D2D3 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3247,10 +3442,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink_UpdatePositions_mA0AC7100B34
 		return;
 	}
 }
-// Method Definition Index: 107693
+// Method Definition Index: 108702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink__ctor_mDB42901BB052DA8337884C609AC02975EE9E8D85 (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:24>
+		__this->___m_SerializedVersion = (uint8_t)0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:30>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		memset((&L_0), 0, sizeof(L_0));
@@ -3265,6 +3462,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink__ctor_mDB42901BB052DA8337884
 		__this->___m_Activated = (bool)1;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:54>
 		__this->___m_CostModifier = (-1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:57>
+		__this->___m_IsOverridingCost = (bool)0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:60>
 		__this->___m_Bidirectional = (bool)1;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshLink.cs:249>
@@ -3291,7 +3490,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink__ctor_mDB42901BB052DA8337884
 		return;
 	}
 }
-// Method Definition Index: 107694
+// Method Definition Index: 108703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink__cctor_m6E0AA7DBE621E6E35BEAF4F38AACD9905E43CCBB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3319,16 +3518,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshLink__cctor_m6E0AA7DBE621E6E35BEA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107695
+// Method Definition Index: 108704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideArea_m46BCD4650AAB1ECD772B4D9D1ADAB0FBDD0F2E57 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:52>
 		bool L_0 = __this->___m_OverrideArea;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:52>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107696
+// Method Definition Index: 108705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_overrideArea_m07BF052C479622AB044881754D6F04FDF999DCDC (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3339,16 +3547,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_overrideArea_m07BF05
 		return;
 	}
 }
-// Method Definition Index: 107697
+// Method Definition Index: 108706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshModifier_get_area_m1ED18AB2854F6256657BB71CD7E675E602C7808D (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:57>
 		int32_t L_0 = __this->___m_Area;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:57>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107698
+// Method Definition Index: 108707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_area_m963ED1F7A05D5871664BA0400B05C170ADA8AC61 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3359,16 +3576,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_area_m963ED1F7A05D58
 		return;
 	}
 }
-// Method Definition Index: 107699
+// Method Definition Index: 108708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideGenerateLinks_mEF46AA81C5C90AF161B7AFC76DDD30EABFC47A98 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:62>
 		bool L_0 = __this->___m_OverrideGenerateLinks;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:62>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107700
+// Method Definition Index: 108709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_overrideGenerateLinks_m1AB8FB9778EF3606D8EA6631BF01B9F7A9DC0546 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3379,16 +3605,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_overrideGenerateLink
 		return;
 	}
 }
-// Method Definition Index: 107701
+// Method Definition Index: 108710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_generateLinks_m36141E3757CE0D8E0F45A78534707E2D38D0A3D0 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:67>
 		bool L_0 = __this->___m_GenerateLinks;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:67>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107702
+// Method Definition Index: 108711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_generateLinks_m092E5B7DDA05B7F4CF0C23E14A63B1B80185899A (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3399,16 +3634,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_generateLinks_m092E5
 		return;
 	}
 }
-// Method Definition Index: 107703
+// Method Definition Index: 108712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_ignoreFromBuild_mDF320438480649ED981EBDFEE4E0A6B56D30DE55 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:70>
 		bool L_0 = __this->___m_IgnoreFromBuild;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:70>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107704
+// Method Definition Index: 108713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_ignoreFromBuild_m73EEA900D88C8494D36C4767C2C2E32B6790B0C4 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3419,16 +3663,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_ignoreFromBuild_m73E
 		return;
 	}
 }
-// Method Definition Index: 107705
+// Method Definition Index: 108714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_get_applyToChildren_m288356302A448DA620653013A3C7E4A2ADB8EA09 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:73>
 		bool L_0 = __this->___m_ApplyToChildren;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:73>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107706
+// Method Definition Index: 108715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_applyToChildren_m937DE2D5FD766EB8283679B538A8D8651ECCE2AE (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3439,7 +3692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_set_applyToChildren_m937
 		return;
 	}
 }
-// Method Definition Index: 107707
+// Method Definition Index: 108716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t614CC16529B7BB5E171BDD921A11C12552218702* NavMeshModifier_get_activeModifiers_m6CA0F27503695C96CB5F03705BA99EBB3B316CD1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3449,36 +3702,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t614CC16529B7BB5E171BDD921A11C12552218
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	List_1_t614CC16529B7BB5E171BDD921A11C12552218702* V_1 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:85>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
 		bool L_0 = ((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_RebuildNavMeshModifiers;
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_001c;
+			goto IL_0021;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:87>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
-		HashSet_1_tD4792B164A72BD96A17FF85C7A0CEA7435BB1F0D* L_1 = ((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiersSet;
-		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_2;
-		L_2 = Enumerable_ToList_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mE6E262E60B00511B1A82A61D334593BDB0979F18(L_1, Enumerable_ToList_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mE6E262E60B00511B1A82A61D334593BDB0979F18_RuntimeMethod_var);
-		((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiers = L_2;
-		Il2CppCodeGenWriteBarrier((void**)(&((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiers), (void*)L_2);
+		HashSet_1_tD4792B164A72BD96A17FF85C7A0CEA7435BB1F0D* L_2 = ((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiersSet;
+		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_3;
+		L_3 = Enumerable_ToList_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mE6E262E60B00511B1A82A61D334593BDB0979F18(L_2, Enumerable_ToList_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mE6E262E60B00511B1A82A61D334593BDB0979F18_RuntimeMethod_var);
+		((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiers = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiers), (void*)L_3);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:88>
 		((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_RebuildNavMeshModifiers = (bool)0;
 	}
 
-IL_001c:
+IL_0021:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:91>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
-		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_3 = ((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiers;
-		return L_3;
+		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_4 = ((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_NavMeshModifiers;
+		V_1 = L_4;
+		goto IL_0029;
+	}
+
+IL_0029:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:92>
+		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_5 = V_1;
+		return L_5;
 	}
 }
-// Method Definition Index: 107708
+// Method Definition Index: 108717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_ClearNavMeshModifiers_m22F9055FB57D49E7DC17486759BF0EA89BD8E4C1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3503,7 +3768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_ClearNavMeshModifiers_m2
 		return;
 	}
 }
-// Method Definition Index: 107709
+// Method Definition Index: 108718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_OnEnable_mD2775FA25924D5D645EA60FC975C5E767408AD63 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3513,7 +3778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_OnEnable_mD2775FA25924D5
 		return;
 	}
 }
-// Method Definition Index: 107710
+// Method Definition Index: 108719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_OnDisable_m3A10746B08AF3202769DAFC7F0243D9A725F8AA7 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3523,7 +3788,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_OnDisable_m3A10746B08AF3
 		return;
 	}
 }
-// Method Definition Index: 107711
+// Method Definition Index: 108720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_RegisterModifier_m16B371A0D64140652E02065FFAAEA6B528F1F91B (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3533,6 +3798,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_RegisterModifier_m16B371
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:114>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
@@ -3540,9 +3806,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_RegisterModifier_m16B371
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = HashSet_1_Add_m9A838DCBD0588E3BE24B7D811666C7859DFD8E87(L_0, __this, HashSet_1_Add_m9A838DCBD0588E3BE24B7D811666C7859DFD8E87_RuntimeMethod_var);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0013;
+			goto IL_0018;
 		}
 	}
 	{
@@ -3551,13 +3819,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_RegisterModifier_m16B371
 		((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_RebuildNavMeshModifiers = (bool)1;
 	}
 
-IL_0013:
+IL_0018:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:118>
 		return;
 	}
 }
-// Method Definition Index: 107712
+// Method Definition Index: 108721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_UnregisterModifier_m034A45B881A208C522F2AF5518908E85B72F5E4C (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3567,6 +3835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_UnregisterModifier_m034A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:122>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
@@ -3574,9 +3843,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_UnregisterModifier_m034A
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = HashSet_1_Remove_m57AA96E813C8E51624A841E26B870E2810C5C15E(L_0, __this, HashSet_1_Remove_m57AA96E813C8E51624A841E26B870E2810C5C15E_RuntimeMethod_var);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0013;
+			goto IL_0018;
 		}
 	}
 	{
@@ -3585,13 +3856,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier_UnregisterModifier_m034A
 		((NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var))->___s_RebuildNavMeshModifiers = (bool)1;
 	}
 
-IL_0013:
+IL_0018:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:126>
 		return;
 	}
 }
-// Method Definition Index: 107713
+// Method Definition Index: 108722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_AffectsAgentType_m64DD6F1B333DC3F196FA70726BC29419B7328630 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, int32_t ___0_agentTypeID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3602,51 +3873,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifier_AffectsAgentType_m64DD6F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:133>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_0 = __this->___m_AffectedAgents;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_inline(L_0, List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_RuntimeMethod_var);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000f;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:134>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0043;
 	}
 
-IL_000f:
+IL_0017:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:135>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_2 = __this->___m_AffectedAgents;
-		NullCheck(L_2);
-		int32_t L_3;
-		L_3 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_2, 0, List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
-		if ((!(((uint32_t)L_3) == ((uint32_t)(-1)))))
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_3 = __this->___m_AffectedAgents;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_3, 0, List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
+		V_2 = (bool)((((int32_t)L_4) == ((int32_t)(-1)))? 1 : 0);
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_0020;
+			goto IL_002e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:136>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0043;
 	}
 
-IL_0020:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:137>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_4 = __this->___m_AffectedAgents;
-		int32_t L_5 = ___0_agentTypeID;
-		NullCheck(L_4);
-		int32_t L_6;
-		L_6 = List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450(L_4, L_5, List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450_RuntimeMethod_var);
-		return (bool)((((int32_t)((((int32_t)L_6) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_6 = __this->___m_AffectedAgents;
+		int32_t L_7 = ___0_agentTypeID;
+		NullCheck(L_6);
+		int32_t L_8;
+		L_8 = List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450(L_6, L_7, List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450_RuntimeMethod_var);
+		V_1 = (bool)((((int32_t)((((int32_t)L_8) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0043;
+	}
+
+IL_0043:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:138>
+		bool L_9 = V_1;
+		return L_9;
 	}
 }
-// Method Definition Index: 107714
+// Method Definition Index: 108723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier__ctor_m429E9FB1E81CE4DFA8436560F340CA48020A9B48 (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3658,6 +3946,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier__ctor_m429E9FB1E81CE4DFA
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:23>
+		__this->___m_SerializedVersion = (uint8_t)0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:42>
 		__this->___m_ApplyToChildren = (bool)1;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:47>
@@ -3673,7 +3963,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier__ctor_m429E9FB1E81CE4DFA
 		return;
 	}
 }
-// Method Definition Index: 107715
+// Method Definition Index: 108724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier__cctor_m7FF470E70B81157E28D1F80AFD415CC8E5CFE4CD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3710,16 +4000,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifier__cctor_m7FF470E70B81157E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107716
+// Method Definition Index: 108725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
 {
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:32>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Size;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:32>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107717
+// Method Definition Index: 108726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_set_size_m562BB291E283D44DFBFCC78349E963B3F0A7DC81 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3730,16 +4030,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_set_size_m562BB291
 		return;
 	}
 }
-// Method Definition Index: 107718
+// Method Definition Index: 108727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_center_m59FC246D6D84CDC8B3ED6AE006D47250C54B8986 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
 {
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:36>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Center;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:36>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107719
+// Method Definition Index: 108728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_set_center_mF90922C4B4AEF73B4A7C21CC4D6FAF1695A2BADA (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3750,16 +4060,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_set_center_mF90922
 		return;
 	}
 }
-// Method Definition Index: 107720
+// Method Definition Index: 108729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshModifierVolume_get_area_m631432C88F1C28A077778CF5D925FCC9A72D008E (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:41>
 		int32_t L_0 = __this->___m_Area;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:41>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107721
+// Method Definition Index: 108730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_set_area_m22B67A99974DF6EF00A6B1AC2941CE37E44ACA58 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3770,7 +4089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_set_area_m22B67A99
 		return;
 	}
 }
-// Method Definition Index: 107722
+// Method Definition Index: 108731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* NavMeshModifierVolume_get_activeModifiers_m2DF92F669C438B48EE8608250D2DB49C4F67913F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3779,14 +4098,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* V_0 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:53>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
 		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_0 = ((NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var))->___s_NavMeshModifiers;
-		return L_0;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:53>
+		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107723
+// Method Definition Index: 108732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_ClearNavMeshModifiers_m3C6C62C5FB5A275F87A8C855B073F8D123552D58 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3806,7 +4134,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_ClearNavMeshModifi
 		return;
 	}
 }
-// Method Definition Index: 107724
+// Method Definition Index: 108733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_OnEnable_m5876011A9B76D8FE47AD1CA5909C0BF448159D5A (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3817,6 +4145,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_OnEnable_m5876011A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:64>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
@@ -3824,26 +4153,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_OnEnable_m5876011A
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = List_1_Contains_m16ED4D8081C2A19FA8C2ED68FD07953D3A8C716A(L_0, __this, List_1_Contains_m16ED4D8081C2A19FA8C2ED68FD07953D3A8C716A_RuntimeMethod_var);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_0018;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:65>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
-		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_2 = ((NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var))->___s_NavMeshModifiers;
-		NullCheck(L_2);
-		List_1_Add_mD19CF8A154206B7FCB7825DF5DC792B892533789_inline(L_2, __this, List_1_Add_mD19CF8A154206B7FCB7825DF5DC792B892533789_RuntimeMethod_var);
+		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_3 = ((NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var))->___s_NavMeshModifiers;
+		NullCheck(L_3);
+		List_1_Add_mD19CF8A154206B7FCB7825DF5DC792B892533789_inline(L_3, __this, List_1_Add_mD19CF8A154206B7FCB7825DF5DC792B892533789_RuntimeMethod_var);
 	}
 
-IL_0018:
+IL_001f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 107725
+// Method Definition Index: 108734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_OnDisable_m9A084696FD38B6F6921D736435DECCE449FA75A1 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3864,7 +4195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume_OnDisable_m9A08469
 		return;
 	}
 }
-// Method Definition Index: 107726
+// Method Definition Index: 108735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifierVolume_AffectsAgentType_mEEDA355BCE1910351A5065844318E4309585A9D4 (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, int32_t ___0_agentTypeID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3875,51 +4206,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshModifierVolume_AffectsAgentType_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:78>
 		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_0 = __this->___m_AffectedAgents;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_inline(L_0, List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_RuntimeMethod_var);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000f;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:79>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0043;
 	}
 
-IL_000f:
+IL_0017:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:80>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_2 = __this->___m_AffectedAgents;
-		NullCheck(L_2);
-		int32_t L_3;
-		L_3 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_2, 0, List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
-		if ((!(((uint32_t)L_3) == ((uint32_t)(-1)))))
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_3 = __this->___m_AffectedAgents;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_3, 0, List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D_RuntimeMethod_var);
+		V_2 = (bool)((((int32_t)L_4) == ((int32_t)(-1)))? 1 : 0);
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_0020;
+			goto IL_002e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:81>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0043;
 	}
 
-IL_0020:
+IL_002e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:82>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_4 = __this->___m_AffectedAgents;
-		int32_t L_5 = ___0_agentTypeID;
-		NullCheck(L_4);
-		int32_t L_6;
-		L_6 = List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450(L_4, L_5, List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450_RuntimeMethod_var);
-		return (bool)((((int32_t)((((int32_t)L_6) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_6 = __this->___m_AffectedAgents;
+		int32_t L_7 = ___0_agentTypeID;
+		NullCheck(L_6);
+		int32_t L_8;
+		L_8 = List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450(L_6, L_7, List_1_IndexOf_mC3D1A2CECAC0E3D42C78B43772E1BD3D0333C450_RuntimeMethod_var);
+		V_1 = (bool)((((int32_t)((((int32_t)L_8) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0043;
+	}
+
+IL_0043:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:83>
+		bool L_9 = V_1;
+		return L_9;
 	}
 }
-// Method Definition Index: 107727
+// Method Definition Index: 108736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume__ctor_mC97E3A413015C3A282BC9C98A1FA717184F813ED (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3931,6 +4279,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume__ctor_mC97E3A41301
 		s_Il2CppMethodInitialized = true;
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:18>
+		__this->___m_SerializedVersion = (uint8_t)0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:22>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		memset((&L_0), 0, sizeof(L_0));
@@ -3954,7 +4304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume__ctor_mC97E3A41301
 		return;
 	}
 }
-// Method Definition Index: 107728
+// Method Definition Index: 108737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume__cctor_mAEABC7B845F69530D52E6AFD7B1C57A0B18FECC6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3990,16 +4340,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshModifierVolume__cctor_mAEABC7B845
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107729
+// Method Definition Index: 108738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_agentTypeID_mCD68CF70C2CE74AA3B741A536E135517AF21AA02 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:103>
 		int32_t L_0 = __this->___m_AgentTypeID;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:103>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107730
+// Method Definition Index: 108739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_agentTypeID_m1CCEC5D9C5FAE94DF2F115B9C2AF0AF825332CFC (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4010,16 +4369,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_agentTypeID_m1CCEC5D9
 		return;
 	}
 }
-// Method Definition Index: 107731
+// Method Definition Index: 108740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_collectObjects_mCB97DD962599F5287567D491413E63D1C5EEA5AF (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:106>
 		int32_t L_0 = __this->___m_CollectObjects;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:106>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107732
+// Method Definition Index: 108741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_collectObjects_m839298DE05EDEE5DD83CE5F457A279BFCA4015FA (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4030,16 +4398,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_collectObjects_m83929
 		return;
 	}
 }
-// Method Definition Index: 107733
+// Method Definition Index: 108742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_size_m4AA7DDF48154989EA502AE9AB53BC5D1938CFE16 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:110>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Size;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:110>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107734
+// Method Definition Index: 108743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_size_m753754A797E5C523795CC73FD571DB784405EF24 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4050,16 +4428,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_size_m753754A797E5C52
 		return;
 	}
 }
-// Method Definition Index: 107735
+// Method Definition Index: 108744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_center_m36CF9AAC98D47E5FDB15B2C0F4F03DE0E7208EBD (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:114>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Center;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:114>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107736
+// Method Definition Index: 108745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_center_m776562BD975661D5820C7B5AEDFF3761BB00947B (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4070,16 +4458,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_center_m776562BD97566
 		return;
 	}
 }
-// Method Definition Index: 107737
+// Method Definition Index: 108746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB NavMeshSurface_get_layerMask_m7F1AD8AF594B9939BC4710C6D125FECACA3CA3AC (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:117>
 		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_0 = __this->___m_LayerMask;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:117>
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107738
+// Method Definition Index: 108747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_layerMask_mB4BFD78C2C2A8EA8CC8570EE19EC64C68558626F (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4090,16 +4488,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_layerMask_mB4BFD78C2C
 		return;
 	}
 }
-// Method Definition Index: 107739
+// Method Definition Index: 108748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_useGeometry_m72C055217C16DC4A6850627E98DB51CCABA5538B (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:120>
 		int32_t L_0 = __this->___m_UseGeometry;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:120>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107740
+// Method Definition Index: 108749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_useGeometry_m833DBA1F0A13334E67C614D3F95CD5F45A441CD1 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4110,16 +4517,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_useGeometry_m833DBA1F
 		return;
 	}
 }
-// Method Definition Index: 107741
+// Method Definition Index: 108750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_defaultArea_m9763C2DF8366180B1162CA247504E1CD4EA4F404 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:125>
 		int32_t L_0 = __this->___m_DefaultArea;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:125>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107742
+// Method Definition Index: 108751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_defaultArea_mD0E0F4D6B8363CF2B602262659C0A83B3408B8DB (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4130,16 +4546,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_defaultArea_mD0E0F4D6
 		return;
 	}
 }
-// Method Definition Index: 107743
+// Method Definition Index: 108752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_ignoreNavMeshAgent_m5AB40BD1A698A26684BF9E398443D48795BD2934 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:129>
 		bool L_0 = __this->___m_IgnoreNavMeshAgent;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:129>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107744
+// Method Definition Index: 108753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_ignoreNavMeshAgent_m6357BDFCD96046972538E91121C043989E78C09F (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4150,16 +4575,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_ignoreNavMeshAgent_m6
 		return;
 	}
 }
-// Method Definition Index: 107745
+// Method Definition Index: 108754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_ignoreNavMeshObstacle_m49A4575983C580F04039C0BB68E57BB9120A3BE6 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:135>
 		bool L_0 = __this->___m_IgnoreNavMeshObstacle;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:135>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107746
+// Method Definition Index: 108755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_ignoreNavMeshObstacle_m47B2329EA8F40E9CD2554342B15E5EEF01628811 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4170,16 +4604,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_ignoreNavMeshObstacle
 		return;
 	}
 }
-// Method Definition Index: 107747
+// Method Definition Index: 108756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideTileSize_m08BB2AC542B288D6D54197C4DD12EBA4C432CE86 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:140>
 		bool L_0 = __this->___m_OverrideTileSize;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:140>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107748
+// Method Definition Index: 108757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_overrideTileSize_m48A28EE4E06B536A31AACB152511A54271E95B48 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4190,16 +4633,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_overrideTileSize_m48A
 		return;
 	}
 }
-// Method Definition Index: 107749
+// Method Definition Index: 108758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_tileSize_m53167900B530521137BB2EA0E531872DB8A09488 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	int32_t V_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:144>
 		int32_t L_0 = __this->___m_TileSize;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:144>
+		int32_t L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107750
+// Method Definition Index: 108759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_tileSize_m88C650FAE04E089FBB46E3A06F441BF305B473B9 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4210,16 +4662,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_tileSize_m88C650FAE04
 		return;
 	}
 }
-// Method Definition Index: 107751
+// Method Definition Index: 108760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideVoxelSize_mC509B55D5E82865B51ABA02A47C6473A1F900083 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:147>
 		bool L_0 = __this->___m_OverrideVoxelSize;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:147>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107752
+// Method Definition Index: 108761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_overrideVoxelSize_mFCBB7333250E282F78042B6B8DFBE5BA67C76F3F (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4230,16 +4691,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_overrideVoxelSize_mFC
 		return;
 	}
 }
-// Method Definition Index: 107753
+// Method Definition Index: 108762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshSurface_get_voxelSize_m7B5BF3785C225F0234FE6E61FAD63E71C2AD3792 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	float V_0 = 0.0f;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:151>
 		float L_0 = __this->___m_VoxelSize;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:151>
+		float L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107754
+// Method Definition Index: 108763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_voxelSize_m996BA33AF229FF73FE009D31C2440C65A2440BBD (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4250,16 +4720,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_voxelSize_m996BA33AF2
 		return;
 	}
 }
-// Method Definition Index: 107755
+// Method Definition Index: 108764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NavMeshSurface_get_minRegionArea_m7183423BE73AA44D187EEE51D35075F60C68AB21 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	float V_0 = 0.0f;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:155>
 		float L_0 = __this->___m_MinRegionArea;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:155>
+		float L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107756
+// Method Definition Index: 108765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_minRegionArea_m64DA6B9381B2801F37917EAB8C1005CE5028A6C7 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4270,16 +4749,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_minRegionArea_m64DA6B
 		return;
 	}
 }
-// Method Definition Index: 107757
+// Method Definition Index: 108766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_get_buildHeightMesh_mCB980543387739F3E827F79734EBBFC3C61FF1A1 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:159>
 		bool L_0 = __this->___m_BuildHeightMesh;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:159>
+		bool L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107758
+// Method Definition Index: 108767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_buildHeightMesh_m50F5FC095C92EB6B0CDB75468DDA9E661F837F18 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4290,16 +4778,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_buildHeightMesh_m50F5
 		return;
 	}
 }
-// Method Definition Index: 107759
+// Method Definition Index: 108768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* NavMeshSurface_get_navMeshData_mBEB77704B813977CA90165839FDC9175D8DFE151 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* V_0 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:162>
 		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_0 = __this->___m_NavMeshData;
-		return L_0;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:162>
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107760
+// Method Definition Index: 108769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_navMeshData_m4F1CECC14E6B1955E195179A2876B4961CBD69D1 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4311,7 +4808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_set_navMeshData_m4F1CECC1
 		return;
 	}
 }
-// Method Definition Index: 107761
+// Method Definition Index: 108770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04 NavMeshSurface_get_navMeshDataInstance_m939F983171B0D2AF16EECA5D47207557521F55DB (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4320,7 +4817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshDataInstance_t305211376D44ABC0AD2885CA
 		return L_0;
 	}
 }
-// Method Definition Index: 107762
+// Method Definition Index: 108771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* NavMeshSurface_get_activeSurfaces_m92581DB0E4C3ACE8FECBD41DF30F40EC9EC7CF01 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4329,14 +4826,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t66CB785B72698BF8F0678AE256477DC34C929
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* V_0 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:176>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
 		List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* L_0 = ((NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var))->___s_NavMeshSurfaces;
-		return L_0;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:176>
+		List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* L_1 = V_0;
+		return L_1;
 	}
 }
-// Method Definition Index: 107763
+// Method Definition Index: 108772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 NavMeshSurface_GetInflatedBounds_m619EEB2EB4129D6E30EC35D4F17A9217C1BE04FB (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D V_0;
@@ -4344,6 +4850,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 	float V_1 = 0.0f;
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_2;
 	memset((&V_2), 0, sizeof(V_2));
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_3;
+	memset((&V_3), 0, sizeof(V_3));
 	float G_B3_0 = 0.0f;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:181>
@@ -4356,29 +4864,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 		L_2 = NavMeshBuildSettings_get_agentTypeID_m248DC5380737E4AFF5F4004811EE164DD31CE018((&V_0), NULL);
 		if ((!(((uint32_t)L_2) == ((uint32_t)(-1)))))
 		{
-			goto IL_001d;
+			goto IL_001e;
 		}
 	}
 	{
 		G_B3_0 = (0.0f);
-		goto IL_0024;
+		goto IL_0025;
 	}
 
-IL_001d:
+IL_001e:
 	{
 		float L_3;
 		L_3 = NavMeshBuildSettings_get_agentRadius_mD3570B1F8064375B93E81829E7D67BFCDCCCD3DC((&V_0), NULL);
 		G_B3_0 = L_3;
 	}
 
-IL_0024:
+IL_0025:
 	{
 		V_1 = G_B3_0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:184>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
-		L_4 = NavMeshSurface_get_center_m36CF9AAC98D47E5FDB15B2C0F4F03DE0E7208EBD_inline(__this, NULL);
+		L_4 = NavMeshSurface_get_center_m36CF9AAC98D47E5FDB15B2C0F4F03DE0E7208EBD(__this, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
-		L_5 = NavMeshSurface_get_size_m4AA7DDF48154989EA502AE9AB53BC5D1938CFE16_inline(__this, NULL);
+		L_5 = NavMeshSurface_get_size_m4AA7DDF48154989EA502AE9AB53BC5D1938CFE16(__this, NULL);
 		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&V_2), L_4, L_5, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:185>
 		float L_6 = V_1;
@@ -4389,10 +4897,18 @@ IL_0024:
 		Bounds_Expand_m2A706601C441E430A6E1B8095C6007D8AC64311F_inline((&V_2), L_8, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:186>
 		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_9 = V_2;
-		return L_9;
+		V_3 = L_9;
+		goto IL_0051;
+	}
+
+IL_0051:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:187>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_10 = V_3;
+		return L_10;
 	}
 }
-// Method Definition Index: 107764
+// Method Definition Index: 108773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_ClearNavMeshSurfaces_mC6BB18EE1888C285FBC752DAD284158413CB5B7C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4412,7 +4928,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_ClearNavMeshSurfaces_mC6B
 		return;
 	}
 }
-// Method Definition Index: 107765
+// Method Definition Index: 108774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_OnEnable_m00277FF4CC5F7DFB4BC811FC02C181CF3496C2D1 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4431,7 +4947,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_OnEnable_m00277FF4CC5F7DF
 		return;
 	}
 }
-// Method Definition Index: 107766
+// Method Definition Index: 108775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_OnDisable_mC09C502409E464412BD4AB9AFDC54EC8FA22DF00 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4450,7 +4966,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_OnDisable_mC09C502409E464
 		return;
 	}
 }
-// Method Definition Index: 107767
+// Method Definition Index: 108776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_AddData_m4FD0C8F944ADFC37E6B094C7A5F16C0B0A0D549D (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4459,75 +4975,85 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_AddData_m4FD0C8F944ADFC37
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:215>
 		NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04* L_0 = (NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04*)(&__this->___m_NavMeshDataInstance);
 		bool L_1;
 		L_1 = NavMeshDataInstance_get_valid_m9BD94D223A13D2F84E95E7E70E672360402AE616(L_0, NULL);
-		if (!L_1)
+		V_0 = L_1;
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000e;
+			goto IL_0012;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:216>
-		return;
+		goto IL_007a;
 	}
 
-IL_000e:
+IL_0012:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:218>
-		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_2 = __this->___m_NavMeshData;
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_3 = __this->___m_NavMeshData;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_3;
-		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_3)
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_1 = L_4;
+		bool L_5 = V_1;
+		if (!L_5)
 		{
-			goto IL_004f;
+			goto IL_0058;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:220>
-		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_4 = __this->___m_NavMeshData;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
-		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_5);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
-		L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_6 = __this->___m_NavMeshData;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
 		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_7);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8;
-		L_8 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_7, NULL);
-		NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04 L_9;
-		L_9 = NavMesh_AddNavMeshData_m8188DCC27586932B4243646F3982FB26EC4FDE41(L_4, L_6, L_8, NULL);
-		__this->___m_NavMeshDataInstance = L_9;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_7, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_9);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_10;
+		L_10 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_9, NULL);
+		NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04 L_11;
+		L_11 = NavMesh_AddNavMeshData_m8188DCC27586932B4243646F3982FB26EC4FDE41(L_6, L_8, L_10, NULL);
+		__this->___m_NavMeshDataInstance = L_11;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:221>
-		NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04* L_10 = (NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04*)(&__this->___m_NavMeshDataInstance);
-		NavMeshDataInstance_set_owner_m09F05AD2057CA0058E74504143C95ED8E1AABC8D(L_10, __this, NULL);
+		NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04* L_12 = (NavMeshDataInstance_t305211376D44ABC0AD2885CAF4E1D8F3BAE16F04*)(&__this->___m_NavMeshDataInstance);
+		NavMeshDataInstance_set_owner_m09F05AD2057CA0058E74504143C95ED8E1AABC8D(L_12, __this, NULL);
 	}
 
-IL_004f:
+IL_0058:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:224>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
-		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_11);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
-		L_12 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_11, NULL);
-		__this->___m_LastPosition = L_12;
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:225>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13;
 		L_13 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_13);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14;
-		L_14 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_13, NULL);
-		__this->___m_LastRotation = L_14;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_13, NULL);
+		__this->___m_LastPosition = L_14;
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:225>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15;
+		L_15 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_15);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16;
+		L_16 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_15, NULL);
+		__this->___m_LastRotation = L_16;
+	}
+
+IL_007a:
+	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:226>
 		return;
 	}
 }
-// Method Definition Index: 107768
+// Method Definition Index: 108777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_RemoveData_m3B4B7CA947F08255A5E0ACD29752C8CEC3BEC44A (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4541,7 +5067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_RemoveData_m3B4B7CA947F08
 		return;
 	}
 }
-// Method Definition Index: 107769
+// Method Definition Index: 108778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D NavMeshSurface_GetBuildSettings_mF3CF542BB01AF3C6C6A6892A5D0A4C61C2FFF4F9 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4553,7 +5079,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshBuildSettings_t7836365E01BEB1D2FF32BF6
 	}
 	NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	int32_t V_1 = 0;
+	bool V_1 = false;
+	int32_t V_2 = 0;
+	bool V_3 = false;
+	bool V_4 = false;
+	NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D V_5;
+	memset((&V_5), 0, sizeof(V_5));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:240>
 		int32_t L_0 = __this->___m_AgentTypeID;
@@ -4563,81 +5094,95 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NavMeshBuildSettings_t7836365E01BEB1D2FF32BF6
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:241>
 		int32_t L_2;
 		L_2 = NavMeshBuildSettings_get_agentTypeID_m248DC5380737E4AFF5F4004811EE164DD31CE018((&V_0), NULL);
-		if ((!(((uint32_t)L_2) == ((uint32_t)(-1)))))
+		V_1 = (bool)((((int32_t)L_2) == ((int32_t)(-1)))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
 		{
-			goto IL_0041;
+			goto IL_004a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:243>
-		int32_t L_3;
-		L_3 = NavMeshSurface_get_agentTypeID_mCD68CF70C2CE74AA3B741A536E135517AF21AA02_inline(__this, NULL);
-		V_1 = L_3;
-		String_t* L_4;
-		L_4 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_1), NULL);
+		int32_t L_4;
+		L_4 = NavMeshSurface_get_agentTypeID_mCD68CF70C2CE74AA3B741A536E135517AF21AA02(__this, NULL);
+		V_2 = L_4;
 		String_t* L_5;
-		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral0541C7840642DEABF24EF451C89F5CA6A64CF07D, L_4, NULL);
+		L_5 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_2), NULL);
+		String_t* L_6;
+		L_6 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral0541C7840642DEABF24EF451C89F5CA6A64CF07D, L_5, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(L_5, __this, NULL);
+		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(L_6, __this, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:244>
-		int32_t L_6 = __this->___m_AgentTypeID;
-		NavMeshBuildSettings_set_agentTypeID_mE091F1311BFBC749DA3BD83F66DD7E44ACF384D5((&V_0), L_6, NULL);
+		int32_t L_7 = __this->___m_AgentTypeID;
+		NavMeshBuildSettings_set_agentTypeID_mE091F1311BFBC749DA3BD83F66DD7E44ACF384D5((&V_0), L_7, NULL);
 	}
 
-IL_0041:
+IL_004a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:247>
-		bool L_7;
-		L_7 = NavMeshSurface_get_overrideTileSize_m08BB2AC542B288D6D54197C4DD12EBA4C432CE86_inline(__this, NULL);
-		if (!L_7)
+		bool L_8;
+		L_8 = NavMeshSurface_get_overrideTileSize_m08BB2AC542B288D6D54197C4DD12EBA4C432CE86(__this, NULL);
+		V_3 = L_8;
+		bool L_9 = V_3;
+		if (!L_9)
 		{
-			goto IL_005e;
+			goto IL_006d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:249>
 		NavMeshBuildSettings_set_overrideTileSize_m8451EB820C1A274972559C392C16193596A64B31((&V_0), (bool)1, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:250>
-		int32_t L_8;
-		L_8 = NavMeshSurface_get_tileSize_m53167900B530521137BB2EA0E531872DB8A09488_inline(__this, NULL);
-		NavMeshBuildSettings_set_tileSize_mE1B92472E4DCAA121A64DC92949C872900DCC5A1((&V_0), L_8, NULL);
+		int32_t L_10;
+		L_10 = NavMeshSurface_get_tileSize_m53167900B530521137BB2EA0E531872DB8A09488(__this, NULL);
+		NavMeshBuildSettings_set_tileSize_mE1B92472E4DCAA121A64DC92949C872900DCC5A1((&V_0), L_10, NULL);
 	}
 
-IL_005e:
+IL_006d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:253>
-		bool L_9;
-		L_9 = NavMeshSurface_get_overrideVoxelSize_mC509B55D5E82865B51ABA02A47C6473A1F900083_inline(__this, NULL);
-		if (!L_9)
+		bool L_11;
+		L_11 = NavMeshSurface_get_overrideVoxelSize_mC509B55D5E82865B51ABA02A47C6473A1F900083(__this, NULL);
+		V_4 = L_11;
+		bool L_12 = V_4;
+		if (!L_12)
 		{
-			goto IL_007b;
+			goto IL_0092;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:255>
 		NavMeshBuildSettings_set_overrideVoxelSize_m92AB126B5F429E7382E5F303D0C803D89B9D07A7((&V_0), (bool)1, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:256>
-		float L_10;
-		L_10 = NavMeshSurface_get_voxelSize_m7B5BF3785C225F0234FE6E61FAD63E71C2AD3792_inline(__this, NULL);
-		NavMeshBuildSettings_set_voxelSize_mDEF5908F6C7C94F5EAF879DF9F28AE0226438BCD((&V_0), L_10, NULL);
+		float L_13;
+		L_13 = NavMeshSurface_get_voxelSize_m7B5BF3785C225F0234FE6E61FAD63E71C2AD3792(__this, NULL);
+		NavMeshBuildSettings_set_voxelSize_mDEF5908F6C7C94F5EAF879DF9F28AE0226438BCD((&V_0), L_13, NULL);
 	}
 
-IL_007b:
+IL_0092:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:259>
-		float L_11;
-		L_11 = NavMeshSurface_get_minRegionArea_m7183423BE73AA44D187EEE51D35075F60C68AB21_inline(__this, NULL);
-		NavMeshBuildSettings_set_minRegionArea_mFEB60CF0E31EDC38FE91480F0C29130313377064((&V_0), L_11, NULL);
+		float L_14;
+		L_14 = NavMeshSurface_get_minRegionArea_m7183423BE73AA44D187EEE51D35075F60C68AB21(__this, NULL);
+		NavMeshBuildSettings_set_minRegionArea_mFEB60CF0E31EDC38FE91480F0C29130313377064((&V_0), L_14, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:260>
-		bool L_12;
-		L_12 = NavMeshSurface_get_buildHeightMesh_mCB980543387739F3E827F79734EBBFC3C61FF1A1_inline(__this, NULL);
-		NavMeshBuildSettings_set_buildHeightMesh_mF126A107EC00A2336BEEDB06E3F84AEADF905E1E((&V_0), L_12, NULL);
+		bool L_15;
+		L_15 = NavMeshSurface_get_buildHeightMesh_mCB980543387739F3E827F79734EBBFC3C61FF1A1(__this, NULL);
+		NavMeshBuildSettings_set_buildHeightMesh_mF126A107EC00A2336BEEDB06E3F84AEADF905E1E((&V_0), L_15, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:262>
-		NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D L_13 = V_0;
-		return L_13;
+		NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D L_16 = V_0;
+		V_5 = L_16;
+		goto IL_00b3;
+	}
+
+IL_00b3:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:263>
+		NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D L_17 = V_5;
+		return L_17;
 	}
 }
-// Method Definition Index: 107770
+// Method Definition Index: 108779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_BuildNavMesh_mD9177CA8015A7CF3299DD5420FDD33CFEE252CAF (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4651,6 +5196,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_BuildNavMesh_mD9177CA8015
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* V_2 = NULL;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:268>
 		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_0;
@@ -4665,72 +5213,78 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_BuildNavMesh_mD9177CA8015
 		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&V_1), L_1, L_3, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:273>
 		int32_t L_4 = __this->___m_CollectObjects;
-		if ((((int32_t)L_4) == ((int32_t)1)))
+		V_3 = (bool)((((int32_t)((((int32_t)L_4) == ((int32_t)1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_3;
+		if (!L_5)
 		{
-			goto IL_0030;
+			goto IL_003a;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:275>
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_5 = V_0;
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_6;
-		L_6 = NavMeshSurface_CalculateWorldBounds_mE2AB58A646DFA9BE509AC45A6E4F61CF5F079BAC(__this, L_5, NULL);
-		V_1 = L_6;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_6 = V_0;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_7;
+		L_7 = NavMeshSurface_CalculateWorldBounds_mE2AB58A646DFA9BE509AC45A6E4F61CF5F079BAC(__this, L_6, NULL);
+		V_1 = L_7;
 	}
 
-IL_0030:
+IL_003a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:278>
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:279>
-		NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D L_7;
-		L_7 = NavMeshSurface_GetBuildSettings_mF3CF542BB01AF3C6C6A6892A5D0A4C61C2FFF4F9(__this, NULL);
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_8 = V_0;
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_9 = V_1;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
-		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_10);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
-		L_11 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_10, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
-		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_12);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_13;
-		L_13 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_12, NULL);
-		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_14;
-		L_14 = NavMeshBuilder_BuildNavMeshData_m0533B61345BABDC06AEC9D091E4FF07CEDFFD65A(L_7, L_8, L_9, L_11, L_13, NULL);
-		V_2 = L_14;
+		NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D L_8;
+		L_8 = NavMeshSurface_GetBuildSettings_mF3CF542BB01AF3C6C6A6892A5D0A4C61C2FFF4F9(__this, NULL);
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_9 = V_0;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_10 = V_1;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
+		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_11);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_11, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13;
+		L_13 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_13);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14;
+		L_14 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_13, NULL);
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_15;
+		L_15 = NavMeshBuilder_BuildNavMeshData_m0533B61345BABDC06AEC9D091E4FF07CEDFFD65A(L_8, L_9, L_10, L_12, L_14, NULL);
+		V_2 = L_15;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:281>
-		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_15 = V_2;
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_16 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_16;
-		L_16 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_16)
+		bool L_17;
+		L_17 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_16, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		V_4 = L_17;
+		bool L_18 = V_4;
+		if (!L_18)
 		{
-			goto IL_0089;
+			goto IL_00a0;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:283>
-		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_17 = V_2;
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18;
-		L_18 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
-		NullCheck(L_18);
-		String_t* L_19;
-		L_19 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_18, NULL);
-		NullCheck(L_17);
-		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_17, L_19, NULL);
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_19 = V_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20;
+		L_20 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_20);
+		String_t* L_21;
+		L_21 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_20, NULL);
+		NullCheck(L_19);
+		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_19, L_21, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:284>
 		NavMeshSurface_RemoveData_m3B4B7CA947F08255A5E0ACD29752C8CEC3BEC44A(__this, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:285>
-		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_20 = V_2;
-		__this->___m_NavMeshData = L_20;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_NavMeshData), (void*)L_20);
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_22 = V_2;
+		__this->___m_NavMeshData = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_NavMeshData), (void*)L_22);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:286>
-		bool L_21;
-		L_21 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(__this, NULL);
-		if (!L_21)
+		bool L_23;
+		L_23 = Behaviour_get_isActiveAndEnabled_mEB4ECCE9761A7016BC619557CEFEA1A30D3BF28A(__this, NULL);
+		V_5 = L_23;
+		bool L_24 = V_5;
+		if (!L_24)
 		{
-			goto IL_0089;
+			goto IL_009f;
 		}
 	}
 	{
@@ -4738,13 +5292,17 @@ IL_0030:
 		NavMeshSurface_AddData_m4FD0C8F944ADFC37E6B094C7A5F16C0B0A0D549D(__this, NULL);
 	}
 
-IL_0089:
+IL_009f:
+	{
+	}
+
+IL_00a0:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:289>
 		return;
 	}
 }
-// Method Definition Index: 107771
+// Method Definition Index: 108780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* NavMeshSurface_UpdateNavMesh_m3FE029FAEB5013ED313E7A7E1F48FA454CB9B659 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* ___0_data, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4756,6 +5314,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncOperation_tD2789250E4B098DEDA92B366A577E
 	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* V_0 = NULL;
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_1;
 	memset((&V_1), 0, sizeof(V_1));
+	bool V_2 = false;
+	AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* V_3 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:297>
 		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_0;
@@ -4770,33 +5330,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncOperation_tD2789250E4B098DEDA92B366A577E
 		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&V_1), L_1, L_3, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:302>
 		int32_t L_4 = __this->___m_CollectObjects;
-		if ((((int32_t)L_4) == ((int32_t)1)))
+		V_2 = (bool)((((int32_t)((((int32_t)L_4) == ((int32_t)1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_2;
+		if (!L_5)
 		{
-			goto IL_0030;
+			goto IL_0038;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:303>
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_5 = V_0;
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_6;
-		L_6 = NavMeshSurface_CalculateWorldBounds_mE2AB58A646DFA9BE509AC45A6E4F61CF5F079BAC(__this, L_5, NULL);
-		V_1 = L_6;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_6 = V_0;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_7;
+		L_7 = NavMeshSurface_CalculateWorldBounds_mE2AB58A646DFA9BE509AC45A6E4F61CF5F079BAC(__this, L_6, NULL);
+		V_1 = L_7;
 	}
 
-IL_0030:
+IL_0038:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:305>
-		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_7 = ___0_data;
-		NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D L_8;
-		L_8 = NavMeshSurface_GetBuildSettings_mF3CF542BB01AF3C6C6A6892A5D0A4C61C2FFF4F9(__this, NULL);
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_9 = V_0;
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_10 = V_1;
-		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_11;
-		L_11 = NavMeshBuilder_UpdateNavMeshDataAsync_mE11626461F878CE8C00462DC1FA13736D6B28D52(L_7, L_8, L_9, L_10, NULL);
-		return L_11;
+		NavMeshData_t8BA8655BA9F2090EAD42953E956E8FDB98AA5284* L_8 = ___0_data;
+		NavMeshBuildSettings_t7836365E01BEB1D2FF32BF62AE46A465DD84B77D L_9;
+		L_9 = NavMeshSurface_GetBuildSettings_mF3CF542BB01AF3C6C6A6892A5D0A4C61C2FFF4F9(__this, NULL);
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_10 = V_0;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_11 = V_1;
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_12;
+		L_12 = NavMeshBuilder_UpdateNavMeshDataAsync_mE11626461F878CE8C00462DC1FA13736D6B28D52(L_8, L_9, L_10, L_11, NULL);
+		V_3 = L_12;
+		goto IL_0049;
+	}
+
+IL_0049:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:306>
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_13 = V_3;
+		return L_13;
 	}
 }
-// Method Definition Index: 107772
+// Method Definition Index: 108781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_Register_mEAC66DF371DDD26F2F3CEEAEAADFD193D5197865 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* ___0_surface, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4811,6 +5381,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_Register_mEAC66DF371DDD26
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:314>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
@@ -4818,52 +5390,56 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_Register_mEAC66DF371DDD26
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = List_1_get_Count_mA44A3054824634AB136C5FFAA4CC350CFCBBFEC7_inline(L_0, List_1_get_Count_mA44A3054824634AB136C5FFAA4CC350CFCBBFEC7_RuntimeMethod_var);
-		if (L_1)
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		bool L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_002c;
+			goto IL_0032;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:315>
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_2 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_3 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
-		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_3, NULL, (intptr_t)((void*)NavMeshSurface_UpdateActive_m141A47498A53D1D8A249F6041CC68E2972A2690F_RuntimeMethod_var), NULL);
-		Delegate_t* L_4;
-		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
-		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_4, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_4, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_3 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_4 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
+		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_4, NULL, (intptr_t)((void*)NavMeshSurface_UpdateActive_m141A47498A53D1D8A249F6041CC68E2972A2690F_RuntimeMethod_var), NULL);
+		Delegate_t* L_5;
+		L_5 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_3, L_4, NULL);
+		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_5, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_5, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
 	}
 
-IL_002c:
+IL_0032:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:317>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
-		List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* L_5 = ((NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var))->___s_NavMeshSurfaces;
-		NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* L_6 = ___0_surface;
-		NullCheck(L_5);
-		bool L_7;
-		L_7 = List_1_Contains_m00081F105F291C655D3695FF60C9BE19B0E1B3B3(L_5, L_6, List_1_Contains_m00081F105F291C655D3695FF60C9BE19B0E1B3B3_RuntimeMethod_var);
-		if (L_7)
+		List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* L_6 = ((NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var))->___s_NavMeshSurfaces;
+		NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* L_7 = ___0_surface;
+		NullCheck(L_6);
+		bool L_8;
+		L_8 = List_1_Contains_m00081F105F291C655D3695FF60C9BE19B0E1B3B3(L_6, L_7, List_1_Contains_m00081F105F291C655D3695FF60C9BE19B0E1B3B3_RuntimeMethod_var);
+		V_1 = (bool)((((int32_t)L_8) == ((int32_t)0))? 1 : 0);
+		bool L_9 = V_1;
+		if (!L_9)
 		{
-			goto IL_0044;
+			goto IL_0050;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:318>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
-		List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* L_8 = ((NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var))->___s_NavMeshSurfaces;
-		NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* L_9 = ___0_surface;
-		NullCheck(L_8);
-		List_1_Add_mAA3158AE4F1EBF2A94665C03796F2E99136EF87E_inline(L_8, L_9, List_1_Add_mAA3158AE4F1EBF2A94665C03796F2E99136EF87E_RuntimeMethod_var);
+		List_1_t66CB785B72698BF8F0678AE256477DC34C9292D0* L_10 = ((NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var))->___s_NavMeshSurfaces;
+		NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* L_11 = ___0_surface;
+		NullCheck(L_10);
+		List_1_Add_mAA3158AE4F1EBF2A94665C03796F2E99136EF87E_inline(L_10, L_11, List_1_Add_mAA3158AE4F1EBF2A94665C03796F2E99136EF87E_RuntimeMethod_var);
 	}
 
-IL_0044:
+IL_0050:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:319>
 		return;
 	}
 }
-// Method Definition Index: 107773
+// Method Definition Index: 108782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_Unregister_mE9C1850D4D74FDEAEFF047A4A8F8CC05E9EFBA0D (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* ___0_surface, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4877,6 +5453,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_Unregister_mE9C1850D4D74F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:323>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
@@ -4890,29 +5467,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_Unregister_mE9C1850D4D74F
 		NullCheck(L_3);
 		int32_t L_4;
 		L_4 = List_1_get_Count_mA44A3054824634AB136C5FFAA4CC350CFCBBFEC7_inline(L_3, List_1_get_Count_mA44A3054824634AB136C5FFAA4CC350CFCBBFEC7_RuntimeMethod_var);
-		if (L_4)
+		V_0 = (bool)((((int32_t)L_4) == ((int32_t)0))? 1 : 0);
+		bool L_5 = V_0;
+		if (!L_5)
 		{
-			goto IL_0038;
+			goto IL_003e;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:326>
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_5 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
-		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_6 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
-		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_6, NULL, (intptr_t)((void*)NavMeshSurface_UpdateActive_m141A47498A53D1D8A249F6041CC68E2972A2690F_RuntimeMethod_var), NULL);
-		Delegate_t* L_7;
-		L_7 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_5, L_6, NULL);
-		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_7, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
-		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_7, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_6 = ((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate;
+		OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7* L_7 = (OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)il2cpp_codegen_object_new(OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var);
+		OnNavMeshPreUpdate__ctor_m7142A3AA991BE50B637A16D946AB7604C64EF9BA(L_7, NULL, (intptr_t)((void*)NavMeshSurface_UpdateActive_m141A47498A53D1D8A249F6041CC68E2972A2690F_RuntimeMethod_var), NULL);
+		Delegate_t* L_8;
+		L_8 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_6, L_7, NULL);
+		((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate = ((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_8, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&((NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_StaticFields*)il2cpp_codegen_static_fields_for(NavMesh_t3543D236ABB9A67F696BCF9440D669A1578B3D46_il2cpp_TypeInfo_var))->___onPreUpdate), (void*)((OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7*)CastclassSealed((RuntimeObject*)L_8, OnNavMeshPreUpdate_t332BD19DBCB087D7DE3F4F48C1E8F6A4EAB691C7_il2cpp_TypeInfo_var)));
 	}
 
-IL_0038:
+IL_003e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:327>
 		return;
 	}
 }
-// Method Definition Index: 107774
+// Method Definition Index: 108783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_UpdateActive_m141A47498A53D1D8A249F6041CC68E2972A2690F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4924,13 +5503,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_UpdateActive_m141A47498A5
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
+	bool V_1 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:331>
 		V_0 = 0;
-		goto IL_0018;
+		goto IL_001a;
 	}
 
-IL_0004:
+IL_0005:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:332>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
@@ -4946,7 +5526,7 @@ IL_0004:
 		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
-IL_0018:
+IL_001a:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:331>
 		int32_t L_4 = V_0;
@@ -4955,9 +5535,11 @@ IL_0018:
 		NullCheck(L_5);
 		int32_t L_6;
 		L_6 = List_1_get_Count_mA44A3054824634AB136C5FFAA4CC350CFCBBFEC7_inline(L_5, List_1_get_Count_mA44A3054824634AB136C5FFAA4CC350CFCBBFEC7_RuntimeMethod_var);
-		if ((((int32_t)L_4) < ((int32_t)L_6)))
+		V_1 = (bool)((((int32_t)L_4) < ((int32_t)L_6))? 1 : 0);
+		bool L_7 = V_1;
+		if (L_7)
 		{
-			goto IL_0004;
+			goto IL_0005;
 		}
 	}
 	{
@@ -4965,7 +5547,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 107775
+// Method Definition Index: 108784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_AppendModifierVolumes_mDF93150BC59936DD4F1EFDC42562077C41813506 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3** ___0_sources, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4987,17 +5569,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_AppendModifierVolumes_mDF
 		s_Il2CppMethodInitialized = true;
 	}
 	List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* V_0 = NULL;
-	Enumerator_tF085C0160EE1642083D02840F1F7DB09DC4A25D9 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* V_2 = NULL;
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
-	memset((&V_3), 0, sizeof(V_3));
+	bool V_1 = false;
+	Enumerator_tF085C0160EE1642083D02840F1F7DB09DC4A25D9 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* V_3 = NULL;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
 	memset((&V_5), 0, sizeof(V_5));
-	NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD V_6;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
 	memset((&V_6), 0, sizeof(V_6));
+	NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	bool V_8 = false;
+	bool V_9 = false;
 	Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* G_B3_0 = NULL;
 	List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* G_B3_1 = NULL;
 	Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* G_B2_0 = NULL;
@@ -5005,220 +5590,238 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_AppendModifierVolumes_mDF
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:345>
 		int32_t L_0 = __this->___m_CollectObjects;
-		if ((!(((uint32_t)L_0) == ((uint32_t)2))))
+		V_1 = (bool)((((int32_t)L_0) == ((int32_t)2))? 1 : 0);
+		bool L_1 = V_1;
+		if (!L_1)
 		{
-			goto IL_003d;
+			goto IL_0044;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:347>
-		NavMeshModifierVolumeU5BU5D_t8DEAD7D5FEEB0D44203630A11964D0BBBFD76CDC* L_1;
-		L_1 = Component_GetComponentsInChildren_TisNavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_mADFCCEC863EE84AA3315C6A9A30CF72608F5E8FE(__this, Component_GetComponentsInChildren_TisNavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_mADFCCEC863EE84AA3315C6A9A30CF72608F5E8FE_RuntimeMethod_var);
-		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_2 = (List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83*)il2cpp_codegen_object_new(List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83_il2cpp_TypeInfo_var);
-		List_1__ctor_mBF48ECF61E005FECCC5D4015CC4C732BE59CE7AC(L_2, (RuntimeObject*)L_1, List_1__ctor_mBF48ECF61E005FECCC5D4015CC4C732BE59CE7AC_RuntimeMethod_var);
-		V_0 = L_2;
+		NavMeshModifierVolumeU5BU5D_t8DEAD7D5FEEB0D44203630A11964D0BBBFD76CDC* L_2;
+		L_2 = Component_GetComponentsInChildren_TisNavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_mADFCCEC863EE84AA3315C6A9A30CF72608F5E8FE(__this, Component_GetComponentsInChildren_TisNavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_mADFCCEC863EE84AA3315C6A9A30CF72608F5E8FE_RuntimeMethod_var);
+		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_3 = (List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83*)il2cpp_codegen_object_new(List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83_il2cpp_TypeInfo_var);
+		List_1__ctor_mBF48ECF61E005FECCC5D4015CC4C732BE59CE7AC(L_3, (RuntimeObject*)L_2, List_1__ctor_mBF48ECF61E005FECCC5D4015CC4C732BE59CE7AC_RuntimeMethod_var);
+		V_0 = L_3;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:348>
-		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_3 = V_0;
+		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_4 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_4 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__86_0;
-		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_5 = L_4;
-		if (L_5)
+		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_5 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__86_0;
+		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_6 = L_5;
+		if (L_6)
 		{
-			G_B3_0 = L_5;
-			G_B3_1 = L_3;
-			goto IL_0035;
+			G_B3_0 = L_6;
+			G_B3_1 = L_4;
+			goto IL_003b;
 		}
-		G_B2_0 = L_5;
-		G_B2_1 = L_3;
+		G_B2_0 = L_6;
+		G_B2_1 = L_4;
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_6 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
-		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_7 = (Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B*)il2cpp_codegen_object_new(Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B_il2cpp_TypeInfo_var);
-		Predicate_1__ctor_m777A592A113394EFD9CE4509B35F3FC1C98F9CD6(L_7, L_6, (intptr_t)((void*)U3CU3Ec_U3CAppendModifierVolumesU3Eb__86_0_m39C7F2A8CB5AFD683ED62C8A4BDCC161969B4DD0_RuntimeMethod_var), NULL);
-		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_8 = L_7;
-		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__86_0 = L_8;
-		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__86_0), (void*)L_8);
-		G_B3_0 = L_8;
+		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_7 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_8 = (Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B*)il2cpp_codegen_object_new(Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B_il2cpp_TypeInfo_var);
+		Predicate_1__ctor_m777A592A113394EFD9CE4509B35F3FC1C98F9CD6(L_8, L_7, (intptr_t)((void*)U3CU3Ec_U3CAppendModifierVolumesU3Eb__86_0_m39C7F2A8CB5AFD683ED62C8A4BDCC161969B4DD0_RuntimeMethod_var), NULL);
+		Predicate_1_tC6D6D665B5419FA9D67D476B2D1E770288915A3B* L_9 = L_8;
+		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__86_0 = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__86_0), (void*)L_9);
+		G_B3_0 = L_9;
 		G_B3_1 = G_B2_1;
 	}
 
-IL_0035:
+IL_003b:
 	{
 		NullCheck(G_B3_1);
-		int32_t L_9;
-		L_9 = List_1_RemoveAll_m13217DB9766C37EC1F965C3946CB88EF8BAC1D3B(G_B3_1, G_B3_0, List_1_RemoveAll_m13217DB9766C37EC1F965C3946CB88EF8BAC1D3B_RuntimeMethod_var);
-		goto IL_0043;
+		int32_t L_10;
+		L_10 = List_1_RemoveAll_m13217DB9766C37EC1F965C3946CB88EF8BAC1D3B(G_B3_1, G_B3_0, List_1_RemoveAll_m13217DB9766C37EC1F965C3946CB88EF8BAC1D3B_RuntimeMethod_var);
+		goto IL_004c;
 	}
 
-IL_003d:
+IL_0044:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:352>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
-		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_10;
-		L_10 = NavMeshModifierVolume_get_activeModifiers_m2DF92F669C438B48EE8608250D2DB49C4F67913F_inline(NULL);
-		V_0 = L_10;
+		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_11;
+		L_11 = NavMeshModifierVolume_get_activeModifiers_m2DF92F669C438B48EE8608250D2DB49C4F67913F(NULL);
+		V_0 = L_11;
 	}
 
-IL_0043:
+IL_004c:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:355>
-		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_11 = V_0;
-		NullCheck(L_11);
-		Enumerator_tF085C0160EE1642083D02840F1F7DB09DC4A25D9 L_12;
-		L_12 = List_1_GetEnumerator_mE1B4096C265C8B00315A29786D099F21F7232718(L_11, List_1_GetEnumerator_mE1B4096C265C8B00315A29786D099F21F7232718_RuntimeMethod_var);
-		V_1 = L_12;
+		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_12 = V_0;
+		NullCheck(L_12);
+		Enumerator_tF085C0160EE1642083D02840F1F7DB09DC4A25D9 L_13;
+		L_13 = List_1_GetEnumerator_mE1B4096C265C8B00315A29786D099F21F7232718(L_12, List_1_GetEnumerator_mE1B4096C265C8B00315A29786D099F21F7232718_RuntimeMethod_var);
+		V_2 = L_13;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0151:
+FINALLY_0176:
 			{
-				Enumerator_Dispose_mF8BA3CB9C1AD1F0C9E78543BB732288686346CF6((&V_1), Enumerator_Dispose_mF8BA3CB9C1AD1F0C9E78543BB732288686346CF6_RuntimeMethod_var);
+				Enumerator_Dispose_mF8BA3CB9C1AD1F0C9E78543BB732288686346CF6((&V_2), Enumerator_Dispose_mF8BA3CB9C1AD1F0C9E78543BB732288686346CF6_RuntimeMethod_var);
 				return;
 			}
 		});
 		try
 		{
 			{
-				goto IL_0143_1;
+				goto IL_0168_1;
 			}
 
-IL_004f_1:
+IL_0059_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:355>
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_13;
-				L_13 = Enumerator_get_Current_m02EF35D01B62DC4001F527DEEF36EA64D9C16968_inline((&V_1), Enumerator_get_Current_m02EF35D01B62DC4001F527DEEF36EA64D9C16968_RuntimeMethod_var);
-				V_2 = L_13;
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_14;
+				L_14 = Enumerator_get_Current_m02EF35D01B62DC4001F527DEEF36EA64D9C16968_inline((&V_2), Enumerator_get_Current_m02EF35D01B62DC4001F527DEEF36EA64D9C16968_RuntimeMethod_var);
+				V_3 = L_14;
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:357>
-				LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_14 = __this->___m_LayerMask;
-				int32_t L_15;
-				L_15 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_14, NULL);
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_16 = V_2;
-				NullCheck(L_16);
-				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17;
-				L_17 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_16, NULL);
+				LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_15 = __this->___m_LayerMask;
+				int32_t L_16;
+				L_16 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_15, NULL);
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_17 = V_3;
 				NullCheck(L_17);
-				int32_t L_18;
-				L_18 = GameObject_get_layer_m108902B9C89E9F837CE06B9942AA42307450FEAF(L_17, NULL);
-				if (!((int32_t)(L_15&((int32_t)(1<<((int32_t)(L_18&((int32_t)31))))))))
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_18;
+				L_18 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_17, NULL);
+				NullCheck(L_18);
+				int32_t L_19;
+				L_19 = GameObject_get_layer_m108902B9C89E9F837CE06B9942AA42307450FEAF(L_18, NULL);
+				V_8 = (bool)((((int32_t)((int32_t)(L_16&((int32_t)(1<<((int32_t)(L_19&((int32_t)31)))))))) == ((int32_t)0))? 1 : 0);
+				bool L_20 = V_8;
+				if (!L_20)
 				{
-					goto IL_0143_1;
+					goto IL_008c_1;
 				}
 			}
+			{
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:358>
+				goto IL_0168_1;
+			}
+
+IL_008c_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:359>
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_19 = V_2;
-				int32_t L_20 = __this->___m_AgentTypeID;
-				NullCheck(L_19);
-				bool L_21;
-				L_21 = NavMeshModifierVolume_AffectsAgentType_mEEDA355BCE1910351A5065844318E4309585A9D4(L_19, L_20, NULL);
-				if (!L_21)
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_21 = V_3;
+				int32_t L_22 = __this->___m_AgentTypeID;
+				NullCheck(L_21);
+				bool L_23;
+				L_23 = NavMeshModifierVolume_AffectsAgentType_mEEDA355BCE1910351A5065844318E4309585A9D4(L_21, L_22, NULL);
+				V_9 = (bool)((((int32_t)L_23) == ((int32_t)0))? 1 : 0);
+				bool L_24 = V_9;
+				if (!L_24)
 				{
-					goto IL_0143_1;
+					goto IL_00a6_1;
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:365>
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_22 = V_2;
-				NullCheck(L_22);
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
-				L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_22, NULL);
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_24 = V_2;
-				NullCheck(L_24);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
-				L_25 = NavMeshModifierVolume_get_center_m59FC246D6D84CDC8B3ED6AE006D47250C54B8986_inline(L_24, NULL);
-				NullCheck(L_23);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
-				L_26 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_23, L_25, NULL);
-				V_3 = L_26;
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:366>
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_27 = V_2;
-				NullCheck(L_27);
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_28;
-				L_28 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_27, NULL);
-				NullCheck(L_28);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
-				L_29 = Transform_get_lossyScale_mFF740DA4BE1489C6882CD2F3A37B7321176E5D07(L_28, NULL);
-				V_4 = L_29;
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:367>
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:368>
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_30 = V_2;
-				NullCheck(L_30);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
-				L_31 = NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734_inline(L_30, NULL);
-				float L_32 = L_31.___x;
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = V_4;
-				float L_34 = L_33.___x;
-				float L_35;
-				L_35 = fabsf(L_34);
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_36 = V_2;
-				NullCheck(L_36);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37;
-				L_37 = NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734_inline(L_36, NULL);
-				float L_38 = L_37.___y;
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39 = V_4;
-				float L_40 = L_39.___y;
-				float L_41;
-				L_41 = fabsf(L_40);
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_42 = V_2;
-				NullCheck(L_42);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
-				L_43 = NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734_inline(L_42, NULL);
-				float L_44 = L_43.___z;
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45 = V_4;
-				float L_46 = L_45.___z;
-				float L_47;
-				L_47 = fabsf(L_46);
-				Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_5), ((float)il2cpp_codegen_multiply(L_32, L_35)), ((float)il2cpp_codegen_multiply(L_38, L_41)), ((float)il2cpp_codegen_multiply(L_44, L_47)), NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:370>
-				il2cpp_codegen_initobj((&V_6), sizeof(NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD));
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:371>
-				NavMeshBuildSource_set_shape_mF78F14CE9B626D5279FD64B7E85D803808C14B42((&V_6), 5, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:372>
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = V_3;
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_49 = V_2;
-				NullCheck(L_49);
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_50;
-				L_50 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_49, NULL);
-				NullCheck(L_50);
-				Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_51;
-				L_51 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_50, NULL);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52;
-				L_52 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
-				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_53;
-				L_53 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_48, L_51, L_52, NULL);
-				NavMeshBuildSource_set_transform_m7E9E224BFD798D20012492199BBD408D82AA9A00((&V_6), L_53, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:373>
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54 = V_5;
-				NavMeshBuildSource_set_size_m8BF0198CBE370CE89B9B29917E105ABA54F05762((&V_6), L_54, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:374>
-				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_55 = V_2;
-				NullCheck(L_55);
-				int32_t L_56;
-				L_56 = NavMeshModifierVolume_get_area_m631432C88F1C28A077778CF5D925FCC9A72D008E_inline(L_55, NULL);
-				NavMeshBuildSource_set_area_m52BD5EFD88AF67F5065242DFCAEFF7AC924C2C0D((&V_6), L_56, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:375>
-				List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3** L_57 = ___0_sources;
-				List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_58 = *((List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3**)L_57);
-				NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD L_59 = V_6;
-				NullCheck(L_58);
-				List_1_Add_m87952E47521DA421FAFF943934EAABDAD1E43A13_inline(L_58, L_59, List_1_Add_m87952E47521DA421FAFF943934EAABDAD1E43A13_RuntimeMethod_var);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:360>
+				goto IL_0168_1;
 			}
 
-IL_0143_1:
+IL_00a6_1:
+			{
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:365>
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_25 = V_3;
+				NullCheck(L_25);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
+				L_26 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_25, NULL);
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_27 = V_3;
+				NullCheck(L_27);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+				L_28 = NavMeshModifierVolume_get_center_m59FC246D6D84CDC8B3ED6AE006D47250C54B8986(L_27, NULL);
+				NullCheck(L_26);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
+				L_29 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_26, L_28, NULL);
+				V_4 = L_29;
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:366>
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_30 = V_3;
+				NullCheck(L_30);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31;
+				L_31 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_30, NULL);
+				NullCheck(L_31);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32;
+				L_32 = Transform_get_lossyScale_mFF740DA4BE1489C6882CD2F3A37B7321176E5D07(L_31, NULL);
+				V_5 = L_32;
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:367>
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:368>
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_33 = V_3;
+				NullCheck(L_33);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+				L_34 = NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734(L_33, NULL);
+				float L_35 = L_34.___x;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = V_5;
+				float L_37 = L_36.___x;
+				float L_38;
+				L_38 = fabsf(L_37);
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_39 = V_3;
+				NullCheck(L_39);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40;
+				L_40 = NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734(L_39, NULL);
+				float L_41 = L_40.___y;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_5;
+				float L_43 = L_42.___y;
+				float L_44;
+				L_44 = fabsf(L_43);
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_45 = V_3;
+				NullCheck(L_45);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46;
+				L_46 = NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734(L_45, NULL);
+				float L_47 = L_46.___z;
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = V_5;
+				float L_49 = L_48.___z;
+				float L_50;
+				L_50 = fabsf(L_49);
+				Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_6), ((float)il2cpp_codegen_multiply(L_35, L_38)), ((float)il2cpp_codegen_multiply(L_41, L_44)), ((float)il2cpp_codegen_multiply(L_47, L_50)), NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:370>
+				il2cpp_codegen_initobj((&V_7), sizeof(NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD));
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:371>
+				NavMeshBuildSource_set_shape_mF78F14CE9B626D5279FD64B7E85D803808C14B42((&V_7), 5, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:372>
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = V_4;
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_52 = V_3;
+				NullCheck(L_52);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_53;
+				L_53 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_52, NULL);
+				NullCheck(L_53);
+				Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_54;
+				L_54 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_53, NULL);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55;
+				L_55 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_56;
+				L_56 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_51, L_54, L_55, NULL);
+				NavMeshBuildSource_set_transform_m7E9E224BFD798D20012492199BBD408D82AA9A00((&V_7), L_56, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:373>
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57 = V_6;
+				NavMeshBuildSource_set_size_m8BF0198CBE370CE89B9B29917E105ABA54F05762((&V_7), L_57, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:374>
+				NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* L_58 = V_3;
+				NullCheck(L_58);
+				int32_t L_59;
+				L_59 = NavMeshModifierVolume_get_area_m631432C88F1C28A077778CF5D925FCC9A72D008E(L_58, NULL);
+				NavMeshBuildSource_set_area_m52BD5EFD88AF67F5065242DFCAEFF7AC924C2C0D((&V_7), L_59, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:375>
+				List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3** L_60 = ___0_sources;
+				List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_61 = *((List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3**)L_60);
+				NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD L_62 = V_7;
+				NullCheck(L_61);
+				List_1_Add_m87952E47521DA421FAFF943934EAABDAD1E43A13_inline(L_61, L_62, List_1_Add_m87952E47521DA421FAFF943934EAABDAD1E43A13_RuntimeMethod_var);
+			}
+
+IL_0168_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:355>
-				bool L_60;
-				L_60 = Enumerator_MoveNext_mA18C4B878D1DE0A9DAA3F6C82FC6098136620675((&V_1), Enumerator_MoveNext_mA18C4B878D1DE0A9DAA3F6C82FC6098136620675_RuntimeMethod_var);
-				if (L_60)
+				bool L_63;
+				L_63 = Enumerator_MoveNext_mA18C4B878D1DE0A9DAA3F6C82FC6098136620675((&V_2), Enumerator_MoveNext_mA18C4B878D1DE0A9DAA3F6C82FC6098136620675_RuntimeMethod_var);
+				if (L_63)
 				{
-					goto IL_004f_1;
+					goto IL_0059_1;
 				}
 			}
 			{
-				goto IL_015f;
+				goto IL_0185;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -5227,13 +5830,13 @@ IL_0143_1:
 		}
 	}
 
-IL_015f:
+IL_0185:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:377>
 		return;
 	}
 }
-// Method Definition Index: 107776
+// Method Definition Index: 108785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* NavMeshSurface_CollectSources_m639910D35DA3FB3F00852C9F911C70E82BC36F0F (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5266,26 +5869,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C
 	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* V_0 = NULL;
 	List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* V_1 = NULL;
 	List_1_t614CC16529B7BB5E171BDD921A11C12552218702* V_2 = NULL;
-	Enumerator_tD7B7F3BDAB23082B61BBA6814CB283A055D43A5F V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* V_4 = NULL;
-	NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	int32_t V_6 = 0;
-	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_7;
-	memset((&V_7), 0, sizeof(V_7));
+	bool V_3 = false;
+	Enumerator_tD7B7F3BDAB23082B61BBA6814CB283A055D43A5F V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* V_5 = NULL;
+	NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	bool V_7 = false;
+	bool V_8 = false;
+	int32_t V_9 = 0;
+	int32_t V_10 = 0;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_11;
+	memset((&V_11), 0, sizeof(V_11));
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_12;
+	memset((&V_12), 0, sizeof(V_12));
+	bool V_13 = false;
+	bool V_14 = false;
+	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* V_15 = NULL;
 	Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* G_B3_0 = NULL;
 	List_1_t614CC16529B7BB5E171BDD921A11C12552218702* G_B3_1 = NULL;
 	Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* G_B2_0 = NULL;
 	List_1_t614CC16529B7BB5E171BDD921A11C12552218702* G_B2_1 = NULL;
-	Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* G_B21_0 = NULL;
-	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* G_B21_1 = NULL;
-	Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* G_B20_0 = NULL;
-	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* G_B20_1 = NULL;
-	Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* G_B25_0 = NULL;
-	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* G_B25_1 = NULL;
 	Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* G_B24_0 = NULL;
 	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* G_B24_1 = NULL;
+	Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* G_B23_0 = NULL;
+	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* G_B23_1 = NULL;
+	Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* G_B28_0 = NULL;
+	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* G_B28_1 = NULL;
+	Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* G_B27_0 = NULL;
+	List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* G_B27_1 = NULL;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:381>
 		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_0 = (List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3*)il2cpp_codegen_object_new(List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3_il2cpp_TypeInfo_var);
@@ -5297,184 +5909,202 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C
 		V_1 = L_1;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:385>
 		int32_t L_2 = __this->___m_CollectObjects;
-		if ((!(((uint32_t)L_2) == ((uint32_t)2))))
+		V_3 = (bool)((((int32_t)L_2) == ((int32_t)2))? 1 : 0);
+		bool L_3 = V_3;
+		if (!L_3)
 		{
-			goto IL_0049;
+			goto IL_0050;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:387>
-		NavMeshModifierU5BU5D_tC61360B8562AB2CAF2429AAEDF7965C0EC2D95A2* L_3;
-		L_3 = Component_GetComponentsInChildren_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mA1050B2BED96B5313D8BB62EADDCF7D3CDCAF7CE(__this, Component_GetComponentsInChildren_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mA1050B2BED96B5313D8BB62EADDCF7D3CDCAF7CE_RuntimeMethod_var);
-		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_4 = (List_1_t614CC16529B7BB5E171BDD921A11C12552218702*)il2cpp_codegen_object_new(List_1_t614CC16529B7BB5E171BDD921A11C12552218702_il2cpp_TypeInfo_var);
-		List_1__ctor_m2FCF555D26F039B94B94354A23A08FCAE24CD688(L_4, (RuntimeObject*)L_3, List_1__ctor_m2FCF555D26F039B94B94354A23A08FCAE24CD688_RuntimeMethod_var);
-		V_2 = L_4;
+		NavMeshModifierU5BU5D_tC61360B8562AB2CAF2429AAEDF7965C0EC2D95A2* L_4;
+		L_4 = Component_GetComponentsInChildren_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mA1050B2BED96B5313D8BB62EADDCF7D3CDCAF7CE(__this, Component_GetComponentsInChildren_TisNavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_mA1050B2BED96B5313D8BB62EADDCF7D3CDCAF7CE_RuntimeMethod_var);
+		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_5 = (List_1_t614CC16529B7BB5E171BDD921A11C12552218702*)il2cpp_codegen_object_new(List_1_t614CC16529B7BB5E171BDD921A11C12552218702_il2cpp_TypeInfo_var);
+		List_1__ctor_m2FCF555D26F039B94B94354A23A08FCAE24CD688(L_5, (RuntimeObject*)L_4, List_1__ctor_m2FCF555D26F039B94B94354A23A08FCAE24CD688_RuntimeMethod_var);
+		V_2 = L_5;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:388>
-		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_5 = V_2;
+		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_6 = V_2;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_6 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_0;
-		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_7 = L_6;
-		if (L_7)
+		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_7 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_0;
+		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_8 = L_7;
+		if (L_8)
 		{
-			G_B3_0 = L_7;
-			G_B3_1 = L_5;
-			goto IL_0041;
+			G_B3_0 = L_8;
+			G_B3_1 = L_6;
+			goto IL_0047;
 		}
-		G_B2_0 = L_7;
-		G_B2_1 = L_5;
+		G_B2_0 = L_8;
+		G_B2_1 = L_6;
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_8 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
-		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_9 = (Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581*)il2cpp_codegen_object_new(Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581_il2cpp_TypeInfo_var);
-		Predicate_1__ctor_m6F43BF3D7F3FAA9EFA55A820C75C9A7D565CB0AE(L_9, L_8, (intptr_t)((void*)U3CU3Ec_U3CCollectSourcesU3Eb__87_0_m796BB48621033F510200B0CB538978E9B20504B5_RuntimeMethod_var), NULL);
-		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_10 = L_9;
-		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_0 = L_10;
-		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_0), (void*)L_10);
-		G_B3_0 = L_10;
+		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_9 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_10 = (Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581*)il2cpp_codegen_object_new(Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581_il2cpp_TypeInfo_var);
+		Predicate_1__ctor_m6F43BF3D7F3FAA9EFA55A820C75C9A7D565CB0AE(L_10, L_9, (intptr_t)((void*)U3CU3Ec_U3CCollectSourcesU3Eb__87_0_m796BB48621033F510200B0CB538978E9B20504B5_RuntimeMethod_var), NULL);
+		Predicate_1_tDA5CFDDFFC137AB8785E02A20929CE5632240581* L_11 = L_10;
+		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_0 = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_0), (void*)L_11);
+		G_B3_0 = L_11;
 		G_B3_1 = G_B2_1;
 	}
 
-IL_0041:
+IL_0047:
 	{
 		NullCheck(G_B3_1);
-		int32_t L_11;
-		L_11 = List_1_RemoveAll_mF4AD6AF7636F6662FE433BE8F02556AFA9BC995A(G_B3_1, G_B3_0, List_1_RemoveAll_mF4AD6AF7636F6662FE433BE8F02556AFA9BC995A_RuntimeMethod_var);
-		goto IL_004f;
+		int32_t L_12;
+		L_12 = List_1_RemoveAll_mF4AD6AF7636F6662FE433BE8F02556AFA9BC995A(G_B3_1, G_B3_0, List_1_RemoveAll_mF4AD6AF7636F6662FE433BE8F02556AFA9BC995A_RuntimeMethod_var);
+		goto IL_0058;
 	}
 
-IL_0049:
+IL_0050:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:392>
 		il2cpp_codegen_runtime_class_init_inline(NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1_il2cpp_TypeInfo_var);
-		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_12;
-		L_12 = NavMeshModifier_get_activeModifiers_m6CA0F27503695C96CB5F03705BA99EBB3B316CD1(NULL);
-		V_2 = L_12;
+		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_13;
+		L_13 = NavMeshModifier_get_activeModifiers_m6CA0F27503695C96CB5F03705BA99EBB3B316CD1(NULL);
+		V_2 = L_13;
 	}
 
-IL_004f:
+IL_0058:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:395>
-		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_13 = V_2;
-		NullCheck(L_13);
-		Enumerator_tD7B7F3BDAB23082B61BBA6814CB283A055D43A5F L_14;
-		L_14 = List_1_GetEnumerator_m40A97BFE88CFB8397DB31DF896686D520E38F79F(L_13, List_1_GetEnumerator_m40A97BFE88CFB8397DB31DF896686D520E38F79F_RuntimeMethod_var);
-		V_3 = L_14;
+		List_1_t614CC16529B7BB5E171BDD921A11C12552218702* L_14 = V_2;
+		NullCheck(L_14);
+		Enumerator_tD7B7F3BDAB23082B61BBA6814CB283A055D43A5F L_15;
+		L_15 = List_1_GetEnumerator_m40A97BFE88CFB8397DB31DF896686D520E38F79F(L_14, List_1_GetEnumerator_m40A97BFE88CFB8397DB31DF896686D520E38F79F_RuntimeMethod_var);
+		V_4 = L_15;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0115:
+FINALLY_013c:
 			{
-				Enumerator_Dispose_m5A5233EE8C120B106C7EA4A89F36DCC324C25BF4((&V_3), Enumerator_Dispose_m5A5233EE8C120B106C7EA4A89F36DCC324C25BF4_RuntimeMethod_var);
+				Enumerator_Dispose_m5A5233EE8C120B106C7EA4A89F36DCC324C25BF4((&V_4), Enumerator_Dispose_m5A5233EE8C120B106C7EA4A89F36DCC324C25BF4_RuntimeMethod_var);
 				return;
 			}
 		});
 		try
 		{
 			{
-				goto IL_0107_1;
+				goto IL_012e_1;
 			}
 
-IL_005b_1:
+IL_0066_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:395>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_15;
-				L_15 = Enumerator_get_Current_mBC0B40139191B48D969B8640FE37C7128C7E3303_inline((&V_3), Enumerator_get_Current_mBC0B40139191B48D969B8640FE37C7128C7E3303_RuntimeMethod_var);
-				V_4 = L_15;
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_16;
+				L_16 = Enumerator_get_Current_mBC0B40139191B48D969B8640FE37C7128C7E3303_inline((&V_4), Enumerator_get_Current_mBC0B40139191B48D969B8640FE37C7128C7E3303_RuntimeMethod_var);
+				V_5 = L_16;
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:397>
-				LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_16 = __this->___m_LayerMask;
-				int32_t L_17;
-				L_17 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_16, NULL);
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_18 = V_4;
-				NullCheck(L_18);
-				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19;
-				L_19 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_18, NULL);
+				LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_17 = __this->___m_LayerMask;
+				int32_t L_18;
+				L_18 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_17, NULL);
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_19 = V_5;
 				NullCheck(L_19);
-				int32_t L_20;
-				L_20 = GameObject_get_layer_m108902B9C89E9F837CE06B9942AA42307450FEAF(L_19, NULL);
-				if (!((int32_t)(L_17&((int32_t)(1<<((int32_t)(L_20&((int32_t)31))))))))
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_20;
+				L_20 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_19, NULL);
+				NullCheck(L_20);
+				int32_t L_21;
+				L_21 = GameObject_get_layer_m108902B9C89E9F837CE06B9942AA42307450FEAF(L_20, NULL);
+				V_7 = (bool)((((int32_t)((int32_t)(L_18&((int32_t)(1<<((int32_t)(L_21&((int32_t)31)))))))) == ((int32_t)0))? 1 : 0);
+				bool L_22 = V_7;
+				if (!L_22)
 				{
-					goto IL_0107_1;
+					goto IL_009b_1;
 				}
 			}
+			{
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:398>
+				goto IL_012e_1;
+			}
+
+IL_009b_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:399>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_21 = V_4;
-				int32_t L_22 = __this->___m_AgentTypeID;
-				NullCheck(L_21);
-				bool L_23;
-				L_23 = NavMeshModifier_AffectsAgentType_m64DD6F1B333DC3F196FA70726BC29419B7328630(L_21, L_22, NULL);
-				if (!L_23)
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_23 = V_5;
+				int32_t L_24 = __this->___m_AgentTypeID;
+				NullCheck(L_23);
+				bool L_25;
+				L_25 = NavMeshModifier_AffectsAgentType_m64DD6F1B333DC3F196FA70726BC29419B7328630(L_23, L_24, NULL);
+				V_8 = (bool)((((int32_t)L_25) == ((int32_t)0))? 1 : 0);
+				bool L_26 = V_8;
+				if (!L_26)
 				{
-					goto IL_0107_1;
+					goto IL_00b3_1;
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:401>
-				il2cpp_codegen_initobj((&V_5), sizeof(NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC));
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:402>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_24 = V_4;
-				NullCheck(L_24);
-				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25;
-				L_25 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_24, NULL);
-				NavMeshBuildMarkup_set_root_m430AD3DD5F28A57488C195C85E80CBEA710F70EE((&V_5), L_25, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:403>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_26 = V_4;
-				NullCheck(L_26);
-				bool L_27;
-				L_27 = NavMeshModifier_get_overrideArea_m46BCD4650AAB1ECD772B4D9D1ADAB0FBDD0F2E57_inline(L_26, NULL);
-				NavMeshBuildMarkup_set_overrideArea_mFBD7DD020A6D6DA460DB1DF692AC40185FF7FA28((&V_5), L_27, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:404>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_28 = V_4;
-				NullCheck(L_28);
-				int32_t L_29;
-				L_29 = NavMeshModifier_get_area_m1ED18AB2854F6256657BB71CD7E675E602C7808D_inline(L_28, NULL);
-				NavMeshBuildMarkup_set_area_m4CAB4DA0BF89093DA5D1958F561E36741A377ED1((&V_5), L_29, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:405>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_30 = V_4;
-				NullCheck(L_30);
-				bool L_31;
-				L_31 = NavMeshModifier_get_ignoreFromBuild_mDF320438480649ED981EBDFEE4E0A6B56D30DE55_inline(L_30, NULL);
-				NavMeshBuildMarkup_set_ignoreFromBuild_mFC4CF4120B8A2A275D8578850249823C6AA0D73A((&V_5), L_31, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:406>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_32 = V_4;
-				NullCheck(L_32);
-				bool L_33;
-				L_33 = NavMeshModifier_get_applyToChildren_m288356302A448DA620653013A3C7E4A2ADB8EA09_inline(L_32, NULL);
-				NavMeshBuildMarkup_set_applyToChildren_m5222B30800362B1B3B3CC265D12B57829781D719((&V_5), L_33, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:407>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_34 = V_4;
-				NullCheck(L_34);
-				bool L_35;
-				L_35 = NavMeshModifier_get_overrideGenerateLinks_mEF46AA81C5C90AF161B7AFC76DDD30EABFC47A98_inline(L_34, NULL);
-				NavMeshBuildMarkup_set_overrideGenerateLinks_m4FAB7E7AC221EF979354B4941E65F3F55CB57DAA((&V_5), L_35, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:408>
-				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_36 = V_4;
-				NullCheck(L_36);
-				bool L_37;
-				L_37 = NavMeshModifier_get_generateLinks_m36141E3757CE0D8E0F45A78534707E2D38D0A3D0_inline(L_36, NULL);
-				NavMeshBuildMarkup_set_generateLinks_m9A4B621EA9193E8D7B334FC5D5A995D04D2BF580((&V_5), L_37, NULL);
-				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:409>
-				List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_38 = V_1;
-				NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC L_39 = V_5;
-				NullCheck(L_38);
-				List_1_Add_m88383F473BFD4FA97E7C32A36EB37F41C1E3CCF7_inline(L_38, L_39, List_1_Add_m88383F473BFD4FA97E7C32A36EB37F41C1E3CCF7_RuntimeMethod_var);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:400>
+				goto IL_012e_1;
 			}
 
-IL_0107_1:
+IL_00b3_1:
+			{
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:401>
+				il2cpp_codegen_initobj((&V_6), sizeof(NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC));
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:402>
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_27 = V_5;
+				NullCheck(L_27);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_28;
+				L_28 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_27, NULL);
+				NavMeshBuildMarkup_set_root_m430AD3DD5F28A57488C195C85E80CBEA710F70EE((&V_6), L_28, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:403>
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_29 = V_5;
+				NullCheck(L_29);
+				bool L_30;
+				L_30 = NavMeshModifier_get_overrideArea_m46BCD4650AAB1ECD772B4D9D1ADAB0FBDD0F2E57(L_29, NULL);
+				NavMeshBuildMarkup_set_overrideArea_mFBD7DD020A6D6DA460DB1DF692AC40185FF7FA28((&V_6), L_30, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:404>
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_31 = V_5;
+				NullCheck(L_31);
+				int32_t L_32;
+				L_32 = NavMeshModifier_get_area_m1ED18AB2854F6256657BB71CD7E675E602C7808D(L_31, NULL);
+				NavMeshBuildMarkup_set_area_m4CAB4DA0BF89093DA5D1958F561E36741A377ED1((&V_6), L_32, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:405>
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_33 = V_5;
+				NullCheck(L_33);
+				bool L_34;
+				L_34 = NavMeshModifier_get_ignoreFromBuild_mDF320438480649ED981EBDFEE4E0A6B56D30DE55(L_33, NULL);
+				NavMeshBuildMarkup_set_ignoreFromBuild_mFC4CF4120B8A2A275D8578850249823C6AA0D73A((&V_6), L_34, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:406>
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_35 = V_5;
+				NullCheck(L_35);
+				bool L_36;
+				L_36 = NavMeshModifier_get_applyToChildren_m288356302A448DA620653013A3C7E4A2ADB8EA09(L_35, NULL);
+				NavMeshBuildMarkup_set_applyToChildren_m5222B30800362B1B3B3CC265D12B57829781D719((&V_6), L_36, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:407>
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_37 = V_5;
+				NullCheck(L_37);
+				bool L_38;
+				L_38 = NavMeshModifier_get_overrideGenerateLinks_mEF46AA81C5C90AF161B7AFC76DDD30EABFC47A98(L_37, NULL);
+				NavMeshBuildMarkup_set_overrideGenerateLinks_m4FAB7E7AC221EF979354B4941E65F3F55CB57DAA((&V_6), L_38, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:408>
+				NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* L_39 = V_5;
+				NullCheck(L_39);
+				bool L_40;
+				L_40 = NavMeshModifier_get_generateLinks_m36141E3757CE0D8E0F45A78534707E2D38D0A3D0(L_39, NULL);
+				NavMeshBuildMarkup_set_generateLinks_m9A4B621EA9193E8D7B334FC5D5A995D04D2BF580((&V_6), L_40, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:409>
+				List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_41 = V_1;
+				NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC L_42 = V_6;
+				NullCheck(L_41);
+				List_1_Add_m88383F473BFD4FA97E7C32A36EB37F41C1E3CCF7_inline(L_41, L_42, List_1_Add_m88383F473BFD4FA97E7C32A36EB37F41C1E3CCF7_RuntimeMethod_var);
+			}
+
+IL_012e_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:395>
-				bool L_40;
-				L_40 = Enumerator_MoveNext_mBE47F9E272EABBDB4EBEEF95CA97AA5292185EE9((&V_3), Enumerator_MoveNext_mBE47F9E272EABBDB4EBEEF95CA97AA5292185EE9_RuntimeMethod_var);
-				if (L_40)
+				bool L_43;
+				L_43 = Enumerator_MoveNext_mBE47F9E272EABBDB4EBEEF95CA97AA5292185EE9((&V_4), Enumerator_MoveNext_mBE47F9E272EABBDB4EBEEF95CA97AA5292185EE9_RuntimeMethod_var);
+				if (L_43)
 				{
-					goto IL_005b_1;
+					goto IL_0066_1;
 				}
 			}
 			{
-				goto IL_0123;
+				goto IL_014b;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -5483,224 +6113,247 @@ IL_0107_1:
 		}
 	}
 
-IL_0123:
+IL_014b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:412>
-		int32_t L_41 = __this->___m_CollectObjects;
-		V_6 = L_41;
-		int32_t L_42 = V_6;
-		switch (L_42)
+		int32_t L_44 = __this->___m_CollectObjects;
+		V_10 = L_44;
+		int32_t L_45 = V_10;
+		V_9 = L_45;
+		int32_t L_46 = V_9;
+		switch (L_46)
 		{
 			case 0:
 			{
-				goto IL_0142;
+				goto IL_0170;
 			}
 			case 1:
 			{
-				goto IL_019c;
+				goto IL_01cf;
 			}
 			case 2:
 			{
-				goto IL_016e;
+				goto IL_019d;
 			}
 			case 3:
 			{
-				goto IL_01f3;
+				goto IL_022c;
 			}
 		}
 	}
+	{
+		goto IL_0170;
+	}
 
-IL_0142:
+IL_0170:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:416>
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:417>
-		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_43 = __this->___m_LayerMask;
-		int32_t L_44;
-		L_44 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_43, NULL);
-		int32_t L_45 = __this->___m_UseGeometry;
-		int32_t L_46 = __this->___m_DefaultArea;
-		bool L_47 = __this->___m_GenerateLinks;
-		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_48 = V_1;
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_49 = V_0;
-		NavMeshSurface_CollectSourcesInHierarchy_mBA989AE4203AD4D67EA87AF86D8B563D47F9B2F2(__this, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, L_44, L_45, L_46, L_47, L_48, (bool)0, L_49, NULL);
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_47 = __this->___m_LayerMask;
+		int32_t L_48;
+		L_48 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_47, NULL);
+		int32_t L_49 = __this->___m_UseGeometry;
+		int32_t L_50 = __this->___m_DefaultArea;
+		bool L_51 = __this->___m_GenerateLinks;
+		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_52 = V_1;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_53 = V_0;
+		NavMeshSurface_CollectSourcesInHierarchy_mBA989AE4203AD4D67EA87AF86D8B563D47F9B2F2(__this, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, L_48, L_49, L_50, L_51, L_52, (bool)0, L_53, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:418>
-		goto IL_021a;
+		goto IL_0256;
 	}
 
-IL_016e:
+IL_019d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:420>
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:421>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_50;
-		L_50 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_51 = __this->___m_LayerMask;
-		int32_t L_52;
-		L_52 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_51, NULL);
-		int32_t L_53 = __this->___m_UseGeometry;
-		int32_t L_54 = __this->___m_DefaultArea;
-		bool L_55 = __this->___m_GenerateLinks;
-		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_56 = V_1;
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_57 = V_0;
-		NavMeshSurface_CollectSourcesInHierarchy_mBA989AE4203AD4D67EA87AF86D8B563D47F9B2F2(__this, L_50, L_52, L_53, L_54, L_55, L_56, (bool)0, L_57, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54;
+		L_54 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_55 = __this->___m_LayerMask;
+		int32_t L_56;
+		L_56 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_55, NULL);
+		int32_t L_57 = __this->___m_UseGeometry;
+		int32_t L_58 = __this->___m_DefaultArea;
+		bool L_59 = __this->___m_GenerateLinks;
+		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_60 = V_1;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_61 = V_0;
+		NavMeshSurface_CollectSourcesInHierarchy_mBA989AE4203AD4D67EA87AF86D8B563D47F9B2F2(__this, L_54, L_56, L_57, L_58, L_59, L_60, (bool)0, L_61, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:422>
-		goto IL_021a;
+		goto IL_0256;
 	}
 
-IL_019c:
+IL_01cf:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:425>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_58;
-		L_58 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_58);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59;
-		L_59 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_58, NULL);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_60;
-		L_60 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_60);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_61;
-		L_61 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_60, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62;
-		L_62 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
-		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_63;
-		L_63 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_59, L_61, L_62, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_62;
+		L_62 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_62);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_63;
+		L_63 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_62, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_64;
+		L_64 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_64);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_65;
+		L_65 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_64, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_66;
+		L_66 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_67;
+		L_67 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_63, L_65, L_66, NULL);
+		V_11 = L_67;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:426>
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_64;
-		L_64 = NavMeshSurface_GetInflatedBounds_m619EEB2EB4129D6E30EC35D4F17A9217C1BE04FB(__this, NULL);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_68 = V_11;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_69;
+		L_69 = NavMeshSurface_GetInflatedBounds_m619EEB2EB4129D6E30EC35D4F17A9217C1BE04FB(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_65;
-		L_65 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_63, L_64, NULL);
-		V_7 = L_65;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_70;
+		L_70 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_68, L_69, NULL);
+		V_12 = L_70;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:427>
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:428>
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_66 = V_7;
-		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_67 = __this->___m_LayerMask;
-		int32_t L_68;
-		L_68 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_67, NULL);
-		int32_t L_69 = __this->___m_UseGeometry;
-		int32_t L_70 = __this->___m_DefaultArea;
-		bool L_71 = __this->___m_GenerateLinks;
-		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_72 = V_1;
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_73 = V_0;
-		NavMeshSurface_CollectSourcesInVolume_mD414573ED2244B7727CFB3ADA9542A49145C233B(__this, L_66, L_68, L_69, L_70, L_71, L_72, (bool)0, L_73, NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_71 = V_12;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_72 = __this->___m_LayerMask;
+		int32_t L_73;
+		L_73 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_72, NULL);
+		int32_t L_74 = __this->___m_UseGeometry;
+		int32_t L_75 = __this->___m_DefaultArea;
+		bool L_76 = __this->___m_GenerateLinks;
+		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_77 = V_1;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_78 = V_0;
+		NavMeshSurface_CollectSourcesInVolume_mD414573ED2244B7727CFB3ADA9542A49145C233B(__this, L_71, L_73, L_74, L_75, L_76, L_77, (bool)0, L_78, NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:429>
-		goto IL_021a;
+		goto IL_0256;
 	}
 
-IL_01f3:
+IL_022c:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:432>
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:433>
-		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_74 = __this->___m_LayerMask;
-		int32_t L_75;
-		L_75 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_74, NULL);
-		int32_t L_76 = __this->___m_UseGeometry;
-		int32_t L_77 = __this->___m_DefaultArea;
-		bool L_78 = __this->___m_GenerateLinks;
-		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_79 = V_1;
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_80 = V_0;
-		NavMeshSurface_CollectSourcesInHierarchy_mBA989AE4203AD4D67EA87AF86D8B563D47F9B2F2(__this, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, L_75, L_76, L_77, L_78, L_79, (bool)1, L_80, NULL);
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_79 = __this->___m_LayerMask;
+		int32_t L_80;
+		L_80 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_79, NULL);
+		int32_t L_81 = __this->___m_UseGeometry;
+		int32_t L_82 = __this->___m_DefaultArea;
+		bool L_83 = __this->___m_GenerateLinks;
+		List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* L_84 = V_1;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_85 = V_0;
+		NavMeshSurface_CollectSourcesInHierarchy_mBA989AE4203AD4D67EA87AF86D8B563D47F9B2F2(__this, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, L_80, L_81, L_82, L_83, L_84, (bool)1, L_85, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:434>
+		goto IL_0256;
 	}
 
-IL_021a:
+IL_0256:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:437>
-		bool L_81 = __this->___m_IgnoreNavMeshAgent;
-		if (!L_81)
+		bool L_86 = __this->___m_IgnoreNavMeshAgent;
+		V_13 = L_86;
+		bool L_87 = V_13;
+		if (!L_87)
 		{
-			goto IL_0248;
+			goto IL_0288;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:438>
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:439>
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_82 = V_0;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_88 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_83 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_1;
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_84 = L_83;
-		if (L_84)
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_89 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_1;
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_90 = L_89;
+		if (L_90)
 		{
-			G_B21_0 = L_84;
-			G_B21_1 = L_82;
-			goto IL_0242;
+			G_B24_0 = L_90;
+			G_B24_1 = L_88;
+			goto IL_0282;
 		}
-		G_B20_0 = L_84;
-		G_B20_1 = L_82;
+		G_B23_0 = L_90;
+		G_B23_1 = L_88;
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_85 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_86 = (Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D*)il2cpp_codegen_object_new(Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D_il2cpp_TypeInfo_var);
-		Predicate_1__ctor_mF2C9EA5089D1C1224EAAEA8F34FFD00D163A1FA4(L_86, L_85, (intptr_t)((void*)U3CU3Ec_U3CCollectSourcesU3Eb__87_1_mF0FA3EBE1FFAB8D7F1EC73A1B500A97ECFCA17AA_RuntimeMethod_var), NULL);
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_87 = L_86;
-		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_1 = L_87;
-		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_1), (void*)L_87);
-		G_B21_0 = L_87;
-		G_B21_1 = G_B20_1;
+		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_91 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_92 = (Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D*)il2cpp_codegen_object_new(Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D_il2cpp_TypeInfo_var);
+		Predicate_1__ctor_mF2C9EA5089D1C1224EAAEA8F34FFD00D163A1FA4(L_92, L_91, (intptr_t)((void*)U3CU3Ec_U3CCollectSourcesU3Eb__87_1_mF0FA3EBE1FFAB8D7F1EC73A1B500A97ECFCA17AA_RuntimeMethod_var), NULL);
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_93 = L_92;
+		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_1 = L_93;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_1), (void*)L_93);
+		G_B24_0 = L_93;
+		G_B24_1 = G_B23_1;
 	}
 
-IL_0242:
+IL_0282:
 	{
-		NullCheck(G_B21_1);
-		int32_t L_88;
-		L_88 = List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6(G_B21_1, G_B21_0, List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6_RuntimeMethod_var);
+		NullCheck(G_B24_1);
+		int32_t L_94;
+		L_94 = List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6(G_B24_1, G_B24_0, List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6_RuntimeMethod_var);
 	}
 
-IL_0248:
+IL_0288:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:441>
-		bool L_89 = __this->___m_IgnoreNavMeshObstacle;
-		if (!L_89)
+		bool L_95 = __this->___m_IgnoreNavMeshObstacle;
+		V_14 = L_95;
+		bool L_96 = V_14;
+		if (!L_96)
 		{
-			goto IL_0276;
+			goto IL_02ba;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:442>
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:443>
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_90 = V_0;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_97 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_91 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_2;
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_92 = L_91;
-		if (L_92)
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_98 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_2;
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_99 = L_98;
+		if (L_99)
 		{
-			G_B25_0 = L_92;
-			G_B25_1 = L_90;
-			goto IL_0270;
+			G_B28_0 = L_99;
+			G_B28_1 = L_97;
+			goto IL_02b4;
 		}
-		G_B24_0 = L_92;
-		G_B24_1 = L_90;
+		G_B27_0 = L_99;
+		G_B27_1 = L_97;
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var);
-		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_93 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_94 = (Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D*)il2cpp_codegen_object_new(Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D_il2cpp_TypeInfo_var);
-		Predicate_1__ctor_mF2C9EA5089D1C1224EAAEA8F34FFD00D163A1FA4(L_94, L_93, (intptr_t)((void*)U3CU3Ec_U3CCollectSourcesU3Eb__87_2_mEA0670475B85068E7BB77556ED676EDE99763973_RuntimeMethod_var), NULL);
-		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_95 = L_94;
-		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_2 = L_95;
-		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_2), (void*)L_95);
-		G_B25_0 = L_95;
-		G_B25_1 = G_B24_1;
+		U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* L_100 = ((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_101 = (Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D*)il2cpp_codegen_object_new(Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D_il2cpp_TypeInfo_var);
+		Predicate_1__ctor_mF2C9EA5089D1C1224EAAEA8F34FFD00D163A1FA4(L_101, L_100, (intptr_t)((void*)U3CU3Ec_U3CCollectSourcesU3Eb__87_2_mEA0670475B85068E7BB77556ED676EDE99763973_RuntimeMethod_var), NULL);
+		Predicate_1_tCF1DB80F9B8D54F7D416D5F1B9C6FA54CA2F535D* L_102 = L_101;
+		((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_2 = L_102;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97_il2cpp_TypeInfo_var))->___U3CU3E9__87_2), (void*)L_102);
+		G_B28_0 = L_102;
+		G_B28_1 = G_B27_1;
 	}
 
-IL_0270:
+IL_02b4:
 	{
-		NullCheck(G_B25_1);
-		int32_t L_96;
-		L_96 = List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6(G_B25_1, G_B25_0, List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6_RuntimeMethod_var);
+		NullCheck(G_B28_1);
+		int32_t L_103;
+		L_103 = List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6(G_B28_1, G_B28_0, List_1_RemoveAll_m9D10E9FA6C95F32FB94C27105EF95D619AB889A6_RuntimeMethod_var);
 	}
 
-IL_0276:
+IL_02ba:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:445>
 		NavMeshSurface_AppendModifierVolumes_mDF93150BC59936DD4F1EFDC42562077C41813506(__this, (&V_0), NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:447>
-		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_97 = V_0;
-		return L_97;
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_104 = V_0;
+		V_15 = L_104;
+		goto IL_02c8;
+	}
+
+IL_02c8:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:448>
+		List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* L_105 = V_15;
+		return L_105;
 	}
 }
-// Method Definition Index: 107777
+// Method Definition Index: 108786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_Abs_m33DB514EF0C6F9D5C0AEA1AC429DC69584FE3659 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:452>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
@@ -5718,10 +6371,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
 		memset((&L_9), 0, sizeof(L_9));
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), L_2, L_5, L_8, NULL);
-		return L_9;
+		V_0 = L_9;
+		goto IL_002a;
+	}
+
+IL_002a:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:453>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
+		return L_10;
 	}
 }
-// Method Definition Index: 107778
+// Method Definition Index: 108787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88 (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_mat, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___1_bounds, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5738,6 +6399,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 	memset((&V_2), 0, sizeof(V_2));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
 	memset((&V_3), 0, sizeof(V_3));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_5;
+	memset((&V_5), 0, sizeof(V_5));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:457>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
@@ -5769,6 +6434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 		L_9 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline((&___1_bounds), NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
 		L_10 = Matrix4x4_MultiplyPoint_m20E910B65693559BFDE99382472D8DD02C862E7E_inline((&___0_mat), L_9, NULL);
+		V_3 = L_10;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:461>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
@@ -5792,16 +6458,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 		L_23 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_20, L_22, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
 		L_24 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_19, L_23, NULL);
-		V_3 = L_24;
+		V_4 = L_24;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:462>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_3;
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_26;
-		memset((&L_26), 0, sizeof(L_26));
-		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_26), L_10, L_25, NULL);
-		return L_26;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = V_4;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_27;
+		memset((&L_27), 0, sizeof(L_27));
+		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_27), L_25, L_26, NULL);
+		V_5 = L_27;
+		goto IL_0094;
+	}
+
+IL_0094:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:463>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_28 = V_5;
+		return L_28;
 	}
 }
-// Method Definition Index: 107779
+// Method Definition Index: 108788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 NavMeshSurface_CalculateWorldBounds_mE2AB58A646DFA9BE509AC45A6E4F61CF5F079BAC (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* ___0_sources, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5825,8 +6500,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 	NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	int32_t V_4 = 0;
-	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* V_5 = NULL;
-	TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* V_6 = NULL;
+	int32_t V_5 = 0;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* V_6 = NULL;
+	TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* V_7 = NULL;
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_8;
+	memset((&V_8), 0, sizeof(V_8));
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:468>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
@@ -5861,7 +6539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0120:
+FINALLY_012f:
 			{
 				Enumerator_Dispose_m9751A344DE94CB06D0BDB41CB21CCDCDD4153774((&V_2), Enumerator_Dispose_m9751A344DE94CB06D0BDB41CB21CCDCDD4153774_RuntimeMethod_var);
 				return;
@@ -5870,10 +6548,10 @@ FINALLY_0120:
 		try
 		{
 			{
-				goto IL_0112_1;
+				goto IL_0121_1;
 			}
 
-IL_003d_1:
+IL_003f_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:472>
 				NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD L_9;
@@ -5882,132 +6560,140 @@ IL_003d_1:
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:474>
 				int32_t L_10;
 				L_10 = NavMeshBuildSource_get_shape_mE359A5788D37A77F2274322406A969F24D875362((&V_3), NULL);
-				V_4 = L_10;
-				int32_t L_11 = V_4;
-				switch (L_11)
+				V_5 = L_10;
+				int32_t L_11 = V_5;
+				V_4 = L_11;
+				int32_t L_12 = V_4;
+				switch (L_12)
 				{
 					case 0:
 					{
-						goto IL_0072_1;
+						goto IL_0079_1;
 					}
 					case 1:
 					{
-						goto IL_00a2_1;
+						goto IL_00ab_1;
 					}
 					case 2:
 					{
-						goto IL_00e8_1;
+						goto IL_00f3_1;
 					}
 					case 3:
 					{
-						goto IL_00e8_1;
+						goto IL_00f3_1;
 					}
 					case 4:
 					{
-						goto IL_00e8_1;
+						goto IL_00f3_1;
 					}
 					case 5:
 					{
-						goto IL_00e8_1;
+						goto IL_00f3_1;
 					}
 				}
 			}
 			{
-				goto IL_0112_1;
+				goto IL_0120_1;
 			}
 
-IL_0072_1:
+IL_0079_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:478>
-				Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_12;
-				L_12 = NavMeshBuildSource_get_sourceObject_m51EF008BE3A0BE134763E1582E34083188C7C685((&V_3), NULL);
-				V_5 = ((Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*)IsInstSealed((RuntimeObject*)L_12, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_il2cpp_TypeInfo_var));
+				Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_13;
+				L_13 = NavMeshBuildSource_get_sourceObject_m51EF008BE3A0BE134763E1582E34083188C7C685((&V_3), NULL);
+				V_6 = ((Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*)IsInstSealed((RuntimeObject*)L_13, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_il2cpp_TypeInfo_var));
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:479>
-				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_13 = V_0;
-				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_14;
-				L_14 = NavMeshBuildSource_get_transform_m1950BA7D6106161B25629D19037355FAFCC8FF77((&V_3), NULL);
+				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_14 = V_0;
 				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_15;
-				L_15 = Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline(L_13, L_14, NULL);
-				Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_16 = V_5;
-				NullCheck(L_16);
-				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_17;
-				L_17 = Mesh_get_bounds_m9E3A46226824676703990270A722A89A4860A100(L_16, NULL);
-				il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
+				L_15 = NavMeshBuildSource_get_transform_m1950BA7D6106161B25629D19037355FAFCC8FF77((&V_3), NULL);
+				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_16;
+				L_16 = Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline(L_14, L_15, NULL);
+				Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_17 = V_6;
+				NullCheck(L_17);
 				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_18;
-				L_18 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_15, L_17, NULL);
-				Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline((&V_1), L_18, NULL);
+				L_18 = Mesh_get_bounds_m9E3A46226824676703990270A722A89A4860A100(L_17, NULL);
+				il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
+				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_19;
+				L_19 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_16, L_18, NULL);
+				Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline((&V_1), L_19, NULL);
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:480>
-				goto IL_0112_1;
+				goto IL_0120_1;
 			}
 
-IL_00a2_1:
+IL_00ab_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:487>
-				Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_19;
-				L_19 = NavMeshBuildSource_get_sourceObject_m51EF008BE3A0BE134763E1582E34083188C7C685((&V_3), NULL);
-				V_6 = ((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24*)IsInstSealed((RuntimeObject*)L_19, TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var));
+				Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_20;
+				L_20 = NavMeshBuildSource_get_sourceObject_m51EF008BE3A0BE134763E1582E34083188C7C685((&V_3), NULL);
+				V_7 = ((TerrainData_t615A68EAC648066681875D47FC641496D12F2E24*)IsInstSealed((RuntimeObject*)L_20, TerrainData_t615A68EAC648066681875D47FC641496D12F2E24_il2cpp_TypeInfo_var));
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:488>
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:489>
-				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_20 = V_0;
-				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_21;
-				L_21 = NavMeshBuildSource_get_transform_m1950BA7D6106161B25629D19037355FAFCC8FF77((&V_3), NULL);
+				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_21 = V_0;
 				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_22;
-				L_22 = Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline(L_20, L_21, NULL);
-				TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_23 = V_6;
-				NullCheck(L_23);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
-				L_24 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_23, NULL);
+				L_22 = NavMeshBuildSource_get_transform_m1950BA7D6106161B25629D19037355FAFCC8FF77((&V_3), NULL);
+				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_23;
+				L_23 = Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline(L_21, L_22, NULL);
+				TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_24 = V_7;
+				NullCheck(L_24);
 				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
-				L_25 = Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline((0.5f), L_24, NULL);
-				TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_26 = V_6;
-				NullCheck(L_26);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
-				L_27 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_26, NULL);
-				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_28;
-				memset((&L_28), 0, sizeof(L_28));
-				Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_28), L_25, L_27, NULL);
-				il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
+				L_25 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_24, NULL);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+				L_26 = Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline((0.5f), L_25, NULL);
+				TerrainData_t615A68EAC648066681875D47FC641496D12F2E24* L_27 = V_7;
+				NullCheck(L_27);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+				L_28 = TerrainData_get_size_mCD3977F344B9DEBFF61DD537D03FEB9473838DA5(L_27, NULL);
 				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_29;
-				L_29 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_22, L_28, NULL);
-				Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline((&V_1), L_29, NULL);
+				memset((&L_29), 0, sizeof(L_29));
+				Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_29), L_26, L_28, NULL);
+				il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
+				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_30;
+				L_30 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_23, L_29, NULL);
+				Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline((&V_1), L_30, NULL);
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:493>
-				goto IL_0112_1;
+				goto IL_0120_1;
 			}
 
-IL_00e8_1:
+IL_00f3_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:499>
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:500>
-				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_30 = V_0;
-				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_31;
-				L_31 = NavMeshBuildSource_get_transform_m1950BA7D6106161B25629D19037355FAFCC8FF77((&V_3), NULL);
+				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_31 = V_0;
 				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_32;
-				L_32 = Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline(L_30, L_31, NULL);
-				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
-				L_33 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+				L_32 = NavMeshBuildSource_get_transform_m1950BA7D6106161B25629D19037355FAFCC8FF77((&V_3), NULL);
+				Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_33;
+				L_33 = Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline(L_31, L_32, NULL);
 				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
-				L_34 = NavMeshBuildSource_get_size_m515CADA91789EC141B963B72FB217DA442CFBACE((&V_3), NULL);
-				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_35;
-				memset((&L_35), 0, sizeof(L_35));
-				Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_35), L_33, L_34, NULL);
-				il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
+				L_34 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+				Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35;
+				L_35 = NavMeshBuildSource_get_size_m515CADA91789EC141B963B72FB217DA442CFBACE((&V_3), NULL);
 				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_36;
-				L_36 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_32, L_35, NULL);
-				Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline((&V_1), L_36, NULL);
+				memset((&L_36), 0, sizeof(L_36));
+				Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_36), L_34, L_35, NULL);
+				il2cpp_codegen_runtime_class_init_inline(NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8_il2cpp_TypeInfo_var);
+				Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_37;
+				L_37 = NavMeshSurface_GetWorldBounds_m4272DBC3B41FC2D6EFE82DEAF8353C4ACF57EA88(L_33, L_36, NULL);
+				Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline((&V_1), L_37, NULL);
+				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:501>
+				goto IL_0120_1;
 			}
 
-IL_0112_1:
+IL_0120_1:
+			{
+			}
+
+IL_0121_1:
 			{
 				//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:472>
-				bool L_37;
-				L_37 = Enumerator_MoveNext_m3DD50CDFD85DCBF84CDF24C6DDF16100277DBCBA((&V_2), Enumerator_MoveNext_m3DD50CDFD85DCBF84CDF24C6DDF16100277DBCBA_RuntimeMethod_var);
-				if (L_37)
+				bool L_38;
+				L_38 = Enumerator_MoveNext_m3DD50CDFD85DCBF84CDF24C6DDF16100277DBCBA((&V_2), Enumerator_MoveNext_m3DD50CDFD85DCBF84CDF24C6DDF16100277DBCBA_RuntimeMethod_var);
+				if (L_38)
 				{
-					goto IL_003d_1;
+					goto IL_003f_1;
 				}
 			}
 			{
-				goto IL_012e;
+				goto IL_013e;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -6016,18 +6702,29 @@ IL_0112_1:
 		}
 	}
 
-IL_012e:
+IL_013e:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:506>
 		Bounds_Expand_m49340CC585463AB7DEFD672E523ADD5443AFFEA3((&V_1), (0.100000001f), NULL);
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:507>
-		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_38 = V_1;
-		return L_38;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_39 = V_1;
+		V_8 = L_39;
+		goto IL_0150;
+	}
+
+IL_0150:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:508>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_40 = V_8;
+		return L_40;
 	}
 }
-// Method Definition Index: 107780
+// Method Definition Index: 108789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_HasTransformChanged_mE2B8ABE528E35E6195FB2A1628B23E39F6564E81 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:512>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_LastPosition;
@@ -6038,53 +6735,70 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshSurface_HasTransformChanged_mE2B8
 		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
 		bool L_3;
 		L_3 = Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline(L_0, L_2, NULL);
-		if (!L_3)
+		V_0 = L_3;
+		bool L_4 = V_0;
+		if (!L_4)
 		{
-			goto IL_001a;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:513>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0041;
 	}
 
-IL_001a:
+IL_001f:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:514>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4 = __this->___m_LastRotation;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
-		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
-		NullCheck(L_5);
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6;
-		L_6 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_5, NULL);
-		bool L_7;
-		L_7 = Quaternion_op_Inequality_m4EC1EF263D0E42432A301F85CB52028D2973F5DA_inline(L_4, L_6, NULL);
-		if (!L_7)
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_5 = __this->___m_LastRotation;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_6);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_7;
+		L_7 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_6, NULL);
+		bool L_8;
+		L_8 = Quaternion_op_Inequality_m4EC1EF263D0E42432A301F85CB52028D2973F5DA_inline(L_5, L_7, NULL);
+		V_2 = L_8;
+		bool L_9 = V_2;
+		if (!L_9)
 		{
-			goto IL_0034;
+			goto IL_003d;
 		}
 	}
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:515>
-		return (bool)1;
+		V_1 = (bool)1;
+		goto IL_0041;
 	}
 
-IL_0034:
+IL_003d:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:516>
-		return (bool)0;
+		V_1 = (bool)0;
+		goto IL_0041;
+	}
+
+IL_0041:
+	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:517>
+		bool L_10 = V_1;
+		return L_10;
 	}
 }
-// Method Definition Index: 107781
+// Method Definition Index: 108790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_UpdateDataIfTransformChanged_mF7F45B8AF67721213BFCEC8F49140BBC50A9230F (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
+	bool V_0 = false;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:521>
 		bool L_0;
 		L_0 = NavMeshSurface_HasTransformChanged_mE2B8ABE528E35E6195FB2A1628B23E39F6564E81(__this, NULL);
-		if (!L_0)
+		V_0 = L_0;
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0014;
+			goto IL_001b;
 		}
 	}
 	{
@@ -6094,13 +6808,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_UpdateDataIfTransformChan
 		NavMeshSurface_AddData_m4FD0C8F944ADFC37E6B094C7A5F16C0B0A0D549D(__this, NULL);
 	}
 
-IL_0014:
+IL_001b:
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:526>
 		return;
 	}
 }
-// Method Definition Index: 107782
+// Method Definition Index: 108791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_CollectSourcesInVolume_mD414573ED2244B7727CFB3ADA9542A49145C233B (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_includedWorldBounds, int32_t ___1_includedLayerMask, int32_t ___2_geometry, int32_t ___3_areaByDefault, bool ___4_generateLinksByDefault, List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* ___5_markups, bool ___6_includeOnlyMarkedObjects, List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* ___7_results, const RuntimeMethod* method) 
 {
 	{
@@ -6120,7 +6834,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_CollectSourcesInVolume_mD
 		return;
 	}
 }
-// Method Definition Index: 107783
+// Method Definition Index: 108792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_CollectSourcesInHierarchy_mBA989AE4203AD4D67EA87AF86D8B563D47F9B2F2 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_root, int32_t ___1_includedLayerMask, int32_t ___2_geometry, int32_t ___3_areaByDefault, bool ___4_generateLinksByDefault, List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* ___5_markups, bool ___6_includeOnlyMarkedObjects, List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* ___7_results, const RuntimeMethod* method) 
 {
 	{
@@ -6140,10 +6854,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface_CollectSourcesInHierarchy
 		return;
 	}
 }
-// Method Definition Index: 107784
+// Method Definition Index: 108793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface__ctor_m8DC99870E10963C3D47BD9A885C3258B63569D36 (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
 {
 	{
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:47>
+		__this->___m_SerializedVersion = (uint8_t)0;
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:54>
+		__this->___m_CollectObjects = 0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:57>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		memset((&L_0), 0, sizeof(L_0));
@@ -6158,6 +6876,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface__ctor_m8DC99870E10963C3D4
 		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_2;
 		L_2 = LayerMask_op_Implicit_m01C8996A2CB2085328B9C33539C43139660D8222((-1), NULL);
 		__this->___m_LayerMask = L_2;
+		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:66>
+		__this->___m_UseGeometry = 0;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:75>
 		__this->___m_IgnoreNavMeshAgent = (bool)1;
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:78>
@@ -6178,7 +6898,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface__ctor_m8DC99870E10963C3D4
 		return;
 	}
 }
-// Method Definition Index: 107785
+// Method Definition Index: 108794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface__cctor_m5900A0B5DA6079C178B2454B934185406AB719CB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6206,7 +6926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NavMeshSurface__cctor_m5900A0B5DA6079C17
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 107786
+// Method Definition Index: 108795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mC7C438BCFE23788C6AB93854B23F18C37F3B4AA4 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6223,7 +6943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mC7C438BCFE23788C6AB93854
 		return;
 	}
 }
-// Method Definition Index: 107787
+// Method Definition Index: 108796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m1011CA9BAECA715500D04CEE7E5FBF46EEF69CE5 (U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6231,7 +6951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m1011CA9BAECA715500D04CEE7
 		return;
 	}
 }
-// Method Definition Index: 107788
+// Method Definition Index: 108797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CAppendModifierVolumesU3Eb__86_0_m39C7F2A8CB5AFD683ED62C8A4BDCC161969B4DD0 (U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* __this, NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* ___0_x, const RuntimeMethod* method) 
 {
 	{
@@ -6243,7 +6963,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CAppendModifierVolumesU3Eb__86
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 107789
+// Method Definition Index: 108798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_0_m796BB48621033F510200B0CB538978E9B20504B5 (U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* __this, NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* ___0_x, const RuntimeMethod* method) 
 {
 	{
@@ -6255,7 +6975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_0_m796
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 107790
+// Method Definition Index: 108799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_1_mF0FA3EBE1FFAB8D7F1EC73A1B500A97ECFCA17AA (U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* __this, NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6265,6 +6985,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_1_mF0F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:439>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0;
@@ -6274,7 +6995,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_1_mF0F
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_1)
 		{
-			goto IL_0027;
+			goto IL_0028;
 		}
 	}
 	{
@@ -6289,15 +7010,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_1_mF0F
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_5;
 		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		return L_5;
+		G_B3_0 = ((int32_t)(L_5));
+		goto IL_0029;
 	}
 
-IL_0027:
+IL_0028:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_0029:
+	{
+		return (bool)G_B3_0;
 	}
 }
-// Method Definition Index: 107791
+// Method Definition Index: 108800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_2_mEA0670475B85068E7BB77556ED676EDE99763973 (U3CU3Ec_t8B936DC1A0F7D6AA23B5E0651B9EF4EB23544A97* __this, NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6307,6 +7034,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_2_mEA0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	int32_t G_B3_0 = 0;
 	{
 		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:443>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0;
@@ -6316,7 +7044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_2_mEA0
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_1)
 		{
-			goto IL_0027;
+			goto IL_0028;
 		}
 	}
 	{
@@ -6331,12 +7059,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3CCollectSourcesU3Eb__87_2_mEA0
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_5;
 		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		return L_5;
+		G_B3_0 = ((int32_t)(L_5));
+		goto IL_0029;
 	}
 
-IL_0027:
+IL_0028:
 	{
-		return (bool)0;
+		G_B3_0 = 0;
+	}
+
+IL_0029:
+	{
+		return (bool)G_B3_0;
 	}
 }
 #ifdef __clang__
@@ -6366,7 +7100,7 @@ IL_0027:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 52899
+// Method Definition Index: 62650
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Equality_mCDCBB8D2EDC3D3BF20F31A25ACB34705D352B479_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6408,7 +7142,7 @@ IL_0043:
 		return L_19;
 	}
 }
-// Method Definition Index: 52838
+// Method Definition Index: 62589
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6422,7 +7156,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		return L_0;
 	}
 }
-// Method Definition Index: 52832
+// Method Definition Index: 62583
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_point, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -6466,7 +7200,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_30;
 	}
 }
-// Method Definition Index: 52806
+// Method Definition Index: 62557
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6475,7 +7209,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		return L_0;
 	}
 }
-// Method Definition Index: 105981
+// Method Definition Index: 107181
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_startPosition_m4E0893E2A63775D7129A831A574F2F0A06440BE2_inline (NavMeshLinkData_tCD8AFA57392E548E3798FC92F93657B321B11830* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6484,7 +7218,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_startPos
 		return;
 	}
 }
-// Method Definition Index: 105982
+// Method Definition Index: 107182
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_endPosition_m1B5D0E5D015DC6DFB762CD7D97A410B1288AC6AC_inline (NavMeshLinkData_tCD8AFA57392E548E3798FC92F93657B321B11830* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6493,7 +7227,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_endPosit
 		return;
 	}
 }
-// Method Definition Index: 105985
+// Method Definition Index: 107185
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_width_mD244463C49B525AFA44B7F56843E41F567D16496_inline (NavMeshLinkData_tCD8AFA57392E548E3798FC92F93657B321B11830* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6502,7 +7236,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_width_mD
 		return;
 	}
 }
-// Method Definition Index: 105983
+// Method Definition Index: 107183
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_costModifier_mE28AAEBCA77463892876EAADF05AA110D2339600_inline (NavMeshLinkData_tCD8AFA57392E548E3798FC92F93657B321B11830* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6511,7 +7245,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_costModi
 		return;
 	}
 }
-// Method Definition Index: 105986
+// Method Definition Index: 107186
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_area_m6DA7475FA09DF4488B24D3B70B6101A70F79CB19_inline (NavMeshLinkData_tCD8AFA57392E548E3798FC92F93657B321B11830* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6520,7 +7254,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_area_m6D
 		return;
 	}
 }
-// Method Definition Index: 105987
+// Method Definition Index: 107187
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_agentTypeID_m4822096B83F3D22FF348616C02F28F1F7FE66BF7_inline (NavMeshLinkData_tCD8AFA57392E548E3798FC92F93657B321B11830* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -6529,7 +7263,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NavMeshLinkData_set_agentTyp
 		return;
 	}
 }
-// Method Definition Index: 52926
+// Method Definition Index: 62677
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_op_Equality_mE6F6B56FCED8478552BE02BBAF18C70B969217F9_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_lhs, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -6540,7 +7274,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_op_Equality_mE6F6
 		return L_1;
 	}
 }
-// Method Definition Index: 52900
+// Method Definition Index: 62651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Inequality_m9F170CDFBF1E490E559DA5D06D6547501A402BBF_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -6551,7 +7285,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector3_op_Inequality_m9F170
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 52885
+// Method Definition Index: 62636
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6565,7 +7299,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52801
+// Method Definition Index: 62552
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_pos, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_q, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_s, const RuntimeMethod* method) 
 {
 	{
@@ -6574,7 +7308,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		return L_0;
 	}
 }
-// Method Definition Index: 107663
+// Method Definition Index: 108672
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshLink_get_autoUpdate_mADE7B76137121FD71127BE3C57245F3E87300652_inline (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6583,7 +7317,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshLink_get_autoUpdate_m
 		return L_0;
 	}
 }
-// Method Definition Index: 107661
+// Method Definition Index: 108670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshLink_get_bidirectional_mFAE90A482A22D7C931FED296B530BDE1579566ED_inline (NavMeshLink_t0D6058246FEA52B16CBCCC7A3730E3F818C85269* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6592,7 +7326,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshLink_get_bidirectiona
 		return L_0;
 	}
 }
-// Method Definition Index: 52857
+// Method Definition Index: 62608
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -6605,7 +7339,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 52892
+// Method Definition Index: 62643
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_positiveInfinity_mE0C7AA87B375383EA62F6084761DAE8197147D23_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6619,7 +7353,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52923
+// Method Definition Index: 62674
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6633,25 +7367,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 107735
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_center_m36CF9AAC98D47E5FDB15B2C0F4F03DE0E7208EBD_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:114>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Center;
-		return L_0;
-	}
-}
-// Method Definition Index: 107733
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshSurface_get_size_m4AA7DDF48154989EA502AE9AB53BC5D1938CFE16_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:110>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Size;
-		return L_0;
-	}
-}
-// Method Definition Index: 51338
+// Method Definition Index: 61076
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) 
 {
 	{
@@ -6682,7 +7398,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds__ctor_mAF7B238B9FBF90
 		return;
 	}
 }
-// Method Definition Index: 51361
+// Method Definition Index: 61099
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Expand_m2A706601C441E430A6E1B8095C6007D8AC64311F_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_amount, const RuntimeMethod* method) 
 {
 	{
@@ -6710,167 +7426,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Expand_m2A706601C441E
 		return;
 	}
 }
-// Method Definition Index: 107729
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_agentTypeID_mCD68CF70C2CE74AA3B741A536E135517AF21AA02_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:103>
-		int32_t L_0 = __this->___m_AgentTypeID;
-		return L_0;
-	}
-}
-// Method Definition Index: 107747
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideTileSize_m08BB2AC542B288D6D54197C4DD12EBA4C432CE86_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:140>
-		bool L_0 = __this->___m_OverrideTileSize;
-		return L_0;
-	}
-}
-// Method Definition Index: 107749
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshSurface_get_tileSize_m53167900B530521137BB2EA0E531872DB8A09488_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:144>
-		int32_t L_0 = __this->___m_TileSize;
-		return L_0;
-	}
-}
-// Method Definition Index: 107751
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshSurface_get_overrideVoxelSize_mC509B55D5E82865B51ABA02A47C6473A1F900083_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:147>
-		bool L_0 = __this->___m_OverrideVoxelSize;
-		return L_0;
-	}
-}
-// Method Definition Index: 107753
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NavMeshSurface_get_voxelSize_m7B5BF3785C225F0234FE6E61FAD63E71C2AD3792_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:151>
-		float L_0 = __this->___m_VoxelSize;
-		return L_0;
-	}
-}
-// Method Definition Index: 107755
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float NavMeshSurface_get_minRegionArea_m7183423BE73AA44D187EEE51D35075F60C68AB21_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:155>
-		float L_0 = __this->___m_MinRegionArea;
-		return L_0;
-	}
-}
-// Method Definition Index: 107757
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshSurface_get_buildHeightMesh_mCB980543387739F3E827F79734EBBFC3C61FF1A1_inline (NavMeshSurface_t6AD4A78CE9075724C0508F2F3F822BD46C4330B8* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshSurface.cs:159>
-		bool L_0 = __this->___m_BuildHeightMesh;
-		return L_0;
-	}
-}
-// Method Definition Index: 107722
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* NavMeshModifierVolume_get_activeModifiers_m2DF92F669C438B48EE8608250D2DB49C4F67913F_inline (const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:53>
-		il2cpp_codegen_runtime_class_init_inline(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var);
-		List_1_tA7F04ECA073CC4A0901DF6563E310E2CFAF50C83* L_0 = ((NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_StaticFields*)il2cpp_codegen_static_fields_for(NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF_il2cpp_TypeInfo_var))->___s_NavMeshModifiers;
-		return L_0;
-	}
-}
-// Method Definition Index: 107718
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_center_m59FC246D6D84CDC8B3ED6AE006D47250C54B8986_inline (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:36>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Center;
-		return L_0;
-	}
-}
-// Method Definition Index: 107716
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 NavMeshModifierVolume_get_size_m2189C0E497232D4B03B0E0846CFD3647AFE0C734_inline (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:32>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Size;
-		return L_0;
-	}
-}
-// Method Definition Index: 107720
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshModifierVolume_get_area_m631432C88F1C28A077778CF5D925FCC9A72D008E_inline (NavMeshModifierVolume_tB346A5927372DE6FBEDF726A23ED92E987A51CFF* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifierVolume.cs:41>
-		int32_t L_0 = __this->___m_Area;
-		return L_0;
-	}
-}
-// Method Definition Index: 107695
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideArea_m46BCD4650AAB1ECD772B4D9D1ADAB0FBDD0F2E57_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:52>
-		bool L_0 = __this->___m_OverrideArea;
-		return L_0;
-	}
-}
-// Method Definition Index: 107697
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NavMeshModifier_get_area_m1ED18AB2854F6256657BB71CD7E675E602C7808D_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:57>
-		int32_t L_0 = __this->___m_Area;
-		return L_0;
-	}
-}
-// Method Definition Index: 107703
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_ignoreFromBuild_mDF320438480649ED981EBDFEE4E0A6B56D30DE55_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:70>
-		bool L_0 = __this->___m_IgnoreFromBuild;
-		return L_0;
-	}
-}
-// Method Definition Index: 107705
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_applyToChildren_m288356302A448DA620653013A3C7E4A2ADB8EA09_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:73>
-		bool L_0 = __this->___m_ApplyToChildren;
-		return L_0;
-	}
-}
-// Method Definition Index: 107699
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_overrideGenerateLinks_mEF46AA81C5C90AF161B7AFC76DDD30EABFC47A98_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:62>
-		bool L_0 = __this->___m_OverrideGenerateLinks;
-		return L_0;
-	}
-}
-// Method Definition Index: 107701
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NavMeshModifier_get_generateLinks_m36141E3757CE0D8E0F45A78534707E2D38D0A3D0_inline (NavMeshModifier_t1B7F20DC02E3828BB8B2E296FDEC28AD942A26F1* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Library/PackageCache/com.unity.ai.navigation@734c2c4c5591/Runtime/NavMeshModifier.cs:67>
-		bool L_0 = __this->___m_GenerateLinks;
-		return L_0;
-	}
-}
-// Method Definition Index: 52891
+// Method Definition Index: 62642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6884,7 +7440,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52833
+// Method Definition Index: 62584
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Matrix4x4_MultiplyVector_mFD12F86A473E90BBB0002149ABA3917B2A518937_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -6925,7 +7481,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_27;
 	}
 }
-// Method Definition Index: 52888
+// Method Definition Index: 62639
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6939,7 +7495,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52886
+// Method Definition Index: 62637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6953,7 +7509,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 51343
+// Method Definition Index: 61081
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6961,7 +7517,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52831
+// Method Definition Index: 62582
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Matrix4x4_MultiplyPoint_m20E910B65693559BFDE99382472D8DD02C862E7E_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_point, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7042,7 +7598,7 @@ IL_0107:
 		return L_54;
 	}
 }
-// Method Definition Index: 51345
+// Method Definition Index: 61083
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7062,7 +7618,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 52896
+// Method Definition Index: 62647
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7085,7 +7641,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 52893
+// Method Definition Index: 62644
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7111,7 +7667,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 52824
+// Method Definition Index: 62575
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_op_Multiply_m75E91775655DCA8DFC8EDE0AB787285BB3935162_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_lhs, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___1_rhs, const RuntimeMethod* method) 
 {
 	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_0;
@@ -7394,7 +7950,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 		return L_256;
 	}
 }
-// Method Definition Index: 51359
+// Method Definition Index: 61097
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m7C70C382B9380A8C962074C78E189B53CE8F7A22_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_bounds, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7413,7 +7969,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m7C70C382
 		return;
 	}
 }
-// Method Definition Index: 52897
+// Method Definition Index: 62648
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline (float ___0_d, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_a, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7436,7 +7992,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 52884
+// Method Definition Index: 62635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7450,7 +8006,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 52927
+// Method Definition Index: 62678
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_op_Inequality_m4EC1EF263D0E42432A301F85CB52028D2973F5DA_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_lhs, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -7461,7 +8017,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_op_Inequality_m4E
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 11503
+// Method Definition Index: 11627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -7491,7 +8047,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11485
+// Method Definition Index: 11609
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7499,7 +8055,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 11495
+// Method Definition Index: 11619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -7537,7 +8093,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11546
+// Method Definition Index: 11670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7545,7 +8101,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 11485
+// Method Definition Index: 11609
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7553,7 +8109,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mF590592
 		return L_0;
 	}
 }
-// Method Definition Index: 11495
+// Method Definition Index: 11619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m87952E47521DA421FAFF943934EAABDAD1E43A13_gshared_inline (List_1_tA1B43D38C15DE02C34B9D22B1D6610931673C1C3* __this, NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD ___0_item, const RuntimeMethod* method) 
 {
 	NavMeshBuildSourceU5BU5D_t3AFA45202A8DDA5FDCB05E75CD394FA1BEC84A5A* V_0 = NULL;
@@ -7591,7 +8147,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11495
+// Method Definition Index: 11619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m88383F473BFD4FA97E7C32A36EB37F41C1E3CCF7_gshared_inline (List_1_t8B9DB0A01D774511439B01CEE9DFFF358640164F* __this, NavMeshBuildMarkup_tC2D636663691297A05F32A8B2B8CAA7108FEE8AC ___0_item, const RuntimeMethod* method) 
 {
 	NavMeshBuildMarkupU5BU5D_t3E25A22661EFA754FA8AA02D612EF94E51A5B727* V_0 = NULL;
@@ -7629,7 +8185,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11546
+// Method Definition Index: 11670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NavMeshBuildSource_tAC4DFC9A75D986628DC167421C2ECB3606F0C5DD Enumerator_get_Current_m771C51D11B6EB4CB9366E64F3C867E78F35AB764_gshared_inline (Enumerator_tEC36544A9B996FBFD5D3A80A689383CF1486D2C1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7637,7 +8193,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NavMeshBuildSource_tAC4DFC9A75D98
 		return L_0;
 	}
 }
-// Method Definition Index: 52929
+// Method Definition Index: 62680
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Quaternion_Dot_m80E67A0F9F1FD9EAD0C8EEF7D5396ADF612FA105_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -7660,7 +8216,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Quaternion_Dot_m80E67A0F9F1
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
 	}
 }
-// Method Definition Index: 52928
+// Method Definition Index: 62679
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_IsEqualUsingDot_m9C672201C918C2D1E739F559DBE4406F95997CBD_inline (float ___0_dot, const RuntimeMethod* method) 
 {
 	{
@@ -7668,7 +8224,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_IsEqualUsingDot_m
 		return (bool)((((float)L_0) > ((float)(0.999998987f)))? 1 : 0);
 	}
 }
-// Method Definition Index: 51349
+// Method Definition Index: 61087
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7694,7 +8250,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 51351
+// Method Definition Index: 61089
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7720,7 +8276,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 51358
+// Method Definition Index: 61096
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m96221CB8E1B1226A2D066DF6F7F7B84CB5B9BF70_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_point, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7748,7 +8304,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_Encapsulate_m96221CB8
 		return;
 	}
 }
-// Method Definition Index: 52881
+// Method Definition Index: 62632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Min_m8E66B8A553166603505B72F5011ED9E0A2CB1413_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7780,7 +8336,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_15;
 	}
 }
-// Method Definition Index: 52883
+// Method Definition Index: 62634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Max_m60E53C4131016B84E7E592A8D950DADA96F526EC_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -7812,7 +8368,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_15;
 	}
 }
-// Method Definition Index: 51356
+// Method Definition Index: 61094
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_SetMinMax_m42AF5C7723187A09BACEB4AF46292F8BDEFFDE56_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_min, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_max, const RuntimeMethod* method) 
 {
 	{
@@ -7855,7 +8411,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_SetMinMax_m42AF5C7723
 		return;
 	}
 }
-// Method Definition Index: 52967
+// Method Definition Index: 62718
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -7892,7 +8448,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 52969
+// Method Definition Index: 62720
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;

@@ -801,7 +801,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudSaveBehavior__ctor_mD5C851D630AC321
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109534
+// Method Definition Index: 110576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E847C4886E229 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m377CD2431E5955D6A44ACA14D866673EC3A52917 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -814,6 +814,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E8
 	}
 	MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E847C4886E229 V_0;
 	memset((&V_0), 0, sizeof(V_0));
+	MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E847C4886E229 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E847C4886E229));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)173));
@@ -832,10 +834,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E8
 		(&V_0)->___TotalTypes = 4;
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E847C4886E229 L_6 = V_0;
-		return L_6;
+		V_1 = L_6;
+		goto IL_005d;
+	}
+
+IL_005d:
+	{
+		MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E847C4886E229 L_7 = V_1;
+		return L_7;
 	}
 }
-// Method Definition Index: 109535
+// Method Definition Index: 110577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m168BCEC35960ECA4501D1BEA64E85BD51E8720DE (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tF5B8FFD0D762941558EE240BB25F8F917B346358* __this, const RuntimeMethod* method) 
 {
 	{
@@ -921,7 +930,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t724250B96DCAFDE5B36A6CB1A46E847C4886E229_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109536
+// Method Definition Index: 110578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomBackendCloudHandler_get_IsAvailable_mF2F91D513C0FE0E0525DA42473DABAA909F0D9BE (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, const RuntimeMethod* method) 
 {
 	{
@@ -930,7 +939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CustomBackendCloudHandler_get_IsAvailabl
 		return L_0;
 	}
 }
-// Method Definition Index: 109537
+// Method Definition Index: 110579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler__ctor_mC19DD1C9F645F1D8C3A85C3D314ED6739BDC7A3D (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, String_t* ___0_baseUrl, String_t* ___1_userIdentifier, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -940,10 +949,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler__ctor_mC19DD1C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBF42A1CD5607679EEE016AB41F7706C8C8D37E5A);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
 	CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* G_B2_0 = NULL;
 	CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* G_B1_0 = NULL;
 	String_t* G_B3_0 = NULL;
 	CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* G_B3_1 = NULL;
+	int32_t G_B6_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:21>
 		__this->___isAvailable = (bool)1;
@@ -954,17 +965,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler__ctor_mC19DD1C
 		if (L_0)
 		{
 			G_B2_0 = __this;
-			goto IL_0014;
+			goto IL_0016;
 		}
 		G_B1_0 = __this;
 	}
 	{
 		G_B3_0 = ((String_t*)(NULL));
 		G_B3_1 = G_B1_0;
-		goto IL_001c;
+		goto IL_001e;
 	}
 
-IL_0014:
+IL_0016:
 	{
 		String_t* L_1 = ___0_baseUrl;
 		NullCheck(L_1);
@@ -974,7 +985,7 @@ IL_0014:
 		G_B3_1 = G_B2_0;
 	}
 
-IL_001c:
+IL_001e:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___apiBaseUrl = G_B3_0;
@@ -989,20 +1000,31 @@ IL_001c:
 		L_5 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_4, NULL);
 		if (L_5)
 		{
-			goto IL_0042;
+			goto IL_0044;
 		}
 	}
 	{
 		String_t* L_6 = __this->___userId;
 		bool L_7;
 		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
-		if (!L_7)
-		{
-			goto IL_0053;
-		}
+		G_B6_0 = ((int32_t)(L_7));
+		goto IL_0045;
 	}
 
-IL_0042:
+IL_0044:
+	{
+		G_B6_0 = 1;
+	}
+
+IL_0045:
+	{
+		V_0 = (bool)G_B6_0;
+		bool L_8 = V_0;
+		if (!L_8)
+		{
+			goto IL_005d;
+		}
+	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:36>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
@@ -1011,13 +1033,13 @@ IL_0042:
 		__this->___isAvailable = (bool)0;
 	}
 
-IL_0053:
+IL_005d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:39>
 		return;
 	}
 }
-// Method Definition Index: 109538
+// Method Definition Index: 110580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Init_mEF86D691AF2DB9A01BF6F68FC032889CEEA38E05 (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1040,7 +1062,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Init_mEF86D691
 		return;
 	}
 }
-// Method Definition Index: 109539
+// Method Definition Index: 110581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Download_mBE2AF784908C0A2AFAA6FDBCAA07EBC497FFE6A2 (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, String_t* ___0_fileName, Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* ___1_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1055,6 +1077,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Download_mBE2A
 	}
 	U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* V_0 = NULL;
 	String_t* V_1 = NULL;
+	UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* V_2 = NULL;
+	bool V_3 = false;
 	Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* G_B3_0 = NULL;
 	Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* G_B2_0 = NULL;
 	{
@@ -1077,95 +1101,107 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Download_mBE2A
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___onComplete), (void*)L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:53>
 		bool L_6 = __this->___isAvailable;
-		if (L_6)
+		V_3 = (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_0037;
+			goto IL_0041;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:55>
-		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_7 = V_0;
-		NullCheck(L_7);
-		Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_8 = L_7->___onComplete;
-		Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_9 = L_8;
-		if (L_9)
+		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_8 = V_0;
+		NullCheck(L_8);
+		Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_9 = L_8->___onComplete;
+		Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_10 = L_9;
+		if (L_10)
 		{
-			G_B3_0 = L_9;
-			goto IL_002e;
+			G_B3_0 = L_10;
+			goto IL_0036;
 		}
-		G_B2_0 = L_9;
+		G_B2_0 = L_10;
 	}
 	{
-		return;
+		goto IL_003f;
 	}
 
-IL_002e:
+IL_0036:
 	{
 		NullCheck(G_B3_0);
 		Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(G_B3_0, (bool)0, (String_t*)NULL, (SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E*)NULL, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:56>
-		return;
 	}
 
-IL_0037:
+IL_003f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:56>
+		goto IL_00b1;
+	}
+
+IL_0041:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:59>
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_10;
-		String_t* L_12 = __this->___apiBaseUrl;
-		NullCheck(L_11);
-		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_12);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = L_11;
-		NullCheck(L_13);
-		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_13;
-		String_t* L_15 = __this->___userId;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = L_11;
+		String_t* L_13 = __this->___apiBaseUrl;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_13);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_12;
 		NullCheck(L_14);
-		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_15);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16 = L_14;
-		NullCheck(L_16);
-		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_16;
-		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_18 = V_0;
-		NullCheck(L_18);
-		String_t* L_19 = L_18->___fileName;
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = L_14;
+		String_t* L_16 = __this->___userId;
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_16);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_15;
 		NullCheck(L_17);
-		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_19);
-		String_t* L_20;
-		L_20 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_17, NULL);
-		V_1 = L_20;
+		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_18 = L_17;
+		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_19 = V_0;
+		NullCheck(L_19);
+		String_t* L_20 = L_19->___fileName;
+		NullCheck(L_18);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_20);
+		String_t* L_21;
+		L_21 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_18, NULL);
+		V_1 = L_21;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:61>
-		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_21 = V_0;
-		String_t* L_22 = V_1;
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_23;
-		L_23 = UnityWebRequest_Get_m1A332EE069BB5052368307F254A5A7627BB5FD86(L_22, NULL);
-		NullCheck(L_21);
-		L_21->___request = L_23;
-		Il2CppCodeGenWriteBarrier((void**)(&L_21->___request), (void*)L_23);
+		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_22 = V_0;
+		String_t* L_23 = V_1;
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_24;
+		L_24 = UnityWebRequest_Get_m1A332EE069BB5052368307F254A5A7627BB5FD86(L_23, NULL);
+		NullCheck(L_22);
+		L_22->___request = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&L_22->___request), (void*)L_24);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:62>
-		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_24 = V_0;
-		NullCheck(L_24);
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_25 = L_24->___request;
+		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_25 = V_0;
 		NullCheck(L_25);
-		UnityWebRequest_set_timeout_mE9C8169FA8CF1BE17E3D9FDACDC6E1A9508DF618(L_25, ((int32_t)10), NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:64>
-		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_26 = V_0;
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_26 = L_25->___request;
 		NullCheck(L_26);
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_27 = L_26->___request;
+		UnityWebRequest_set_timeout_mE9C8169FA8CF1BE17E3D9FDACDC6E1A9508DF618(L_26, ((int32_t)10), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:64>
+		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_27 = V_0;
 		NullCheck(L_27);
-		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_28;
-		L_28 = UnityWebRequest_SendWebRequest_mA3CD13983BAA5074A0640EDD661B1E46E6DB6C13(L_27, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:65>
-		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_29 = V_0;
-		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_30 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
-		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_30, L_29, (intptr_t)((void*)U3CU3Ec__DisplayClass7_0_U3CDownloadU3Eb__0_m9874CD2B9A32BF93546AFAB6C17F0E6AB4488803_RuntimeMethod_var), NULL);
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_28 = L_27->___request;
 		NullCheck(L_28);
-		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_28, L_30, NULL);
+		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_29;
+		L_29 = UnityWebRequest_SendWebRequest_mA3CD13983BAA5074A0640EDD661B1E46E6DB6C13(L_28, NULL);
+		V_2 = L_29;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:65>
+		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_30 = V_2;
+		U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* L_31 = V_0;
+		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_32 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
+		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_32, L_31, (intptr_t)((void*)U3CU3Ec__DisplayClass7_0_U3CDownloadU3Eb__0_m9874CD2B9A32BF93546AFAB6C17F0E6AB4488803_RuntimeMethod_var), NULL);
+		NullCheck(L_30);
+		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_30, L_32, NULL);
+	}
+
+IL_00b1:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 109540
+// Method Definition Index: 110582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_HandleDownloadResponse_m9095A2E27FB91C8094BD49F25B6E6F18C916167C (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_request, String_t* ___1_fileName, Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* ___2_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1179,34 +1215,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_HandleDownload
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF11A0B153E122503F5BE39FB8A5E5615A843BC33);
 		s_Il2CppMethodInitialized = true;
 	}
-	String_t* V_0 = NULL;
-	CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* V_1 = NULL;
-	SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* V_2 = NULL;
-	Exception_t* V_3 = NULL;
+	bool V_0 = false;
+	String_t* V_1 = NULL;
+	CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* V_2 = NULL;
+	bool V_3 = false;
+	SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* V_4 = NULL;
+	Exception_t* V_5 = NULL;
+	bool V_6 = false;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	int32_t G_B6_0 = 0;
+	{
+	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_00e7:
+FINALLY_0119:
 			{
 				{
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:111>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_request;
-					if (!L_0)
+					if (L_0)
 					{
-						goto IL_00f0;
+						goto IL_011f;
 					}
 				}
+				{
+					goto IL_0126;
+				}
+
+IL_011f:
 				{
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_1 = ___0_request;
 					NullCheck(L_1);
 					UnityWebRequest_Dispose_m9F43494C0FEA530A97D3F2AF3D425CCC7670753A(L_1, NULL);
 				}
 
-IL_00f0:
+IL_0126:
 				{
-					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:112>
 					return;
 				}
 			}
@@ -1219,88 +1265,107 @@ IL_00f0:
 				NullCheck(L_2);
 				int32_t L_3;
 				L_3 = UnityWebRequest_get_result_mEF83848C5FCFB5E307CE4B57E42BF02FC9AED449(L_2, NULL);
-				if ((!(((uint32_t)L_3) == ((uint32_t)1))))
+				V_0 = (bool)((((int32_t)L_3) == ((int32_t)1))? 1 : 0);
+				bool L_4 = V_0;
+				if (!L_4)
 				{
-					goto IL_0084_1;
+					goto IL_00a7_1;
 				}
 			}
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:74>
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_4 = ___0_request;
-				NullCheck(L_4);
-				DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* L_5;
-				L_5 = UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5(L_4, NULL);
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_5 = ___0_request;
 				NullCheck(L_5);
-				String_t* L_6;
-				L_6 = DownloadHandler_get_text_mA6DE5CB2647A21E577B963708DC3D0DA4DBFE7D8(L_5, NULL);
-				V_0 = L_6;
+				DownloadHandler_t1B56C7D3F65D97A1E4B566A14A1E783EA8AE4EBB* L_6;
+				L_6 = UnityWebRequest_get_downloadHandler_m1AA91B23D9D594A4F4FE2975FC356C508528F1D5(L_5, NULL);
+				NullCheck(L_6);
+				String_t* L_7;
+				L_7 = DownloadHandler_get_text_mA6DE5CB2647A21E577B963708DC3D0DA4DBFE7D8(L_6, NULL);
+				V_1 = L_7;
 			}
 			try
 			{
 				{
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:80>
-					String_t* L_7 = V_0;
-					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_8;
-					L_8 = JsonUtility_FromJson_TisCloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4_m62925FD89191017BB2D64072481A72F96A9B1AB2(L_7, JsonUtility_FromJson_TisCloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4_m62925FD89191017BB2D64072481A72F96A9B1AB2_RuntimeMethod_var);
-					V_1 = L_8;
+					String_t* L_8 = V_1;
+					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_9;
+					L_9 = JsonUtility_FromJson_TisCloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4_m62925FD89191017BB2D64072481A72F96A9B1AB2(L_8, JsonUtility_FromJson_TisCloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4_m62925FD89191017BB2D64072481A72F96A9B1AB2_RuntimeMethod_var);
+					V_2 = L_9;
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:82>
-					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_9 = V_1;
-					if (!L_9)
+					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_10 = V_2;
+					if (!L_10)
 					{
-						goto IL_005a_2;
+						goto IL_003a_2;
 					}
 				}
 				{
-					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_10 = V_1;
-					NullCheck(L_10);
-					String_t* L_11 = L_10->___json;
-					bool L_12;
-					L_12 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_11, NULL);
-					if (L_12)
+					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_11 = V_2;
+					NullCheck(L_11);
+					String_t* L_12 = L_11->___json;
+					bool L_13;
+					L_13 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_12, NULL);
+					G_B6_0 = ((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
+					goto IL_003b_2;
+				}
+
+IL_003a_2:
+				{
+					G_B6_0 = 0;
+				}
+
+IL_003b_2:
+				{
+					V_3 = (bool)G_B6_0;
+					bool L_14 = V_3;
+					if (!L_14)
 					{
-						goto IL_005a_2;
+						goto IL_0075_2;
 					}
 				}
 				{
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:84>
-					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_13 = V_1;
-					NullCheck(L_13);
-					SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_14 = L_13->___metadata;
-					V_2 = L_14;
+					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_15 = V_2;
+					NullCheck(L_15);
+					SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_16 = L_15->___metadata;
+					V_4 = L_16;
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:85>
-					String_t* L_15 = ___1_fileName;
-					SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_16 = V_2;
-					String_t* L_17;
-					L_17 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral76B972CA077191A387C70C3E59FD1223B45EC5C9, L_15, L_16, NULL);
+					String_t* L_17 = ___1_fileName;
+					SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_18 = V_4;
+					String_t* L_19;
+					L_19 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral76B972CA077191A387C70C3E59FD1223B45EC5C9, L_17, L_18, NULL);
 					il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-					Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_17, NULL);
+					Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_19, NULL);
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:86>
-					Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_18 = ___2_onComplete;
-					if (!L_18)
+					Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_20 = ___2_onComplete;
+					if (L_20)
 					{
-						goto IL_0055_2;
+						goto IL_0060_2;
 					}
 				}
 				{
-					Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_19 = ___2_onComplete;
-					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_20 = V_1;
-					NullCheck(L_20);
-					String_t* L_21 = L_20->___json;
-					SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_22 = V_2;
-					NullCheck(L_19);
-					Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_19, (bool)1, L_21, L_22, NULL);
+					goto IL_0070_2;
 				}
 
-IL_0055_2:
+IL_0060_2:
+				{
+					Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_21 = ___2_onComplete;
+					CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* L_22 = V_2;
+					NullCheck(L_22);
+					String_t* L_23 = L_22->___json;
+					SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_24 = V_4;
+					NullCheck(L_21);
+					Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_21, (bool)1, L_23, L_24, NULL);
+				}
+
+IL_0070_2:
 				{
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:87>
-					goto IL_00f1;
+					goto IL_0128;
 				}
 
-IL_005a_2:
+IL_0075_2:
 				{
-					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:89>
-					goto IL_0074_1;
+					goto IL_0095_1;
 				}
 			}
 			catch(Il2CppExceptionWrapper& e)
@@ -1308,124 +1373,140 @@ IL_005a_2:
 				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
 				{
 					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-					goto CATCH_005c_1;
+					goto CATCH_0078_1;
 				}
 				throw e;
 			}
 
-CATCH_005c_1:
+CATCH_0078_1:
 			{
-				Exception_t* L_23 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				Exception_t* L_25 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:90>
-				V_3 = L_23;
+				V_5 = L_25;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:92>
-				Exception_t* L_24 = V_3;
-				NullCheck(L_24);
-				String_t* L_25;
-				L_25 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_24);
-				String_t* L_26;
-				L_26 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0FD7A685B44B15D943CC0FC9B83BCE38BD67C555)), L_25, NULL);
+				Exception_t* L_26 = V_5;
+				NullCheck(L_26);
+				String_t* L_27;
+				L_27 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_26);
+				String_t* L_28;
+				L_28 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0FD7A685B44B15D943CC0FC9B83BCE38BD67C555)), L_27, NULL);
 				il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
-				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_26, NULL);
-				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:93>
+				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_28, NULL);
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-				goto IL_0074_1;
+				goto IL_0095_1;
 			}
 
-IL_0074_1:
+IL_0095_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:95>
-				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_27 = ___2_onComplete;
-				if (L_27)
+				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_29 = ___2_onComplete;
+				if (L_29)
 				{
-					goto IL_0079_1;
+					goto IL_009a_1;
 				}
 			}
 			{
-				goto IL_00f1;
+				goto IL_00a4_1;
 			}
 
-IL_0079_1:
+IL_009a_1:
 			{
-				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_28 = ___2_onComplete;
-				NullCheck(L_28);
-				Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_28, (bool)0, (String_t*)NULL, (SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E*)NULL, NULL);
-				goto IL_00f1;
+				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_30 = ___2_onComplete;
+				NullCheck(L_30);
+				Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_30, (bool)0, (String_t*)NULL, (SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E*)NULL, NULL);
 			}
 
-IL_0084_1:
+IL_00a4_1:
+			{
+				goto IL_0116_1;
+			}
+
+IL_00a7_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:97>
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_29 = ___0_request;
-				NullCheck(L_29);
-				int64_t L_30;
-				L_30 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_29, NULL);
-				if ((!(((uint64_t)L_30) == ((uint64_t)((int64_t)((int32_t)404))))))
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_31 = ___0_request;
+				NullCheck(L_31);
+				int64_t L_32;
+				L_32 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_31, NULL);
+				V_6 = (bool)((((int64_t)L_32) == ((int64_t)((int64_t)((int32_t)404))))? 1 : 0);
+				bool L_33 = V_6;
+				if (!L_33)
 				{
-					goto IL_00b7_1;
+					goto IL_00e4_1;
 				}
 			}
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:100>
-				String_t* L_31 = ___1_fileName;
-				String_t* L_32;
-				L_32 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral83A86C8BDD86CCBD76B46059108E6807C0D7F2AD, L_31, _stringLiteral42646B33B50B6AA15E22733C8900716F0FE19E1D, NULL);
+				String_t* L_34 = ___1_fileName;
+				String_t* L_35;
+				L_35 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral83A86C8BDD86CCBD76B46059108E6807C0D7F2AD, L_34, _stringLiteral42646B33B50B6AA15E22733C8900716F0FE19E1D, NULL);
 				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_32, NULL);
+				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_35, NULL);
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:101>
-				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_33 = ___2_onComplete;
-				if (L_33)
+				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_36 = ___2_onComplete;
+				if (L_36)
 				{
-					goto IL_00ac_1;
+					goto IL_00d7_1;
 				}
 			}
 			{
-				goto IL_00f1;
+				goto IL_00e1_1;
 			}
 
-IL_00ac_1:
+IL_00d7_1:
 			{
-				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_34 = ___2_onComplete;
-				NullCheck(L_34);
-				Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_34, (bool)0, (String_t*)NULL, (SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E*)NULL, NULL);
-				goto IL_00f1;
+				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_37 = ___2_onComplete;
+				NullCheck(L_37);
+				Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_37, (bool)0, (String_t*)NULL, (SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E*)NULL, NULL);
 			}
 
-IL_00b7_1:
+IL_00e1_1:
+			{
+				goto IL_0116_1;
+			}
+
+IL_00e4_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:105>
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_35 = ___0_request;
-				NullCheck(L_35);
-				int64_t L_36;
-				L_36 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_35, NULL);
-				int64_t L_37 = L_36;
-				RuntimeObject* L_38 = Box(il2cpp_defaults.int64_class, &L_37);
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_39 = ___0_request;
-				NullCheck(L_39);
-				String_t* L_40;
-				L_40 = UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F(L_39, NULL);
-				String_t* L_41;
-				L_41 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralF11A0B153E122503F5BE39FB8A5E5615A843BC33, L_38, L_40, NULL);
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_38 = ___0_request;
+				NullCheck(L_38);
+				int64_t L_39;
+				L_39 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_38, NULL);
+				int64_t L_40 = L_39;
+				RuntimeObject* L_41 = Box(il2cpp_defaults.int64_class, &L_40);
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_42 = ___0_request;
+				NullCheck(L_42);
+				String_t* L_43;
+				L_43 = UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F(L_42, NULL);
+				String_t* L_44;
+				L_44 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralF11A0B153E122503F5BE39FB8A5E5615A843BC33, L_41, L_43, NULL);
 				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_41, NULL);
+				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_44, NULL);
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:106>
-				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_42 = ___2_onComplete;
-				if (L_42)
+				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_45 = ___2_onComplete;
+				if (L_45)
 				{
-					goto IL_00dc_1;
+					goto IL_010b_1;
 				}
 			}
 			{
-				goto IL_00f1;
+				goto IL_0115_1;
 			}
 
-IL_00dc_1:
+IL_010b_1:
 			{
-				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_43 = ___2_onComplete;
-				NullCheck(L_43);
-				Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_43, (bool)0, (String_t*)NULL, (SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E*)NULL, NULL);
-				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:108>
-				goto IL_00f1;
+				Action_3_t9CCBE77D2163B68EA8898E2B9048E028FC228490* L_46 = ___2_onComplete;
+				NullCheck(L_46);
+				Action_3_Invoke_m79BF423002E98DAE68F6772662C0321E23ECA37E_inline(L_46, (bool)0, (String_t*)NULL, (SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E*)NULL, NULL);
+			}
+
+IL_0115_1:
+			{
+			}
+
+IL_0116_1:
+			{
+				goto IL_0128;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1434,13 +1515,13 @@ IL_00dc_1:
 		}
 	}
 
-IL_00f1:
+IL_0128:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:113>
 		return;
 	}
 }
-// Method Definition Index: 109541
+// Method Definition Index: 110583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Upload_m0E12C49E43D1B9E69825D88AA5779A5161CB0196 (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, String_t* ___0_fileName, String_t* ___1_json, SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* ___2_metadata, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___3_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1462,7 +1543,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Upload_m0E12C4
 	}
 	U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* V_0 = NULL;
 	String_t* V_1 = NULL;
-	String_t* V_2 = NULL;
+	CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* V_2 = NULL;
+	String_t* V_3 = NULL;
+	UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* V_4 = NULL;
+	bool V_5 = false;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* G_B3_0 = NULL;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* G_B2_0 = NULL;
 	{
@@ -1485,140 +1569,154 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Upload_m0E12C4
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___onComplete), (void*)L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:122>
 		bool L_6 = __this->___isAvailable;
-		if (L_6)
+		V_5 = (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
+		bool L_7 = V_5;
+		if (!L_7)
 		{
-			goto IL_0036;
+			goto IL_0045;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:124>
-		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_7 = V_0;
-		NullCheck(L_7);
-		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_8 = L_7->___onComplete;
-		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_9 = L_8;
-		if (L_9)
+		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_8 = V_0;
+		NullCheck(L_8);
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_9 = L_8->___onComplete;
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_10 = L_9;
+		if (L_10)
 		{
-			G_B3_0 = L_9;
-			goto IL_002f;
+			G_B3_0 = L_10;
+			goto IL_0039;
 		}
-		G_B2_0 = L_9;
+		G_B2_0 = L_10;
 	}
 	{
-		return;
+		goto IL_0040;
 	}
 
-IL_002f:
+IL_0039:
 	{
 		NullCheck(G_B3_0);
 		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(G_B3_0, (bool)0, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:125>
-		return;
 	}
 
-IL_0036:
+IL_0040:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:125>
+		goto IL_011a;
+	}
+
+IL_0045:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:128>
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_10;
-		String_t* L_12 = __this->___apiBaseUrl;
-		NullCheck(L_11);
-		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_12);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = L_11;
-		NullCheck(L_13);
-		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_13;
-		String_t* L_15 = __this->___userId;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = L_11;
+		String_t* L_13 = __this->___apiBaseUrl;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_13);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_12;
 		NullCheck(L_14);
-		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_15);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16 = L_14;
-		NullCheck(L_16);
-		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_16;
-		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_18 = V_0;
-		NullCheck(L_18);
-		String_t* L_19 = L_18->___fileName;
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = L_14;
+		String_t* L_16 = __this->___userId;
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_16);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_15;
 		NullCheck(L_17);
-		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_19);
-		String_t* L_20;
-		L_20 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_17, NULL);
-		V_1 = L_20;
+		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_18 = L_17;
+		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_19 = V_0;
+		NullCheck(L_19);
+		String_t* L_20 = L_19->___fileName;
+		NullCheck(L_18);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_20);
+		String_t* L_21;
+		L_21 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_18, NULL);
+		V_1 = L_21;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:130>
-		CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* L_21 = (CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E*)il2cpp_codegen_object_new(CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E_il2cpp_TypeInfo_var);
-		CloudSavePayload__ctor_m763F9558B5EAA19CCF03416B810EA16FB273F431(L_21, NULL);
-		CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* L_22 = L_21;
-		String_t* L_23 = ___1_json;
-		NullCheck(L_22);
-		L_22->___json = L_23;
-		Il2CppCodeGenWriteBarrier((void**)(&L_22->___json), (void*)L_23);
-		CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* L_24 = L_22;
-		SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_25 = ___2_metadata;
-		NullCheck(L_24);
-		L_24->___metadata = L_25;
-		Il2CppCodeGenWriteBarrier((void**)(&L_24->___metadata), (void*)L_25);
+		CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* L_22 = (CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E*)il2cpp_codegen_object_new(CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E_il2cpp_TypeInfo_var);
+		CloudSavePayload__ctor_m763F9558B5EAA19CCF03416B810EA16FB273F431(L_22, NULL);
+		CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* L_23 = L_22;
+		String_t* L_24 = ___1_json;
+		NullCheck(L_23);
+		L_23->___json = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&L_23->___json), (void*)L_24);
+		CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* L_25 = L_23;
+		SaveFileMetadata_tFB100C5D55C67EB59C2474AAB3AF09C684D7212E* L_26 = ___2_metadata;
+		NullCheck(L_25);
+		L_25->___metadata = L_26;
+		Il2CppCodeGenWriteBarrier((void**)(&L_25->___metadata), (void*)L_26);
+		V_2 = L_25;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:131>
-		String_t* L_26;
-		L_26 = JsonUtility_ToJson_m28CC6843B9D3723D88AD13EA3829B71FDE7826BA(L_24, NULL);
-		V_2 = L_26;
+		CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* L_27 = V_2;
+		String_t* L_28;
+		L_28 = JsonUtility_ToJson_m28CC6843B9D3723D88AD13EA3829B71FDE7826BA(L_27, NULL);
+		V_3 = L_28;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:133>
-		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_27 = V_0;
-		String_t* L_28 = V_1;
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_29 = (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F*)il2cpp_codegen_object_new(UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_il2cpp_TypeInfo_var);
-		UnityWebRequest__ctor_mD4739B0BF1C4937479A83B24B531C6B819712A3E(L_29, L_28, _stringLiteral14E338D17C42E552FA7AF42CDAE40CA1F0E8A04D, NULL);
-		NullCheck(L_27);
-		L_27->___request = L_29;
-		Il2CppCodeGenWriteBarrier((void**)(&L_27->___request), (void*)L_29);
+		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_29 = V_0;
+		String_t* L_30 = V_1;
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_31 = (UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F*)il2cpp_codegen_object_new(UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F_il2cpp_TypeInfo_var);
+		UnityWebRequest__ctor_mD4739B0BF1C4937479A83B24B531C6B819712A3E(L_31, L_30, _stringLiteral14E338D17C42E552FA7AF42CDAE40CA1F0E8A04D, NULL);
+		NullCheck(L_29);
+		L_29->___request = L_31;
+		Il2CppCodeGenWriteBarrier((void**)(&L_29->___request), (void*)L_31);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:134>
-		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_30 = V_0;
-		NullCheck(L_30);
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_31 = L_30->___request;
-		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_32;
-		L_32 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
-		String_t* L_33 = V_2;
+		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_32 = V_0;
 		NullCheck(L_32);
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34;
-		L_34 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(17, L_32, L_33);
-		UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A* L_35 = (UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A*)il2cpp_codegen_object_new(UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A_il2cpp_TypeInfo_var);
-		UploadHandlerRaw__ctor_m168C957B67E29CB3072E3542044D37E2F16C42B7(L_35, L_34, NULL);
-		NullCheck(L_31);
-		UnityWebRequest_set_uploadHandler_m68F346550136DE178C79238944985892196027FE(L_31, L_35, NULL);
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_33 = L_32->___request;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_34;
+		L_34 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_35 = V_3;
+		NullCheck(L_34);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36;
+		L_36 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(17, L_34, L_35);
+		UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A* L_37 = (UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A*)il2cpp_codegen_object_new(UploadHandlerRaw_t0A24CF320CDF16F1BC6C5C086DE71A1908CBB91A_il2cpp_TypeInfo_var);
+		UploadHandlerRaw__ctor_m168C957B67E29CB3072E3542044D37E2F16C42B7(L_37, L_36, NULL);
+		NullCheck(L_33);
+		UnityWebRequest_set_uploadHandler_m68F346550136DE178C79238944985892196027FE(L_33, L_37, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:135>
-		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_36 = V_0;
-		NullCheck(L_36);
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_37 = L_36->___request;
-		DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974* L_38 = (DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974*)il2cpp_codegen_object_new(DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974_il2cpp_TypeInfo_var);
-		DownloadHandlerBuffer__ctor_m5EE7C9E8AB468B2B937A7C9C66B4176A884147AF(L_38, NULL);
-		NullCheck(L_37);
-		UnityWebRequest_set_downloadHandler_m6CB94492012097DFC44E5773D1A627753788292F(L_37, L_38, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:136>
-		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_39 = V_0;
+		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_38 = V_0;
+		NullCheck(L_38);
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_39 = L_38->___request;
+		DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974* L_40 = (DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974*)il2cpp_codegen_object_new(DownloadHandlerBuffer_t34C626F6513FA9A44FDDDEE85455CF2CD9DA5974_il2cpp_TypeInfo_var);
+		DownloadHandlerBuffer__ctor_m5EE7C9E8AB468B2B937A7C9C66B4176A884147AF(L_40, NULL);
 		NullCheck(L_39);
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_40 = L_39->___request;
-		NullCheck(L_40);
-		UnityWebRequest_SetRequestHeader_m099734EB787B7269B62AB2236A5A4F7D35AF8BC5(L_40, _stringLiteral5B58EBE31E594BF8FA4BEA3CD075473149322B18, _stringLiteral64058CC688A96A90239811EF06C9D20DB0499C3E, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:137>
+		UnityWebRequest_set_downloadHandler_m6CB94492012097DFC44E5773D1A627753788292F(L_39, L_40, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:136>
 		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_41 = V_0;
 		NullCheck(L_41);
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_42 = L_41->___request;
 		NullCheck(L_42);
-		UnityWebRequest_set_timeout_mE9C8169FA8CF1BE17E3D9FDACDC6E1A9508DF618(L_42, ((int32_t)10), NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:139>
+		UnityWebRequest_SetRequestHeader_m099734EB787B7269B62AB2236A5A4F7D35AF8BC5(L_42, _stringLiteral5B58EBE31E594BF8FA4BEA3CD075473149322B18, _stringLiteral64058CC688A96A90239811EF06C9D20DB0499C3E, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:137>
 		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_43 = V_0;
 		NullCheck(L_43);
 		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_44 = L_43->___request;
 		NullCheck(L_44);
-		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_45;
-		L_45 = UnityWebRequest_SendWebRequest_mA3CD13983BAA5074A0640EDD661B1E46E6DB6C13(L_44, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:140>
-		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_46 = V_0;
-		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_47 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
-		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_47, L_46, (intptr_t)((void*)U3CU3Ec__DisplayClass9_0_U3CUploadU3Eb__0_m475726E948DD9C31C77D25F3CA79F0B35CDDC2BD_RuntimeMethod_var), NULL);
+		UnityWebRequest_set_timeout_mE9C8169FA8CF1BE17E3D9FDACDC6E1A9508DF618(L_44, ((int32_t)10), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:139>
+		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_45 = V_0;
 		NullCheck(L_45);
-		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_45, L_47, NULL);
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_46 = L_45->___request;
+		NullCheck(L_46);
+		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_47;
+		L_47 = UnityWebRequest_SendWebRequest_mA3CD13983BAA5074A0640EDD661B1E46E6DB6C13(L_46, NULL);
+		V_4 = L_47;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:140>
+		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_48 = V_4;
+		U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* L_49 = V_0;
+		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_50 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
+		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_50, L_49, (intptr_t)((void*)U3CU3Ec__DisplayClass9_0_U3CUploadU3Eb__0_m475726E948DD9C31C77D25F3CA79F0B35CDDC2BD_RuntimeMethod_var), NULL);
+		NullCheck(L_48);
+		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_48, L_50, NULL);
+	}
+
+IL_011a:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:141>
 		return;
 	}
 }
-// Method Definition Index: 109542
+// Method Definition Index: 110584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_HandleUploadResponse_m3E293FACA8E21E6C3456775EA55DA02086210B31 (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_request, String_t* ___1_fileName, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1630,29 +1728,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_HandleUploadRe
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralED5BECC17C6408A173DB0E6D0AE31F6DE5AED92D);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	{
+	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_005a:
+FINALLY_0069:
 			{
 				{
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:160>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_request;
-					if (!L_0)
+					if (L_0)
 					{
-						goto IL_0063;
+						goto IL_006f;
 					}
 				}
+				{
+					goto IL_0076;
+				}
+
+IL_006f:
 				{
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_1 = ___0_request;
 					NullCheck(L_1);
 					UnityWebRequest_Dispose_m9F43494C0FEA530A97D3F2AF3D425CCC7670753A(L_1, NULL);
 				}
 
-IL_0063:
+IL_0076:
 				{
-					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:161>
 					return;
 				}
 			}
@@ -1665,72 +1770,85 @@ IL_0063:
 				NullCheck(L_2);
 				int32_t L_3;
 				L_3 = UnityWebRequest_get_result_mEF83848C5FCFB5E307CE4B57E42BF02FC9AED449(L_2, NULL);
-				if ((!(((uint32_t)L_3) == ((uint32_t)1))))
+				V_0 = (bool)((((int32_t)L_3) == ((int32_t)1))? 1 : 0);
+				bool L_4 = V_0;
+				if (!L_4)
 				{
-					goto IL_002c_1;
+					goto IL_0036_1;
 				}
 			}
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:149>
-				String_t* L_4 = ___1_fileName;
-				String_t* L_5;
-				L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralED5BECC17C6408A173DB0E6D0AE31F6DE5AED92D, L_4, _stringLiteral68853BA0C1AB59B1A1FE72EEF0412C199948EDD8, NULL);
+				String_t* L_5 = ___1_fileName;
+				String_t* L_6;
+				L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralED5BECC17C6408A173DB0E6D0AE31F6DE5AED92D, L_5, _stringLiteral68853BA0C1AB59B1A1FE72EEF0412C199948EDD8, NULL);
 				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_5, NULL);
+				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_6, NULL);
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:150>
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_6 = ___2_onComplete;
-				if (L_6)
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_7 = ___2_onComplete;
+				if (L_7)
 				{
-					goto IL_0023_1;
+					goto IL_002b_1;
 				}
 			}
 			{
-				goto IL_0064;
+				goto IL_0033_1;
 			}
 
-IL_0023_1:
+IL_002b_1:
 			{
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_7 = ___2_onComplete;
-				NullCheck(L_7);
-				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_7, (bool)1, NULL);
-				goto IL_0064;
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_8 = ___2_onComplete;
+				NullCheck(L_8);
+				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_8, (bool)1, NULL);
 			}
 
-IL_002c_1:
+IL_0033_1:
+			{
+				goto IL_0066_1;
+			}
+
+IL_0036_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:154>
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_8 = ___0_request;
-				NullCheck(L_8);
-				int64_t L_9;
-				L_9 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_8, NULL);
-				int64_t L_10 = L_9;
-				RuntimeObject* L_11 = Box(il2cpp_defaults.int64_class, &L_10);
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_12 = ___0_request;
-				NullCheck(L_12);
-				String_t* L_13;
-				L_13 = UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F(L_12, NULL);
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_9 = ___0_request;
+				NullCheck(L_9);
+				int64_t L_10;
+				L_10 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_9, NULL);
+				int64_t L_11 = L_10;
+				RuntimeObject* L_12 = Box(il2cpp_defaults.int64_class, &L_11);
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_13 = ___0_request;
+				NullCheck(L_13);
 				String_t* L_14;
-				L_14 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral1F131B7DA8D1DCB405269C88381D2ADE88F46124, L_11, L_13, NULL);
+				L_14 = UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F(L_13, NULL);
+				String_t* L_15;
+				L_15 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral1F131B7DA8D1DCB405269C88381D2ADE88F46124, L_12, L_14, NULL);
 				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_14, NULL);
+				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_15, NULL);
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:155>
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_15 = ___2_onComplete;
-				if (L_15)
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_16 = ___2_onComplete;
+				if (L_16)
 				{
-					goto IL_0051_1;
+					goto IL_005d_1;
 				}
 			}
 			{
-				goto IL_0064;
+				goto IL_0065_1;
 			}
 
-IL_0051_1:
+IL_005d_1:
 			{
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_16 = ___2_onComplete;
-				NullCheck(L_16);
-				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_16, (bool)0, NULL);
-				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:157>
-				goto IL_0064;
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_17 = ___2_onComplete;
+				NullCheck(L_17);
+				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_17, (bool)0, NULL);
+			}
+
+IL_0065_1:
+			{
+			}
+
+IL_0066_1:
+			{
+				goto IL_0078;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1739,13 +1857,13 @@ IL_0051_1:
 		}
 	}
 
-IL_0064:
+IL_0078:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:162>
 		return;
 	}
 }
-// Method Definition Index: 109543
+// Method Definition Index: 110585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Delete_m91F796CFE74EFC4885D4E4587A2DB39A1AC97AE2 (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, String_t* ___0_fileName, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___1_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1760,6 +1878,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Delete_m91F796
 	}
 	U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* V_0 = NULL;
 	String_t* V_1 = NULL;
+	UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* V_2 = NULL;
+	bool V_3 = false;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* G_B3_0 = NULL;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* G_B2_0 = NULL;
 	{
@@ -1782,95 +1902,107 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_Delete_m91F796
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___onComplete), (void*)L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:170>
 		bool L_6 = __this->___isAvailable;
-		if (L_6)
+		V_3 = (bool)((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
 		{
-			goto IL_0035;
+			goto IL_003f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:172>
-		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_7 = V_0;
-		NullCheck(L_7);
-		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_8 = L_7->___onComplete;
-		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_9 = L_8;
-		if (L_9)
+		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_8 = V_0;
+		NullCheck(L_8);
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_9 = L_8->___onComplete;
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_10 = L_9;
+		if (L_10)
 		{
-			G_B3_0 = L_9;
-			goto IL_002e;
+			G_B3_0 = L_10;
+			goto IL_0036;
 		}
-		G_B2_0 = L_9;
+		G_B2_0 = L_10;
 	}
 	{
-		return;
+		goto IL_003d;
 	}
 
-IL_002e:
+IL_0036:
 	{
 		NullCheck(G_B3_0);
 		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(G_B3_0, (bool)0, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:173>
-		return;
 	}
 
-IL_0035:
+IL_003d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:173>
+		goto IL_00af;
+	}
+
+IL_003f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:176>
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_10;
-		String_t* L_12 = __this->___apiBaseUrl;
-		NullCheck(L_11);
-		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_12);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_13 = L_11;
-		NullCheck(L_13);
-		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_13;
-		String_t* L_15 = __this->___userId;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = L_11;
+		String_t* L_13 = __this->___apiBaseUrl;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)L_13);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_12;
 		NullCheck(L_14);
-		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_15);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16 = L_14;
-		NullCheck(L_16);
-		(L_16)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_16;
-		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_18 = V_0;
-		NullCheck(L_18);
-		String_t* L_19 = L_18->___fileName;
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = L_14;
+		String_t* L_16 = __this->___userId;
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)L_16);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_15;
 		NullCheck(L_17);
-		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_19);
-		String_t* L_20;
-		L_20 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_17, NULL);
-		V_1 = L_20;
+		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)_stringLiteral86BBAACC00198DBB3046818AD3FC2AA10AE48DE1);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_18 = L_17;
+		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_19 = V_0;
+		NullCheck(L_19);
+		String_t* L_20 = L_19->___fileName;
+		NullCheck(L_18);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)L_20);
+		String_t* L_21;
+		L_21 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_18, NULL);
+		V_1 = L_21;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:178>
-		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_21 = V_0;
-		String_t* L_22 = V_1;
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_23;
-		L_23 = UnityWebRequest_Delete_mB86F20E8BF883C7F5831ED29A9ADF2A54E7F7021(L_22, NULL);
-		NullCheck(L_21);
-		L_21->___request = L_23;
-		Il2CppCodeGenWriteBarrier((void**)(&L_21->___request), (void*)L_23);
+		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_22 = V_0;
+		String_t* L_23 = V_1;
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_24;
+		L_24 = UnityWebRequest_Delete_mB86F20E8BF883C7F5831ED29A9ADF2A54E7F7021(L_23, NULL);
+		NullCheck(L_22);
+		L_22->___request = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&L_22->___request), (void*)L_24);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:179>
-		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_24 = V_0;
-		NullCheck(L_24);
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_25 = L_24->___request;
+		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_25 = V_0;
 		NullCheck(L_25);
-		UnityWebRequest_set_timeout_mE9C8169FA8CF1BE17E3D9FDACDC6E1A9508DF618(L_25, ((int32_t)10), NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:181>
-		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_26 = V_0;
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_26 = L_25->___request;
 		NullCheck(L_26);
-		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_27 = L_26->___request;
+		UnityWebRequest_set_timeout_mE9C8169FA8CF1BE17E3D9FDACDC6E1A9508DF618(L_26, ((int32_t)10), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:181>
+		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_27 = V_0;
 		NullCheck(L_27);
-		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_28;
-		L_28 = UnityWebRequest_SendWebRequest_mA3CD13983BAA5074A0640EDD661B1E46E6DB6C13(L_27, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:182>
-		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_29 = V_0;
-		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_30 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
-		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_30, L_29, (intptr_t)((void*)U3CU3Ec__DisplayClass11_0_U3CDeleteU3Eb__0_mB7DAA7128D74C6C405F45249770386ABF220537E_RuntimeMethod_var), NULL);
+		UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_28 = L_27->___request;
 		NullCheck(L_28);
-		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_28, L_30, NULL);
+		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_29;
+		L_29 = UnityWebRequest_SendWebRequest_mA3CD13983BAA5074A0640EDD661B1E46E6DB6C13(L_28, NULL);
+		V_2 = L_29;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:182>
+		UnityWebRequestAsyncOperation_t14BE94558FF3A2CFC2EFBE2511A3A88252042B8C* L_30 = V_2;
+		U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* L_31 = V_0;
+		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_32 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
+		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_32, L_31, (intptr_t)((void*)U3CU3Ec__DisplayClass11_0_U3CDeleteU3Eb__0_mB7DAA7128D74C6C405F45249770386ABF220537E_RuntimeMethod_var), NULL);
+		NullCheck(L_30);
+		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_30, L_32, NULL);
+	}
+
+IL_00af:
+	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:183>
 		return;
 	}
 }
-// Method Definition Index: 109544
+// Method Definition Index: 110586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_HandleDeleteResponse_mBC138A5E8EAE89639279738C9CAE9F23310AF39C (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* __this, UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* ___0_request, String_t* ___1_fileName, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1882,29 +2014,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendCloudHandler_HandleDeleteRe
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC72EB2BA8490A913B1FF96252390D8271176C89C);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	{
+	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_005a:
+FINALLY_0069:
 			{
 				{
 					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:202>
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_0 = ___0_request;
-					if (!L_0)
+					if (L_0)
 					{
-						goto IL_0063;
+						goto IL_006f;
 					}
 				}
+				{
+					goto IL_0076;
+				}
+
+IL_006f:
 				{
 					UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_1 = ___0_request;
 					NullCheck(L_1);
 					UnityWebRequest_Dispose_m9F43494C0FEA530A97D3F2AF3D425CCC7670753A(L_1, NULL);
 				}
 
-IL_0063:
+IL_0076:
 				{
-					//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:203>
 					return;
 				}
 			}
@@ -1917,72 +2056,85 @@ IL_0063:
 				NullCheck(L_2);
 				int32_t L_3;
 				L_3 = UnityWebRequest_get_result_mEF83848C5FCFB5E307CE4B57E42BF02FC9AED449(L_2, NULL);
-				if ((!(((uint32_t)L_3) == ((uint32_t)1))))
+				V_0 = (bool)((((int32_t)L_3) == ((int32_t)1))? 1 : 0);
+				bool L_4 = V_0;
+				if (!L_4)
 				{
-					goto IL_002c_1;
+					goto IL_0036_1;
 				}
 			}
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:191>
-				String_t* L_4 = ___1_fileName;
-				String_t* L_5;
-				L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralC72EB2BA8490A913B1FF96252390D8271176C89C, L_4, _stringLiteral46218D0FEACD53FE4A96348F6656E9917474A4AF, NULL);
+				String_t* L_5 = ___1_fileName;
+				String_t* L_6;
+				L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralC72EB2BA8490A913B1FF96252390D8271176C89C, L_5, _stringLiteral46218D0FEACD53FE4A96348F6656E9917474A4AF, NULL);
 				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_5, NULL);
+				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_6, NULL);
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:192>
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_6 = ___2_onComplete;
-				if (L_6)
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_7 = ___2_onComplete;
+				if (L_7)
 				{
-					goto IL_0023_1;
+					goto IL_002b_1;
 				}
 			}
 			{
-				goto IL_0064;
+				goto IL_0033_1;
 			}
 
-IL_0023_1:
+IL_002b_1:
 			{
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_7 = ___2_onComplete;
-				NullCheck(L_7);
-				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_7, (bool)1, NULL);
-				goto IL_0064;
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_8 = ___2_onComplete;
+				NullCheck(L_8);
+				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_8, (bool)1, NULL);
 			}
 
-IL_002c_1:
+IL_0033_1:
+			{
+				goto IL_0066_1;
+			}
+
+IL_0036_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:196>
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_8 = ___0_request;
-				NullCheck(L_8);
-				int64_t L_9;
-				L_9 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_8, NULL);
-				int64_t L_10 = L_9;
-				RuntimeObject* L_11 = Box(il2cpp_defaults.int64_class, &L_10);
-				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_12 = ___0_request;
-				NullCheck(L_12);
-				String_t* L_13;
-				L_13 = UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F(L_12, NULL);
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_9 = ___0_request;
+				NullCheck(L_9);
+				int64_t L_10;
+				L_10 = UnityWebRequest_get_responseCode_m012C177F61435D5D120A21D7A03FFF7B0F8B904B(L_9, NULL);
+				int64_t L_11 = L_10;
+				RuntimeObject* L_12 = Box(il2cpp_defaults.int64_class, &L_11);
+				UnityWebRequest_t6233B8E22992FC2364A831C1ACB033EF3260C39F* L_13 = ___0_request;
+				NullCheck(L_13);
 				String_t* L_14;
-				L_14 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral85FC9A562303E09E8F020BC8E8F08EA874673C93, L_11, L_13, NULL);
+				L_14 = UnityWebRequest_get_error_m20A5D813ED59118B7AA1D1E2EB5250178B1F5B6F(L_13, NULL);
+				String_t* L_15;
+				L_15 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral85FC9A562303E09E8F020BC8E8F08EA874673C93, L_12, L_14, NULL);
 				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_14, NULL);
+				Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_15, NULL);
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:197>
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_15 = ___2_onComplete;
-				if (L_15)
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_16 = ___2_onComplete;
+				if (L_16)
 				{
-					goto IL_0051_1;
+					goto IL_005d_1;
 				}
 			}
 			{
-				goto IL_0064;
+				goto IL_0065_1;
 			}
 
-IL_0051_1:
+IL_005d_1:
 			{
-				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_16 = ___2_onComplete;
-				NullCheck(L_16);
-				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_16, (bool)0, NULL);
-				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:199>
-				goto IL_0064;
+				Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_17 = ___2_onComplete;
+				NullCheck(L_17);
+				Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_17, (bool)0, NULL);
+			}
+
+IL_0065_1:
+			{
+			}
+
+IL_0066_1:
+			{
+				goto IL_0078;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -1991,7 +2143,7 @@ IL_0051_1:
 		}
 	}
 
-IL_0064:
+IL_0078:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendCloudHandler.cs:204>
 		return;
@@ -2005,7 +2157,7 @@ IL_0064:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109545
+// Method Definition Index: 110587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudSavePayload__ctor_m763F9558B5EAA19CCF03416B810EA16FB273F431 (CloudSavePayload_t77F0E5AEDA5AB6CC87AFC73308087357B1358A6E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2021,7 +2173,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudSavePayload__ctor_m763F9558B5EAA19C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109546
+// Method Definition Index: 110588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudSaveResponse__ctor_m8344EF73D7C86440FD212676A55088CE550F5A99 (CloudSaveResponse_t29BB7DDDDEE583E0BB6FFC799C5F07F401672CC4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2037,7 +2189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CloudSaveResponse__ctor_m8344EF73D7C8644
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109547
+// Method Definition Index: 110589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass11_0__ctor_mA692B300095FD5E6900228810537C337F53B80CC (U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2045,7 +2197,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass11_0__ctor_mA692B30
 		return;
 	}
 }
-// Method Definition Index: 109548
+// Method Definition Index: 110590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass11_0_U3CDeleteU3Eb__0_mB7DAA7128D74C6C405F45249770386ABF220537E (U3CU3Ec__DisplayClass11_0_tCC1F421BE3119A712901270E8A7133320A4AA951* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0__, const RuntimeMethod* method) 
 {
 	{
@@ -2067,7 +2219,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass11_0_U3CDeleteU3Eb_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109549
+// Method Definition Index: 110591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0__ctor_mA503BF309B0B94C698573390B6ABB72FC5A0772C (U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2075,7 +2227,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0__ctor_mA503BF30
 		return;
 	}
 }
-// Method Definition Index: 109550
+// Method Definition Index: 110592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0_U3CDownloadU3Eb__0_m9874CD2B9A32BF93546AFAB6C17F0E6AB4488803 (U3CU3Ec__DisplayClass7_0_t7D4E26BB69F5576E0367F9A7C55CD60828BDDBFC* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0__, const RuntimeMethod* method) 
 {
 	{
@@ -2097,7 +2249,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0_U3CDownloadU3Eb
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109551
+// Method Definition Index: 110593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass9_0__ctor_m14D80F0F590916B08BEF75D9C67A02EDC0D93BAF (U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2105,7 +2257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass9_0__ctor_m14D80F0F
 		return;
 	}
 }
-// Method Definition Index: 109552
+// Method Definition Index: 110594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass9_0_U3CUploadU3Eb__0_m475726E948DD9C31C77D25F3CA79F0B35CDDC2BD (U3CU3Ec__DisplayClass9_0_tBA571461C431F40BAC31A50DD442D7CC8F6EBD0D* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0__, const RuntimeMethod* method) 
 {
 	{
@@ -2127,7 +2279,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass9_0_U3CUploadU3Eb__
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109553
+// Method Definition Index: 110595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendSaveHandler_OnUserConsentReceived_mD6B576505C763C94FFEB8AD989FAE1BF0F41CD9C (CustomBackendSaveHandler_t639E13BBB882CF9F274E409E5EC06802A9DBC964* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2148,7 +2300,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendSaveHandler_OnUserConsentRe
 		return;
 	}
 }
-// Method Definition Index: 109554
+// Method Definition Index: 110596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* CustomBackendSaveHandler_GetConfiguredHandler_m5BD91E7F80DB4639F6C887F15BC1C7254344F88B (CustomBackendSaveHandler_t639E13BBB882CF9F274E409E5EC06802A9DBC964* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2157,37 +2309,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* CustomBackendSaveHandler_GetCo
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	String_t* V_0 = NULL;
+	bool V_0 = false;
+	String_t* V_1 = NULL;
+	RuntimeObject* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendSaveHandler.cs:33>
 		CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* L_0 = __this->___handler;
-		if (L_0)
+		V_0 = (bool)((((RuntimeObject*)(CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
 		{
-			goto IL_0020;
+			goto IL_0028;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendSaveHandler.cs:35>
-		String_t* L_1;
-		L_1 = User_GetId_m6B7AF0A032D7988360A204322529CEBC74C94C9C(NULL);
-		V_0 = L_1;
+		String_t* L_2;
+		L_2 = User_GetId_m6B7AF0A032D7988360A204322529CEBC74C94C9C(NULL);
+		V_1 = L_2;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendSaveHandler.cs:36>
-		String_t* L_2 = __this->___apiUrl;
-		String_t* L_3 = V_0;
-		CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* L_4 = (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564*)il2cpp_codegen_object_new(CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564_il2cpp_TypeInfo_var);
-		CustomBackendCloudHandler__ctor_mC19DD1C9F645F1D8C3A85C3D314ED6739BDC7A3D(L_4, L_2, L_3, NULL);
-		__this->___handler = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___handler), (void*)L_4);
+		String_t* L_3 = __this->___apiUrl;
+		String_t* L_4 = V_1;
+		CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* L_5 = (CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564*)il2cpp_codegen_object_new(CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564_il2cpp_TypeInfo_var);
+		CustomBackendCloudHandler__ctor_mC19DD1C9F645F1D8C3A85C3D314ED6739BDC7A3D(L_5, L_3, L_4, NULL);
+		__this->___handler = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___handler), (void*)L_5);
 	}
 
-IL_0020:
+IL_0028:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendSaveHandler.cs:39>
-		CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* L_5 = __this->___handler;
-		return L_5;
+		CustomBackendCloudHandler_tAABA5FF1BD10175426C72CD767F15C4A312A0564* L_6 = __this->___handler;
+		V_2 = L_6;
+		goto IL_0031;
+	}
+
+IL_0031:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Save/Scripts/Runtime/CustomBackendSaveHandler.cs:40>
+		RuntimeObject* L_7 = V_2;
+		return L_7;
 	}
 }
-// Method Definition Index: 109555
+// Method Definition Index: 110597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CustomBackendSaveHandler_GetSyncTimeout_mC871504C242CEEF6DBBA5AE83C1478801CB81EB3 (CustomBackendSaveHandler_t639E13BBB882CF9F274E409E5EC06802A9DBC964* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2195,7 +2359,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CustomBackendSaveHandler_GetSyncTimeout
 		return (10.0f);
 	}
 }
-// Method Definition Index: 109556
+// Method Definition Index: 110598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomBackendSaveHandler__ctor_mD8758F9CA5B83945E9441DF281213F94BBCD0545 (CustomBackendSaveHandler_t639E13BBB882CF9F274E409E5EC06802A9DBC964* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

@@ -21,6 +21,8 @@ namespace Watermelon
         private LevelPlayInterstitialAd interstitialAd;
         private LevelPlayRewardedAd rewardedVideoAd;
 
+        private int bannerRetryAttempt = RETRY_ATTEMPT_DEFAULT_VALUE;
+
         protected TaskCompletionSource<bool> loadingTask;
 
         protected override async Task<bool> InitProviderAsync()
@@ -35,9 +37,12 @@ namespace Watermelon
             LevelPlay.OnInitFailed += OnInitFailed;
 
             UMPTaskBehavior umpProvider = ConsentData.GetProvider<UMPTaskBehavior>();
-            if (umpProvider != null)
+            if (umpProvider != null && umpProvider.IsUMPEnabled)
             {
-                LevelPlay.SetConsent(umpProvider.IsConsentGiven);
+                // CanRequestAds() is also true when the user declined consent, so it can't be passed as "granted".
+                // LevelPlay reads the actual choice collected by Google UMP on its own.
+                if (!umpProvider.CanRequestAds)
+                    LevelPlayPrivacySettings.SetGDPRConsent(false);
             }
             else
             {
@@ -56,19 +61,22 @@ namespace Watermelon
         {
             Debug.LogError($"[AdsManager]: LevelPlay failed to initialized! Error: #{error.ErrorCode} {error.ErrorMessage}");
 
-            loadingTask?.SetResult(false);
+            LevelPlay.OnInitSuccess -= OnInitSucces;
+            LevelPlay.OnInitFailed -= OnInitFailed;
+
+            loadingTask?.TrySetResult(false);
         }
 
         private void OnInitSucces(LevelPlayConfiguration configuration)
         {
             LogManager.Log("[AdsManager]: LevelPlay is initialized!", LogCategory.Services);
 
-            OnInitCompleted();
-
-            loadingTask?.SetResult(true);
-
             LevelPlay.OnInitSuccess -= OnInitSucces;
             LevelPlay.OnInitFailed -= OnInitFailed;
+
+            OnInitCompleted();
+
+            loadingTask?.TrySetResult(true);
         }
 
 
@@ -95,10 +103,15 @@ namespace Watermelon
 
             LevelPlayBannerAd.Config bannerConfig = new LevelPlayBannerAd.Config.Builder().SetPosition(bannerPosition).SetSize(bannerSize).Build();
 
-            bannerAd = new LevelPlayBannerAd(GetBannerID(), bannerConfig);
-            bannerAd.OnAdLoaded += BannerOnAdLoadedEvent;
-            bannerAd.OnAdDisplayed += BannerOnAdDisplayedEvent;
-            bannerAd.LoadAd();
+            // The banner is displayed as soon as it's loaded, so don't create it for players with disabled ads
+            if (adsSettings.BannerEnabled && AdsManager.IsForcedAdEnabled())
+            {
+                bannerAd = new LevelPlayBannerAd(GetBannerID(), bannerConfig);
+                bannerAd.OnAdLoaded += BannerOnAdLoadedEvent;
+                bannerAd.OnAdLoadFailed += BannerOnAdLoadFailedEvent;
+                bannerAd.OnAdDisplayed += BannerOnAdDisplayedEvent;
+                bannerAd.LoadAd();
+            }
 
             // Interstitial
             interstitialAd = new LevelPlayInterstitialAd(GetInterstitialID());
@@ -114,6 +127,8 @@ namespace Watermelon
             rewardedVideoAd = new LevelPlayRewardedAd(GetRewardedVideoID());
 
             // Register to Rewarded Video events
+            rewardedVideoAd.OnAdLoaded += RewardedVideoOnAdLoadedEvent;
+            rewardedVideoAd.OnAdLoadFailed += RewardedVideoOnAdLoadFailedEvent;
             rewardedVideoAd.OnAdDisplayed += RewardedVideoOnAdOpenedEvent;
             rewardedVideoAd.OnAdDisplayFailed += RewardedVideoOnAdShowFailedEvent;
             rewardedVideoAd.OnAdRewarded += RewardedVideoOnAdRewardedEvent;
@@ -141,6 +156,28 @@ namespace Watermelon
             return rewardedVideoAd != null && rewardedVideoAd.IsAdReady();
         }
 
+        private void RewardedVideoOnAdLoadedEvent(LevelPlayAdInfo info)
+        {
+            AdsManager.CallEventInMainThread(delegate
+            {
+                LogManager.Log("[AdsManager]: Rewarded video loaded", LogCategory.Services);
+
+                rewardedRetryAttempt = RETRY_ATTEMPT_DEFAULT_VALUE;
+
+                AdsManager.OnProviderAdLoaded(ProviderName, AdType.RewardedVideo);
+            });
+        }
+
+        private void RewardedVideoOnAdLoadFailedEvent(LevelPlayAdError error)
+        {
+            AdsManager.CallEventInMainThread(delegate
+            {
+                Debug.LogWarning("[AdsManager]: LevelPlay rewarded video failed to load: " + error);
+
+                HandleAdLoadFailure(AdType.RewardedVideo, error.ErrorMessage, ref rewardedRetryAttempt, () => RequestRewardedVideo());
+            });
+        }
+
         // The Rewarded Video ad view has opened. Your activity will loose focus.
         private void RewardedVideoOnAdOpenedEvent(LevelPlayAdInfo adInfo)
         {
@@ -164,6 +201,9 @@ namespace Watermelon
                 LogManager.Log("[AdsManager]: RewardedVideoOnAdClosedEvent event received", LogCategory.Services);
 
                 AdsManager.OnProviderAdClosed(ProviderName, AdType.RewardedVideo);
+
+                // Load the next ad even if the player closed this one without a reward
+                AdsManager.RequestRewardBasedVideo();
             });
         }
 
@@ -179,7 +219,6 @@ namespace Watermelon
                 LogManager.Log("[AdsManager]: RewardedVideoOnAdRewardedEvent event received", LogCategory.Services);
 
                 AdsManager.ResetInterstitialDelayTime();
-                AdsManager.RequestRewardBasedVideo();
             });
         }
 
@@ -252,7 +291,9 @@ namespace Watermelon
         {
             AdsManager.CallEventInMainThread(delegate
             {
-                LogManager.Log("[AdsManager]: Interstitial ad failed to load an ad with error: " + error.ErrorMessage, LogCategory.Services);
+                LogManager.Log("[AdsManager]: Interstitial ad failed to show with error: " + error.ErrorMessage, LogCategory.Services);
+
+                AdsManager.ExecuteInterstitialCallback(false);
 
                 HandleAdLoadFailure(AdType.Interstitial, error.ErrorMessage, ref interstitialRetryAttempt, () => RequestInterstitial());
             });
@@ -345,7 +386,20 @@ namespace Watermelon
             {
                 LogManager.Log("[AdsManager]: BannerOnAdLoadedEvent event received", LogCategory.Services);
 
+                bannerRetryAttempt = RETRY_ATTEMPT_DEFAULT_VALUE;
+
                 AdsManager.OnProviderAdLoaded(ProviderName, AdType.Banner);
+            });
+        }
+
+        private void BannerOnAdLoadFailedEvent(LevelPlayAdError error)
+        {
+            AdsManager.CallEventInMainThread(delegate
+            {
+                Debug.LogWarning("[AdsManager]: LevelPlay banner failed to load: " + error);
+
+                // bannerAd is null if the banner was destroyed while waiting for the retry
+                HandleAdLoadFailure(AdType.Banner, error.ErrorMessage, ref bannerRetryAttempt, () => bannerAd?.LoadAd());
             });
         }
 
@@ -390,6 +444,8 @@ namespace Watermelon
 
             if (rewardedVideoAd != null)
             {
+                rewardedVideoAd.OnAdLoaded -= RewardedVideoOnAdLoadedEvent;
+                rewardedVideoAd.OnAdLoadFailed -= RewardedVideoOnAdLoadFailedEvent;
                 rewardedVideoAd.OnAdDisplayed -= RewardedVideoOnAdOpenedEvent;
                 rewardedVideoAd.OnAdDisplayFailed -= RewardedVideoOnAdShowFailedEvent;
                 rewardedVideoAd.OnAdRewarded -= RewardedVideoOnAdRewardedEvent;
@@ -400,6 +456,7 @@ namespace Watermelon
             if (bannerAd != null)
             {
                 bannerAd.OnAdLoaded -= BannerOnAdLoadedEvent;
+                bannerAd.OnAdLoadFailed -= BannerOnAdLoadFailedEvent;
                 bannerAd.OnAdDisplayed -= BannerOnAdDisplayedEvent;
                 bannerAd.DestroyAd();
                 bannerAd = null;

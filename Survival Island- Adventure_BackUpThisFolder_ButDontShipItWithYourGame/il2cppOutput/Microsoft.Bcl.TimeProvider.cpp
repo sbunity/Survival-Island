@@ -595,7 +595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AppContext_TryGetSwitch_mD2500DB32F94122
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109502
+// Method Definition Index: 110544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m625632FDB45145A48F560E2C4307820303DA73C0 (EmbeddedAttribute_tDF54F33B67821BEBD880B9BDB7E888D62301B8F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -611,7 +611,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m625632FDB45145A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109503
+// Method Definition Index: 110545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_m955CC5FAC91FACD765BF375CFE8F6D3B0F615947 (NullableAttribute_t14C2881F37BD05FDE882ED6965646FB46CC77743* __this, uint8_t ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -640,7 +640,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_m955CC5FAC91FACD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109504
+// Method Definition Index: 110546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableContextAttribute__ctor_m61B641AFA37F7B28FA042DC9B5BF7BF3A78B70A5 (NullableContextAttribute_t15AF1365D7FC7D6635930E49E38DD3C16A59DE22* __this, uint8_t ___0_p, const RuntimeMethod* method) 
 {
 	{
@@ -658,7 +658,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableContextAttribute__ctor_m61B641AF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109505
+// Method Definition Index: 110547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullablePublicOnlyAttribute__ctor_mA96C21221F7BA4C045AB20D502F5C69DF5528271 (NullablePublicOnlyAttribute_t64603269B89EF6C72BC502B5A36D80F608EE0902* __this, bool ___0_p, const RuntimeMethod* method) 
 {
 	{
@@ -676,7 +676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullablePublicOnlyAttribute__ctor_mA96C2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109506
+// Method Definition Index: 110548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m8B1D7DF66C25C25B28564B934A0751B209253C98 (RefSafetyRulesAttribute_tBF5290AC8E40AE41B28A15D732B84D1B9B16B9FF* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	{
@@ -702,7 +702,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m8B1D7DF66
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109507
+// Method Definition Index: 110549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* TimeProvider_get_System_m94CF1104364EEBCB021329E0B10460066417496D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -717,7 +717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeProvider_t37846A32FB1F52B8572CDF43ECE9852
 		return L_0;
 	}
 }
-// Method Definition Index: 109508
+// Method Definition Index: 110550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimeProvider__ctor_m6202A3551B7CE4D2BCF4B2E094D8A275DB6BA40C (TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* __this, const RuntimeMethod* method) 
 {
 	{
@@ -725,7 +725,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimeProvider__ctor_m6202A3551B7CE4D2BCF4
 		return;
 	}
 }
-// Method Definition Index: 109509
+// Method Definition Index: 110551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 TimeProvider_GetUtcNow_m5453E2BE9341F6D73A8987A7BC76C5C4D45B38E3 (TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -741,7 +741,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B
 		return L_0;
 	}
 }
-// Method Definition Index: 109510
+// Method Definition Index: 110552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t TimeProvider_get_TimestampFrequency_mA65948A6BD6469678F2CAD902FA53747E80D3366 (TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -756,7 +756,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t TimeProvider_get_TimestampFrequency_m
 		return L_0;
 	}
 }
-// Method Definition Index: 109511
+// Method Definition Index: 110553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t TimeProvider_GetTimestamp_mC3E2ADBED352FD9216CC2EE272C6F75462C1F8C0 (TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -772,7 +772,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t TimeProvider_GetTimestamp_mC3E2ADBED3
 		return L_0;
 	}
 }
-// Method Definition Index: 109512
+// Method Definition Index: 110554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A TimeProvider_GetElapsedTime_mEDF6E602DE7B2130B6E28424989D1FC472FADAEA (TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* __this, int64_t ___0_startingTimestamp, int64_t ___1_endingTimestamp, const RuntimeMethod* method) 
 {
 	int64_t V_0 = 0;
@@ -806,7 +806,7 @@ IL_0017:
 		return L_7;
 	}
 }
-// Method Definition Index: 109513
+// Method Definition Index: 110555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A TimeProvider_GetElapsedTime_mEE45A7832CBB2B2E4A62D9099D71C6911630B547 (TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* __this, int64_t ___0_startingTimestamp, const RuntimeMethod* method) 
 {
 	{
@@ -818,7 +818,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E7
 		return L_2;
 	}
 }
-// Method Definition Index: 109514
+// Method Definition Index: 110556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TimeProvider_CreateTimer_m64F5435EF3871F5AC4B5EF75D8B46C28302ECBFE (TimeProvider_t37846A32FB1F52B8572CDF43ECE9852159346249* __this, TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD* ___0_callback, RuntimeObject* ___1_state, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___2_dueTime, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___3_period, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -851,7 +851,7 @@ IL_000e:
 		return L_6;
 	}
 }
-// Method Definition Index: 109515
+// Method Definition Index: 110557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimeProvider__cctor_m0615C74640034A1BC815C1B4F1C64A653202E96B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -891,7 +891,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimeProvider__cctor_m0615C74640034A1BC81
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109516
+// Method Definition Index: 110558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SystemTimeProviderTimer__ctor_m5197FA736632153E673741E9389023F142A14A79 (SystemTimeProviderTimer_tCA2C555C213E9E4AF1809038DF132C7987B0CA96* __this, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___0_dueTime, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___1_period, TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD* ___2_callback, RuntimeObject* ___3_state, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -965,7 +965,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 109517
+// Method Definition Index: 110559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SystemTimeProviderTimer_Change_mEBA2350F609C81CD4788FD12A4C6A7FE7F0EE03A (SystemTimeProviderTimer_tCA2C555C213E9E4AF1809038DF132C7987B0CA96* __this, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___0_dueTime, TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___1_period, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -1005,7 +1005,7 @@ IL_0015:
 		return L_5;
 	}
 }
-// Method Definition Index: 109518
+// Method Definition Index: 110560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SystemTimeProviderTimer_Dispose_mA44501C7ABD7D00008E5889D0F27C0ACCB630A08 (SystemTimeProviderTimer_tCA2C555C213E9E4AF1809038DF132C7987B0CA96* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1015,7 +1015,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SystemTimeProviderTimer_Dispose_mA44501C
 		return;
 	}
 }
-// Method Definition Index: 109519
+// Method Definition Index: 110561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F SystemTimeProviderTimer_DisposeAsync_m2F43E1514AD587AD92A5E4A17AA6DD458340AA3E (SystemTimeProviderTimer_tCA2C555C213E9E4AF1809038DF132C7987B0CA96* __this, const RuntimeMethod* method) 
 {
 	ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94FCD49F V_0;
@@ -1037,7 +1037,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueTask_t10B4B5DDF5C582607D0E634FA912F8CB94
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109520
+// Method Definition Index: 110562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimerState__ctor_mD507A5F00097D5DBA9A13165453459ED44CCE82C (TimerState_tE3E06734290049D2985D0C548864EB0CBCAB4493* __this, TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD* ___0_callback, RuntimeObject* ___1_state, const RuntimeMethod* method) 
 {
 	{
@@ -1051,7 +1051,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimerState__ctor_mD507A5F00097D5DBA9A131
 		return;
 	}
 }
-// Method Definition Index: 109521
+// Method Definition Index: 110563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD* TimerState_get_Callback_m0B7012DB7799F0623311EB19D1D722B978442301 (TimerState_tE3E06734290049D2985D0C548864EB0CBCAB4493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1059,7 +1059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimerCallback_t7455CAFACC7054E62879920AFC84C5
 		return L_0;
 	}
 }
-// Method Definition Index: 109522
+// Method Definition Index: 110564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TimerState_get_State_m46F38D9A88010DF2ABD015940626AEBD2B1393BF (TimerState_tE3E06734290049D2985D0C548864EB0CBCAB4493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1067,7 +1067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TimerState_get_State_m46F38D9A
 		return L_0;
 	}
 }
-// Method Definition Index: 109523
+// Method Definition Index: 110565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimerState_set_Timer_m4C3BBCF5B9693454083C44CAD911C14A0DAC71EF (TimerState_tE3E06734290049D2985D0C548864EB0CBCAB4493* __this, Timer_t763C1D5F5A36087DC92C7DA4D1F8AB578F83AB00* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1085,7 +1085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimerState_set_Timer_m4C3BBCF5B969345408
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109524
+// Method Definition Index: 110566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mE8A208DF042EFD37C24CFC11C7FD6547819D09E6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1102,7 +1102,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mE8A208DF042EFD37C24CFC11
 		return;
 	}
 }
-// Method Definition Index: 109525
+// Method Definition Index: 110567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mEB6A38C1EA085B239241B86801677EDBF7E03BE0 (U3CU3Ec_tFB85533402DDE7179119687E087783C062CD55FC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1110,7 +1110,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mEB6A38C1EA085B239241B8680
 		return;
 	}
 }
-// Method Definition Index: 109526
+// Method Definition Index: 110568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_ctorU3Eb__1_0_mDC632DDDC914FB2D16AEF6E04623CC99EE2B2D7C (U3CU3Ec_tFB85533402DDE7179119687E087783C062CD55FC* __this, RuntimeObject* ___0_s, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1144,7 +1144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3C_ctorU3Eb__1_0_mDC632DDDC914F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109527
+// Method Definition Index: 110569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SystemTimeProvider__ctor_mD8275E7C145CBAC35CD35ACD233EDBD82752CCD8 (SystemTimeProvider_tBF880AC85E4431F3D0F5D959AC8845D5DBBBECC1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1167,7 +1167,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SystemTimeProvider__ctor_mD8275E7C145CBA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109528
+// Method Definition Index: 110570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SR_UsingResourceKeys_mE2747BE04290E1B91C2E442AED2BCFC903A6C0D0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1182,7 +1182,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SR_UsingResourceKeys_mE2747BE04290E1B91C
 		return L_0;
 	}
 }
-// Method Definition Index: 109529
+// Method Definition Index: 110571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SR_GetResourceString_m5C7876941C52F43A63A71FE013978E276F452FDE (String_t* ___0_resourceKey, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1246,7 +1246,7 @@ IL_001c:
 		return L_6;
 	}
 }
-// Method Definition Index: 109530
+// Method Definition Index: 110572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ResourceManager_t311D6D32A753224008949B32CC6A5468C47498EB* SR_get_ResourceManager_m0BCA2DD69C94BA24D5A871950F380EFFAC039523 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1289,7 +1289,7 @@ IL_001e:
 		return G_B2_0;
 	}
 }
-// Method Definition Index: 109531
+// Method Definition Index: 110573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SR_get_InvalidOperation_TimeProviderInvalidTimestampFrequency_mC16307E4BD47CAD9F44D79D3B21D4B1D4B886FEA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1306,7 +1306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SR_get_InvalidOperation_TimeProvide
 		return L_0;
 	}
 }
-// Method Definition Index: 109532
+// Method Definition Index: 110574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SR__cctor_m8554E116E0BFD169564CEDCE5CA017F0AAEBD8A9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1348,7 +1348,7 @@ IL_0012:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 2628
+// Method Definition Index: 2659
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TimeSpan__ctor_m061B122FA11D2063FE751C1F1D019DF1C8B10B1F_inline (TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A* __this, int64_t ___0_ticks, const RuntimeMethod* method) 
 {
 	{
@@ -1357,7 +1357,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TimeSpan__ctor_m061B122FA11D
 		return;
 	}
 }
-// Method Definition Index: 109523
+// Method Definition Index: 110565
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TimerState_set_Timer_m4C3BBCF5B9693454083C44CAD911C14A0DAC71EF_inline (TimerState_tE3E06734290049D2985D0C548864EB0CBCAB4493* __this, Timer_t763C1D5F5A36087DC92C7DA4D1F8AB578F83AB00* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1367,7 +1367,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TimerState_set_Timer_m4C3BBC
 		return;
 	}
 }
-// Method Definition Index: 109521
+// Method Definition Index: 110563
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD* TimerState_get_Callback_m0B7012DB7799F0623311EB19D1D722B978442301_inline (TimerState_tE3E06734290049D2985D0C548864EB0CBCAB4493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1375,7 +1375,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TimerCallback_t7455CAFACC7054E628
 		return L_0;
 	}
 }
-// Method Definition Index: 109522
+// Method Definition Index: 110564
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* TimerState_get_State_m46F38D9A88010DF2ABD015940626AEBD2B1393BF_inline (TimerState_tE3E06734290049D2985D0C548864EB0CBCAB4493* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1383,13 +1383,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* TimerState_get_Sta
 		return L_0;
 	}
 }
-// Method Definition Index: 4979
+// Method Definition Index: 5039
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TimerCallback_Invoke_m088838D96004296DD8A1341D1C259B3B68A93DEE_inline (TimerCallback_t7455CAFACC7054E62879920AFC84C5DA98B8C7CD* __this, RuntimeObject* ___0_state, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_state, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 109528
+// Method Definition Index: 110570
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SR_UsingResourceKeys_mE2747BE04290E1B91C2E442AED2BCFC903A6C0D0_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
