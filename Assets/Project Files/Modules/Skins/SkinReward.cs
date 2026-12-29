@@ -28,6 +28,11 @@ namespace Watermelon
             SkinController.Instance?.UnlockSkin(skinID, autoSelect);
         }
 
+        public override void RestoreReward()
+        {
+            SkinController.RestoreSkin(skinID);
+        }
+
         public override bool CheckDisableState()
         {
             SkinController skinController = SkinController.Instance;

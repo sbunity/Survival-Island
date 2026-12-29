@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.MaxHealthUpgrade
   globalUpgradeType: 4
   title: Max Health
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: fa883880c24b48cca2c7bcd3f9d7c12b, type: 3}
   descriptionFormat: Increase HP from <color=#FF4233>{0}</color> to <color=#56D103>{1}</color>
   upgrades:
   - price: 0

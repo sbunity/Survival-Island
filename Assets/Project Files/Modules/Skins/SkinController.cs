@@ -15,6 +15,9 @@ namespace Watermelon
 
         private Dictionary<AbstractSkinDatabase, ISkinData> selectedSkins;
 
+        // Skins owned through the store. They can be restored before the controller is initialized (on the loading screen)
+        private static readonly HashSet<string> restoredSkins = new HashSet<string>();
+
         public static event SkinCallback SkinUnlocked;
         public static event SkinCallback SkinSelected;
 
@@ -36,6 +39,30 @@ namespace Watermelon
             }
 
             UpdateSave();
+
+            foreach (string skinID in restoredSkins)
+            {
+                UnlockRestoredSkin(skinID);
+            }
+        }
+
+        /// <summary>
+        /// Unlocks a purchased skin without changing the player's current selection.
+        /// </summary>
+        public static void RestoreSkin(string skinID)
+        {
+            if (string.IsNullOrEmpty(skinID)) return;
+
+            restoredSkins.Add(skinID);
+
+            if (Instance != null)
+                Instance.UnlockRestoredSkin(skinID);
+        }
+
+        private void UnlockRestoredSkin(string skinID)
+        {
+            if (!IsSkinUnlocked(skinID))
+                UnlockSkin(skinID);
         }
 
         private void InitProvider(AbstractSkinDatabase provider)

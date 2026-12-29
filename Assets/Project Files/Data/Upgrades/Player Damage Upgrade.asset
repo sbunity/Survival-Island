@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Watermelon.DamageUpgrade
   globalUpgradeType: 5
   title: Damage
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 02d784d27baf4818981171cdf0154d62, type: 3}
   descriptionFormat: Increase damage from <color=#FF4233>{0}</color> to <color=#56D103>{1}</color>
   upgrades:
   - price: 0

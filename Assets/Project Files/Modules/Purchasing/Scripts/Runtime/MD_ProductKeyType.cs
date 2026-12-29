@@ -7,5 +7,6 @@
         GoldSmall = 2,
         GoldMedium = 3,
         GoldBig = 4,
+        Skin = 5,
     }
 }
