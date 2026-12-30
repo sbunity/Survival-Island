@@ -262,8 +262,6 @@ struct U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
-	ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971* ___U3CU3E4__this;
-	int32_t ___U3CiU3E5__1;
 };
 struct Enumerator_tC17DB73F53085145D57EE2A8168426239B0B569D 
 {
@@ -1028,7 +1026,7 @@ inline void List_1_AddWithResize_m900D5E71F25B37C7B88091502F1D4118D4413AAC (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 110133
+// Method Definition Index: 131952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t7F6EE1C4D242861BF462912485ADD96C33B3EC86 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mDC5B0908DCDF5D52BA96BBADFEE8427DAF13AC65 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1041,8 +1039,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t7F6EE1C4D242861BF462912485ADD
 	}
 	MonoScriptData_t7F6EE1C4D242861BF462912485ADD96C33B3EC86 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	MonoScriptData_t7F6EE1C4D242861BF462912485ADD96C33B3EC86 V_1;
-	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t7F6EE1C4D242861BF462912485ADD96C33B3EC86));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)410));
@@ -1061,17 +1057,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t7F6EE1C4D242861BF462912485ADD
 		(&V_0)->___TotalTypes = 6;
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t7F6EE1C4D242861BF462912485ADD96C33B3EC86 L_6 = V_0;
-		V_1 = L_6;
-		goto IL_005d;
-	}
-
-IL_005d:
-	{
-		MonoScriptData_t7F6EE1C4D242861BF462912485ADD96C33B3EC86 L_7 = V_1;
-		return L_7;
+		return L_6;
 	}
 }
-// Method Definition Index: 110134
+// Method Definition Index: 131953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mA21A97E49357BD5AAF25C2F7C51C05D0AF1A36B7 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tAEFCAF8592A8F5CF8C4AEB2604156A0FB9B5BD62* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1157,7 +1146,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t7F6EE1C4D242861BF462912485ADD96C33B3EC86_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 110135
+// Method Definition Index: 131954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1166,7 +1155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Particle_get_ParticleName_mE31D3892
 		return L_0;
 	}
 }
-// Method Definition Index: 110136
+// Method Definition Index: 131955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Particle_get_ParticlePrefab_m0BA7914A72D830955B20F0CE9A62065343218102 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1175,7 +1164,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_0;
 	}
 }
-// Method Definition Index: 110137
+// Method Definition Index: 131956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Particle_get_SpecialBehaviour_m237E8D44AA53AA330ECD1FD0E59BA7BB2106ABA7 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1184,7 +1173,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Particle_get_SpecialBehaviour_m237E8D44A
 		return L_0;
 	}
 }
-// Method Definition Index: 110138
+// Method Definition Index: 131957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_set_SpecialBehaviour_mB9C8EEC952D37F559E9FDD170A537E3CDFE0049E (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1194,7 +1183,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_set_SpecialBehaviour_mB9C8EEC95
 		return;
 	}
 }
-// Method Definition Index: 110139
+// Method Definition Index: 131958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C* Particle_get_ParticlePool_m59F73779CD21DD6CC8BFFD573F1A169AE2FE286F (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1203,7 +1192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4
 		return L_0;
 	}
 }
-// Method Definition Index: 110140
+// Method Definition Index: 131959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_set_ParticlePool_m9100CD90F588BA85037E6B3BEB5A5363039D79EF (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1214,7 +1203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_set_ParticlePool_m9100CD90F588B
 		return;
 	}
 }
-// Method Definition Index: 110141
+// Method Definition Index: 131960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle__ctor_m8511CCFE3F16BF1FC96D349940FDA45F51E4B28E (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, String_t* ___0_particleName, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_particlePrefab, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1227,8 +1216,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle__ctor_m8511CCFE3F16BF1FC96D3499
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral638C1616C5714AF7769EFA484B957776A3248598);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:38>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
@@ -1244,11 +1231,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle__ctor_m8511CCFE3F16BF1FC96D3499
 		String_t* L_2 = ___0_particleName;
 		bool L_3;
 		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
-		V_0 = L_3;
-		bool L_4 = V_0;
-		if (!L_4)
+		if (!L_3)
 		{
-			goto IL_002b;
+			goto IL_0026;
 		}
 	}
 	{
@@ -1257,36 +1242,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle__ctor_m8511CCFE3F16BF1FC96D3499
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral638C1616C5714AF7769EFA484B957776A3248598, NULL);
 	}
 
-IL_002b:
+IL_0026:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:48>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = ___1_particlePrefab;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = ___1_particlePrefab;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_6;
-		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_6;
-		bool L_7 = V_1;
-		if (!L_7)
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
 		{
-			goto IL_004c;
+			goto IL_0044;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:49>
-		String_t* L_8 = ___0_particleName;
-		String_t* L_9;
-		L_9 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral023588EE771A413FDD86D0C4A737C919F1163147, L_8, _stringLiteral04ADDDBCD72F164697A29F32915B629031F6CA10, NULL);
+		String_t* L_6 = ___0_particleName;
+		String_t* L_7;
+		L_7 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral023588EE771A413FDD86D0C4A737C919F1163147, L_6, _stringLiteral04ADDDBCD72F164697A29F32915B629031F6CA10, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_9, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_7, NULL);
 	}
 
-IL_004c:
+IL_0044:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:50>
 		return;
 	}
 }
-// Method Definition Index: 110142
+// Method Definition Index: 131961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_Init_m155BAC2A9F72958CAE640E5AC66373EE3FC4B07F (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1305,20 +1288,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_Init_m155BAC2A9F72958CAE640E5AC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFBF4FE0714EC7433790CBCA4A25AD7EE58A9A95F);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
-	bool V_2 = false;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:58>
 		String_t* L_0 = __this->___particleName;
 		bool L_1;
 		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_0021;
+			goto IL_0018;
 		}
 	}
 	{
@@ -1326,103 +1303,97 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_Init_m155BAC2A9F72958CAE640E5AC
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral638C1616C5714AF7769EFA484B957776A3248598, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:62>
-		goto IL_00d6;
+		return;
 	}
 
-IL_0021:
+IL_0018:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:66>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___particlePrefab;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___particlePrefab;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_4;
-		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
 		{
-			goto IL_0052;
+			goto IL_0041;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:68>
-		String_t* L_6 = __this->___particleName;
-		String_t* L_7;
-		L_7 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral023588EE771A413FDD86D0C4A737C919F1163147, L_6, _stringLiteral04ADDDBCD72F164697A29F32915B629031F6CA10, NULL);
+		String_t* L_4 = __this->___particleName;
+		String_t* L_5;
+		L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral023588EE771A413FDD86D0C4A737C919F1163147, L_4, _stringLiteral04ADDDBCD72F164697A29F32915B629031F6CA10, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_7, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_5, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:70>
-		goto IL_00d6;
+		return;
 	}
 
-IL_0052:
+IL_0041:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:74>
-		bool L_8 = __this->___isInitialized;
-		V_2 = L_8;
-		bool L_9 = V_2;
-		if (!L_9)
+		bool L_6 = __this->___isInitialized;
+		if (!L_6)
 		{
-			goto IL_005e;
+			goto IL_004a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:74>
-		goto IL_00d6;
+		return;
 	}
 
-IL_005e:
+IL_004a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:77>
 		__this->___isInitialized = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:80>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = __this->___particlePrefab;
-		String_t* L_11;
-		L_11 = Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline(__this, NULL);
-		String_t* L_12;
-		L_12 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral3FD57818B9ECDCAE3337A98BEEDD64976BFA7FAB, L_11, NULL);
-		Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C* L_13 = (Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C*)il2cpp_codegen_object_new(Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C_il2cpp_TypeInfo_var);
-		Pool__ctor_mE3C546DF332DEA34D2E3A3FA6D052B801E09866A(L_13, L_10, L_12, NULL);
-		Particle_set_ParticlePool_m9100CD90F588BA85037E6B3BEB5A5363039D79EF_inline(__this, L_13, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = __this->___particlePrefab;
+		String_t* L_8;
+		L_8 = Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline(__this, NULL);
+		String_t* L_9;
+		L_9 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral3FD57818B9ECDCAE3337A98BEEDD64976BFA7FAB, L_8, NULL);
+		Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C* L_10 = (Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C*)il2cpp_codegen_object_new(Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C_il2cpp_TypeInfo_var);
+		Pool__ctor_mE3C546DF332DEA34D2E3A3FA6D052B801E09866A(L_10, L_7, L_9, NULL);
+		Particle_set_ParticlePool_m9100CD90F588BA85037E6B3BEB5A5363039D79EF_inline(__this, L_10, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:83>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = __this->___particlePrefab;
+		NullCheck(L_11);
+		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_12;
+		L_12 = GameObject_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_m268BFC27B0AE278ACF473787EF6AD4B55293DD57(L_11, GameObject_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_m268BFC27B0AE278ACF473787EF6AD4B55293DD57_RuntimeMethod_var);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_13;
+		L_13 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_12, NULL);
+		Particle_set_SpecialBehaviour_mB9C8EEC952D37F559E9FDD170A537E3CDFE0049E_inline(__this, L_13, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:86>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = __this->___particlePrefab;
 		NullCheck(L_14);
-		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_15;
-		L_15 = GameObject_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_m268BFC27B0AE278ACF473787EF6AD4B55293DD57(L_14, GameObject_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_m268BFC27B0AE278ACF473787EF6AD4B55293DD57_RuntimeMethod_var);
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_15;
+		L_15 = GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA(L_14, GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA_RuntimeMethod_var);
 		bool L_16;
-		L_16 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_15, NULL);
-		Particle_set_SpecialBehaviour_mB9C8EEC952D37F559E9FDD170A537E3CDFE0049E_inline(__this, L_16, NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:86>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = __this->___particlePrefab;
-		NullCheck(L_17);
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_18;
-		L_18 = GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA(L_17, GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA_RuntimeMethod_var);
-		bool L_19;
-		L_19 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_18, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_3 = L_19;
-		bool L_20 = V_3;
-		if (!L_20)
+		L_16 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_16)
 		{
-			goto IL_00d6;
+			goto IL_00bb;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:88>
-		String_t* L_21 = __this->___particleName;
-		String_t* L_22;
-		L_22 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral77746986BC01C4104626C637125050D8EF706BA7, L_21, _stringLiteralFBF4FE0714EC7433790CBCA4A25AD7EE58A9A95F, NULL);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23 = __this->___particlePrefab;
+		String_t* L_17 = __this->___particleName;
+		String_t* L_18;
+		L_18 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral77746986BC01C4104626C637125050D8EF706BA7, L_17, _stringLiteralFBF4FE0714EC7433790CBCA4A25AD7EE58A9A95F, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = __this->___particlePrefab;
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_22, L_23, NULL);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(L_18, L_19, NULL);
 	}
 
-IL_00d6:
+IL_00bb:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 110143
+// Method Definition Index: 131962
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_Destroy_m9129FD62999B3FE6ECD98A1882A509ECA879B270 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1438,7 +1409,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Particle_Destroy_m9129FD62999B3FE6ECD98A
 		return;
 	}
 }
-// Method Definition Index: 110144
+// Method Definition Index: 131963
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* Particle_Play_m38EB9663B4C2A8B63A1AB78CE74DD682DD6CB383 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, float ___0_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1447,22 +1418,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:106>
 		float L_0 = ___0_delay;
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_1;
 		L_1 = ParticlesController_PlayParticle_mE5E5B28E1A6D41A80F7B23E9E10D46CE91CE9D36(__this, L_0, NULL);
-		V_0 = L_1;
-		goto IL_000b;
-	}
-
-IL_000b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/Particle.cs:107>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
 #ifdef __clang__
@@ -1473,7 +1435,7 @@ IL_000b:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 110147
+// Method Definition Index: 131966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleBehaviour__ctor_mF4BBF9DAD225AFCB62F78956EBA93B9E7BC949FE (ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1489,7 +1451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleBehaviour__ctor_mF4BBF9DAD225AFC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 110148
+// Method Definition Index: 131967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_add_Disabled_mB84D103FE6584E9DB081E5A596AD6E9A4F409952 (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1532,7 +1494,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 110149
+// Method Definition Index: 131968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_remove_Disabled_m6502C214271705695B59F72CB305B975A01F53AA (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1575,7 +1537,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 110150
+// Method Definition Index: 131969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticleCase_get_IsForceStopped_m52938D3F35D528AEAE0C19645C6A22938A3F478A (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1584,7 +1546,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticleCase_get_IsForceStopped_m52938D3
 		return L_0;
 	}
 }
-// Method Definition Index: 110151
+// Method Definition Index: 131970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_set_IsForceStopped_m3BC2FE8F2B3AFAB2BF45F476EFF2C5EE8B42A057 (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -1594,7 +1556,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_set_IsForceStopped_m3BC2FE8
 		return;
 	}
 }
-// Method Definition Index: 110152
+// Method Definition Index: 131971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase__ctor_m120BEC5E30278BCDD6F27FE10F090BF8D9FC546F (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___0_particleSystem, bool ___1_isDelayed, bool ___2_resetParent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1606,9 +1568,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase__ctor_m120BEC5E30278BCDD6F2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral68DC823F8ED8C9B1A9A4C6E38F366E225F85A31D);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
-	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:13>
 		__this->___disableTime = (-1.0f);
@@ -1619,11 +1578,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase__ctor_m120BEC5E30278BCDD6F2
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_002c;
+			goto IL_0025;
 		}
 	}
 	{
@@ -1631,80 +1588,76 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase__ctor_m120BEC5E30278BCDD6F2
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral68DC823F8ED8C9B1A9A4C6E38F366E225F85A31D, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:50>
-		goto IL_0097;
+		return;
 	}
 
-IL_002c:
+IL_0025:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:54>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_3 = ___0_particleSystem;
-		__this->___ParticleSystem = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___ParticleSystem), (void*)L_3);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_2 = ___0_particleSystem;
+		__this->___ParticleSystem = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ParticleSystem), (void*)L_2);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:56>
-		bool L_4 = ___2_resetParent;
-		__this->___ResetParent = L_4;
+		bool L_3 = ___2_resetParent;
+		__this->___ResetParent = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:57>
 		ParticleCase_set_IsForceStopped_m3BC2FE8F2B3AFAB2BF45F476EFF2C5EE8B42A057_inline(__this, (bool)0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:60>
-		bool L_5 = ___1_isDelayed;
-		V_1 = (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
-		bool L_6 = V_1;
-		if (!L_6)
+		bool L_4 = ___1_isDelayed;
+		if (L_4)
 		{
-			goto IL_005a;
+			goto IL_004a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:62>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_7 = __this->___ParticleSystem;
-		NullCheck(L_7);
-		ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5(L_7, NULL);
-		goto IL_0068;
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_5 = __this->___ParticleSystem;
+		NullCheck(L_5);
+		ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5(L_5, NULL);
+		goto IL_0055;
 	}
 
-IL_005a:
+IL_004a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:67>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_8 = __this->___ParticleSystem;
-		NullCheck(L_8);
-		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_8, NULL);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_6 = __this->___ParticleSystem;
+		NullCheck(L_6);
+		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_6, NULL);
 	}
 
-IL_0068:
+IL_0055:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:71>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_9 = __this->___ParticleSystem;
-		NullCheck(L_9);
-		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_10;
-		L_10 = Component_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_mEEA451A7C3CEBA9DCB5D9C436315BE22C0EF8E08(L_9, Component_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_mEEA451A7C3CEBA9DCB5D9C436315BE22C0EF8E08_RuntimeMethod_var);
-		__this->___SpecialBehavior = L_10;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___SpecialBehavior), (void*)L_10);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_7 = __this->___ParticleSystem;
+		NullCheck(L_7);
+		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_8;
+		L_8 = Component_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_mEEA451A7C3CEBA9DCB5D9C436315BE22C0EF8E08(L_7, Component_GetComponent_TisParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5_mEEA451A7C3CEBA9DCB5D9C436315BE22C0EF8E08_RuntimeMethod_var);
+		__this->___SpecialBehavior = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SpecialBehavior), (void*)L_8);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:73>
-		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_11 = __this->___SpecialBehavior;
+		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_9 = __this->___SpecialBehavior;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_12;
-		L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_2 = L_12;
-		bool L_13 = V_2;
-		if (!L_13)
+		bool L_10;
+		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_10)
 		{
-			goto IL_0097;
+			goto IL_007f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:76>
-		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_14 = __this->___SpecialBehavior;
-		NullCheck(L_14);
-		VirtualActionInvoker0::Invoke(4, L_14);
+		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_11 = __this->___SpecialBehavior;
+		NullCheck(L_11);
+		VirtualActionInvoker0::Invoke(4, L_11);
 	}
 
-IL_0097:
+IL_007f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:78>
 		return;
 	}
 }
-// Method Definition Index: 110153
+// Method Definition Index: 131972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_OnDisable_m4101263014F41F5DEF80F917D7ABBFEDC0CFDB37 (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1713,9 +1666,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_OnDisable_m4101263014F41F5D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
-	bool V_2 = false;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B8_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B7_0 = NULL;
 	{
@@ -1724,98 +1674,88 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_OnDisable_m4101263014F41F5D
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_004d;
+			goto IL_0043;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:88>
-		bool L_3 = __this->___ResetParent;
-		V_1 = L_3;
-		bool L_4 = V_1;
-		if (!L_4)
+		bool L_2 = __this->___ResetParent;
+		if (!L_2)
 		{
-			goto IL_002e;
+			goto IL_0027;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:89>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_5 = __this->___ParticleSystem;
-		NullCheck(L_5);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_5, NULL);
-		NullCheck(L_6);
-		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_6, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_3 = __this->___ParticleSystem;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
+		NullCheck(L_4);
+		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_4, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
 	}
 
-IL_002e:
+IL_0027:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:91>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_7 = __this->___ParticleSystem;
-		NullCheck(L_7);
-		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_7, NULL);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_5 = __this->___ParticleSystem;
+		NullCheck(L_5);
+		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_5, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:94>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_8 = __this->___ParticleSystem;
-		NullCheck(L_8);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
-		L_9 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_8, NULL);
-		NullCheck(L_9);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)0, NULL);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_6 = __this->___ParticleSystem;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_6, NULL);
+		NullCheck(L_7);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)0, NULL);
 	}
 
-IL_004d:
+IL_0043:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:98>
-		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_10 = __this->___SpecialBehavior;
+		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_8 = __this->___SpecialBehavior;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_11;
-		L_11 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_2 = L_11;
-		bool L_12 = V_2;
-		if (!L_12)
+		bool L_9;
+		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_9)
 		{
-			goto IL_006b;
+			goto IL_005c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:100>
-		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_13 = __this->___SpecialBehavior;
-		NullCheck(L_13);
-		VirtualActionInvoker0::Invoke(5, L_13);
+		ParticleBehaviour_t7A293C667091AEC5ECC863697779793CB300D7D5* L_10 = __this->___SpecialBehavior;
+		NullCheck(L_10);
+		VirtualActionInvoker0::Invoke(5, L_10);
 	}
 
-IL_006b:
+IL_005c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:103>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_14 = __this->___Disabled;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = L_14;
-		if (L_15)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_11 = __this->___Disabled;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_12 = L_11;
+		if (L_12)
 		{
-			G_B8_0 = L_15;
-			goto IL_0077;
+			G_B8_0 = L_12;
+			goto IL_0067;
 		}
-		G_B7_0 = L_15;
+		G_B7_0 = L_12;
 	}
 	{
-		goto IL_007d;
+		return;
 	}
 
-IL_0077:
+IL_0067:
 	{
 		NullCheck(G_B8_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B8_0, NULL);
-	}
-
-IL_007d:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 110154
+// Method Definition Index: 131973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_ForceDisable_m37F19C71BD3C97BF8EFC09301609B61EFFAEC6E4 (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, int32_t ___0_stopBehavior, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1824,8 +1764,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_ForceDisable_m37F19C71BD3C9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B6_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B5_0 = NULL;
 	{
@@ -1836,71 +1774,63 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_ForceDisable_m37F19C71BD3C9
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_0045;
+			goto IL_003b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:116>
-		bool L_3 = __this->___ResetParent;
-		V_1 = L_3;
-		bool L_4 = V_1;
-		if (!L_4)
+		bool L_2 = __this->___ResetParent;
+		if (!L_2)
 		{
-			goto IL_0036;
+			goto IL_002e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:117>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_5 = __this->___ParticleSystem;
-		NullCheck(L_5);
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
-		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_5, NULL);
-		NullCheck(L_6);
-		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_6, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_3 = __this->___ParticleSystem;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
+		NullCheck(L_4);
+		Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_4, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
 	}
 
-IL_0036:
+IL_002e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:119>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_7 = __this->___ParticleSystem;
-		int32_t L_8 = ___0_stopBehavior;
-		NullCheck(L_7);
-		ParticleSystem_Stop_mB5761CB85083F593FFEC3D27931CACF1855A6326(L_7, (bool)1, L_8, NULL);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_5 = __this->___ParticleSystem;
+		int32_t L_6 = ___0_stopBehavior;
+		NullCheck(L_5);
+		ParticleSystem_Stop_mB5761CB85083F593FFEC3D27931CACF1855A6326(L_5, (bool)1, L_6, NULL);
 	}
 
-IL_0045:
+IL_003b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:122>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_9 = __this->___Disabled;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_10 = L_9;
-		if (L_10)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = __this->___Disabled;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = L_7;
+		if (L_8)
 		{
-			G_B6_0 = L_10;
-			goto IL_0051;
+			G_B6_0 = L_8;
+			goto IL_0046;
 		}
-		G_B5_0 = L_10;
+		G_B5_0 = L_8;
 	}
 	{
-		goto IL_0057;
+		return;
 	}
 
-IL_0051:
+IL_0046:
 	{
 		NullCheck(G_B6_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B6_0, NULL);
-	}
-
-IL_0057:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:123>
 		return;
 	}
 }
-// Method Definition Index: 110155
+// Method Definition Index: 131974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_ApplyToParticles_m0C9FC049C2F6E4775B1D72F5C5963AF50D85F309 (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, Action_1_t0FCAFCB292CE179C907E98DD17FF1061E6CAC5F5* ___0_action, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1911,23 +1841,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleCase_ApplyToParticles_m0C9FC049C
 		s_Il2CppMethodInitialized = true;
 	}
 	ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* V_0 = NULL;
-	ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* V_1 = NULL;
-	int32_t V_2 = 0;
-	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* V_3 = NULL;
-	bool V_4 = false;
+	int32_t V_1 = 0;
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:143>
 		Action_1_t0FCAFCB292CE179C907E98DD17FF1061E6CAC5F5* L_0 = ___0_action;
-		if (L_0)
+		if (!L_0)
 		{
-			goto IL_0006;
+			goto IL_000f;
 		}
 	}
-	{
-		goto IL_0013;
-	}
-
-IL_0006:
 	{
 		Action_1_t0FCAFCB292CE179C907E98DD17FF1061E6CAC5F5* L_1 = ___0_action;
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_2 = __this->___ParticleSystem;
@@ -1935,82 +1858,69 @@ IL_0006:
 		Action_1_Invoke_m9D5E3424EEA43F71C93A3E859E817CFE7B7FF9F5_inline(L_1, L_2, NULL);
 	}
 
-IL_0013:
+IL_000f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:146>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_3 = __this->___ParticleSystem;
 		NullCheck(L_3);
 		ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* L_4;
 		L_4 = Component_GetComponentsInChildren_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m4A6A34D7CF3ABDD3C27C0FB3017B5B0D05AF407D(L_3, Component_GetComponentsInChildren_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m4A6A34D7CF3ABDD3C27C0FB3017B5B0D05AF407D_RuntimeMethod_var);
-		V_0 = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:148>
-		ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* L_5 = V_0;
-		V_1 = L_5;
-		V_2 = 0;
-		goto IL_0051;
+		V_0 = L_4;
+		V_1 = 0;
+		goto IL_003f;
 	}
 
-IL_0026:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:148>
-		ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* L_6 = V_1;
-		int32_t L_7 = V_2;
-		NullCheck(L_6);
-		int32_t L_8 = L_7;
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
-		V_3 = L_9;
+		ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* L_5 = V_0;
+		int32_t L_6 = V_1;
+		NullCheck(L_5);
+		int32_t L_7 = L_6;
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		V_2 = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:151>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_10 = V_3;
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_11 = __this->___ParticleSystem;
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_9 = V_2;
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_10 = __this->___ParticleSystem;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_12;
-		L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_10, L_11, NULL);
-		V_4 = L_12;
-		bool L_13 = V_4;
-		if (!L_13)
+		bool L_11;
+		L_11 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, L_10, NULL);
+		if (!L_11)
 		{
-			goto IL_004c;
+			goto IL_003b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:153>
-		Action_1_t0FCAFCB292CE179C907E98DD17FF1061E6CAC5F5* L_14 = ___0_action;
-		if (L_14)
+		Action_1_t0FCAFCB292CE179C907E98DD17FF1061E6CAC5F5* L_12 = ___0_action;
+		if (!L_12)
 		{
-			goto IL_0043;
+			goto IL_003b;
 		}
 	}
 	{
-		goto IL_004b;
+		Action_1_t0FCAFCB292CE179C907E98DD17FF1061E6CAC5F5* L_13 = ___0_action;
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_14 = V_2;
+		NullCheck(L_13);
+		Action_1_Invoke_m9D5E3424EEA43F71C93A3E859E817CFE7B7FF9F5_inline(L_13, L_14, NULL);
 	}
 
-IL_0043:
+IL_003b:
 	{
-		Action_1_t0FCAFCB292CE179C907E98DD17FF1061E6CAC5F5* L_15 = ___0_action;
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_16 = V_3;
-		NullCheck(L_15);
-		Action_1_Invoke_m9D5E3424EEA43F71C93A3E859E817CFE7B7FF9F5_inline(L_15, L_16, NULL);
+		int32_t L_15 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
-IL_004b:
-	{
-	}
-
-IL_004c:
-	{
-		int32_t L_17 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_17, 1));
-	}
-
-IL_0051:
+IL_003f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:148>
-		int32_t L_18 = V_2;
-		ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* L_19 = V_1;
-		NullCheck(L_19);
-		if ((((int32_t)L_18) < ((int32_t)((int32_t)(((RuntimeArray*)L_19)->max_length)))))
+		int32_t L_16 = V_1;
+		ParticleSystemU5BU5D_tC5E33DA557C9C2064085128B3530C5F04D48F6E6* L_17 = V_0;
+		NullCheck(L_17);
+		if ((((int32_t)L_16) < ((int32_t)((int32_t)(((RuntimeArray*)L_17)->max_length)))))
 		{
-			goto IL_0026;
+			goto IL_001f;
 		}
 	}
 	{
@@ -2018,106 +1928,67 @@ IL_0051:
 		return;
 	}
 }
-// Method Definition Index: 110156
+// Method Definition Index: 131975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticleCase_IsForceDisabledRequired_mF3D19F03469039C7F3CC269897C3517C83CDB4FB (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	bool V_1 = false;
-	bool V_2 = false;
-	int32_t G_B5_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:165>
 		bool L_0;
 		L_0 = ParticleCase_get_IsForceStopped_m52938D3F35D528AEAE0C19645C6A22938A3F478A_inline(__this, NULL);
-		V_0 = L_0;
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_000f;
+			goto IL_000a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:166>
-		V_1 = (bool)1;
-		goto IL_0038;
+		return (bool)1;
 	}
 
-IL_000f:
+IL_000a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:168>
-		float L_2 = __this->___disableTime;
-		if ((((float)L_2) == ((float)(-1.0f))))
+		float L_1 = __this->___disableTime;
+		if ((((float)L_1) == ((float)(-1.0f))))
 		{
-			goto IL_002b;
+			goto IL_0026;
 		}
 	}
 	{
-		float L_3;
-		L_3 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_4 = __this->___disableTime;
-		G_B5_0 = ((((float)L_3) > ((float)L_4))? 1 : 0);
-		goto IL_002c;
-	}
-
-IL_002b:
-	{
-		G_B5_0 = 0;
-	}
-
-IL_002c:
-	{
-		V_2 = (bool)G_B5_0;
-		bool L_5 = V_2;
-		if (!L_5)
+		float L_2;
+		L_2 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_3 = __this->___disableTime;
+		if ((!(((float)L_2) > ((float)L_3))))
 		{
-			goto IL_0034;
+			goto IL_0026;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:169>
-		V_1 = (bool)1;
-		goto IL_0038;
+		return (bool)1;
 	}
 
-IL_0034:
+IL_0026:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:171>
-		V_1 = (bool)0;
-		goto IL_0038;
-	}
-
-IL_0038:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:172>
-		bool L_6 = V_1;
-		return L_6;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 110157
+// Method Definition Index: 131976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticleCase_SetOnDisabled_m453F5AFDFE8819FCB49008FDA9276FD4D34C534C (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_onDisabled, const RuntimeMethod* method) 
 {
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:179>
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_0 = ___0_onDisabled;
 		__this->___Disabled = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Disabled), (void*)L_0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:181>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:182>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 110158
+// Method Definition Index: 131977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticleCase_SetPosition_m9EF38A95B739BF62A3B5E90037A0AD6B93F80F0F (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) 
 {
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:191>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___ParticleSystem;
@@ -2128,21 +1999,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		NullCheck(L_1);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_1, L_2, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:193>
-		V_0 = __this;
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:194>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_3 = V_0;
-		return L_3;
+		return __this;
 	}
 }
-// Method Definition Index: 110159
+// Method Definition Index: 131978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticleCase_SetScale_m298BEB1EC824BA8A9A738F5DAFCBF3F6A5A1D7AE (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_scale, const RuntimeMethod* method) 
 {
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:203>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___ParticleSystem;
@@ -2153,21 +2015,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		NullCheck(L_1);
 		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_1, L_2, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:205>
-		V_0 = __this;
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:206>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_3 = V_0;
-		return L_3;
+		return __this;
 	}
 }
-// Method Definition Index: 110160
+// Method Definition Index: 131979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticleCase_SetRotation_mE2039A3363325C7254D3488880AF41450F2550DB (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_rotation, const RuntimeMethod* method) 
 {
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:215>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___ParticleSystem;
@@ -2178,21 +2031,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		NullCheck(L_1);
 		Transform_set_localRotation_mAB4A011D134BA58AB780BECC0025CA65F16185FA(L_1, L_2, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:217>
-		V_0 = __this;
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:218>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_3 = V_0;
-		return L_3;
+		return __this;
 	}
 }
-// Method Definition Index: 110161
+// Method Definition Index: 131980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticleCase_SetDuration_m914D814F7659AE9D891581EA0C6A2651CF4FEAE6 (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, float ___0_duration, const RuntimeMethod* method) 
 {
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:227>
 		float L_0;
@@ -2200,21 +2044,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		float L_1 = ___0_duration;
 		__this->___disableTime = ((float)il2cpp_codegen_add(L_0, L_1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:229>
-		V_0 = __this;
-		goto IL_0012;
-	}
-
-IL_0012:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:230>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_2 = V_0;
-		return L_2;
+		return __this;
 	}
 }
-// Method Definition Index: 110162
+// Method Definition Index: 131981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticleCase_SetTarget_m74BAF15AD62FDC2165B1F5B9D4484CCDC386A0DE (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_followTarget, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_localPosition, const RuntimeMethod* method) 
 {
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:240>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___ParticleSystem;
@@ -2233,15 +2068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		NullCheck(L_4);
 		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_4, L_5, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:243>
-		V_0 = __this;
-		goto IL_0029;
-	}
-
-IL_0029:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticleCase.cs:244>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_6 = V_0;
-		return L_6;
+		return __this;
 	}
 }
 #ifdef __clang__
@@ -2252,7 +2079,7 @@ IL_0029:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 110163
+// Method Definition Index: 131982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_Init_mD4FE1842F9FD70B423CED22061B9EBD2A7CB884E (ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2262,14 +2089,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_Init_mD4FE1842F9FD70
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:28>
 		V_0 = 0;
-		goto IL_0019;
+		goto IL_0016;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:30>
 		ParticleU5BU5D_tC1C5C9444303C562329B41B0B3E2AEF86D8ADA8B* L_0 = __this->___particles;
@@ -2285,30 +2111,28 @@ IL_0005:
 		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
-IL_0019:
+IL_0016:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:28>
 		int32_t L_6 = V_0;
 		ParticleU5BU5D_tC1C5C9444303C562329B41B0B3E2AEF86D8ADA8B* L_7 = __this->___particles;
 		NullCheck(L_7);
-		V_1 = (bool)((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length))))? 1 : 0);
-		bool L_8 = V_1;
-		if (L_8)
+		if ((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:34>
-		RuntimeObject* L_9;
-		L_9 = ParticlesController_CheckForActiveParticles_mC3303E15E79C4715FBD5BB0E9793D51F25B80427(__this, NULL);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_10;
-		L_10 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_9, NULL);
+		RuntimeObject* L_8;
+		L_8 = ParticlesController_CheckForActiveParticles_mC3303E15E79C4715FBD5BB0E9793D51F25B80427(__this, NULL);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_9;
+		L_9 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:35>
 		return;
 	}
 }
-// Method Definition Index: 110164
+// Method Definition Index: 131983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_OnDestroy_m121CA817366714E82B15D0C5DDAA6A7B6B469691 (ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2327,7 +2151,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_OnDestroy_m121CA8173
 	}
 	Enumerator_tB68BA436D9AF956A8CB1270286F6AD3390416CC5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:43>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
@@ -2352,7 +2175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_OnDestroy_m121CA8173
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0046:
+FINALLY_003d:
 			{
 				Enumerator_Dispose_m5E74AFA928E0B734785B76C98CEA9FBF37C7468A((&V_0), Enumerator_Dispose_m5E74AFA928E0B734785B76C98CEA9FBF37C7468A_RuntimeMethod_var);
 				return;
@@ -2361,33 +2184,31 @@ FINALLY_0046:
 		try
 		{
 			{
-				goto IL_003b_1;
+				goto IL_0032_1;
 			}
 
-IL_002a_1:
+IL_0026_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:49>
 				Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_5;
 				L_5 = Enumerator_get_Current_mB067252E8A99DFE79480D7DFC2F672A0F1C13CB8_inline((&V_0), Enumerator_get_Current_mB067252E8A99DFE79480D7DFC2F672A0F1C13CB8_RuntimeMethod_var);
-				V_1 = L_5;
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:51>
-				Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_6 = V_1;
-				NullCheck(L_6);
-				Particle_Destroy_m9129FD62999B3FE6ECD98A1882A509ECA879B270(L_6, NULL);
+				NullCheck(L_5);
+				Particle_Destroy_m9129FD62999B3FE6ECD98A1882A509ECA879B270(L_5, NULL);
 			}
 
-IL_003b_1:
+IL_0032_1:
 			{
 				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:49>
-				bool L_7;
-				L_7 = Enumerator_MoveNext_m3730C7E04FEE955AE92B9CF35E5BEDB25473A3A8((&V_0), Enumerator_MoveNext_m3730C7E04FEE955AE92B9CF35E5BEDB25473A3A8_RuntimeMethod_var);
-				if (L_7)
+				bool L_6;
+				L_6 = Enumerator_MoveNext_m3730C7E04FEE955AE92B9CF35E5BEDB25473A3A8((&V_0), Enumerator_MoveNext_m3730C7E04FEE955AE92B9CF35E5BEDB25473A3A8_RuntimeMethod_var);
+				if (L_6)
 				{
-					goto IL_002a_1;
+					goto IL_0026_1;
 				}
 			}
 			{
-				goto IL_0055;
+				goto IL_004b;
 			}
 		}
 		catch(Il2CppExceptionWrapper& e)
@@ -2396,18 +2217,18 @@ IL_003b_1:
 		}
 	}
 
-IL_0055:
+IL_004b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:53>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_8 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
-		NullCheck(L_8);
-		Dictionary_2_Clear_mEA6CA14D19B7892B66183B15C0DFDC7F246604D9(L_8, Dictionary_2_Clear_mEA6CA14D19B7892B66183B15C0DFDC7F246604D9_RuntimeMethod_var);
+		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_7 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
+		NullCheck(L_7);
+		Dictionary_2_Clear_mEA6CA14D19B7892B66183B15C0DFDC7F246604D9(L_7, Dictionary_2_Clear_mEA6CA14D19B7892B66183B15C0DFDC7F246604D9_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:54>
 		return;
 	}
 }
-// Method Definition Index: 110165
+// Method Definition Index: 131984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_Update_m516266F669B6700604D108EA2F2803DB2DB03B52 (ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2421,10 +2242,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_Update_m516266F669B6
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	bool V_3 = false;
+	DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:62>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
@@ -2433,10 +2252,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController_Update_m516266F669B6
 		int32_t L_1;
 		L_1 = List_1_get_Count_mA6880AA076A8BFE6ED194E55D5E5E2142D1A980F_inline(L_0, List_1_get_Count_mA6880AA076A8BFE6ED194E55D5E5E2142D1A980F_RuntimeMethod_var);
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, 1));
-		goto IL_0070;
+		goto IL_0061;
 	}
 
-IL_0010:
+IL_000f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:64>
 		float L_2;
@@ -2448,58 +2267,54 @@ IL_0010:
 		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_5;
 		L_5 = List_1_get_Item_m33E9DB82DA239DD5EAD7045CB24CE8D340E82345(L_3, L_4, List_1_get_Item_m33E9DB82DA239DD5EAD7045CB24CE8D340E82345_RuntimeMethod_var);
 		float L_6 = L_5.___ActivationTime;
-		V_1 = (bool)((((int32_t)((!(((float)L_2) >= ((float)L_6)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_7 = V_1;
-		if (!L_7)
+		if ((!(((float)L_2) >= ((float)L_6))))
 		{
-			goto IL_006b;
+			goto IL_005d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:66>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* L_8 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___delayedParticles;
-		int32_t L_9 = V_0;
-		NullCheck(L_8);
-		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_10;
-		L_10 = List_1_get_Item_m33E9DB82DA239DD5EAD7045CB24CE8D340E82345(L_8, L_9, List_1_get_Item_m33E9DB82DA239DD5EAD7045CB24CE8D340E82345_RuntimeMethod_var);
-		V_2 = L_10;
+		List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* L_7 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___delayedParticles;
+		int32_t L_8 = V_0;
+		NullCheck(L_7);
+		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_9;
+		L_9 = List_1_get_Item_m33E9DB82DA239DD5EAD7045CB24CE8D340E82345(L_7, L_8, List_1_get_Item_m33E9DB82DA239DD5EAD7045CB24CE8D340E82345_RuntimeMethod_var);
+		V_1 = L_9;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:69>
-		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_11 = V_2;
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_12 = L_11.___ParticleCase;
+		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_10 = V_1;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_11 = L_10.___ParticleCase;
+		NullCheck(L_11);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_12 = L_11->___ParticleSystem;
 		NullCheck(L_12);
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_13 = L_12->___ParticleSystem;
-		NullCheck(L_13);
-		ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5(L_13, NULL);
+		ParticleSystem_Play_mD943E601BFE16CB9BB5D1F5E6AED5C36F5F11EF5(L_12, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:72>
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_14 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_15 = V_2;
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_16 = L_15.___ParticleCase;
-		NullCheck(L_14);
-		List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_inline(L_14, L_16, List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_RuntimeMethod_var);
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_13 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_14 = V_1;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_15 = L_14.___ParticleCase;
+		NullCheck(L_13);
+		List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_inline(L_13, L_15, List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:75>
-		List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* L_17 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___delayedParticles;
-		int32_t L_18 = V_0;
-		NullCheck(L_17);
-		List_1_RemoveAt_m0F47621EF23BFEA2EE1BAD49A04351E8E125E57D(L_17, L_18, List_1_RemoveAt_m0F47621EF23BFEA2EE1BAD49A04351E8E125E57D_RuntimeMethod_var);
+		List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* L_16 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___delayedParticles;
+		int32_t L_17 = V_0;
+		NullCheck(L_16);
+		List_1_RemoveAt_m0F47621EF23BFEA2EE1BAD49A04351E8E125E57D(L_16, L_17, List_1_RemoveAt_m0F47621EF23BFEA2EE1BAD49A04351E8E125E57D_RuntimeMethod_var);
 	}
 
-IL_006b:
+IL_005d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:62>
+		int32_t L_18 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
+	}
+
+IL_0061:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:62>
 		int32_t L_19 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_subtract(L_19, 1));
-	}
-
-IL_0070:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:62>
-		int32_t L_20 = V_0;
-		V_3 = (bool)((((int32_t)((((int32_t)L_20) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_21 = V_3;
-		if (L_21)
+		if ((((int32_t)L_19) >= ((int32_t)0)))
 		{
-			goto IL_0010;
+			goto IL_000f;
 		}
 	}
 	{
@@ -2507,7 +2322,7 @@ IL_0070:
 		return;
 	}
 }
-// Method Definition Index: 110166
+// Method Definition Index: 131985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ParticlesController_CheckForActiveParticles_mC3303E15E79C4715FBD5BB0E9793D51F25B80427 (ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2519,14 +2334,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ParticlesController_CheckForAc
 	{
 		U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* L_0 = (U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5*)il2cpp_codegen_object_new(U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5_il2cpp_TypeInfo_var);
 		U3CCheckForActiveParticlesU3Ed__7__ctor_m6E3F0CE8504E6C4DC3D7AAC738E0C8E70AB64B59(L_0, 0, NULL);
-		U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* L_1 = L_0;
-		NullCheck(L_1);
-		L_1->___U3CU3E4__this = __this;
-		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		return L_1;
+		return L_0;
 	}
 }
-// Method Definition Index: 110167
+// Method Definition Index: 131986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticlesController_ActivateParticle_mF6089A168B39F17923162261DB6943EC81D3BDD6 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* ___0_particle, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2536,9 +2347,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
-	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* V_1 = NULL;
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:138>
 		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_0 = ___0_particle;
@@ -2548,31 +2356,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		NullCheck(L_1);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
 		L_2 = Pool_GetPooledObject_mEBF1A086B249124E623D6453D4EA2A2C4E5E9B5B(L_1, NULL);
-		V_0 = L_2;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:141>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = V_0;
-		NullCheck(L_3);
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_4;
-		L_4 = GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA(L_3, GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA_RuntimeMethod_var);
-		V_1 = L_4;
+		NullCheck(L_2);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_3;
+		L_3 = GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA(L_2, GameObject_GetComponent_TisParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_m5C3C1AA51E25BAFDD8D40BA1EDC7DA8871AF29AA_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:143>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_5 = V_1;
-		float L_6 = ___1_delay;
+		float L_4 = ___1_delay;
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_7;
-		L_7 = ParticlesController_ActivateParticle_m68C704283848487EFB35A434F88465623CF91432(L_5, L_6, (bool)1, NULL);
-		V_2 = L_7;
-		goto IL_001f;
-	}
-
-IL_001f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:144>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_8 = V_2;
-		return L_8;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_5;
+		L_5 = ParticlesController_ActivateParticle_m68C704283848487EFB35A434F88465623CF91432(L_3, L_4, (bool)1, NULL);
+		return L_5;
 	}
 }
-// Method Definition Index: 110168
+// Method Definition Index: 131987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticlesController_ActivateParticle_m68C704283848487EFB35A434F88465623CF91432 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___0_particleSystem, float ___1_delay, bool ___2_resetParent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2586,12 +2382,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 	}
 	bool V_0 = false;
 	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_1 = NULL;
-	bool V_2 = false;
+	DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 V_2;
+	memset((&V_2), 0, sizeof(V_2));
 	DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 V_3;
 	memset((&V_3), 0, sizeof(V_3));
-	DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_5 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:154>
 		float L_0 = ___1_delay;
@@ -2612,11 +2406,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		V_1 = L_6;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:163>
 		bool L_7 = V_0;
-		V_2 = L_7;
-		bool L_8 = V_2;
-		if (!L_8)
+		if (!L_7)
 		{
-			goto IL_0058;
+			goto IL_004e;
 		}
 	}
 	{
@@ -2625,50 +2417,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:167>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:168>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:169>
-		il2cpp_codegen_initobj((&V_4), sizeof(DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817));
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_9 = V_1;
-		(&V_4)->___ParticleCase = L_9;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_4)->___ParticleCase), (void*)L_9);
-		float L_10;
-		L_10 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
-		float L_11 = ___1_delay;
-		(&V_4)->___ActivationTime = ((float)il2cpp_codegen_add(L_10, L_11));
-		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_12 = V_4;
-		V_3 = L_12;
+		il2cpp_codegen_initobj((&V_3), sizeof(DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817));
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_8 = V_1;
+		(&V_3)->___ParticleCase = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_3)->___ParticleCase), (void*)L_8);
+		float L_9;
+		L_9 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_10 = ___1_delay;
+		(&V_3)->___ActivationTime = ((float)il2cpp_codegen_add(L_9, L_10));
+		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_11 = V_3;
+		V_2 = L_11;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:171>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* L_13 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___delayedParticles;
-		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_14 = V_3;
-		NullCheck(L_13);
-		List_1_Add_m08D83322BE633EF0647E885B45E91592D58B4D51_inline(L_13, L_14, List_1_Add_m08D83322BE633EF0647E885B45E91592D58B4D51_RuntimeMethod_var);
+		List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* L_12 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___delayedParticles;
+		DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 L_13 = V_2;
+		NullCheck(L_12);
+		List_1_Add_m08D83322BE633EF0647E885B45E91592D58B4D51_inline(L_12, L_13, List_1_Add_m08D83322BE633EF0647E885B45E91592D58B4D51_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:173>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_15 = V_1;
-		V_5 = L_15;
-		goto IL_0069;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_14 = V_1;
+		return L_14;
 	}
 
-IL_0058:
+IL_004e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:177>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_16 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_17 = V_1;
-		NullCheck(L_16);
-		List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_inline(L_16, L_17, List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_RuntimeMethod_var);
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_15 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_16 = V_1;
+		NullCheck(L_15);
+		List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_inline(L_15, L_16, List_1_Add_m68C5A6384AD18B74950FA9C4F52A6CA5C1E83EF7_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:179>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_18 = V_1;
-		V_5 = L_18;
-		goto IL_0069;
-	}
-
-IL_0069:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:180>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_19 = V_5;
-		return L_19;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_17 = V_1;
+		return L_17;
 	}
 }
-// Method Definition Index: 110169
+// Method Definition Index: 131988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticlesController_RegisterParticle_m9AD9B48B24A18E37D900E4F600F8D679C4B54CA6 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* ___0_particle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2686,10 +2469,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticlesController_RegisterParticle_
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	int32_t V_2 = 0;
-	bool V_3 = false;
-	bool V_4 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:191>
 		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_0 = ___0_particle;
@@ -2698,11 +2477,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticlesController_RegisterParticle_
 		L_1 = Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline(L_0, NULL);
 		bool L_2;
 		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
-		V_1 = L_2;
-		bool L_3 = V_1;
-		if (!L_3)
+		if (!L_2)
 		{
-			goto IL_0020;
+			goto IL_0019;
 		}
 	}
 	{
@@ -2710,25 +2487,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticlesController_RegisterParticle_
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral4A770E24572D5B767FF7976FCDE9F31BB5833451, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:196>
-		V_2 = (-1);
-		goto IL_009a;
+		return (-1);
 	}
 
-IL_0020:
+IL_0019:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:200>
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_4 = ___0_particle;
-		NullCheck(L_4);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
-		L_5 = Particle_get_ParticlePrefab_m0BA7914A72D830955B20F0CE9A62065343218102_inline(L_4, NULL);
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_3 = ___0_particle;
+		NullCheck(L_3);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Particle_get_ParticlePrefab_m0BA7914A72D830955B20F0CE9A62065343218102_inline(L_3, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_6;
-		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_3 = L_6;
-		bool L_7 = V_3;
-		if (!L_7)
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
 		{
-			goto IL_0040;
+			goto IL_0033;
 		}
 	}
 	{
@@ -2736,77 +2510,65 @@ IL_0020:
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralA154FE5479FE34765BB9F3FB5560317C825E88E7, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:205>
-		V_2 = (-1);
-		goto IL_009a;
+		return (-1);
 	}
 
-IL_0040:
+IL_0033:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:209>
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_8 = ___0_particle;
-		NullCheck(L_8);
-		String_t* L_9;
-		L_9 = Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline(L_8, NULL);
-		NullCheck(L_9);
-		int32_t L_10;
-		L_10 = VirtualFuncInvoker0< int32_t >::Invoke(2, L_9);
-		V_0 = L_10;
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_6 = ___0_particle;
+		NullCheck(L_6);
+		String_t* L_7;
+		L_7 = Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline(L_6, NULL);
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = VirtualFuncInvoker0< int32_t >::Invoke(2, L_7);
+		V_0 = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:210>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_11 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
-		int32_t L_12 = V_0;
-		NullCheck(L_11);
-		bool L_13;
-		L_13 = Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F(L_11, L_12, Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F_RuntimeMethod_var);
-		V_4 = (bool)((((int32_t)L_13) == ((int32_t)0))? 1 : 0);
-		bool L_14 = V_4;
-		if (!L_14)
+		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_9 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
+		int32_t L_10 = V_0;
+		NullCheck(L_9);
+		bool L_11;
+		L_11 = Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F(L_9, L_10, Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F_RuntimeMethod_var);
+		if (L_11)
 		{
-			goto IL_0079;
+			goto IL_0060;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:213>
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_15 = ___0_particle;
-		NullCheck(L_15);
-		Particle_Init_m155BAC2A9F72958CAE640E5AC66373EE3FC4B07F(L_15, NULL);
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_12 = ___0_particle;
+		NullCheck(L_12);
+		Particle_Init_m155BAC2A9F72958CAE640E5AC66373EE3FC4B07F(L_12, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:216>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_16 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
-		int32_t L_17 = V_0;
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_18 = ___0_particle;
-		NullCheck(L_16);
-		Dictionary_2_Add_m3841F69D949D2C489BEB23B6853FD3112DC96637(L_16, L_17, L_18, Dictionary_2_Add_m3841F69D949D2C489BEB23B6853FD3112DC96637_RuntimeMethod_var);
+		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_13 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
+		int32_t L_14 = V_0;
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_15 = ___0_particle;
+		NullCheck(L_13);
+		Dictionary_2_Add_m3841F69D949D2C489BEB23B6853FD3112DC96637(L_13, L_14, L_15, Dictionary_2_Add_m3841F69D949D2C489BEB23B6853FD3112DC96637_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:219>
-		int32_t L_19 = V_0;
-		V_2 = L_19;
-		goto IL_009a;
+		int32_t L_16 = V_0;
+		return L_16;
 	}
 
-IL_0079:
+IL_0060:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:223>
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_20 = ___0_particle;
-		NullCheck(L_20);
-		String_t* L_21;
-		L_21 = Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline(L_20, NULL);
-		String_t* L_22;
-		L_22 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralF4B6BEFFE263F2EEFBD96BD8A7B072783D92A2E4, L_21, _stringLiteral714DA330F710DE50B7A1B387249EC3346DE81FAA, NULL);
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_17 = ___0_particle;
+		NullCheck(L_17);
+		String_t* L_18;
+		L_18 = Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline(L_17, NULL);
+		String_t* L_19;
+		L_19 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralF4B6BEFFE263F2EEFBD96BD8A7B072783D92A2E4, L_18, _stringLiteral714DA330F710DE50B7A1B387249EC3346DE81FAA, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_22, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_19, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:227>
-		V_2 = (-1);
-		goto IL_009a;
-	}
-
-IL_009a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:228>
-		int32_t L_23 = V_2;
-		return L_23;
+		return (-1);
 	}
 }
-// Method Definition Index: 110170
+// Method Definition Index: 131989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticlesController_RegisterParticle_m65238EAE3D77241EE77B97F9CFAE3A7EFDDC22F7 (String_t* ___0_particleName, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_particlePrefab, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2816,7 +2578,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticlesController_RegisterParticle_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	int32_t V_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:238>
 		String_t* L_0 = ___0_particleName;
@@ -2826,18 +2587,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParticlesController_RegisterParticle_
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		int32_t L_3;
 		L_3 = ParticlesController_RegisterParticle_m9AD9B48B24A18E37D900E4F600F8D679C4B54CA6(L_2, NULL);
-		V_0 = L_3;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:239>
-		int32_t L_4 = V_0;
-		return L_4;
+		return L_3;
 	}
 }
-// Method Definition Index: 110171
+// Method Definition Index: 131990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticlesController_PlayParticle_mF44FCCCAFBB0EC73A0FA08751F5ECB3370BBC434 (String_t* ___0_particleName, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2852,8 +2605,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:252>
 		String_t* L_0 = ___0_particleName;
@@ -2868,49 +2619,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		NullCheck(L_2);
 		bool L_4;
 		L_4 = Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F(L_2, L_3, Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F_RuntimeMethod_var);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_002c;
+			goto IL_0026;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:257>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_6 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
-		int32_t L_7 = V_0;
-		NullCheck(L_6);
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_8;
-		L_8 = Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164(L_6, L_7, Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164_RuntimeMethod_var);
-		float L_9 = ___1_delay;
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_10;
-		L_10 = ParticlesController_ActivateParticle_mF6089A168B39F17923162261DB6943EC81D3BDD6(L_8, L_9, NULL);
-		V_2 = L_10;
-		goto IL_0046;
+		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_5 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
+		int32_t L_6 = V_0;
+		NullCheck(L_5);
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_7;
+		L_7 = Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164(L_5, L_6, Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164_RuntimeMethod_var);
+		float L_8 = ___1_delay;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_9;
+		L_9 = ParticlesController_ActivateParticle_mF6089A168B39F17923162261DB6943EC81D3BDD6(L_7, L_8, NULL);
+		return L_9;
 	}
 
-IL_002c:
+IL_0026:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:260>
-		String_t* L_11 = ___0_particleName;
-		String_t* L_12;
-		L_12 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralF06C19F2EC9C78F2CF8E76D3BCA9E3C375672E88, L_11, _stringLiteral22651ABD57579D7D784474D8B504568479EE1D59, NULL);
+		String_t* L_10 = ___0_particleName;
+		String_t* L_11;
+		L_11 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralF06C19F2EC9C78F2CF8E76D3BCA9E3C375672E88, L_10, _stringLiteral22651ABD57579D7D784474D8B504568479EE1D59, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_12, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_11, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:263>
-		V_2 = (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
-		goto IL_0046;
-	}
-
-IL_0046:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:264>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_13 = V_2;
-		return L_13;
+		return (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
 	}
 }
-// Method Definition Index: 110172
+// Method Definition Index: 131991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticlesController_PlayParticle_mFDC8A449F9599BADC394DE94117588964EC95EE6 (int32_t ___0_particleHash, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2923,8 +2663,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB58C83519DA1CE75C298A7CAE28E75A0FA23B3B6);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:275>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
@@ -2933,51 +2671,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F(L_0, L_1, Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F_RuntimeMethod_var);
-		V_0 = L_2;
-		bool L_3 = V_0;
-		if (!L_3)
+		if (!L_2)
 		{
-			goto IL_0025;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:277>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_4 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
-		int32_t L_5 = ___0_particleHash;
-		NullCheck(L_4);
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_6;
-		L_6 = Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164(L_4, L_5, Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164_RuntimeMethod_var);
-		float L_7 = ___1_delay;
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_8;
-		L_8 = ParticlesController_ActivateParticle_mF6089A168B39F17923162261DB6943EC81D3BDD6(L_6, L_7, NULL);
-		V_1 = L_8;
-		goto IL_003f;
+		Dictionary_2_tBAE4AFDBDCFF242184E4012C1F43EB72BB04A683* L_3 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___registerParticles;
+		int32_t L_4 = ___0_particleHash;
+		NullCheck(L_3);
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_5;
+		L_5 = Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164(L_3, L_4, Dictionary_2_get_Item_mB7EFF2C2A43B577C0367FD1D34C99FAF9F996164_RuntimeMethod_var);
+		float L_6 = ___1_delay;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_7;
+		L_7 = ParticlesController_ActivateParticle_mF6089A168B39F17923162261DB6943EC81D3BDD6(L_5, L_6, NULL);
+		return L_7;
 	}
 
-IL_0025:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:280>
-		int32_t L_9 = ___0_particleHash;
-		int32_t L_10 = L_9;
-		RuntimeObject* L_11 = Box(il2cpp_defaults.int32_class, &L_10);
-		String_t* L_12;
-		L_12 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralB58C83519DA1CE75C298A7CAE28E75A0FA23B3B6, L_11, NULL);
+		int32_t L_8 = ___0_particleHash;
+		int32_t L_9 = L_8;
+		RuntimeObject* L_10 = Box(il2cpp_defaults.int32_class, &L_9);
+		String_t* L_11;
+		L_11 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralB58C83519DA1CE75C298A7CAE28E75A0FA23B3B6, L_10, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_12, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_11, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:283>
-		V_1 = (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
-		goto IL_003f;
-	}
-
-IL_003f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:284>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_13 = V_1;
-		return L_13;
+		return (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
 	}
 }
-// Method Definition Index: 110173
+// Method Definition Index: 131992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticlesController_PlayParticle_mE5E5B28E1A6D41A80F7B23E9E10D46CE91CE9D36 (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* ___0_particle, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2988,16 +2715,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral84295B079C89A12687E65A1F625705D344A698B0);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:294>
 		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_0 = ___0_particle;
-		V_0 = (bool)((((RuntimeObject*)(Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_0019;
+			goto IL_000f;
 		}
 	}
 	{
@@ -3005,30 +2728,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral84295B079C89A12687E65A1F625705D344A698B0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:298>
-		V_1 = (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
-		goto IL_0023;
+		return (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
 	}
 
-IL_0019:
+IL_000f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:301>
-		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_2 = ___0_particle;
-		float L_3 = ___1_delay;
+		Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* L_1 = ___0_particle;
+		float L_2 = ___1_delay;
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_4;
-		L_4 = ParticlesController_ActivateParticle_mF6089A168B39F17923162261DB6943EC81D3BDD6(L_2, L_3, NULL);
-		V_1 = L_4;
-		goto IL_0023;
-	}
-
-IL_0023:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:302>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_5 = V_1;
-		return L_5;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_3;
+		L_3 = ParticlesController_ActivateParticle_mF6089A168B39F17923162261DB6943EC81D3BDD6(L_1, L_2, NULL);
+		return L_3;
 	}
 }
-// Method Definition Index: 110174
+// Method Definition Index: 131993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticlesController_PlayParticle_m71BB531F9723C775E2916011109AC2CCBB7BB875 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___0_particleSystem, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3040,19 +2754,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9E9882FE15B9CF17E2DE929B087D433610019F48);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:312>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = ___0_particleSystem;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_001c;
+			goto IL_0015;
 		}
 	}
 	{
@@ -3060,30 +2770,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral9E9882FE15B9CF17E2DE929B087D433610019F48, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:316>
-		V_1 = (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
-		goto IL_0027;
+		return (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF*)NULL;
 	}
 
-IL_001c:
+IL_0015:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:319>
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_3 = ___0_particleSystem;
-		float L_4 = ___1_delay;
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_2 = ___0_particleSystem;
+		float L_3 = ___1_delay;
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_5;
-		L_5 = ParticlesController_ActivateParticle_m68C704283848487EFB35A434F88465623CF91432(L_3, L_4, (bool)0, NULL);
-		V_1 = L_5;
-		goto IL_0027;
-	}
-
-IL_0027:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:320>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_6 = V_1;
-		return L_6;
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_4;
+		L_4 = ParticlesController_ActivateParticle_m68C704283848487EFB35A434F88465623CF91432(L_2, L_3, (bool)0, NULL);
+		return L_4;
 	}
 }
-// Method Definition Index: 110175
+// Method Definition Index: 131994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticlesController_HasParticle_m1AF6A483AAABB803F77579341FC0C0706E85846C (String_t* ___0_particleName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3094,7 +2795,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticlesController_HasParticle_m1AF6A48
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:331>
 		String_t* L_0 = ___0_particleName;
@@ -3109,18 +2809,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticlesController_HasParticle_m1AF6A48
 		NullCheck(L_2);
 		bool L_4;
 		L_4 = Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F(L_2, L_3, Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F_RuntimeMethod_var);
-		V_1 = L_4;
-		goto IL_0016;
-	}
-
-IL_0016:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:334>
-		bool L_5 = V_1;
-		return L_5;
+		return L_4;
 	}
 }
-// Method Definition Index: 110176
+// Method Definition Index: 131995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticlesController_HasParticle_m157DF8885ECC9824E03C2996E59A53D7E8EDC39C (int32_t ___0_particleHash, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3130,7 +2822,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticlesController_HasParticle_m157DF88
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:343>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
@@ -3139,18 +2830,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticlesController_HasParticle_m157DF88
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F(L_0, L_1, Dictionary_2_ContainsKey_mF70FCDA02BC35E7D71B6A44EF6A053E675A2D98F_RuntimeMethod_var);
-		V_0 = L_2;
-		goto IL_000f;
-	}
-
-IL_000f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:344>
-		bool L_3 = V_0;
-		return L_3;
+		return L_2;
 	}
 }
-// Method Definition Index: 110177
+// Method Definition Index: 131996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController__ctor_m19DE6BF9CA5F601F525D37E4E3652324EAEEC741 (ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3158,7 +2841,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController__ctor_m19DE6BF9CA5F6
 		return;
 	}
 }
-// Method Definition Index: 110178
+// Method Definition Index: 131997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticlesController__cctor_m9379CF28D01CD320DC5C577612BBCACEDED21A8E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3262,7 +2945,7 @@ IL2CPP_EXTERN_C void DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 110179
+// Method Definition Index: 131998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForActiveParticlesU3Ed__7__ctor_m6E3F0CE8504E6C4DC3D7AAC738E0C8E70AB64B59 (U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -3272,14 +2955,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForActiveParticlesU3Ed__7__ctor_
 		return;
 	}
 }
-// Method Definition Index: 110180
+// Method Definition Index: 131999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForActiveParticlesU3Ed__7_System_IDisposable_Dispose_m3FC65A0EF29C11F09A27581217EB7347C954DCE6 (U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 110181
+// Method Definition Index: 132000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckForActiveParticlesU3Ed__7_MoveNext_mDA9F081ADF26EC0AE05B3D17C4B0D105297483E5 (U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3293,13 +2976,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckForActiveParticlesU3Ed__7_MoveNe
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	bool V_2 = false;
-	bool V_3 = false;
-	int32_t V_4 = 0;
-	bool V_5 = false;
-	bool V_6 = false;
-	int32_t G_B23_0 = 0;
+	int32_t V_1 = 0;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
@@ -3312,90 +2989,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CCheckForActiveParticlesU3Ed__7_MoveNe
 			}
 			case 1:
 			{
-				goto IL_0031;
+				goto IL_0046;
 			}
 			case 2:
 			{
-				goto IL_0033;
+				goto IL_005d;
 			}
 			case 3:
 			{
-				goto IL_0035;
+				goto IL_0074;
 			}
 			case 4:
 			{
-				goto IL_0037;
+				goto IL_008b;
 			}
 			case 5:
 			{
-				goto IL_0039;
+				goto IL_00a2;
 			}
 			case 6:
 			{
-				goto IL_003e;
+				goto IL_00b9;
 			}
 			case 7:
 			{
-				goto IL_0043;
+				goto IL_00d0;
 			}
 		}
 	}
 	{
-		goto IL_0048;
+		return (bool)0;
 	}
 
 IL_002f:
 	{
-		goto IL_004a;
-	}
-
-IL_0031:
-	{
-		goto IL_0068;
-	}
-
-IL_0033:
-	{
-		goto IL_007f;
-	}
-
-IL_0035:
-	{
-		goto IL_0096;
-	}
-
-IL_0037:
-	{
-		goto IL_00ad;
-	}
-
-IL_0039:
-	{
-		goto IL_00c4;
-	}
-
-IL_003e:
-	{
-		goto IL_00db;
-	}
-
-IL_0043:
-	{
-		goto IL_00f2;
-	}
-
-IL_0048:
-	{
-		return (bool)0;
-	}
-
-IL_004a:
-	{
 		__this->___U3CU3E1__state = (-1);
-		goto IL_021b;
 	}
 
-IL_0057:
+IL_0036:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:88>
 		__this->___U3CU3E2__current = NULL;
@@ -3404,7 +3035,7 @@ IL_0057:
 		return (bool)1;
 	}
 
-IL_0068:
+IL_0046:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:89>
@@ -3414,7 +3045,7 @@ IL_0068:
 		return (bool)1;
 	}
 
-IL_007f:
+IL_005d:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:90>
@@ -3424,7 +3055,7 @@ IL_007f:
 		return (bool)1;
 	}
 
-IL_0096:
+IL_0074:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:91>
@@ -3434,7 +3065,7 @@ IL_0096:
 		return (bool)1;
 	}
 
-IL_00ad:
+IL_008b:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:92>
@@ -3444,7 +3075,7 @@ IL_00ad:
 		return (bool)1;
 	}
 
-IL_00c4:
+IL_00a2:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:93>
@@ -3454,7 +3085,7 @@ IL_00c4:
 		return (bool)1;
 	}
 
-IL_00db:
+IL_00b9:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:94>
@@ -3464,7 +3095,7 @@ IL_00db:
 		return (bool)1;
 	}
 
-IL_00f2:
+IL_00d0:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:97>
@@ -3473,28 +3104,28 @@ IL_00f2:
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = List_1_get_Count_m20D71660EE504147D9DAC6AD7AA66C119CA79E13_inline(L_2, List_1_get_Count_m20D71660EE504147D9DAC6AD7AA66C119CA79E13_RuntimeMethod_var);
-		__this->___U3CiU3E5__1 = ((int32_t)il2cpp_codegen_subtract(L_3, 1));
-		goto IL_0205;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_3, 1));
+		goto IL_0189;
 	}
 
-IL_0110:
+IL_00e9:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:100>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_4 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_5 = __this->___U3CiU3E5__1;
+		int32_t L_5 = V_1;
 		NullCheck(L_4);
 		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_6;
 		L_6 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_4, L_5, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
 		if (!L_6)
 		{
-			goto IL_0140;
+			goto IL_017a;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_7 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_8 = __this->___U3CiU3E5__1;
+		int32_t L_8 = V_1;
 		NullCheck(L_7);
 		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_9;
 		L_9 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_7, L_8, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
@@ -3503,151 +3134,117 @@ IL_0110:
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_11;
 		L_11 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		G_B23_0 = ((int32_t)(L_11));
-		goto IL_0141;
-	}
-
-IL_0140:
-	{
-		G_B23_0 = 0;
-	}
-
-IL_0141:
-	{
-		V_1 = (bool)G_B23_0;
-		bool L_12 = V_1;
-		if (!L_12)
+		if (!L_11)
 		{
-			goto IL_01df;
+			goto IL_017a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:103>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_13 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_14 = __this->___U3CiU3E5__1;
-		NullCheck(L_13);
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_15;
-		L_15 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_13, L_14, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
-		NullCheck(L_15);
-		bool L_16;
-		L_16 = ParticleCase_IsForceDisabledRequired_mF3D19F03469039C7F3CC269897C3517C83CDB4FB(L_15, NULL);
-		V_2 = L_16;
-		bool L_17 = V_2;
-		if (!L_17)
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_12 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		int32_t L_13 = V_1;
+		NullCheck(L_12);
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_14;
+		L_14 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_12, L_13, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
+		NullCheck(L_14);
+		bool L_15;
+		L_15 = ParticleCase_IsForceDisabledRequired_mF3D19F03469039C7F3CC269897C3517C83CDB4FB(L_14, NULL);
+		if (!L_15)
 		{
-			goto IL_0191;
+			goto IL_0145;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:105>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_18 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_19 = __this->___U3CiU3E5__1;
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_16 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		int32_t L_17 = V_1;
+		NullCheck(L_16);
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_18;
+		L_18 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_16, L_17, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
 		NullCheck(L_18);
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_20;
-		L_20 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_18, L_19, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
-		NullCheck(L_20);
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_21 = L_20->___ParticleSystem;
-		NullCheck(L_21);
-		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_21, NULL);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_19 = L_18->___ParticleSystem;
+		NullCheck(L_19);
+		ParticleSystem_Stop_m2D8D4967496EF0F5BFEF679C49A9E65A9646C423(L_19, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:107>
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_22 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_23 = __this->___U3CiU3E5__1;
-		NullCheck(L_22);
-		List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214(L_22, L_23, List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214_RuntimeMethod_var);
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_20 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		int32_t L_21 = V_1;
+		NullCheck(L_20);
+		List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214(L_20, L_21, List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:109>
-		goto IL_01f3;
+		goto IL_0185;
 	}
 
-IL_0191:
+IL_0145:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:113>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_24 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_25 = __this->___U3CiU3E5__1;
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_22 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		int32_t L_23 = V_1;
+		NullCheck(L_22);
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_24;
+		L_24 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_22, L_23, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
 		NullCheck(L_24);
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_26;
-		L_26 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_24, L_25, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
-		NullCheck(L_26);
-		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_27 = L_26->___ParticleSystem;
-		NullCheck(L_27);
-		bool L_28;
-		L_28 = ParticleSystem_IsAlive_m4C919DCFF8EC256F68415875DF421DC53065AC7B(L_27, (bool)1, NULL);
-		V_3 = (bool)((((int32_t)L_28) == ((int32_t)0))? 1 : 0);
-		bool L_29 = V_3;
-		if (!L_29)
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_25 = L_24->___ParticleSystem;
+		NullCheck(L_25);
+		bool L_26;
+		L_26 = ParticleSystem_IsAlive_m4C919DCFF8EC256F68415875DF421DC53065AC7B(L_25, (bool)1, NULL);
+		if (L_26)
 		{
-			goto IL_01dc;
+			goto IL_0185;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:115>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_30 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_31 = __this->___U3CiU3E5__1;
-		NullCheck(L_30);
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_32;
-		L_32 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_30, L_31, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
-		NullCheck(L_32);
-		ParticleCase_OnDisable_m4101263014F41F5DEF80F917D7ABBFEDC0CFDB37(L_32, NULL);
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_27 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		int32_t L_28 = V_1;
+		NullCheck(L_27);
+		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_29;
+		L_29 = List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591(L_27, L_28, List_1_get_Item_m8F05F882F52A132DF823656D154D282B224EE591_RuntimeMethod_var);
+		NullCheck(L_29);
+		ParticleCase_OnDisable_m4101263014F41F5DEF80F917D7ABBFEDC0CFDB37(L_29, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:117>
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_33 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_34 = __this->___U3CiU3E5__1;
-		NullCheck(L_33);
-		List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214(L_33, L_34, List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214_RuntimeMethod_var);
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_30 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		int32_t L_31 = V_1;
+		NullCheck(L_30);
+		List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214(L_30, L_31, List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214_RuntimeMethod_var);
+		goto IL_0185;
 	}
 
-IL_01dc:
-	{
-		goto IL_01f2;
-	}
-
-IL_01df:
+IL_017a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:123>
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
-		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_35 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
-		int32_t L_36 = __this->___U3CiU3E5__1;
-		NullCheck(L_35);
-		List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214(L_35, L_36, List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214_RuntimeMethod_var);
+		List_1_t52A91D75A5C8192CF3721B86072C519A629BF249* L_32 = ((ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_StaticFields*)il2cpp_codegen_static_fields_for(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var))->___activeParticles;
+		int32_t L_33 = V_1;
+		NullCheck(L_32);
+		List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214(L_32, L_33, List_1_RemoveAt_mAC3C9DFD0924F7DCD4C8A486064ACC3D4F5AA214_RuntimeMethod_var);
 	}
 
-IL_01f2:
-	{
-	}
-
-IL_01f3:
+IL_0185:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:97>
-		int32_t L_37 = __this->___U3CiU3E5__1;
-		V_4 = L_37;
-		int32_t L_38 = V_4;
-		__this->___U3CiU3E5__1 = ((int32_t)il2cpp_codegen_subtract(L_38, 1));
+		int32_t L_34 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_34, 1));
 	}
 
-IL_0205:
+IL_0189:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:97>
-		int32_t L_39 = __this->___U3CiU3E5__1;
-		V_5 = (bool)((((int32_t)((((int32_t)L_39) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_40 = V_5;
-		if (L_40)
+		int32_t L_35 = V_1;
+		if ((((int32_t)L_35) >= ((int32_t)0)))
 		{
-			goto IL_0110;
+			goto IL_00e9;
 		}
 	}
 	{
-	}
-
-IL_021b:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesController.cs:85>
-		V_6 = (bool)1;
-		goto IL_0057;
+		goto IL_0036;
 	}
 }
-// Method Definition Index: 110182
+// Method Definition Index: 132001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForActiveParticlesU3Ed__7_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m36D385EFCEB755E5B11EDB1571161FE331ED0838 (U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3655,7 +3252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForActiveParticlesU3Ed
 		return L_0;
 	}
 }
-// Method Definition Index: 110183
+// Method Definition Index: 132002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForActiveParticlesU3Ed__7_System_Collections_IEnumerator_Reset_mF9C5AFE740C0CB8E74A58EEF3F4A221D779E9840 (U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3664,7 +3261,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCheckForActiveParticlesU3Ed__7_System
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CCheckForActiveParticlesU3Ed__7_System_Collections_IEnumerator_Reset_mF9C5AFE740C0CB8E74A58EEF3F4A221D779E9840_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 110184
+// Method Definition Index: 132003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForActiveParticlesU3Ed__7_System_Collections_IEnumerator_get_Current_m8D074A7EDC3826271FD9352EA2F4759690EB02DD (U3CCheckForActiveParticlesU3Ed__7_t313C6A308089A1C07C3E1DB6CD542FCD486624B5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3680,7 +3277,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CCheckForActiveParticlesU3Ed
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 110185
+// Method Definition Index: 132004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* ParticlesExtensions_PlayCase_m733C4A90F267D3614919D2476C545FC93FA69CB7 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___0_particleSystem, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3689,7 +3286,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesExtensions.cs:16>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = ___0_particleSystem;
@@ -3697,15 +3293,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParticleCase_tD88932EBC242EAED3D850BC6A47EA10
 		il2cpp_codegen_runtime_class_init_inline(ParticlesController_t1ACCDD2F8C9E7B50995620DC45B94E28D3985971_il2cpp_TypeInfo_var);
 		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_2;
 		L_2 = ParticlesController_PlayParticle_m71BB531F9723C775E2916011109AC2CCBB7BB875(L_0, L_1, NULL);
-		V_0 = L_2;
-		goto IL_000b;
-	}
-
-IL_000b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Particles/Scripts/Runtime/ParticlesExtensions.cs:17>
-		ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* L_3 = V_0;
-		return L_3;
+		return L_2;
 	}
 }
 #ifdef __clang__
@@ -3735,7 +3323,7 @@ IL_000b:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 110135
+// Method Definition Index: 131954
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Particle_get_ParticleName_mE31D3892BD586F0BF7FCE3328DA64121A6F8BF31_inline (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3744,7 +3332,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Particle_get_ParticleNa
 		return L_0;
 	}
 }
-// Method Definition Index: 110140
+// Method Definition Index: 131959
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Particle_set_ParticlePool_m9100CD90F588BA85037E6B3BEB5A5363039D79EF_inline (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3755,7 +3343,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Particle_set_ParticlePool_m9
 		return;
 	}
 }
-// Method Definition Index: 110138
+// Method Definition Index: 131957
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Particle_set_SpecialBehaviour_mB9C8EEC952D37F559E9FDD170A537E3CDFE0049E_inline (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3765,7 +3353,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Particle_set_SpecialBehaviou
 		return;
 	}
 }
-// Method Definition Index: 110139
+// Method Definition Index: 131958
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pool_t54DCA009A2075BEE94BA0C2792B69B471C924A4C* Particle_get_ParticlePool_m59F73779CD21DD6CC8BFFD573F1A169AE2FE286F_inline (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3774,7 +3362,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Pool_t54DCA009A2075BEE94BA0C2792B
 		return L_0;
 	}
 }
-// Method Definition Index: 110151
+// Method Definition Index: 131970
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ParticleCase_set_IsForceStopped_m3BC2FE8F2B3AFAB2BF45F476EFF2C5EE8B42A057_inline (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -3784,13 +3372,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ParticleCase_set_IsForceStop
 		return;
 	}
 }
-// Method Definition Index: 101855
+// Method Definition Index: 123533
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 110150
+// Method Definition Index: 131969
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ParticleCase_get_IsForceStopped_m52938D3F35D528AEAE0C19645C6A22938A3F478A_inline (ParticleCase_tD88932EBC242EAED3D850BC6A47EA1069AFD2EAF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3799,7 +3387,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ParticleCase_get_IsForceStop
 		return L_0;
 	}
 }
-// Method Definition Index: 110136
+// Method Definition Index: 131955
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Particle_get_ParticlePrefab_m0BA7914A72D830955B20F0CE9A62065343218102_inline (Particle_tD502B8D2C5F3CDE6364B0A238F9A9195B7E3A53F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3808,13 +3396,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9
 		return L_0;
 	}
 }
-// Method Definition Index: 922
+// Method Definition Index: 924
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 11627
+// Method Definition Index: 11891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m018AD9D3C262EF77CF47415EDBB94AA09927AFA4_gshared_inline (List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -3844,7 +3432,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11627
+// Method Definition Index: 11891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -3874,7 +3462,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 11553
+// Method Definition Index: 11820
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m1412A508E37D95E08FB60E8976FB75714BE934C1_gshared_inline (Enumerator_tC17DB73F53085145D57EE2A8168426239B0B569D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3882,7 +3470,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 11609
+// Method Definition Index: 11872
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mA6880AA076A8BFE6ED194E55D5E5E2142D1A980F_gshared_inline (List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3890,7 +3478,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mA6880AA
 		return L_0;
 	}
 }
-// Method Definition Index: 11619
+// Method Definition Index: 11883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -3928,7 +3516,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11619
+// Method Definition Index: 11883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m08D83322BE633EF0647E885B45E91592D58B4D51_gshared_inline (List_1_tBA6327AC0782BD1D48ADCE23A0677FD28DF82FEF* __this, DelayedParticle_t32F6E730ECE5CD0240A1B8EAC6EF86EF77184817 ___0_item, const RuntimeMethod* method) 
 {
 	DelayedParticleU5BU5D_tD8384B4E6759C56A032B03D3D6350B2AAE892835* V_0 = NULL;
@@ -3966,7 +3554,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11609
+// Method Definition Index: 11872
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{

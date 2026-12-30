@@ -26,13 +26,13 @@ static Il2CppMethodPointer s_methodPointers[7] =
 };
 static const int32_t s_InvokerIndices[7] = 
 {
-	31521,
-	18650,
-	29824,
-	26529,
-	26521,
-	26521,
-	26521,
+	31072,
+	18878,
+	29711,
+	26630,
+	26622,
+	26622,
+	26622,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Core_Logging_CodeGenModule;
 const Il2CppCodeGenModule g_Core_Logging_CodeGenModule = 

@@ -464,8 +464,6 @@ struct U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2  : public R
 {
 	int32_t ___U3CU3E1__state;
 	RuntimeObject* ___U3CU3E2__current;
-	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___owner;
-	HapticInitModule_t0F1D7886478D7AF62135BD67FCF041ADE7DC61B6* ___U3CU3E4__this;
 };
 struct U3CU3Ec_tA1253B98CA857EADD82EAD7A36C92A84AF88ED2B  : public RuntimeObject
 {
@@ -1548,7 +1546,7 @@ inline void List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109230
+// Method Definition Index: 131188
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tED453DF2801FB5A6F787E3C1E688BD6F0F50AE8B UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mA10F1EFE7E4C7E3AC789627546394E6DB51424AD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1561,8 +1559,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tED453DF2801FB5A6F787E3C1E688B
 	}
 	MonoScriptData_tED453DF2801FB5A6F787E3C1E688BD6F0F50AE8B V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	MonoScriptData_tED453DF2801FB5A6F787E3C1E688BD6F0F50AE8B V_1;
-	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tED453DF2801FB5A6F787E3C1E688BD6F0F50AE8B));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)1144));
@@ -1581,17 +1577,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tED453DF2801FB5A6F787E3C1E688B
 		(&V_0)->___TotalTypes = ((int32_t)15);
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_tED453DF2801FB5A6F787E3C1E688BD6F0F50AE8B L_6 = V_0;
-		V_1 = L_6;
-		goto IL_005f;
-	}
-
-IL_005f:
-	{
-		MonoScriptData_tED453DF2801FB5A6F787E3C1E688BD6F0F50AE8B L_7 = V_1;
-		return L_7;
+		return L_6;
 	}
 }
-// Method Definition Index: 109231
+// Method Definition Index: 131189
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m646A2EECF317A49914F47604E0F2C685CDA700CF (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t57A83ECAA672F5C98192DDD082640E27981BF35E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -1677,7 +1666,7 @@ IL2CPP_EXTERN_C void MonoScriptData_tED453DF2801FB5A6F787E3C1E688BD6F0F50AE8B_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109232
+// Method Definition Index: 131190
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_add_StateChanged_m04612FB7033AC18FF0FF989835B9FAFCDC6AEF70 (SimpleBoolCallback_tC1DF024DCF99862B0C4BE303883FB862590D345F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1722,7 +1711,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 109233
+// Method Definition Index: 131191
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_remove_StateChanged_m20A6867E7933BFE4565B5CF95BED70C72A1391F1 (SimpleBoolCallback_tC1DF024DCF99862B0C4BE303883FB862590D345F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1767,7 +1756,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 109234
+// Method Definition Index: 131192
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_get_IsActive_m598BB53CEE81EEF6FC8714F75817BE9141FF89BF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1776,7 +1765,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_get_IsActive_m598BB53CEE81EEF6FC8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:40>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
@@ -1784,7 +1772,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_get_IsActive_m598BB53CEE81EEF6FC8
 		L_0 = Haptic_get_IsInitialized_mBD08E138DC18FF06D52848577A0BA749649AE326(NULL);
 		if (!L_0)
 		{
-			goto IL_0013;
+			goto IL_0012;
 		}
 	}
 	{
@@ -1792,21 +1780,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_get_IsActive_m598BB53CEE81EEF6FC8
 		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_1 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
 		NullCheck(L_1);
 		bool L_2 = L_1->___isActive;
-		G_B3_0 = ((int32_t)(L_2));
-		goto IL_0014;
+		return L_2;
 	}
 
-IL_0013:
+IL_0012:
 	{
-		G_B3_0 = 0;
-	}
-
-IL_0014:
-	{
-		return (bool)G_B3_0;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 109235
+// Method Definition Index: 131193
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_set_IsActive_mE66B3AA7FF7D63D04E3B4BF1C0C65DD6BB3788B8 (bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1818,7 +1800,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_set_IsActive_mE66B3AA7FF7D63D04E3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE7D210279F10E019D0D11C68DC0D8DFA81933584);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	String_t* G_B4_0 = NULL;
 	String_t* G_B3_0 = NULL;
 	String_t* G_B5_0 = NULL;
@@ -1830,90 +1811,84 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_set_IsActive_mE66B3AA7FF7D63D04E3
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Haptic_IsInstanceExists_mF615C95085DD40FBC49F9829A3C4412D2B5FA95B(NULL);
-		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_000f;
+			goto IL_0008;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:43>
-		goto IL_0062;
+		return;
 	}
 
-IL_000f:
+IL_0008:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:45>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_2 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		bool L_3 = ___0_value;
-		NullCheck(L_2);
-		L_2->___isActive = L_3;
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_1 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		bool L_2 = ___0_value;
+		NullCheck(L_1);
+		L_1->___isActive = L_2;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:46>
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_4 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_3 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_3);
+		HapticSave_tB67A0793850CE8BEEF902825021A9ABF54A4C99B* L_4 = L_3->___save;
+		bool L_5 = ___0_value;
 		NullCheck(L_4);
-		HapticSave_tB67A0793850CE8BEEF902825021A9ABF54A4C99B* L_5 = L_4->___save;
-		bool L_6 = ___0_value;
-		NullCheck(L_5);
-		L_5->___IsActive = L_6;
+		L_4->___IsActive = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:48>
 		SaveController_MarkAsSaveIsRequired_mC43B6B31B2FF7F8FED774FB1D5DE5D0CFC752928(NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:50>
-		bool L_7 = ___0_value;
-		if (L_7)
+		bool L_6 = ___0_value;
+		if (L_6)
 		{
 			G_B4_0 = _stringLiteralE7D210279F10E019D0D11C68DC0D8DFA81933584;
-			goto IL_003f;
+			goto IL_0037;
 		}
 		G_B3_0 = _stringLiteralE7D210279F10E019D0D11C68DC0D8DFA81933584;
 	}
 	{
 		G_B5_0 = _stringLiteral8A45D0D8311C8D73121FDD6C8B401E1AD3C58E0E;
 		G_B5_1 = G_B3_0;
-		goto IL_0044;
+		goto IL_003c;
 	}
 
-IL_003f:
+IL_0037:
 	{
 		G_B5_0 = _stringLiteral8F4D5C427CFA5FCCBD38E02EBC6722093CAA1EDD;
 		G_B5_1 = G_B4_0;
 	}
 
-IL_0044:
+IL_003c:
 	{
-		String_t* L_8;
-		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B5_1, G_B5_0, NULL);
-		LogManager_Log_mB169A704597005B16580AE92FBE3FA5C30F19C1B(L_8, 1, NULL);
+		String_t* L_7;
+		L_7 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B5_1, G_B5_0, NULL);
+		LogManager_Log_mB169A704597005B16580AE92FBE3FA5C30F19C1B(L_7, 1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:52>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		SimpleBoolCallback_tC1DF024DCF99862B0C4BE303883FB862590D345F* L_9 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___StateChanged;
-		SimpleBoolCallback_tC1DF024DCF99862B0C4BE303883FB862590D345F* L_10 = L_9;
-		if (L_10)
+		SimpleBoolCallback_tC1DF024DCF99862B0C4BE303883FB862590D345F* L_8 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___StateChanged;
+		SimpleBoolCallback_tC1DF024DCF99862B0C4BE303883FB862590D345F* L_9 = L_8;
+		if (L_9)
 		{
-			G_B7_0 = L_10;
-			goto IL_005b;
+			G_B7_0 = L_9;
+			goto IL_0051;
 		}
-		G_B6_0 = L_10;
+		G_B6_0 = L_9;
 	}
 	{
-		goto IL_0062;
+		return;
 	}
 
-IL_005b:
+IL_0051:
 	{
-		bool L_11 = ___0_value;
+		bool L_10 = ___0_value;
 		NullCheck(G_B7_0);
-		SimpleBoolCallback_Invoke_m013ADEFF6A3841A201C4713689D6EBE4A8720C31_inline(G_B7_0, L_11, NULL);
-	}
-
-IL_0062:
-	{
+		SimpleBoolCallback_Invoke_m013ADEFF6A3841A201C4713689D6EBE4A8720C31_inline(G_B7_0, L_10, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 109236
+// Method Definition Index: 131194
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_get_IsInitialized_mBD08E138DC18FF06D52848577A0BA749649AE326 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1929,7 +1904,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_get_IsInitialized_mBD08E138DC18FF
 		return (bool)((!(((RuntimeObject*)(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 109237
+// Method Definition Index: 131195
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic__ctor_m1205D288450DFEEBD823E3E3A7B534139E9B0820 (Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1941,7 +1916,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic__ctor_m1205D288450DFEEBD823E3E3A7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE0C07794D9D8D1547EF130F005ABD901FE8F5136);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:63>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
@@ -1966,41 +1940,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic__ctor_m1205D288450DFEEBD823E3E3A7
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___wrapper), (void*)L_3);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:72>
 		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_4 = __this->___wrapper;
-		V_0 = (bool)((((RuntimeObject*)(BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_5 = V_0;
-		if (!L_5)
+		if (L_4)
 		{
-			goto IL_0056;
+			goto IL_004c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:74>
 		LogManager_LogWarning_m74B9AA83FBA81D70B4A3AE3F3482A5F496C157FF(_stringLiteral1B6FBCE7BC364CC377FA6F5113EBAE52F97F5FE9, 1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:75>
-		goto IL_0073;
+		return;
 	}
 
-IL_0056:
+IL_004c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:78>
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_6 = __this->___wrapper;
-		NullCheck(L_6);
-		VirtualActionInvoker0::Invoke(4, L_6);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_5 = __this->___wrapper;
+		NullCheck(L_5);
+		VirtualActionInvoker0::Invoke(4, L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:79>
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_7 = __this->___wrapper;
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_6 = __this->___wrapper;
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_8 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___PATTERN_LIGHT;
-		NullCheck(L_7);
-		VirtualActionInvoker1< HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* >::Invoke(7, L_7, L_8);
-	}
-
-IL_0073:
-	{
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_7 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___PATTERN_LIGHT;
+		NullCheck(L_6);
+		VirtualActionInvoker1< HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* >::Invoke(7, L_6, L_7);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 109238
+// Method Definition Index: 131196
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_RegisterPattern_mE7D85053ACB27B8D101C5A300CCBBC80A8094117 (HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_hapticPattern, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2009,63 +1977,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_RegisterPattern_mE7D85053ACB27B8D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:87>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Haptic_IsInstanceExists_mF615C95085DD40FBC49F9829A3C4412D2B5FA95B(NULL);
-		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_000f;
+			goto IL_0008;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:87>
-		goto IL_0033;
+		return;
 	}
 
-IL_000f:
+IL_0008:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:88>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_2 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_2);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_3 = L_2->___wrapper;
-		V_1 = (bool)((((RuntimeObject*)(BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7*)L_3) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_4 = V_1;
-		if (!L_4)
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_1 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_1);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_2 = L_1->___wrapper;
+		if (L_2)
 		{
-			goto IL_0022;
+			goto IL_0015;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:88>
-		goto IL_0033;
+		return;
 	}
 
-IL_0022:
+IL_0015:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:90>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_5 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_5);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_6 = L_5->___wrapper;
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_7 = ___0_hapticPattern;
-		NullCheck(L_6);
-		VirtualActionInvoker1< HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* >::Invoke(7, L_6, L_7);
-	}
-
-IL_0033:
-	{
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_3 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_3);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_4 = L_3->___wrapper;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_5 = ___0_hapticPattern;
+		NullCheck(L_4);
+		VirtualActionInvoker1< HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* >::Invoke(7, L_4, L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:91>
 		return;
 	}
 }
-// Method Definition Index: 109239
+// Method Definition Index: 131197
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_mEDEE08134CE00B63769C88136F752E96236822AE (HapticData_t5A6F0F236AE549759ADDD851DB3925E23577C646* ___0_hapticData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2090,7 +2048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_mEDEE08134CE00B63769C88136F7
 		return;
 	}
 }
-// Method Definition Index: 109240
+// Method Definition Index: 131198
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_mC8070C549980F140E84EB24AA755A4A477A8F869 (float ___0_duration, float ___1_intensity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2099,81 +2057,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_mC8070C549980F140E84EB24AA75
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
-	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:102>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Haptic_get_IsActive_m598BB53CEE81EEF6FC8714F75817BE9141FF89BF(NULL);
-		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_000f;
+			goto IL_0008;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:102>
-		goto IL_0045;
+		return;
 	}
 
-IL_000f:
+IL_0008:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:103>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_2 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_2);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_3 = L_2->___wrapper;
-		V_1 = (bool)((((RuntimeObject*)(BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7*)L_3) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_4 = V_1;
-		if (!L_4)
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_1 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_1);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_2 = L_1->___wrapper;
+		if (L_2)
 		{
-			goto IL_0022;
+			goto IL_0015;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:103>
-		goto IL_0045;
+		return;
 	}
 
-IL_0022:
+IL_0015:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:104>
-		float L_5 = ___0_duration;
-		V_2 = (bool)((((int32_t)((!(((float)L_5) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_6 = V_2;
-		if (!L_6)
+		float L_3 = ___0_duration;
+		if ((!(((float)L_3) <= ((float)(0.0f)))))
 		{
-			goto IL_0033;
+			goto IL_001e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:104>
-		goto IL_0045;
+		return;
 	}
 
-IL_0033:
+IL_001e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:106>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_7 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_7);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_8 = L_7->___wrapper;
-		float L_9 = ___0_duration;
-		float L_10 = ___1_intensity;
-		NullCheck(L_8);
-		VirtualActionInvoker2< float, float >::Invoke(5, L_8, L_9, L_10);
-	}
-
-IL_0045:
-	{
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_4 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_4);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_5 = L_4->___wrapper;
+		float L_6 = ___0_duration;
+		float L_7 = ___1_intensity;
+		NullCheck(L_5);
+		VirtualActionInvoker2< float, float >::Invoke(5, L_5, L_6, L_7);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:107>
 		return;
 	}
 }
-// Method Definition Index: 109241
+// Method Definition Index: 131199
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_m9D00C6AC69679C698ECFAE1D6D84F3F2528E1E69 (HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_pattern, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2182,66 +2127,56 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_m9D00C6AC69679C698ECFAE1D6D8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:112>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Haptic_get_IsActive_m598BB53CEE81EEF6FC8714F75817BE9141FF89BF(NULL);
-		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_000f;
+			goto IL_0008;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:112>
-		goto IL_0038;
+		return;
 	}
 
-IL_000f:
+IL_0008:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:113>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_2 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_2);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_3 = L_2->___wrapper;
-		V_1 = (bool)((((RuntimeObject*)(BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7*)L_3) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_4 = V_1;
-		if (!L_4)
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_1 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_1);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_2 = L_1->___wrapper;
+		if (L_2)
 		{
-			goto IL_0022;
+			goto IL_0015;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:113>
-		goto IL_0038;
+		return;
 	}
 
-IL_0022:
+IL_0015:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:115>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_5 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_3 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_3);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_4 = L_3->___wrapper;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_5 = ___0_pattern;
 		NullCheck(L_5);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_6 = L_5->___wrapper;
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_7 = ___0_pattern;
-		NullCheck(L_7);
-		String_t* L_8;
-		L_8 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_7, NULL);
-		NullCheck(L_6);
-		VirtualActionInvoker1< String_t* >::Invoke(6, L_6, L_8);
-	}
-
-IL_0038:
-	{
+		String_t* L_6;
+		L_6 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_5, NULL);
+		NullCheck(L_4);
+		VirtualActionInvoker1< String_t* >::Invoke(6, L_4, L_6);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:116>
 		return;
 	}
 }
-// Method Definition Index: 109242
+// Method Definition Index: 131200
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_mA03F9649520F7396E4627DA8EA3C73E374A81B82 (String_t* ___0_patternID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2250,63 +2185,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Play_mA03F9649520F7396E4627DA8EA3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:121>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Haptic_get_IsActive_m598BB53CEE81EEF6FC8714F75817BE9141FF89BF(NULL);
-		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_000f;
+			goto IL_0008;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:121>
-		goto IL_0033;
+		return;
 	}
 
-IL_000f:
+IL_0008:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:122>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_2 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_2);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_3 = L_2->___wrapper;
-		V_1 = (bool)((((RuntimeObject*)(BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7*)L_3) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_4 = V_1;
-		if (!L_4)
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_1 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_1);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_2 = L_1->___wrapper;
+		if (L_2)
 		{
-			goto IL_0022;
+			goto IL_0015;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:122>
-		goto IL_0033;
+		return;
 	}
 
-IL_0022:
+IL_0015:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:124>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_5 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_5);
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_6 = L_5->___wrapper;
-		String_t* L_7 = ___0_patternID;
-		NullCheck(L_6);
-		VirtualActionInvoker1< String_t* >::Invoke(6, L_6, L_7);
-	}
-
-IL_0033:
-	{
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_3 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_3);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_4 = L_3->___wrapper;
+		String_t* L_5 = ___0_patternID;
+		NullCheck(L_4);
+		VirtualActionInvoker1< String_t* >::Invoke(6, L_4, L_5);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:125>
 		return;
 	}
 }
-// Method Definition Index: 109243
+// Method Definition Index: 131201
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Unload_m0D85ADFEFF5108D7ABCB5A7A2B3B2F9CF941C7CC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2327,7 +2252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic_Unload_m0D85ADFEFF5108D7ABCB5A7A2
 		return;
 	}
 }
-// Method Definition Index: 109244
+// Method Definition Index: 131202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_IsInstanceExists_mF615C95085DD40FBC49F9829A3C4412D2B5FA95B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2337,42 +2262,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Haptic_IsInstanceExists_mF615C95085DD40F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFEC3E1C71B71E838CF08C2E80C486287EA83983E);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:136>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_0 = ((Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_StaticFields*)il2cpp_codegen_static_fields_for(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var))->___instance;
-		V_0 = (bool)((((RuntimeObject*)(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_001e;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:138>
 		LogManager_LogWarning_m74B9AA83FBA81D70B4A3AE3F3482A5F496C157FF(_stringLiteralFEC3E1C71B71E838CF08C2E80C486287EA83983E, 1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:139>
-		V_1 = (bool)0;
-		goto IL_0022;
+		return (bool)0;
 	}
 
-IL_001e:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:142>
-		V_1 = (bool)1;
-		goto IL_0022;
-	}
-
-IL_0022:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:143>
-		bool L_2 = V_1;
-		return L_2;
+		return (bool)1;
 	}
 }
-// Method Definition Index: 109245
+// Method Definition Index: 131203
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* Haptic_GetPlatformWrapper_mB8C5F6B6A6A6F30C842A0056C2A841DD44522503 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2381,23 +2293,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B613
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:152>
 		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_0 = (AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45*)il2cpp_codegen_object_new(AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45_il2cpp_TypeInfo_var);
 		AndroidHapticWrapper__ctor_mE835005D0F73FF6FC9E39FB9A4FC806B0F5A2C26(L_0, NULL);
-		V_0 = L_0;
-		goto IL_0009;
-	}
-
-IL_0009:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Haptic.cs:158>
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_1 = V_0;
-		return L_1;
+		return L_0;
 	}
 }
-// Method Definition Index: 109246
+// Method Definition Index: 131204
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic__cctor_mB284B561638352013A595DBBC8EE8705BEFF9217 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2465,7 +2368,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Haptic__cctor_mB284B561638352013A595DBBC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109247
+// Method Definition Index: 131205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticData_get_Duration_m31C04B75A81ABF7CF3E626F054C53E9FA7BE8746 (HapticData_t5A6F0F236AE549759ADDD851DB3925E23577C646* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2474,7 +2377,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticData_get_Duration_m31C04B75A81ABF
 		return L_0;
 	}
 }
-// Method Definition Index: 109248
+// Method Definition Index: 131206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticData_get_Intensity_mC6409AA60208FD931D6C8F54F504FCBF87FF174E (HapticData_t5A6F0F236AE549759ADDD851DB3925E23577C646* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2483,14 +2386,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float HapticData_get_Intensity_mC6409AA60208F
 		return L_0;
 	}
 }
-// Method Definition Index: 109249
+// Method Definition Index: 131207
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticData__ctor_m58E039974F05E49F303E17B00C9D44FF9B0B4E3C (HapticData_t5A6F0F236AE549759ADDD851DB3925E23577C646* __this, float ___0_duration, float ___1_intensity, const RuntimeMethod* method) 
 {
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticData.cs:11>
 		__this->___duration = (0.0500000007f);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticData.cs:12>
-		__this->___intensity = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticData.cs:19>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticData.cs:21>
@@ -2511,7 +2412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticData__ctor_m58E039974F05E49F303E17
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109250
+// Method Definition Index: 131208
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticEvent__ctor_m4A723C102DDA4BF0D02E13F99FB07826DCE8DFD8 (HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2527,7 +2428,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticEvent__ctor_m4A723C102DDA4BF0D02E1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109251
+// Method Definition Index: 131209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticHandler_Play_mC2AAB34AF01E0EC57AF32E30D0532B09CE2ECE7F (HapticHandler_tC94CFE0C0243379D08E19B058F2E03F460B9D78E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2536,66 +2437,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticHandler_Play_mC2AAB34AF01E0EC57AF3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
-	bool V_2 = false;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:36>
 		bool L_0 = __this->___advancedSettings;
-		V_0 = L_0;
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_00ba;
+			goto IL_009f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:38>
-		float L_2;
-		L_2 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
-		float L_3 = __this->___lastPlayedTime;
-		float L_4 = __this->___minDelay;
-		V_1 = (bool)((((float)L_2) < ((float)((float)il2cpp_codegen_add(L_3, L_4))))? 1 : 0);
-		bool L_5 = V_1;
-		if (!L_5)
+		float L_1;
+		L_1 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
+		float L_2 = __this->___lastPlayedTime;
+		float L_3 = __this->___minDelay;
+		if ((!(((float)L_1) < ((float)((float)il2cpp_codegen_add(L_2, L_3))))))
 		{
-			goto IL_002c;
+			goto IL_0020;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:38>
-		goto IL_00ce;
+		return;
 	}
 
-IL_002c:
+IL_0020:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:40>
-		float L_6;
-		L_6 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
-		__this->___lastPlayedTime = L_6;
+		float L_4;
+		L_4 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
+		__this->___lastPlayedTime = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:42>
-		bool L_7 = __this->___dynamicIntensity;
-		V_2 = L_7;
-		bool L_8 = V_2;
-		if (!L_8)
+		bool L_5 = __this->___dynamicIntensity;
+		if (!L_5)
 		{
-			goto IL_00a3;
+			goto IL_008d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:44>
-		int32_t L_9 = __this->___currentIntensityStep;
-		__this->___currentIntensityStep = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		int32_t L_6 = __this->___currentIntensityStep;
+		__this->___currentIntensityStep = ((int32_t)il2cpp_codegen_add(L_6, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:46>
-		float L_10;
-		L_10 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
-		float L_11 = __this->___lastIntensityStepTime;
-		V_3 = (bool)((((float)L_10) > ((float)L_11))? 1 : 0);
-		bool L_12 = V_3;
-		if (!L_12)
+		float L_7;
+		L_7 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
+		float L_8 = __this->___lastIntensityStepTime;
+		if ((!(((float)L_7) > ((float)L_8))))
 		{
-			goto IL_0068;
+			goto IL_0055;
 		}
 	}
 	{
@@ -2603,56 +2492,48 @@ IL_002c:
 		__this->___currentIntensityStep = 0;
 	}
 
-IL_0068:
+IL_0055:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:49>
-		float L_13;
-		L_13 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
-		float L_14 = __this->___intensityResetTime;
-		__this->___lastIntensityStepTime = ((float)il2cpp_codegen_add(L_13, L_14));
+		float L_9;
+		L_9 = Time_get_timeSinceLevelLoad_m65C386103A91B172781032CA1A6FFDEC8CFBA921(NULL);
+		float L_10 = __this->___intensityResetTime;
+		__this->___lastIntensityStepTime = ((float)il2cpp_codegen_add(L_9, L_10));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:51>
-		float L_15 = __this->___duration;
-		DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* L_16 = __this->___intensityRange;
-		int32_t L_17 = __this->___currentIntensityStep;
-		int32_t L_18 = __this->___intensitySteps;
-		NullCheck(L_16);
-		float L_19;
-		L_19 = DuoFloat_Lerp_m204D01E4E8D19C3C9998CB9282499935FA67AB34(L_16, ((float)(((float)L_17)/((float)L_18))), NULL);
+		float L_11 = __this->___duration;
+		DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* L_12 = __this->___intensityRange;
+		int32_t L_13 = __this->___currentIntensityStep;
+		int32_t L_14 = __this->___intensitySteps;
+		NullCheck(L_12);
+		float L_15;
+		L_15 = DuoFloat_Lerp_m204D01E4E8D19C3C9998CB9282499935FA67AB34(L_12, ((float)(((float)L_13)/((float)L_14))), NULL);
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_Play_mC8070C549980F140E84EB24AA755A4A477A8F869(L_15, L_19, NULL);
-		goto IL_00b7;
+		Haptic_Play_mC8070C549980F140E84EB24AA755A4A477A8F869(L_11, L_15, NULL);
+		return;
 	}
 
-IL_00a3:
+IL_008d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:55>
-		float L_20 = __this->___duration;
-		float L_21 = __this->___intensity;
+		float L_16 = __this->___duration;
+		float L_17 = __this->___intensity;
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_Play_mC8070C549980F140E84EB24AA755A4A477A8F869(L_20, L_21, NULL);
+		Haptic_Play_mC8070C549980F140E84EB24AA755A4A477A8F869(L_16, L_17, NULL);
+		return;
 	}
 
-IL_00b7:
-	{
-		goto IL_00ce;
-	}
-
-IL_00ba:
+IL_009f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:60>
-		float L_22 = __this->___duration;
-		float L_23 = __this->___intensity;
+		float L_18 = __this->___duration;
+		float L_19 = __this->___intensity;
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_Play_mC8070C549980F140E84EB24AA755A4A477A8F869(L_22, L_23, NULL);
-	}
-
-IL_00ce:
-	{
+		Haptic_Play_mC8070C549980F140E84EB24AA755A4A477A8F869(L_18, L_19, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 109252
+// Method Definition Index: 131210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticHandler__ctor_m8E5469A4ED88C4CA8073F5659C5291C6DF382C8C (HapticHandler_tC94CFE0C0243379D08E19B058F2E03F460B9D78E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2664,8 +2545,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticHandler__ctor_m8E5469A4ED88C4CA807
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:10>
 		__this->___duration = (0.100000001f);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:13>
-		__this->___intensity = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticHandler.cs:23>
 		DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F* L_0 = (DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F*)il2cpp_codegen_object_new(DuoFloat_tA453953C667FB36B1729F9B5E7963A0559D6F15F_il2cpp_TypeInfo_var);
 		DuoFloat__ctor_mAF682087AB96794ECA8DE82A9F20DCA139217789(L_0, (0.200000003f), (1.0f), NULL);
@@ -2689,7 +2568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticHandler__ctor_m8E5469A4ED88C4CA807
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109253
+// Method Definition Index: 131211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HapticInitModule_get_ModuleName_mF8D60653D3B95D0ECB896760A3AA2A19F80778F7 (HapticInitModule_t0F1D7886478D7AF62135BD67FCF041ADE7DC61B6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2703,7 +2582,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HapticInitModule_get_ModuleName_mF8
 		return _stringLiteralCEA7D15BD7D3108714FE5FE1861D75886730D5F1;
 	}
 }
-// Method Definition Index: 109254
+// Method Definition Index: 131212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HapticInitModule_InitAsync_m2E33380594DBCF2C593FF51D2D76470A35E38720 (HapticInitModule_t0F1D7886478D7AF62135BD67FCF041ADE7DC61B6* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_owner, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2715,19 +2594,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* HapticInitModule_InitAsync_m2E
 	{
 		U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* L_0 = (U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2*)il2cpp_codegen_object_new(U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2_il2cpp_TypeInfo_var);
 		U3CInitAsyncU3Ed__2__ctor_m1A489F5A55E51109A3D65C72510CE4DD7C2E60A8(L_0, 0, NULL);
-		U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* L_1 = L_0;
-		NullCheck(L_1);
-		L_1->___U3CU3E4__this = __this;
-		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
-		U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* L_2 = L_1;
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_owner;
-		NullCheck(L_2);
-		L_2->___owner = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&L_2->___owner), (void*)L_3);
-		return L_2;
+		return L_0;
 	}
 }
-// Method Definition Index: 109255
+// Method Definition Index: 131213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticInitModule__ctor_m716C26F1DF1CC8BB7F52A4BEF29C640AD87FF60A (HapticInitModule_t0F1D7886478D7AF62135BD67FCF041ADE7DC61B6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2743,7 +2613,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticInitModule__ctor_m716C26F1DF1CC8BB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109256
+// Method Definition Index: 131214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__2__ctor_m1A489F5A55E51109A3D65C72510CE4DD7C2E60A8 (U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -2753,14 +2623,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__2__ctor_m1A489F5A55E51
 		return;
 	}
 }
-// Method Definition Index: 109257
+// Method Definition Index: 131215
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__2_System_IDisposable_Dispose_mD4722766010CC9DCF9037ACA9A42959D8CFEFFF7 (U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 109258
+// Method Definition Index: 131216
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CInitAsyncU3Ed__2_MoveNext_mFF21AE74F79C9333B0C28F156AD777D19058CFB0 (U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2780,20 +2650,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CInitAsyncU3Ed__2_MoveNext_mFF21AE74F7
 		}
 	}
 	{
-		goto IL_000e;
-	}
-
-IL_000c:
-	{
-		goto IL_0010;
-	}
-
-IL_000e:
-	{
 		return (bool)0;
 	}
 
-IL_0010:
+IL_000c:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticInitModule.cs:16>
@@ -2803,7 +2663,7 @@ IL_0010:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 109259
+// Method Definition Index: 131217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__2_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m3AA2A0E9D006653940D896AAA7EC2E1EE6137076 (U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2811,7 +2671,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__2_System_Col
 		return L_0;
 	}
 }
-// Method Definition Index: 109260
+// Method Definition Index: 131218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__2_System_Collections_IEnumerator_Reset_mC44EA22FCBB1C924E70E740480A54282917D8D23 (U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2820,7 +2680,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__2_System_Collections_I
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitAsyncU3Ed__2_System_Collections_IEnumerator_Reset_mC44EA22FCBB1C924E70E740480A54282917D8D23_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 109261
+// Method Definition Index: 131219
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__2_System_Collections_IEnumerator_get_Current_m19BA0DFB86123E45EAFBC9578EA1CD2F99CDE7A3 (U3CInitAsyncU3Ed__2_tBA8B977FC13D561ACA7FB3B9D753CF14F9DBC1F2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -2836,7 +2696,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__2_System_Col
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109262
+// Method Definition Index: 131220
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_Awake_m0B70A91AC0F18C6E9575AD6DE4647CD27444C85D (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2845,40 +2705,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_Awake_m0B70A91AC0F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:31>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		bool L_0;
 		L_0 = Haptic_get_IsInitialized_mBD08E138DC18FF06D52848577A0BA749649AE326(NULL);
-		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_0013;
+			goto IL_000d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:32>
-		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_2 = (Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87*)il2cpp_codegen_object_new(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic__ctor_m1205D288450DFEEBD823E3E3A7B534139E9B0820(L_2, NULL);
+		Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87* L_1 = (Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87*)il2cpp_codegen_object_new(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
+		Haptic__ctor_m1205D288450DFEEBD823E3E3A7B534139E9B0820(L_1, NULL);
 	}
 
-IL_0013:
+IL_000d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:34>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
 		Haptic_set_IsActive_mE66B3AA7FF7D63D04E3B4BF1C0C65DD6BB3788B8((bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:35>
-		String_t* L_3;
-		L_3 = HapticNetworkReceiver_GetLocalIP_m44D52D2F90C0F84C46A4F401B652D36E681D8CE5(NULL);
-		__this->___localIP = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___localIP), (void*)L_3);
+		String_t* L_2;
+		L_2 = HapticNetworkReceiver_GetLocalIP_m44D52D2F90C0F84C46A4F401B652D36E681D8CE5(NULL);
+		__this->___localIP = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___localIP), (void*)L_2);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:36>
 		return;
 	}
 }
-// Method Definition Index: 109263
+// Method Definition Index: 131221
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_Start_m338501015049EA04B5A2749229535E35A6415F9F (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2926,7 +2783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_Start_m33850101504
 		return;
 	}
 }
-// Method Definition Index: 109264
+// Method Definition Index: 131222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_Update_m1FBFE158ECDD50A8E2167E7997A4902AE0E78B74 (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2936,38 +2793,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_Update_m1FBFE158EC
 		s_Il2CppMethodInitialized = true;
 	}
 	String_t* V_0 = NULL;
-	bool V_1 = false;
-	{
-	}
 
-IL_0001:
+IL_0000:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:49>
 		ConcurrentQueue_1_t5FC3B6978FAD20F80C05DC1CC2B9F6FAD0ABA64E* L_0 = __this->___pendingMessages;
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = ConcurrentQueue_1_TryDequeue_m176C65C9DCE178799C348336E14CB35C748E9421(L_0, (&V_0), ConcurrentQueue_1_TryDequeue_m176C65C9DCE178799C348336E14CB35C748E9421_RuntimeMethod_var);
-		V_1 = L_1;
-		bool L_2 = V_1;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_001c;
+			goto IL_0018;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:50>
-		String_t* L_3 = V_0;
-		HapticNetworkReceiver_PlayPattern_m32AC8A114671BC6756349ABD18573F51071B0A85(__this, L_3, NULL);
-		goto IL_0001;
+		String_t* L_2 = V_0;
+		HapticNetworkReceiver_PlayPattern_m32AC8A114671BC6756349ABD18573F51071B0A85(__this, L_2, NULL);
+		goto IL_0000;
 	}
 
-IL_001c:
+IL_0018:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 109265
+// Method Definition Index: 131223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_OnDestroy_m707E058DFBA3ED7495198CAE5D4F6FF21BED0D33 (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2990,21 +2842,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_OnDestroy_m707E058
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_0016;
+			goto IL_0015;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_001c;
+		goto IL_001a;
 	}
 
-IL_0016:
+IL_0015:
 	{
 		NullCheck(G_B2_0);
 		UdpClient_Close_m5441019910E37A7F7B8610A46769004E614FF5B6(G_B2_0, NULL);
 	}
 
-IL_001c:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:57>
 		UdpClient_t03C5278D44ADD98C3A506D8EA5445309FDF1F5B8* L_2 = __this->___broadcaster;
@@ -3012,21 +2864,21 @@ IL_001c:
 		if (L_3)
 		{
 			G_B5_0 = L_3;
-			goto IL_0028;
+			goto IL_0026;
 		}
 		G_B4_0 = L_3;
 	}
 	{
-		goto IL_002e;
+		goto IL_002b;
 	}
 
-IL_0028:
+IL_0026:
 	{
 		NullCheck(G_B5_0);
 		UdpClient_Close_m5441019910E37A7F7B8610A46769004E614FF5B6(G_B5_0, NULL);
 	}
 
-IL_002e:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:58>
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
@@ -3035,7 +2887,7 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 109266
+// Method Definition Index: 131224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_ReceiveLoop_m7B8A42DFA2AB1FDDA7669F9944D84515AD5D6440 (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3049,12 +2901,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_ReceiveLoop_m7B8A4
 	}
 	IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB* V_0 = NULL;
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
-	bool V_2 = false;
-	Exception_t* V_3 = NULL;
-	bool V_4 = false;
+	Exception_t* V_2 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	{
-	}
 	try
 	{
 		{
@@ -3069,10 +2917,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_ReceiveLoop_m7B8A4
 			IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB* L_2 = (IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB*)il2cpp_codegen_object_new(IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB_il2cpp_TypeInfo_var);
 			IPEndPoint__ctor_m902C98F9E3F36B20B3C2E030AA91B62E2BC7A85A(L_2, L_1, 0, NULL);
 			V_0 = L_2;
-			goto IL_0047_1;
+			goto IL_0042_1;
 		}
 
-IL_0020_1:
+IL_001e_1:
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:71>
 			UdpClient_t03C5278D44ADD98C3A506D8EA5445309FDF1F5B8* L_3 = __this->___receiver;
@@ -3087,25 +2935,24 @@ IL_0020_1:
 			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = V_1;
 			NullCheck(L_6);
 			String_t* L_8;
-			L_8 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(34, L_6, L_7);
+			L_8 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(35, L_6, L_7);
 			NullCheck(L_5);
 			ConcurrentQueue_1_Enqueue_mCFA14FE2B9D147552CD2F7F340F53A0284BB92B8(L_5, L_8, ConcurrentQueue_1_Enqueue_mCFA14FE2B9D147552CD2F7F340F53A0284BB92B8_RuntimeMethod_var);
 		}
 
-IL_0047_1:
+IL_0042_1:
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:69>
 			bool L_9 = __this->___running;
 			il2cpp_codegen_memory_barrier();
-			V_2 = L_9;
-			bool L_10 = V_2;
-			if (L_10)
+			if (L_9)
 			{
-				goto IL_0020_1;
+				goto IL_001e_1;
 			}
 		}
 		{
-			goto IL_007f;
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:74>
+			goto IL_0070;
 		}
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -3113,53 +2960,52 @@ IL_0047_1:
 		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
 		{
 			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_0056;
+			goto CATCH_004e;
 		}
 		throw e;
 	}
 
-CATCH_0056:
+CATCH_004e:
 	{
 		{
-			Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			Exception_t* L_10 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:75>
-			V_3 = L_11;
+			V_2 = L_10;
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:75>
-			bool L_12 = __this->___running;
+			bool L_11 = __this->___running;
 			il2cpp_codegen_memory_barrier();
-			V_4 = L_12;
-			bool L_13 = V_4;
-			if (!L_13)
+			if (!L_11)
 			{
-				goto IL_007c;
+				goto IL_006e;
 			}
 		}
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:75>
-			Exception_t* L_14 = V_3;
-			NullCheck(L_14);
-			String_t* L_15;
-			L_15 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_14);
-			String_t* L_16;
-			L_16 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralEE1F68BD8C1D064F560E7C4624916B2EBE312022)), L_15, NULL);
+			Exception_t* L_12 = V_2;
+			NullCheck(L_12);
+			String_t* L_13;
+			L_13 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_12);
+			String_t* L_14;
+			L_14 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralEE1F68BD8C1D064F560E7C4624916B2EBE312022)), L_13, NULL);
 			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
-			Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_16, NULL);
+			Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_14, NULL);
 		}
 
-IL_007c:
+IL_006e:
 		{
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:75>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_007f;
+			goto IL_0070;
 		}
 	}
 
-IL_007f:
+IL_0070:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:76>
 		return;
 	}
 }
-// Method Definition Index: 109267
+// Method Definition Index: 131225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_BroadcastLoop_m812B64A70323E773DBA933843B9587F5A16BDAB5 (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3173,12 +3019,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_BroadcastLoop_m812
 	}
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
 	IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB* V_1 = NULL;
-	bool V_2 = false;
-	Exception_t* V_3 = NULL;
-	bool V_4 = false;
+	Exception_t* V_2 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	{
-	}
 	try
 	{
 		{
@@ -3199,7 +3041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_BroadcastLoop_m812
 			L_4 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralE16AE91AE9872676A8136179F6C78A80DCD62F37, L_3, NULL);
 			NullCheck(L_2);
 			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
-			L_5 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(17, L_2, L_4);
+			L_5 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(18, L_2, L_4);
 			V_0 = L_5;
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:85>
 			il2cpp_codegen_runtime_class_init_inline(IPAddress_t2F4486449B0D73FF2D3B36A9FE5E9C3F63116484_il2cpp_TypeInfo_var);
@@ -3207,10 +3049,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_BroadcastLoop_m812
 			IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB* L_7 = (IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB*)il2cpp_codegen_object_new(IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB_il2cpp_TypeInfo_var);
 			IPEndPoint__ctor_m902C98F9E3F36B20B3C2E030AA91B62E2BC7A85A(L_7, L_6, ((int32_t)7879), NULL);
 			V_1 = L_7;
-			goto IL_0065_1;
+			goto IL_005f_1;
 		}
 
-IL_0047_1:
+IL_0044_1:
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:88>
 			UdpClient_t03C5278D44ADD98C3A506D8EA5445309FDF1F5B8* L_8 = __this->___broadcaster;
@@ -3225,20 +3067,19 @@ IL_0047_1:
 			Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549(((int32_t)2000), NULL);
 		}
 
-IL_0065_1:
+IL_005f_1:
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:86>
 			bool L_13 = __this->___running;
 			il2cpp_codegen_memory_barrier();
-			V_2 = L_13;
-			bool L_14 = V_2;
-			if (L_14)
+			if (L_13)
 			{
-				goto IL_0047_1;
+				goto IL_0044_1;
 			}
 		}
 		{
-			goto IL_009d;
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:91>
+			goto IL_008d;
 		}
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -3246,53 +3087,52 @@ IL_0065_1:
 		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
 		{
 			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_0074;
+			goto CATCH_006b;
 		}
 		throw e;
 	}
 
-CATCH_0074:
+CATCH_006b:
 	{
 		{
-			Exception_t* L_15 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			Exception_t* L_14 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:92>
-			V_3 = L_15;
+			V_2 = L_14;
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:92>
-			bool L_16 = __this->___running;
+			bool L_15 = __this->___running;
 			il2cpp_codegen_memory_barrier();
-			V_4 = L_16;
-			bool L_17 = V_4;
-			if (!L_17)
+			if (!L_15)
 			{
-				goto IL_009a;
+				goto IL_008b;
 			}
 		}
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:92>
-			Exception_t* L_18 = V_3;
-			NullCheck(L_18);
-			String_t* L_19;
-			L_19 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_18);
-			String_t* L_20;
-			L_20 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral9276CDDD31F62B72833CF966128D33E727B1F67D)), L_19, NULL);
+			Exception_t* L_16 = V_2;
+			NullCheck(L_16);
+			String_t* L_17;
+			L_17 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_16);
+			String_t* L_18;
+			L_18 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral9276CDDD31F62B72833CF966128D33E727B1F67D)), L_17, NULL);
 			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
-			Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_20, NULL);
+			Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_18, NULL);
 		}
 
-IL_009a:
+IL_008b:
 		{
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:92>
 			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_009d;
+			goto IL_008d;
 		}
 	}
 
-IL_009d:
+IL_008d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:93>
 		return;
 	}
 }
-// Method Definition Index: 109268
+// Method Definition Index: 131226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_PlayPattern_m32AC8A114671BC6756349ABD18573F51071B0A85 (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, String_t* ___0_json, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3303,8 +3143,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_PlayPattern_m32AC8
 		s_Il2CppMethodInitialized = true;
 	}
 	HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* V_0 = NULL;
-	bool V_1 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:99>
 		String_t* L_0 = ___0_json;
@@ -3315,7 +3153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_PlayPattern_m32AC8
 		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_2 = V_0;
 		if (!L_2)
 		{
-			goto IL_0018;
+			goto IL_0017;
 		}
 	}
 	{
@@ -3325,50 +3163,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_PlayPattern_m32AC8
 		L_4 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_3, NULL);
 		bool L_5;
 		L_5 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_4, NULL);
-		G_B3_0 = ((int32_t)(L_5));
-		goto IL_0019;
+		if (!L_5)
+		{
+			goto IL_0018;
+		}
+	}
+
+IL_0017:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:100>
+		return;
 	}
 
 IL_0018:
 	{
-		G_B3_0 = 1;
-	}
-
-IL_0019:
-	{
-		V_1 = (bool)G_B3_0;
-		bool L_6 = V_1;
-		if (!L_6)
-		{
-			goto IL_001f;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:100>
-		goto IL_0032;
-	}
-
-IL_001f:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:102>
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_7 = V_0;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_6 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Haptic_t8F9FA317E0D2466EEDFE72A7FF7B240F759F2A87_il2cpp_TypeInfo_var);
-		Haptic_RegisterPattern_mE7D85053ACB27B8D101C5A300CCBBC80A8094117(L_7, NULL);
+		Haptic_RegisterPattern_mE7D85053ACB27B8D101C5A300CCBBC80A8094117(L_6, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:103>
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_8 = V_0;
-		NullCheck(L_8);
-		String_t* L_9;
-		L_9 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_8, NULL);
-		Haptic_Play_mA03F9649520F7396E4627DA8EA3C73E374A81B82(L_9, NULL);
-	}
-
-IL_0032:
-	{
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_7 = V_0;
+		NullCheck(L_7);
+		String_t* L_8;
+		L_8 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_7, NULL);
+		Haptic_Play_mA03F9649520F7396E4627DA8EA3C73E374A81B82(L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:104>
 		return;
 	}
 }
-// Method Definition Index: 109269
+// Method Definition Index: 131227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_OnGUI_m358D4634A4E2F2A3F5623F28C0CC3095202A12C3 (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3425,7 +3248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver_OnGUI_m358D4634A4E
 		return;
 	}
 }
-// Method Definition Index: 109270
+// Method Definition Index: 131228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HapticNetworkReceiver_GetLocalIP_m44D52D2F90C0F84C46A4F401B652D36E681D8CE5 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3440,8 +3263,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HapticNetworkReceiver_GetLocalIP_m4
 	Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* V_0 = NULL;
 	String_t* V_1 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	{
-	}
 	try
 	{
 		{
@@ -3454,13 +3275,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HapticNetworkReceiver_GetLocalIP_m4
 			auto __finallyBlock = il2cpp::utils::Finally([&]
 			{
 
-FINALLY_0036_1:
+FINALLY_0032_1:
 				{
 					{
 						Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_1 = V_0;
 						if (!L_1)
 						{
-							goto IL_0040_1;
+							goto IL_003b_1;
 						}
 					}
 					{
@@ -3469,7 +3290,7 @@ FINALLY_0036_1:
 						InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
 					}
 
-IL_0040_1:
+IL_003b_1:
 					{
 						return;
 					}
@@ -3493,7 +3314,7 @@ IL_0040_1:
 				String_t* L_7;
 				L_7 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_6);
 				V_1 = L_7;
-				goto IL_004b;
+				goto IL_0045;
 			}
 			catch(Il2CppExceptionWrapper& e)
 			{
@@ -3506,29 +3327,29 @@ IL_0040_1:
 		if(il2cpp_codegen_class_is_assignable_from (il2cpp_defaults.object_class, il2cpp_codegen_object_class(e.ex)))
 		{
 			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_0041;
+			goto CATCH_003c;
 		}
 		throw e;
 	}
 
-CATCH_0041:
+CATCH_003c:
 	{
 		RuntimeObject* L_8 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:129>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:129>
 		V_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral88CF80A1774463880D925329A29099F33B85F099));
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_004b;
+		goto IL_0045;
 	}
 
-IL_004b:
+IL_0045:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticNetworkReceiver.cs:130>
 		String_t* L_9 = V_1;
 		return L_9;
 	}
 }
-// Method Definition Index: 109271
+// Method Definition Index: 131229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver__ctor_m27AB1AAA24A6E9DF45FCC33C6DDEAE772F10747A (HapticNetworkReceiver_t6D76E90D4C725277B9E1D342C9920D999B395597* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3560,7 +3381,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticNetworkReceiver__ctor_m27AB1AAA24A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109272
+// Method Definition Index: 131230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC (HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3569,7 +3390,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HapticPattern_get_ID_m2547ACA67CAA2
 		return L_0;
 	}
 }
-// Method Definition Index: 109273
+// Method Definition Index: 131231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* HapticPattern_get_Pattern_mFE7A9CDD6BB62FFE5F388284D5615932BF989D1C (HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3578,7 +3399,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HapticEventU5BU5D_tCE78E62309660217CE20FF00FB
 		return L_0;
 	}
 }
-// Method Definition Index: 109274
+// Method Definition Index: 131232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticPattern__ctor_m68D1651CDCB541AD1C3CFDF275755E832C8E77AD (HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* __this, String_t* ___0_id, HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* ___1_pattern, const RuntimeMethod* method) 
 {
 	{
@@ -3604,7 +3425,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticPattern__ctor_m68D1651CDCB541AD1C3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109275
+// Method Definition Index: 131233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSave_OnBeforeSave_m66449249443F2073BDA6FC359DD2A8826B1B9DDE (HapticSave_tB67A0793850CE8BEEF902825021A9ABF54A4C99B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3612,7 +3433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSave_OnBeforeSave_m66449249443F207
 		return;
 	}
 }
-// Method Definition Index: 109276
+// Method Definition Index: 131234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSave__ctor_m22C9A756F9F929899BDF771FE2AA4B76099BCC0C (HapticSave_tB67A0793850CE8BEEF902825021A9ABF54A4C99B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3630,7 +3451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticSave__ctor_m22C9A756F9F929899BDF77
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109277
+// Method Definition Index: 131235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_Awake_m19AD144BE851D072FB8A03DE4AD5C3D39C5E36ED (HapticTestReceiver_t82CED732A95148C38C46D02B29CD87E367BD0D96* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3650,7 +3471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_Awake_m19AD144BE851D0
 		return;
 	}
 }
-// Method Definition Index: 109278
+// Method Definition Index: 131236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_OnEnable_m7F99C66081231BF016F18F0DF6C69C57D5FE5402 (HapticTestReceiver_t82CED732A95148C38C46D02B29CD87E367BD0D96* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3675,7 +3496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_OnEnable_m7F99C660812
 		return;
 	}
 }
-// Method Definition Index: 109279
+// Method Definition Index: 131237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_OnDisable_m153651EB356272C8783C8E5733DA23FC496A3E31 (HapticTestReceiver_t82CED732A95148C38C46D02B29CD87E367BD0D96* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3700,7 +3521,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_OnDisable_m153651EB35
 		return;
 	}
 }
-// Method Definition Index: 109280
+// Method Definition Index: 131238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_OnPlayPattern_m34859F1EA62BD85D5759727BB691F434AFF62DD5 (HapticTestReceiver_t82CED732A95148C38C46D02B29CD87E367BD0D96* __this, MessageEventArgs_t34F726E6463615C0A460FB5CBCCB92F84D83D4F9* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3709,10 +3530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_OnPlayPattern_m34859F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JsonUtility_FromJson_TisHapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE_mE2B77A7D5EDFE2205B1A808CE3FAFAA7D10DCC2C_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	String_t* V_0 = NULL;
-	HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* V_1 = NULL;
-	bool V_2 = false;
-	int32_t G_B3_0 = 0;
+	HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticTestReceiver.cs:38>
 		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_0;
@@ -3722,74 +3540,57 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver_OnPlayPattern_m34859F
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = L_1->___data;
 		NullCheck(L_0);
 		String_t* L_3;
-		L_3 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(34, L_0, L_2);
-		V_0 = L_3;
+		L_3 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(35, L_0, L_2);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticTestReceiver.cs:39>
-		String_t* L_4 = V_0;
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_5;
-		L_5 = JsonUtility_FromJson_TisHapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE_mE2B77A7D5EDFE2205B1A808CE3FAFAA7D10DCC2C(L_4, JsonUtility_FromJson_TisHapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE_mE2B77A7D5EDFE2205B1A808CE3FAFAA7D10DCC2C_RuntimeMethod_var);
-		V_1 = L_5;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_4;
+		L_4 = JsonUtility_FromJson_TisHapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE_mE2B77A7D5EDFE2205B1A808CE3FAFAA7D10DCC2C(L_3, JsonUtility_FromJson_TisHapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE_mE2B77A7D5EDFE2205B1A808CE3FAFAA7D10DCC2C_RuntimeMethod_var);
+		V_0 = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticTestReceiver.cs:40>
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_6 = V_1;
-		if (!L_6)
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_5 = V_0;
+		if (!L_5)
 		{
-			goto IL_0029;
+			goto IL_0026;
 		}
 	}
 	{
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_7 = V_1;
-		NullCheck(L_7);
-		String_t* L_8;
-		L_8 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_7, NULL);
-		bool L_9;
-		L_9 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_8, NULL);
-		G_B3_0 = ((int32_t)(L_9));
-		goto IL_002a;
-	}
-
-IL_0029:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_002a:
-	{
-		V_2 = (bool)G_B3_0;
-		bool L_10 = V_2;
-		if (!L_10)
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_6 = V_0;
+		NullCheck(L_6);
+		String_t* L_7;
+		L_7 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_6, NULL);
+		bool L_8;
+		L_8 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_7, NULL);
+		if (!L_8)
 		{
-			goto IL_0030;
+			goto IL_0027;
 		}
 	}
+
+IL_0026:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticTestReceiver.cs:40>
-		goto IL_004f;
+		return;
 	}
 
-IL_0030:
+IL_0027:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticTestReceiver.cs:42>
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_11 = __this->___hapticWrapper;
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_12 = V_1;
-		NullCheck(L_11);
-		VirtualActionInvoker1< HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* >::Invoke(7, L_11, L_12);
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_9 = __this->___hapticWrapper;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_10 = V_0;
+		NullCheck(L_9);
+		VirtualActionInvoker1< HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* >::Invoke(7, L_9, L_10);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticTestReceiver.cs:43>
-		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_13 = __this->___hapticWrapper;
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_14 = V_1;
-		NullCheck(L_14);
-		String_t* L_15;
-		L_15 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_14, NULL);
-		NullCheck(L_13);
-		VirtualActionInvoker1< String_t* >::Invoke(6, L_13, L_15);
-	}
-
-IL_004f:
-	{
+		BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* L_11 = __this->___hapticWrapper;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_12 = V_0;
+		NullCheck(L_12);
+		String_t* L_13;
+		L_13 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_12, NULL);
+		NullCheck(L_11);
+		VirtualActionInvoker1< String_t* >::Invoke(6, L_11, L_13);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/HapticTestReceiver.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 109281
+// Method Definition Index: 131239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver__ctor_mA673479FAD2E7FC9A9C930FEA1DDD2CF0B61597E (HapticTestReceiver_t82CED732A95148C38C46D02B29CD87E367BD0D96* __this, const RuntimeMethod* method) 
 {
 	{
@@ -3797,7 +3598,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver__ctor_mA673479FAD2E7F
 		return;
 	}
 }
-// Method Definition Index: 109282
+// Method Definition Index: 131240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver__cctor_mA0838945422FC903EB7C03A45A0FF87701C072CE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3824,7 +3625,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HapticTestReceiver__cctor_mA0838945422FC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109283
+// Method Definition Index: 131241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Init_mB21762347A33C62DD566BB2296740C47446868BD (AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3865,7 +3666,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Init_mB21762347A33C
 		return;
 	}
 }
-// Method Definition Index: 109284
+// Method Definition Index: 131242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Play_m27A15A41C5C2ED3810D4A847125395D0635A3E96 (AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* __this, float ___0_duration, float ___1_intensity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3878,7 +3679,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Play_m27A15A41C5C2E
 		s_Il2CppMethodInitialized = true;
 	}
 	U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53* V_0 = NULL;
-	bool V_1 = false;
 	{
 		U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53* L_0 = (U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass4_0__ctor_m86A1C7DE037F8B14DB0D3E3432E70F41B61EFE03(L_0, NULL);
@@ -3897,19 +3697,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Play_m27A15A41C5C2E
 		L_4->___intensity = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:38>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_6 = __this->___vibrationService;
-		V_1 = (bool)((((RuntimeObject*)(AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)L_6) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_7 = V_1;
-		if (!L_7)
+		if (L_6)
 		{
-			goto IL_002b;
+			goto IL_0024;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:38>
-		goto IL_0043;
+		return;
 	}
 
-IL_002b:
+IL_0024:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:41>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:42>
@@ -3927,19 +3725,15 @@ IL_002b:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:54>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:55>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:56>
-		U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53* L_8 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_9 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_9, L_8, (intptr_t)((void*)U3CU3Ec__DisplayClass4_0_U3CPlayU3Eb__0_m0E72AC1D891905209177716D95F8DAD2C8174DED_RuntimeMethod_var), NULL);
-		BaseHapticWrapper_Try_m54189A9B6B3515505D0B104815390EE8E6E2688E(__this, L_9, _stringLiteralF3A873405B93E0F91DED4A54DD0216AA2ABAC09B, NULL);
-	}
-
-IL_0043:
-	{
+		U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53* L_7 = V_0;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_8, L_7, (intptr_t)((void*)U3CU3Ec__DisplayClass4_0_U3CPlayU3Eb__0_m0E72AC1D891905209177716D95F8DAD2C8174DED_RuntimeMethod_var), NULL);
+		BaseHapticWrapper_Try_m54189A9B6B3515505D0B104815390EE8E6E2688E(__this, L_8, _stringLiteralF3A873405B93E0F91DED4A54DD0216AA2ABAC09B, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 109285
+// Method Definition Index: 131243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Play_m5B0F765E3580D7A2352A1E7ECBE217BC945D3D1E (AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* __this, String_t* ___0_patternID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3953,8 +3747,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Play_m5B0F765E3580D
 		s_Il2CppMethodInitialized = true;
 	}
 	U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2* V_0 = NULL;
-	bool V_1 = false;
-	bool V_2 = false;
 	{
 		U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2* L_0 = (U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass5_0__ctor_mD343C1F0D010F329204BEB9908AFDEE77B77F109(L_0, NULL);
@@ -3979,35 +3771,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_Play_m5B0F765E3580D
 		NullCheck(L_5);
 		bool L_8;
 		L_8 = Dictionary_2_ContainsKey_m38D7D27B521C5BA98FE44DA03BC48038247FADF5(L_5, L_7, Dictionary_2_ContainsKey_m38D7D27B521C5BA98FE44DA03BC48038247FADF5_RuntimeMethod_var);
-		V_1 = (bool)((((int32_t)L_8) == ((int32_t)0))? 1 : 0);
-		bool L_9 = V_1;
-		if (!L_9)
+		if (L_8)
 		{
-			goto IL_0034;
+			goto IL_002d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:64>
-		goto IL_0061;
+		return;
 	}
 
-IL_0034:
+IL_002d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:66>
-		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_10 = __this->___vibrationService;
-		V_2 = (bool)((((RuntimeObject*)(AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)L_10) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_11 = V_2;
-		if (!L_11)
+		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_9 = __this->___vibrationService;
+		if (L_9)
 		{
-			goto IL_0043;
+			goto IL_0036;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:66>
-		goto IL_0061;
+		return;
 	}
 
-IL_0043:
+IL_0036:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:69>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:70>
@@ -4027,22 +3815,18 @@ IL_0043:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:84>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:85>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:86>
-		U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2* L_12 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_13 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_13, L_12, (intptr_t)((void*)U3CU3Ec__DisplayClass5_0_U3CPlayU3Eb__0_mE899320283067FC98F07BF1B0191DB209C814111_RuntimeMethod_var), NULL);
-		String_t* L_14 = ___0_patternID;
-		String_t* L_15;
-		L_15 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral539BF70A0C220F8B37B7E6E1365B33D2F988BBC6, L_14, NULL);
-		BaseHapticWrapper_Try_m54189A9B6B3515505D0B104815390EE8E6E2688E(__this, L_13, L_15, NULL);
-	}
-
-IL_0061:
-	{
+		U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2* L_10 = V_0;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_11 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_11, L_10, (intptr_t)((void*)U3CU3Ec__DisplayClass5_0_U3CPlayU3Eb__0_mE899320283067FC98F07BF1B0191DB209C814111_RuntimeMethod_var), NULL);
+		String_t* L_12 = ___0_patternID;
+		String_t* L_13;
+		L_13 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral539BF70A0C220F8B37B7E6E1365B33D2F988BBC6, L_12, NULL);
+		BaseHapticWrapper_Try_m54189A9B6B3515505D0B104815390EE8E6E2688E(__this, L_11, L_13, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:88>
 		return;
 	}
 }
-// Method Definition Index: 109286
+// Method Definition Index: 131244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_RegisterPattern_m1DBE4B44C1AF5204DBDC498228B030E31E3271D9 (AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* __this, HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_pattern, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4054,7 +3838,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_RegisterPattern_m1D
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:92>
 		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_0 = ___0_pattern;
@@ -4071,37 +3854,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_RegisterPattern_m1D
 		NullCheck(L_3);
 		bool L_5;
 		L_5 = Dictionary_2_ContainsKey_m38D7D27B521C5BA98FE44DA03BC48038247FADF5(L_3, L_4, Dictionary_2_ContainsKey_m38D7D27B521C5BA98FE44DA03BC48038247FADF5_RuntimeMethod_var);
-		V_1 = L_5;
-		bool L_6 = V_1;
-		if (!L_6)
+		if (!L_5)
 		{
-			goto IL_001f;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:94>
-		goto IL_0032;
+		return;
 	}
 
-IL_001f:
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:96>
-		Dictionary_2_tAA3B70D1343F4FB6D004BB173E51063910BE5EB0* L_7 = __this->___registeredPatterns;
-		int32_t L_8 = V_0;
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_9 = ___0_pattern;
-		AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_10 = (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2*)il2cpp_codegen_object_new(AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2_il2cpp_TypeInfo_var);
-		AndroidHapticPattern__ctor_mBF1BE6E5AB6D2DE53A5E88607D3602D03C475162(L_10, L_9, NULL);
-		NullCheck(L_7);
-		Dictionary_2_Add_m3EE4C8C1C9E10F3A3BD8C7974C6CA3EC6CF54A70(L_7, L_8, L_10, Dictionary_2_Add_m3EE4C8C1C9E10F3A3BD8C7974C6CA3EC6CF54A70_RuntimeMethod_var);
-	}
-
-IL_0032:
-	{
+		Dictionary_2_tAA3B70D1343F4FB6D004BB173E51063910BE5EB0* L_6 = __this->___registeredPatterns;
+		int32_t L_7 = V_0;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_8 = ___0_pattern;
+		AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_9 = (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2*)il2cpp_codegen_object_new(AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2_il2cpp_TypeInfo_var);
+		AndroidHapticPattern__ctor_mBF1BE6E5AB6D2DE53A5E88607D3602D03C475162(L_9, L_8, NULL);
+		NullCheck(L_6);
+		Dictionary_2_Add_m3EE4C8C1C9E10F3A3BD8C7974C6CA3EC6CF54A70(L_6, L_7, L_9, Dictionary_2_Add_m3EE4C8C1C9E10F3A3BD8C7974C6CA3EC6CF54A70_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:97>
 		return;
 	}
 }
-// Method Definition Index: 109287
+// Method Definition Index: 131245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper__ctor_mE835005D0F73FF6FC9E39FB9A4FC806B0F5A2C26 (AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4109,7 +3886,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper__ctor_mE835005D0F73
 		return;
 	}
 }
-// Method Definition Index: 109288
+// Method Definition Index: 131246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_U3CInitU3Eb__3_0_mF27E638612A1ABE3834E1B9BB7BC5066C4CD4497 (AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4142,13 +3919,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticWrapper_U3CInitU3Eb__3_0_mF
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_003b:
+FINALLY_0038:
 			{
 				{
 					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_1 = V_0;
 					if (!L_1)
 					{
-						goto IL_0045;
+						goto IL_0041;
 					}
 				}
 				{
@@ -4157,7 +3934,7 @@ FINALLY_003b:
 					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
 				}
 
-IL_0045:
+IL_0041:
 				{
 					return;
 				}
@@ -4183,7 +3960,8 @@ IL_0045:
 			L_8 = AndroidJavaObject_Call_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m020246E0988293B6126B690BD6CE4D894276AA3D(L_5, _stringLiteral9A053A49693D46963A63E83B4F75CF40EED8D8FD, L_7, AndroidJavaObject_Call_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m020246E0988293B6126B690BD6CE4D894276AA3D_RuntimeMethod_var);
 			__this->___vibrationService = L_8;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___vibrationService), (void*)L_8);
-			goto IL_0046;
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:25>
+			goto IL_0042;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -4191,7 +3969,7 @@ IL_0045:
 		}
 	}
 
-IL_0046:
+IL_0042:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:28>
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_9 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
@@ -4202,13 +3980,13 @@ IL_0046:
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_0066:
+FINALLY_0060:
 			{
 				{
 					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_10 = V_2;
 					if (!L_10)
 					{
-						goto IL_0070;
+						goto IL_0069;
 					}
 				}
 				{
@@ -4217,7 +3995,7 @@ FINALLY_0066:
 					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_11);
 				}
 
-IL_0070:
+IL_0069:
 				{
 					return;
 				}
@@ -4231,7 +4009,8 @@ IL_0070:
 			int32_t L_13;
 			L_13 = AndroidJavaObject_GetStatic_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m740F3401DEA4A75BADD753EFF71D2328B4147BFC(L_12, _stringLiteral09DF0F4EA30887D5D6E2833D4C620AAAB11E1C34, AndroidJavaObject_GetStatic_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m740F3401DEA4A75BADD753EFF71D2328B4147BFC_RuntimeMethod_var);
 			__this->___sdkVersion = L_13;
-			goto IL_0071;
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:31>
+			goto IL_006a;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -4239,7 +4018,7 @@ IL_0070:
 		}
 	}
 
-IL_0071:
+IL_006a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:32>
 		return;
@@ -4253,7 +4032,7 @@ IL_0071:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109289
+// Method Definition Index: 131247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* AndroidHapticPattern_get_Pattern_mBEDD1A48342F2EFEBDFD96010DF3682DE9D568C8 (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4262,7 +4041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97
 		return L_0;
 	}
 }
-// Method Definition Index: 109290
+// Method Definition Index: 131248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Pattern_m88725148F4D6A635A0F7178A48812F51BFD82384 (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4273,7 +4052,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Pattern_m887251
 		return;
 	}
 }
-// Method Definition Index: 109291
+// Method Definition Index: 131249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* AndroidHapticPattern_get_Amplitudes_mF01215C7D8EE9365FF84AE09F3190DC80C85875A (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4282,7 +4061,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 		return L_0;
 	}
 }
-// Method Definition Index: 109292
+// Method Definition Index: 131250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Amplitudes_mD9E22369E4D9F560326E0E0417BE95B6EC1836E9 (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -4293,7 +4072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Amplitudes_mD9E
 		return;
 	}
 }
-// Method Definition Index: 109293
+// Method Definition Index: 131251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern__ctor_mBF1BE6E5AB6D2DE53A5E88607D3602D03C475162 (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_hapticPattern, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4321,10 +4100,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern__ctor_mBF1BE6E5AB6D
 	int32_t V_4 = 0;
 	HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* V_5 = NULL;
 	float V_6 = 0.0f;
-	bool V_7 = false;
-	bool V_8 = false;
-	bool V_9 = false;
-	bool V_10 = false;
 	Comparison_1_t73DDDD4E3855A2F9E129664D3497B226882EC49C* G_B2_0 = NULL;
 	HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* G_B2_1 = NULL;
 	Comparison_1_t73DDDD4E3855A2F9E129664D3497B226882EC49C* G_B1_0 = NULL;
@@ -4350,7 +4125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern__ctor_mBF1BE6E5AB6D
 		{
 			G_B2_0 = L_5;
 			G_B2_1 = L_3;
-			goto IL_0039;
+			goto IL_0037;
 		}
 		G_B1_0 = L_5;
 		G_B1_1 = L_3;
@@ -4367,7 +4142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidHapticPattern__ctor_mBF1BE6E5AB6D
 		G_B2_1 = G_B1_1;
 	}
 
-IL_0039:
+IL_0037:
 	{
 		Array_Sort_TisHapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47_m3C71A679C0FFA6F7015634C8F785A36FE3B04593(G_B2_1, G_B2_0, Array_Sort_TisHapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47_m3C71A679C0FFA6F7015634C8F785A36FE3B04593_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:110>
@@ -4382,10 +4157,10 @@ IL_0039:
 		V_3 = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:115>
 		V_4 = 0;
-		goto IL_0119;
+		goto IL_00f7;
 	}
 
-IL_0059:
+IL_0056:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:117>
 		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_11 = V_0;
@@ -4403,133 +4178,119 @@ IL_0059:
 		int32_t L_17 = V_4;
 		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_18 = V_0;
 		NullCheck(L_18);
-		V_7 = (bool)((((int32_t)L_17) < ((int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_18)->max_length)), 1))))? 1 : 0);
-		bool L_19 = V_7;
-		if (!L_19)
+		if ((((int32_t)L_17) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_18)->max_length)), 1)))))
 		{
-			goto IL_0094;
+			goto IL_008a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:122>
-		float L_20 = V_6;
-		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_21 = V_0;
-		int32_t L_22 = V_4;
-		NullCheck(L_21);
-		int32_t L_23 = ((int32_t)il2cpp_codegen_add(L_22, 1));
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_24 = (L_21)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
-		NullCheck(L_24);
-		float L_25 = L_24->___StartTime;
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_26 = V_5;
-		NullCheck(L_26);
-		float L_27 = L_26->___StartTime;
-		float L_28;
-		L_28 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_20, ((float)il2cpp_codegen_subtract(L_25, L_27)), NULL);
-		V_6 = L_28;
+		float L_19 = V_6;
+		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_20 = V_0;
+		int32_t L_21 = V_4;
+		NullCheck(L_20);
+		int32_t L_22 = ((int32_t)il2cpp_codegen_add(L_21, 1));
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
+		NullCheck(L_23);
+		float L_24 = L_23->___StartTime;
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_25 = V_5;
+		NullCheck(L_25);
+		float L_26 = L_25->___StartTime;
+		float L_27;
+		L_27 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_19, ((float)il2cpp_codegen_subtract(L_24, L_26)), NULL);
+		V_6 = L_27;
 	}
 
-IL_0094:
+IL_008a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:124>
-		float L_29 = V_6;
-		V_8 = (bool)((((int32_t)((!(((float)L_29) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_30 = V_8;
-		if (!L_30)
+		float L_28 = V_6;
+		if ((((float)L_28) <= ((float)(0.0f))))
 		{
-			goto IL_00a8;
+			goto IL_00f1;
 		}
 	}
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:124>
-		goto IL_0113;
-	}
-
-IL_00a8:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:127>
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_31 = V_5;
-		NullCheck(L_31);
-		float L_32 = L_31->___StartTime;
-		float L_33 = V_3;
-		V_9 = (bool)((((float)L_32) > ((float)L_33))? 1 : 0);
-		bool L_34 = V_9;
-		if (!L_34)
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_29 = V_5;
+		NullCheck(L_29);
+		float L_30 = L_29->___StartTime;
+		float L_31 = V_3;
+		if ((!(((float)L_30) > ((float)L_31))))
 		{
-			goto IL_00d9;
+			goto IL_00ba;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:129>
-		List_1_tF9D88C946600C782EE786A252258C0AA97BD019A* L_35 = V_1;
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_36 = V_5;
-		NullCheck(L_36);
-		float L_37 = L_36->___StartTime;
-		float L_38 = V_3;
-		NullCheck(L_35);
-		List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_inline(L_35, il2cpp_codegen_cast_double_to_int<int64_t>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_37, L_38)), (1000.0f)))), List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_RuntimeMethod_var);
+		List_1_tF9D88C946600C782EE786A252258C0AA97BD019A* L_32 = V_1;
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_33 = V_5;
+		NullCheck(L_33);
+		float L_34 = L_33->___StartTime;
+		float L_35 = V_3;
+		NullCheck(L_32);
+		List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_inline(L_32, il2cpp_codegen_cast_double_to_int<int64_t>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_34, L_35)), (1000.0f)))), List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:130>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_39 = V_2;
-		NullCheck(L_39);
-		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_39, 0, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_36 = V_2;
+		NullCheck(L_36);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_36, 0, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
 	}
 
-IL_00d9:
+IL_00ba:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:133>
-		List_1_tF9D88C946600C782EE786A252258C0AA97BD019A* L_40 = V_1;
-		float L_41 = V_6;
-		NullCheck(L_40);
-		List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_inline(L_40, il2cpp_codegen_cast_double_to_int<int64_t>(((float)il2cpp_codegen_multiply(L_41, (1000.0f)))), List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_RuntimeMethod_var);
+		List_1_tF9D88C946600C782EE786A252258C0AA97BD019A* L_37 = V_1;
+		float L_38 = V_6;
+		NullCheck(L_37);
+		List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_inline(L_37, il2cpp_codegen_cast_double_to_int<int64_t>(((float)il2cpp_codegen_multiply(L_38, (1000.0f)))), List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:134>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_42 = V_2;
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_39 = V_2;
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_40 = V_5;
+		NullCheck(L_40);
+		float L_41 = L_40->___Intensity;
+		float L_42;
+		L_42 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), (255.0f), L_41, NULL);
+		NullCheck(L_39);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_39, il2cpp_codegen_cast_double_to_int<int32_t>(L_42), List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:136>
 		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_43 = V_5;
 		NullCheck(L_43);
-		float L_44 = L_43->___Intensity;
-		float L_45;
-		L_45 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), (255.0f), L_44, NULL);
-		NullCheck(L_42);
-		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_42, il2cpp_codegen_cast_double_to_int<int32_t>(L_45), List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:136>
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_46 = V_5;
-		NullCheck(L_46);
-		float L_47 = L_46->___StartTime;
-		float L_48 = V_6;
-		V_3 = ((float)il2cpp_codegen_add(L_47, L_48));
+		float L_44 = L_43->___StartTime;
+		float L_45 = V_6;
+		V_3 = ((float)il2cpp_codegen_add(L_44, L_45));
 	}
 
-IL_0113:
+IL_00f1:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:115>
-		int32_t L_49 = V_4;
-		V_4 = ((int32_t)il2cpp_codegen_add(L_49, 1));
+		int32_t L_46 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_46, 1));
 	}
 
-IL_0119:
+IL_00f7:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:115>
-		int32_t L_50 = V_4;
-		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_51 = V_0;
-		NullCheck(L_51);
-		V_10 = (bool)((((int32_t)L_50) < ((int32_t)((int32_t)(((RuntimeArray*)L_51)->max_length))))? 1 : 0);
-		bool L_52 = V_10;
-		if (L_52)
+		int32_t L_47 = V_4;
+		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_48 = V_0;
+		NullCheck(L_48);
+		if ((((int32_t)L_47) < ((int32_t)((int32_t)(((RuntimeArray*)L_48)->max_length)))))
 		{
-			goto IL_0059;
+			goto IL_0056;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:139>
-		List_1_tF9D88C946600C782EE786A252258C0AA97BD019A* L_53 = V_1;
-		NullCheck(L_53);
-		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_54;
-		L_54 = List_1_ToArray_m8F215FE5D98A9A41546F2FD6AB5A741A5B6F1D92(L_53, List_1_ToArray_m8F215FE5D98A9A41546F2FD6AB5A741A5B6F1D92_RuntimeMethod_var);
-		AndroidHapticPattern_set_Pattern_m88725148F4D6A635A0F7178A48812F51BFD82384_inline(__this, L_54, NULL);
+		List_1_tF9D88C946600C782EE786A252258C0AA97BD019A* L_49 = V_1;
+		NullCheck(L_49);
+		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_50;
+		L_50 = List_1_ToArray_m8F215FE5D98A9A41546F2FD6AB5A741A5B6F1D92(L_49, List_1_ToArray_m8F215FE5D98A9A41546F2FD6AB5A741A5B6F1D92_RuntimeMethod_var);
+		AndroidHapticPattern_set_Pattern_m88725148F4D6A635A0F7178A48812F51BFD82384_inline(__this, L_50, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:140>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_55 = V_2;
-		NullCheck(L_55);
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_56;
-		L_56 = List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA(L_55, List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA_RuntimeMethod_var);
-		AndroidHapticPattern_set_Amplitudes_mD9E22369E4D9F560326E0E0417BE95B6EC1836E9_inline(__this, L_56, NULL);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_51 = V_2;
+		NullCheck(L_51);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_52;
+		L_52 = List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA(L_51, List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA_RuntimeMethod_var);
+		AndroidHapticPattern_set_Amplitudes_mD9E22369E4D9F560326E0E0417BE95B6EC1836E9_inline(__this, L_52, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:141>
 		return;
 	}
@@ -4542,7 +4303,7 @@ IL_0119:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109294
+// Method Definition Index: 131252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m1D724F54E4669B72A1B67DFAFFD4111EC8FAA8D9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4559,7 +4320,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m1D724F54E4669B72A1B67DFA
 		return;
 	}
 }
-// Method Definition Index: 109295
+// Method Definition Index: 131253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m51A0CA80063B363B33391FAF3C40A3F8C009209A (U3CU3Ec_tA1253B98CA857EADD82EAD7A36C92A84AF88ED2B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4567,7 +4328,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m51A0CA80063B363B33391FAF3
 		return;
 	}
 }
-// Method Definition Index: 109296
+// Method Definition Index: 131254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3C_ctorU3Eb__8_0_mAC9939DDC09285B59CC3F42A7FEA1B296856FA54 (U3CU3Ec_tA1253B98CA857EADD82EAD7A36C92A84AF88ED2B* __this, HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* ___0_a, HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -4591,7 +4352,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t U3CU3Ec_U3C_ctorU3Eb__8_0_mAC9939DDC0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109297
+// Method Definition Index: 131255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass4_0__ctor_m86A1C7DE037F8B14DB0D3E3432E70F41B61EFE03 (U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4599,7 +4360,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass4_0__ctor_m86A1C7DE
 		return;
 	}
 }
-// Method Definition Index: 109298
+// Method Definition Index: 131256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass4_0_U3CPlayU3Eb__0_m0E72AC1D891905209177716D95F8DAD2C8174DED (U3CU3Ec__DisplayClass4_0_t3DAC34F38B4A0D05371364FC0FFB2387A0577F53* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4614,47 +4375,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass4_0_U3CPlayU3Eb__0_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8B983133C476E84E06D0813B8B52F2D1FAD2C022);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_1 = NULL;
-	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_2 = NULL;
+	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_0 = NULL;
+	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:43>
 		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_0 = __this->___U3CU3E4__this;
 		NullCheck(L_0);
 		int32_t L_1 = L_0->___sdkVersion;
-		V_0 = (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)((int32_t)26)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_2 = V_0;
-		if (!L_2)
+		if ((((int32_t)L_1) < ((int32_t)((int32_t)26))))
 		{
-			goto IL_009d;
+			goto IL_008a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:45>
-		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_3 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
-		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_3, _stringLiteral3D079C3282CD7D084E678D9C90C09135FD4E8F75, NULL);
-		V_1 = L_3;
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_2 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_2, _stringLiteral3D079C3282CD7D084E678D9C90C09135FD4E8F75, NULL);
+		V_0 = L_2;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_008f:
+FINALLY_0080:
 			{
 				{
-					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_4 = V_1;
-					if (!L_4)
+					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_3 = V_0;
+					if (!L_3)
 					{
-						goto IL_0099;
+						goto IL_0089;
 					}
 				}
 				{
-					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_5 = V_1;
-					NullCheck(L_5);
-					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_4 = V_0;
+					NullCheck(L_4);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_4);
 				}
 
-IL_0099:
+IL_0089:
 				{
 					return;
 				}
@@ -4663,41 +4421,42 @@ IL_0099:
 		try
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:47>
-			AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_6 = V_1;
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_7 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8 = L_7;
-			float L_9 = __this->___duration;
-			int64_t L_10 = il2cpp_codegen_cast_double_to_int<int64_t>(((float)il2cpp_codegen_multiply(L_9, (1000.0f))));
-			RuntimeObject* L_11 = Box(il2cpp_defaults.int64_class, &L_10);
-			NullCheck(L_8);
-			ArrayElementTypeCheck (L_8, L_11);
-			(L_8)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_11);
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_8;
-			float L_13 = __this->___intensity;
-			float L_14;
-			L_14 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), (255.0f), L_13, NULL);
-			int32_t L_15 = il2cpp_codegen_cast_double_to_int<int32_t>(L_14);
-			RuntimeObject* L_16 = Box(il2cpp_defaults.int32_class, &L_15);
-			NullCheck(L_12);
-			ArrayElementTypeCheck (L_12, L_16);
-			(L_12)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_16);
-			NullCheck(L_6);
-			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_17;
-			L_17 = AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63(L_6, _stringLiteral8B983133C476E84E06D0813B8B52F2D1FAD2C022, L_12, AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63_RuntimeMethod_var);
-			V_2 = L_17;
+			AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_5 = V_0;
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_7 = L_6;
+			float L_8 = __this->___duration;
+			int64_t L_9 = il2cpp_codegen_cast_double_to_int<int64_t>(((float)il2cpp_codegen_multiply(L_8, (1000.0f))));
+			RuntimeObject* L_10 = Box(il2cpp_defaults.int64_class, &L_9);
+			NullCheck(L_7);
+			ArrayElementTypeCheck (L_7, L_10);
+			(L_7)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_10);
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = L_7;
+			float L_12 = __this->___intensity;
+			float L_13;
+			L_13 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((1.0f), (255.0f), L_12, NULL);
+			int32_t L_14 = il2cpp_codegen_cast_double_to_int<int32_t>(L_13);
+			RuntimeObject* L_15 = Box(il2cpp_defaults.int32_class, &L_14);
+			NullCheck(L_11);
+			ArrayElementTypeCheck (L_11, L_15);
+			(L_11)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_15);
+			NullCheck(L_5);
+			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_16;
+			L_16 = AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63(L_5, _stringLiteral8B983133C476E84E06D0813B8B52F2D1FAD2C022, L_11, AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63_RuntimeMethod_var);
+			V_1 = L_16;
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:49>
-			AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_18 = __this->___U3CU3E4__this;
+			AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_17 = __this->___U3CU3E4__this;
+			NullCheck(L_17);
+			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_18 = L_17->___vibrationService;
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = L_19;
+			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_21 = V_1;
+			NullCheck(L_20);
+			ArrayElementTypeCheck (L_20, L_21);
+			(L_20)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_21);
 			NullCheck(L_18);
-			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_19 = L_18->___vibrationService;
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_21 = L_20;
-			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_22 = V_2;
-			NullCheck(L_21);
-			ArrayElementTypeCheck (L_21, L_22);
-			(L_21)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_22);
-			NullCheck(L_19);
-			AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_19, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_21, NULL);
-			goto IL_009a;
+			AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_18, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_20, NULL);
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:50>
+			goto IL_00b3;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -4705,30 +4464,25 @@ IL_0099:
 		}
 	}
 
-IL_009a:
-	{
-		goto IL_00c9;
-	}
-
-IL_009d:
+IL_008a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:54>
-		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_23 = __this->___U3CU3E4__this;
+		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_22 = __this->___U3CU3E4__this;
+		NullCheck(L_22);
+		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_23 = L_22->___vibrationService;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_24 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_25 = L_24;
+		float L_26 = __this->___duration;
+		float L_27 = L_26;
+		RuntimeObject* L_28 = Box(il2cpp_defaults.single_class, &L_27);
+		NullCheck(L_25);
+		ArrayElementTypeCheck (L_25, L_28);
+		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_28);
 		NullCheck(L_23);
-		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_24 = L_23->___vibrationService;
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_25 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_26 = L_25;
-		float L_27 = __this->___duration;
-		float L_28 = L_27;
-		RuntimeObject* L_29 = Box(il2cpp_defaults.single_class, &L_28);
-		NullCheck(L_26);
-		ArrayElementTypeCheck (L_26, L_29);
-		(L_26)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_29);
-		NullCheck(L_24);
-		AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_24, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_26, NULL);
+		AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_23, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_25, NULL);
 	}
 
-IL_00c9:
+IL_00b3:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:56>
 		return;
@@ -4742,7 +4496,7 @@ IL_00c9:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109299
+// Method Definition Index: 131257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0__ctor_mD343C1F0D010F329204BEB9908AFDEE77B77F109 (U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4750,7 +4504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0__ctor_mD343C1F0
 		return;
 	}
 }
-// Method Definition Index: 109300
+// Method Definition Index: 131258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0_U3CPlayU3Eb__0_mE899320283067FC98F07BF1B0191DB209C814111 (U3CU3Ec__DisplayClass5_0_t844102CD3E0E11B552715C44FCE93DFC0615CAD2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4767,9 +4521,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0_U3CPlayU3Eb__0_
 		s_Il2CppMethodInitialized = true;
 	}
 	AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* V_0 = NULL;
-	bool V_1 = false;
-	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_2 = NULL;
-	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_3 = NULL;
+	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_1 = NULL;
+	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:71>
 		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_0 = __this->___U3CU3E4__this;
@@ -4784,39 +4537,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass5_0_U3CPlayU3Eb__0_
 		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_4 = __this->___U3CU3E4__this;
 		NullCheck(L_4);
 		int32_t L_5 = L_4->___sdkVersion;
-		V_1 = (bool)((((int32_t)((((int32_t)L_5) < ((int32_t)((int32_t)26)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_6 = V_1;
-		if (!L_6)
+		if ((((int32_t)L_5) < ((int32_t)((int32_t)26))))
 		{
-			goto IL_0099;
+			goto IL_0089;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:75>
-		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_7 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
-		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_7, _stringLiteral3D079C3282CD7D084E678D9C90C09135FD4E8F75, NULL);
-		V_2 = L_7;
+		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_6 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
+		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_6, _stringLiteral3D079C3282CD7D084E678D9C90C09135FD4E8F75, NULL);
+		V_1 = L_6;
 	}
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
-FINALLY_008b:
+FINALLY_007f:
 			{
 				{
-					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_8 = V_2;
-					if (!L_8)
+					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_7 = V_1;
+					if (!L_7)
 					{
-						goto IL_0095;
+						goto IL_0088;
 					}
 				}
 				{
-					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_9 = V_2;
-					NullCheck(L_9);
-					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_9);
+					AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_8 = V_1;
+					NullCheck(L_8);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_8);
 				}
 
-IL_0095:
+IL_0088:
 				{
 					return;
 				}
@@ -4825,47 +4576,48 @@ IL_0095:
 		try
 		{
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:77>
-			AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_10 = V_2;
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)3);
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_11;
-			AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_13 = V_0;
-			NullCheck(L_13);
-			Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_14;
-			L_14 = AndroidHapticPattern_get_Pattern_mBEDD1A48342F2EFEBDFD96010DF3682DE9D568C8_inline(L_13, NULL);
+			AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_9 = V_1;
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)3);
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = L_10;
+			AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_12 = V_0;
 			NullCheck(L_12);
-			ArrayElementTypeCheck (L_12, L_14);
-			(L_12)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_14);
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_12;
-			AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_16 = V_0;
-			NullCheck(L_16);
-			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_17;
-			L_17 = AndroidHapticPattern_get_Amplitudes_mF01215C7D8EE9365FF84AE09F3190DC80C85875A_inline(L_16, NULL);
+			Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_13;
+			L_13 = AndroidHapticPattern_get_Pattern_mBEDD1A48342F2EFEBDFD96010DF3682DE9D568C8_inline(L_12, NULL);
+			NullCheck(L_11);
+			ArrayElementTypeCheck (L_11, L_13);
+			(L_11)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_13);
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = L_11;
+			AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_15 = V_0;
 			NullCheck(L_15);
-			ArrayElementTypeCheck (L_15, L_17);
-			(L_15)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_17);
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_18 = L_15;
-			int32_t L_19 = (-1);
-			RuntimeObject* L_20 = Box(il2cpp_defaults.int32_class, &L_19);
-			NullCheck(L_18);
-			ArrayElementTypeCheck (L_18, L_20);
-			(L_18)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_20);
-			NullCheck(L_10);
-			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_21;
-			L_21 = AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63(L_10, _stringLiteralE3A105D59F493421481242819787FDF8AA700AF8, L_18, AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63_RuntimeMethod_var);
-			V_3 = L_21;
+			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_16;
+			L_16 = AndroidHapticPattern_get_Amplitudes_mF01215C7D8EE9365FF84AE09F3190DC80C85875A_inline(L_15, NULL);
+			NullCheck(L_14);
+			ArrayElementTypeCheck (L_14, L_16);
+			(L_14)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_16);
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = L_14;
+			int32_t L_18 = (-1);
+			RuntimeObject* L_19 = Box(il2cpp_defaults.int32_class, &L_18);
+			NullCheck(L_17);
+			ArrayElementTypeCheck (L_17, L_19);
+			(L_17)->SetAt(static_cast<il2cpp_array_size_t>(2), (RuntimeObject*)L_19);
+			NullCheck(L_9);
+			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_20;
+			L_20 = AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63(L_9, _stringLiteralE3A105D59F493421481242819787FDF8AA700AF8, L_17, AndroidJavaObject_CallStatic_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m398EA96C1DE1BB885F2B1DD0E00E8BBA86B49E63_RuntimeMethod_var);
+			V_2 = L_20;
 			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:79>
-			AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_22 = __this->___U3CU3E4__this;
+			AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_21 = __this->___U3CU3E4__this;
+			NullCheck(L_21);
+			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_22 = L_21->___vibrationService;
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_23 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
+			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_24 = L_23;
+			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_25 = V_2;
+			NullCheck(L_24);
+			ArrayElementTypeCheck (L_24, L_25);
+			(L_24)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_25);
 			NullCheck(L_22);
-			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_23 = L_22->___vibrationService;
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_24 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
-			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_25 = L_24;
-			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_26 = V_3;
-			NullCheck(L_25);
-			ArrayElementTypeCheck (L_25, L_26);
-			(L_25)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_26);
-			NullCheck(L_23);
-			AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_23, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_25, NULL);
-			goto IL_0096;
+			AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_22, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_24, NULL);
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:80>
+			goto IL_00b6;
 		}
 		catch(Il2CppExceptionWrapper& e)
 		{
@@ -4873,37 +4625,32 @@ IL_0095:
 		}
 	}
 
-IL_0096:
-	{
-		goto IL_00c9;
-	}
-
-IL_0099:
+IL_0089:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:84>
-		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_27 = __this->___U3CU3E4__this;
-		NullCheck(L_27);
-		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_28 = L_27->___vibrationService;
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_29 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_30 = L_29;
-		AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_31 = V_0;
-		NullCheck(L_31);
-		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_32;
-		L_32 = AndroidHapticPattern_get_Pattern_mBEDD1A48342F2EFEBDFD96010DF3682DE9D568C8_inline(L_31, NULL);
+		AndroidHapticWrapper_tE8B72BC23AB93B38310467298E93635CD32D5F45* L_26 = __this->___U3CU3E4__this;
+		NullCheck(L_26);
+		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_27 = L_26->___vibrationService;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_28 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_29 = L_28;
+		AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* L_30 = V_0;
 		NullCheck(L_30);
-		ArrayElementTypeCheck (L_30, L_32);
-		(L_30)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_32);
-		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_33 = L_30;
-		int32_t L_34 = (-1);
-		RuntimeObject* L_35 = Box(il2cpp_defaults.int32_class, &L_34);
-		NullCheck(L_33);
-		ArrayElementTypeCheck (L_33, L_35);
-		(L_33)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_35);
-		NullCheck(L_28);
-		AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_28, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_33, NULL);
+		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_31;
+		L_31 = AndroidHapticPattern_get_Pattern_mBEDD1A48342F2EFEBDFD96010DF3682DE9D568C8_inline(L_30, NULL);
+		NullCheck(L_29);
+		ArrayElementTypeCheck (L_29, L_31);
+		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_31);
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_32 = L_29;
+		int32_t L_33 = (-1);
+		RuntimeObject* L_34 = Box(il2cpp_defaults.int32_class, &L_33);
+		NullCheck(L_32);
+		ArrayElementTypeCheck (L_32, L_34);
+		(L_32)->SetAt(static_cast<il2cpp_array_size_t>(1), (RuntimeObject*)L_34);
+		NullCheck(L_27);
+		AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C(L_27, _stringLiteral1645079AF0AD68877D5774BC81695A708DB69E30, L_32, NULL);
 	}
 
-IL_00c9:
+IL_00b6:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/AndroidHapticWrapper.cs:86>
 		return;
@@ -4917,7 +4664,7 @@ IL_00c9:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109305
+// Method Definition Index: 131263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseHapticWrapper_Log_m9099C4794E0942072B9AC5FEC254C5E1B6BBF525 (BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4936,36 +4683,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseHapticWrapper_Log_m9099C4794E0942072
 		return;
 	}
 }
-// Method Definition Index: 109306
+// Method Definition Index: 131264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseHapticWrapper_Try_m54189A9B6B3515505D0B104815390EE8E6E2688E (BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_action, String_t* ___1_errorMessage, const RuntimeMethod* method) 
 {
-	Exception_t* V_0 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	{
-	}
 	try
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/BaseHapticWrapper.cs:31>
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_0 = ___0_action;
 		NullCheck(L_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(L_0, NULL);
-		goto IL_0029;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/BaseHapticWrapper.cs:32>
+		goto IL_001f;
 	}
 	catch(Il2CppExceptionWrapper& e)
 	{
 		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
 		{
 			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_000c;
+			goto CATCH_0008;
 		}
 		throw e;
 	}
 
-CATCH_000c:
+CATCH_0008:
 	{
 		Exception_t* L_1 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/BaseHapticWrapper.cs:33>
-		V_0 = L_1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/BaseHapticWrapper.cs:35>
 		String_t* L_2 = ___1_errorMessage;
 		String_t* L_3;
@@ -4973,19 +4716,19 @@ CATCH_000c:
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_3, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/BaseHapticWrapper.cs:36>
-		Exception_t* L_4 = V_0;
-		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_4, NULL);
+		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/BaseHapticWrapper.cs:37>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_0029;
+		goto IL_001f;
 	}
 
-IL_0029:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/BaseHapticWrapper.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 109307
+// Method Definition Index: 131265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseHapticWrapper__ctor_mD98EFD783787101C68B59E0D2840AAE80E7EC676 (BaseHapticWrapper_tCDF88955BE3C0A70F80BA7B6133C6CECDF30A8E7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5001,7 +4744,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseHapticWrapper__ctor_mD98EFD783787101
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109308
+// Method Definition Index: 131266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_Init_mCB7958A3FC273EDFB9B1C5483B5AC5CFFA92F258 (EditorHapticWrapper_tAB93C77F467BB610B60465A106291C9B29F31E0A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5017,7 +4760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_Init_mCB7958A3FC273E
 		return;
 	}
 }
-// Method Definition Index: 109309
+// Method Definition Index: 131267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_Play_mD5958F65CB836349B9B87902E1955A71F2EEFB46 (EditorHapticWrapper_tAB93C77F467BB610B60465A106291C9B29F31E0A* __this, float ___0_duration, float ___1_intensity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5041,7 +4784,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_Play_mD5958F65CB8363
 		return;
 	}
 }
-// Method Definition Index: 109310
+// Method Definition Index: 131268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_Play_m9ACE657DB56EA74D69CC1C6B8DD534D6BEA11E3D (EditorHapticWrapper_tAB93C77F467BB610B60465A106291C9B29F31E0A* __this, String_t* ___0_patternID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5060,7 +4803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_Play_m9ACE657DB56EA7
 		return;
 	}
 }
-// Method Definition Index: 109311
+// Method Definition Index: 131269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_RegisterPattern_m190CD3F68201B75CC2787DCCC63DA5FEC3AD6143 (EditorHapticWrapper_tAB93C77F467BB610B60465A106291C9B29F31E0A* __this, HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_pattern, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5082,7 +4825,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper_RegisterPattern_m190
 		return;
 	}
 }
-// Method Definition Index: 109312
+// Method Definition Index: 131270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper__ctor_m6ADA0AD23F6CEC8ED9494E42ED6737387BA06FBD (EditorHapticWrapper_tAB93C77F467BB610B60465A106291C9B29F31E0A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5098,7 +4841,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EditorHapticWrapper__ctor_m6ADA0AD23F6CE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109313
+// Method Definition Index: 131271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_Init_mB7329E7ED39F5BA7619C70E663108AE71C82142B (IOSHapticWrapper_t2C08F65FAAE83B4FEA5FD47E2F64182678A58B98* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5106,7 +4849,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_Init_mB7329E7ED39F5BA76
 		return;
 	}
 }
-// Method Definition Index: 109314
+// Method Definition Index: 131272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_Play_mC0C124E051063272106141B6A5314F64B252DBA4 (IOSHapticWrapper_t2C08F65FAAE83B4FEA5FD47E2F64182678A58B98* __this, float ___0_duration, float ___1_intensity, const RuntimeMethod* method) 
 {
 	{
@@ -5114,7 +4857,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_Play_mC0C124E0510632721
 		return;
 	}
 }
-// Method Definition Index: 109315
+// Method Definition Index: 131273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_Play_m4D063D370DDD11C119B401F6349194F6F8237D1C (IOSHapticWrapper_t2C08F65FAAE83B4FEA5FD47E2F64182678A58B98* __this, String_t* ___0_patternID, const RuntimeMethod* method) 
 {
 	{
@@ -5122,7 +4865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_Play_m4D063D370DDD11C11
 		return;
 	}
 }
-// Method Definition Index: 109316
+// Method Definition Index: 131274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_RegisterPattern_mAA364BC7C17770EE1748CE34FCA58CAF58C9291E (IOSHapticWrapper_t2C08F65FAAE83B4FEA5FD47E2F64182678A58B98* __this, HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_pattern, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5132,46 +4875,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper_RegisterPattern_mAA364B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral371079FEEB74DAFB4598BB2FE3E0D66C97FC84E0);
 		s_Il2CppMethodInitialized = true;
 	}
-	String_t* V_0 = NULL;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/IOSHapticWrapper.cs:45>
 		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_0 = ___0_pattern;
 		String_t* L_1;
 		L_1 = JsonUtility_ToJson_m28CC6843B9D3723D88AD13EA3829B71FDE7826BA(L_0, NULL);
-		V_0 = L_1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/IOSHapticWrapper.cs:47>
-		String_t* L_2 = V_0;
-		bool L_3;
-		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
-		V_1 = L_3;
-		bool L_4 = V_1;
-		if (!L_4)
+		bool L_2;
+		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
+		if (!L_2)
 		{
-			goto IL_002b;
+			goto IL_0023;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/IOSHapticWrapper.cs:49>
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_5 = ___0_pattern;
-		NullCheck(L_5);
-		String_t* L_6;
-		L_6 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_5, NULL);
-		String_t* L_7;
-		L_7 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral371079FEEB74DAFB4598BB2FE3E0D66C97FC84E0, L_6, NULL);
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_3 = ___0_pattern;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline(L_3, NULL);
+		String_t* L_5;
+		L_5 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral371079FEEB74DAFB4598BB2FE3E0D66C97FC84E0, L_4, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_7, NULL);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_5, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/IOSHapticWrapper.cs:51>
-		goto IL_002b;
+		return;
 	}
 
-IL_002b:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/IOSHapticWrapper.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 109317
+// Method Definition Index: 131275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper__ctor_mE5596A8AB10474B627D06A75001E9D3382348136 (IOSHapticWrapper_t2C08F65FAAE83B4FEA5FD47E2F64182678A58B98* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5187,7 +4924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOSHapticWrapper__ctor_mE5596A8AB10474B6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 109318
+// Method Definition Index: 131276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_Init_mEC0EEE22EEC24F8F89E0B8E8BD6B5A9B21EDE3BB (WebGLHapticWrapper_t06E18A27FD6FF7E230815C13CABABC157A41ACDD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5195,7 +4932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_Init_mEC0EEE22EEC24F8
 		return;
 	}
 }
-// Method Definition Index: 109319
+// Method Definition Index: 131277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_Play_m504FDE25FF554E694A30493B7E1A82CF39D67FC0 (WebGLHapticWrapper_t06E18A27FD6FF7E230815C13CABABC157A41ACDD* __this, float ___0_duration, float ___1_intensity, const RuntimeMethod* method) 
 {
 	{
@@ -5203,7 +4940,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_Play_m504FDE25FF554E6
 		return;
 	}
 }
-// Method Definition Index: 109320
+// Method Definition Index: 131278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_Play_m81B84CA721A859D1BCEC0F650DA6ED6987CC1C9D (WebGLHapticWrapper_t06E18A27FD6FF7E230815C13CABABC157A41ACDD* __this, String_t* ___0_patternID, const RuntimeMethod* method) 
 {
 	{
@@ -5211,7 +4948,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_Play_m81B84CA721A859D
 		return;
 	}
 }
-// Method Definition Index: 109321
+// Method Definition Index: 131279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_RegisterPattern_m45B8102D58316A9ADA6FBEC9DEEE4E7D02B32171 (WebGLHapticWrapper_t06E18A27FD6FF7E230815C13CABABC157A41ACDD* __this, HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_pattern, const RuntimeMethod* method) 
 {
 	{
@@ -5219,7 +4956,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper_RegisterPattern_m45B8
 		return;
 	}
 }
-// Method Definition Index: 109322
+// Method Definition Index: 131280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* WebGLHapticWrapper_ConvertToVibrationPattern_mB59557E72BD470C3EDA4C2745D1BFBACDE3D7BD1 (WebGLHapticWrapper_t06E18A27FD6FF7E230815C13CABABC157A41ACDD* __this, HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* ___0_hapticPattern, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5235,23 +4972,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 	}
 	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* V_0 = NULL;
 	HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* V_1 = NULL;
-	bool V_2 = false;
-	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_3 = NULL;
+	int32_t V_2 = 0;
+	HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* V_3 = NULL;
 	int32_t V_4 = 0;
-	HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* V_5 = NULL;
+	float V_5 = 0.0f;
 	int32_t V_6 = 0;
-	bool V_7 = false;
-	float V_8 = 0.0f;
-	int32_t V_9 = 0;
-	bool V_10 = false;
-	bool V_11 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:63>
 		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_0 = ___0_hapticPattern;
 		if (!L_0)
 		{
-			goto IL_0011;
+			goto IL_0010;
 		}
 	}
 	{
@@ -5261,162 +4992,132 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 		L_2 = HapticPattern_get_Pattern_mFE7A9CDD6BB62FFE5F388284D5615932BF989D1C_inline(L_1, NULL);
 		bool L_3;
 		L_3 = CoreExtensions_IsNullOrEmpty_TisHapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47_m92F1565B9BF841ABEC384C85C5F344B680431A9D(L_2, CoreExtensions_IsNullOrEmpty_TisHapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47_m92F1565B9BF841ABEC384C85C5F344B680431A9D_RuntimeMethod_var);
-		G_B3_0 = ((int32_t)(L_3));
-		goto IL_0012;
-	}
-
-IL_0011:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_0012:
-	{
-		V_2 = (bool)G_B3_0;
-		bool L_4 = V_2;
-		if (!L_4)
+		if (!L_3)
 		{
-			goto IL_0022;
+			goto IL_0017;
 		}
 	}
+
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:64>
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_5 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)0);
-		V_3 = L_5;
-		goto IL_00cb;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_4 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)0);
+		return L_4;
 	}
 
-IL_0022:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:66>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_6 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
-		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_6, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
-		V_0 = L_6;
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_5 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_5, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		V_0 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:68>
-		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_7 = ___0_hapticPattern;
-		NullCheck(L_7);
-		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_8;
-		L_8 = HapticPattern_get_Pattern_mFE7A9CDD6BB62FFE5F388284D5615932BF989D1C_inline(L_7, NULL);
-		V_1 = L_8;
+		HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* L_6 = ___0_hapticPattern;
+		NullCheck(L_6);
+		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_7;
+		L_7 = HapticPattern_get_Pattern_mFE7A9CDD6BB62FFE5F388284D5615932BF989D1C_inline(L_6, NULL);
+		V_1 = L_7;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:69>
-		V_4 = 0;
-		goto IL_00b2;
+		V_2 = 0;
+		goto IL_0089;
 	}
 
-IL_0034:
+IL_0028:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:71>
-		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_9 = V_1;
-		int32_t L_10 = V_4;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		V_5 = L_12;
+		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_8 = V_1;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		V_3 = L_11;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:74>
-		int32_t L_13 = V_4;
-		V_7 = (bool)((((int32_t)L_13) > ((int32_t)0))? 1 : 0);
-		bool L_14 = V_7;
-		if (!L_14)
+		int32_t L_12 = V_2;
+		if ((((int32_t)L_12) <= ((int32_t)0)))
 		{
-			goto IL_008e;
+			goto IL_006a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:76>
-		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_15 = V_1;
-		int32_t L_16 = V_4;
-		NullCheck(L_15);
-		int32_t L_17 = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_13 = V_1;
+		int32_t L_14 = V_2;
+		NullCheck(L_13);
+		int32_t L_15 = ((int32_t)il2cpp_codegen_subtract(L_14, 1));
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		NullCheck(L_16);
+		float L_17 = L_16->___StartTime;
+		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_18 = V_1;
+		int32_t L_19 = V_2;
 		NullCheck(L_18);
-		float L_19 = L_18->___StartTime;
-		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_20 = V_1;
-		int32_t L_21 = V_4;
-		NullCheck(L_20);
-		int32_t L_22 = ((int32_t)il2cpp_codegen_subtract(L_21, 1));
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
-		NullCheck(L_23);
-		float L_24 = L_23->___Duration;
-		V_8 = ((float)il2cpp_codegen_add(L_19, L_24));
+		int32_t L_20 = ((int32_t)il2cpp_codegen_subtract(L_19, 1));
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		NullCheck(L_21);
+		float L_22 = L_21->___Duration;
+		V_5 = ((float)il2cpp_codegen_add(L_17, L_22));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:77>
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_25 = V_5;
-		NullCheck(L_25);
-		float L_26 = L_25->___StartTime;
-		float L_27 = V_8;
-		int32_t L_28;
-		L_28 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_26, L_27)), (1000.0f))), NULL);
-		V_9 = L_28;
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_23 = V_3;
+		NullCheck(L_23);
+		float L_24 = L_23->___StartTime;
+		float L_25 = V_5;
+		int32_t L_26;
+		L_26 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_24, L_25)), (1000.0f))), NULL);
+		V_6 = L_26;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:78>
-		int32_t L_29 = V_9;
-		V_10 = (bool)((((int32_t)L_29) > ((int32_t)0))? 1 : 0);
-		bool L_30 = V_10;
-		if (!L_30)
+		int32_t L_27 = V_6;
+		if ((((int32_t)L_27) <= ((int32_t)0)))
 		{
-			goto IL_008d;
+			goto IL_006a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:80>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_31 = V_0;
-		int32_t L_32 = V_9;
-		NullCheck(L_31);
-		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_31, L_32, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_28 = V_0;
+		int32_t L_29 = V_6;
+		NullCheck(L_28);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_28, L_29, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
 	}
 
-IL_008d:
-	{
-	}
-
-IL_008e:
+IL_006a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:85>
-		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_33 = V_5;
-		NullCheck(L_33);
-		float L_34 = L_33->___Duration;
-		int32_t L_35;
-		L_35 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(L_34, (1000.0f))), NULL);
-		V_6 = L_35;
+		HapticEvent_t643CD28F1AC4235C4B960A0623D78ED90FC69C47* L_30 = V_3;
+		NullCheck(L_30);
+		float L_31 = L_30->___Duration;
+		int32_t L_32;
+		L_32 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)il2cpp_codegen_multiply(L_31, (1000.0f))), NULL);
+		V_4 = L_32;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:86>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_36 = V_0;
-		int32_t L_37 = V_6;
-		NullCheck(L_36);
-		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_36, L_37, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_33 = V_0;
+		int32_t L_34 = V_4;
+		NullCheck(L_33);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_33, L_34, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:69>
-		int32_t L_38 = V_4;
-		V_4 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+		int32_t L_35 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_35, 1));
 	}
 
-IL_00b2:
+IL_0089:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:69>
-		int32_t L_39 = V_4;
-		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_40 = V_1;
-		NullCheck(L_40);
-		V_11 = (bool)((((int32_t)L_39) < ((int32_t)((int32_t)(((RuntimeArray*)L_40)->max_length))))? 1 : 0);
-		bool L_41 = V_11;
-		if (L_41)
+		int32_t L_36 = V_2;
+		HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* L_37 = V_1;
+		NullCheck(L_37);
+		if ((((int32_t)L_36) < ((int32_t)((int32_t)(((RuntimeArray*)L_37)->max_length)))))
 		{
-			goto IL_0034;
+			goto IL_0028;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:89>
-		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_42 = V_0;
-		NullCheck(L_42);
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_43;
-		L_43 = List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA(L_42, List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA_RuntimeMethod_var);
-		V_3 = L_43;
-		goto IL_00cb;
-	}
-
-IL_00cb:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Haptic/Scripts/Runtime/Wrapper/WebGLHapticWrapper.cs:90>
-		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_44 = V_3;
-		return L_44;
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_38 = V_0;
+		NullCheck(L_38);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_39;
+		L_39 = List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA(L_38, List_1_ToArray_m65479FB75A5FE539EA1A0D6681172717D23CEAAA_RuntimeMethod_var);
+		return L_39;
 	}
 }
-// Method Definition Index: 109323
+// Method Definition Index: 131281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper__ctor_m8B61C668105C951651FD1C35EFBEC8699DCFCF66 (WebGLHapticWrapper_t06E18A27FD6FF7E230815C13CABABC157A41ACDD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5451,13 +5152,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WebGLHapticWrapper__ctor_m8B61C668105C95
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 101867
+// Method Definition Index: 123545
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SimpleBoolCallback_Invoke_m013ADEFF6A3841A201C4713689D6EBE4A8720C31_inline (SimpleBoolCallback_tC1DF024DCF99862B0C4BE303883FB862590D345F* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 109247
+// Method Definition Index: 131205
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float HapticData_get_Duration_m31C04B75A81ABF7CF3E626F054C53E9FA7BE8746_inline (HapticData_t5A6F0F236AE549759ADDD851DB3925E23577C646* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5466,7 +5167,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float HapticData_get_Duration_m31
 		return L_0;
 	}
 }
-// Method Definition Index: 109248
+// Method Definition Index: 131206
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float HapticData_get_Intensity_mC6409AA60208FD931D6C8F54F504FCBF87FF174E_inline (HapticData_t5A6F0F236AE549759ADDD851DB3925E23577C646* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5475,7 +5176,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float HapticData_get_Intensity_mC
 		return L_0;
 	}
 }
-// Method Definition Index: 109272
+// Method Definition Index: 131230
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* HapticPattern_get_ID_m2547ACA67CAA2ED038E83FA33D7376D06718C0CC_inline (HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5484,7 +5185,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* HapticPattern_get_ID_m2
 		return L_0;
 	}
 }
-// Method Definition Index: 62495
+// Method Definition Index: 60559
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
 	{
@@ -5494,7 +5195,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 61147
+// Method Definition Index: 59203
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
 	{
@@ -5509,7 +5210,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BE
 		return;
 	}
 }
-// Method Definition Index: 58290
+// Method Definition Index: 46486
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IPAddress_t2F4486449B0D73FF2D3B36A9FE5E9C3F63116484* IPEndPoint_get_Address_m72F783CB76E10E9DBDF680CCC1DAAED201BABB1C_inline (IPEndPoint_t2F09CBA7A808B67724B4E2954EEDC46D910F4ECB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5517,7 +5218,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IPAddress_t2F4486449B0D73FF2D3B36
 		return L_0;
 	}
 }
-// Method Definition Index: 109273
+// Method Definition Index: 131231
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HapticEventU5BU5D_tCE78E62309660217CE20FF00FBB064D92CD7AC71* HapticPattern_get_Pattern_mFE7A9CDD6BB62FFE5F388284D5615932BF989D1C_inline (HapticPattern_t18258BB5BF971F35E9A5B2E5A228603B54229ADE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5526,7 +5227,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HapticEventU5BU5D_tCE78E623096602
 		return L_0;
 	}
 }
-// Method Definition Index: 62718
+// Method Definition Index: 60782
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5563,7 +5264,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 62737
+// Method Definition Index: 60801
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -5584,7 +5285,7 @@ IL_0010:
 		return L_5;
 	}
 }
-// Method Definition Index: 109290
+// Method Definition Index: 131248
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Pattern_m88725148F4D6A635A0F7178A48812F51BFD82384_inline (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5595,7 +5296,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Pat
 		return;
 	}
 }
-// Method Definition Index: 109292
+// Method Definition Index: 131250
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Amplitudes_mD9E22369E4D9F560326E0E0417BE95B6EC1836E9_inline (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -5606,7 +5307,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidHapticPattern_set_Amp
 		return;
 	}
 }
-// Method Definition Index: 109289
+// Method Definition Index: 131247
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* AndroidHapticPattern_get_Pattern_mBEDD1A48342F2EFEBDFD96010DF3682DE9D568C8_inline (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5615,7 +5316,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6
 		return L_0;
 	}
 }
-// Method Definition Index: 109291
+// Method Definition Index: 131249
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* AndroidHapticPattern_get_Amplitudes_mF01215C7D8EE9365FF84AE09F3190DC80C85875A_inline (AndroidHapticPattern_t9A2DA321B122EE4DDD057D2FB7B8F18FF2F52BB2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5624,13 +5325,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF31
 		return L_0;
 	}
 }
-// Method Definition Index: 101855
+// Method Definition Index: 123533
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 62732
+// Method Definition Index: 60796
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5655,7 +5356,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 11619
+// Method Definition Index: 11883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m3AB938BCFAB883339EB05C02B33852D44401AA86_gshared_inline (List_1_tF9D88C946600C782EE786A252258C0AA97BD019A* __this, int64_t ___0_item, const RuntimeMethod* method) 
 {
 	Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* V_0 = NULL;
@@ -5693,7 +5394,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11619
+// Method Definition Index: 11883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_gshared_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) 
 {
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
@@ -5731,7 +5432,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 62463
+// Method Definition Index: 60527
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -5746,7 +5447,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 62736
+// Method Definition Index: 60800
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;

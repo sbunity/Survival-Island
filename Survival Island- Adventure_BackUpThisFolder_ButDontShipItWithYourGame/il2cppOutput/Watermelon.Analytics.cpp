@@ -1,0 +1,7709 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename T1>
+struct InterfaceActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename T1, typename T2>
+struct InterfaceActionInvoker2
+{
+	typedef void (*Action)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct InterfaceFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+
+struct Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA;
+struct Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C;
+struct Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559;
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+struct Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C;
+struct Action_2_t156C43F079E7E68155FCDCD12DC77DD11AEF7E3C;
+struct Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3;
+struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
+struct Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28;
+struct Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83;
+struct Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889;
+struct Dictionary_2_t5B5B38BB06341F50E1C75FB53208A2A66CAE57F7;
+struct HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885;
+struct HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178;
+struct IEqualityComparer_1_t2CA7720C7ADCCDECD3B02E45878B4478619D5347;
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+struct IEqualityComparer_1_t0C79004BFE79D9DBCE6C2250109D31D468A9A68E;
+struct IReadOnlyList_1_t4C903F2C50AC06D87EED024E5024FECA2BA46A7A;
+struct IReadOnlyList_1_t7405F7B7CB498AFB609E0BB4CCCD51CC89B80956;
+struct KeyCollection_t2EDD317F5771E575ACB63527B5AFB71291040342;
+struct KeyCollection_t17FAED413BA48886A8FD46E53D32FF2B8254CB7A;
+struct List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA;
+struct List_1_t66BE3113D7E04164931C32784C59E7265F646C8B;
+struct List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D;
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+struct Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703;
+struct Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5;
+struct ValueCollection_t238D0D2427C6B841A01F522A41540165A2C4AE76;
+struct ValueCollection_tE901C50827AE65F37E6E9CCD84A7C349F35A865F;
+struct WeakReference_1_tDC6E83496181D1BAFA3B89CBC00BCD0B64450257;
+struct EntryU5BU5D_t1AF33AD0B7330843448956EC4277517081658AE7;
+struct EntryU5BU5D_t3FDDB6DA47F25A07863D6D1389C80B37384FF27D;
+struct SlotU5BU5D_tF596AD324082C553DB364C768406A40BB3C85343;
+struct SlotU5BU5D_t8B8EE191EEC1575F1F0CAC91A208DBFDF2821D01;
+struct AnalyticsEventU5BU5D_tFCD62C647F499C151C9F7B2FB59D9666CA576607;
+struct AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct IAnalyticsContextU5BU5D_tDFE133424DC7A4AFE281FE360946F2C768435C9D;
+struct IAnalyticsProviderU5BU5D_t450E2E0A42F8D4711F1E02530A80808705D1BA55;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79;
+struct AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9;
+struct AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B;
+struct AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A;
+struct AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0;
+struct DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A;
+struct DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
+struct Exception_t;
+struct ExclusiveReference_t411F04D4CC440EB7399290027E1BBABEF4C28837;
+struct Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D;
+struct IAnalyticsContext_tA605335765E2F45E1D18030D96BC87C2E459ED62;
+struct IAnalyticsData_t44FECF057D8F92CD9F49D661040E67A4B9432786;
+struct IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct MethodInfo_t;
+struct NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772;
+struct RegexCode_tA23175D9DA02AD6A79B073E10EC5D225372ED6C7;
+struct RegexRunnerFactory_t72373B672C7D8785F63516DDD88834F286AF41E7;
+struct SDKBehavior_t156753C12CCF65E0ADC13C33505A700DD3E96435;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+struct SerializationInfo_t3C47F63E24BEB9FCE2DC6309E027F238DC5C5E37;
+struct String_t;
+struct StringBuilder_t;
+struct TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4;
+struct Type_t;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t44146A1623AB411B047719680DF76C1F0360A6CE;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8;
+struct U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C;
+struct U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7;
+struct U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B;
+struct U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25;
+struct U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99;
+struct LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413;
+struct CachedCodeEntry_tE201C3AD65C234AD9ED7A78C95025824A7A9FF39;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IAnalyticsContext_tA605335765E2F45E1D18030D96BC87C2E459ED62_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_t71CF176070340AB02B1B934288666295ADA6EE67_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyCollection_1_tCB21A2FD721400EF76CAD4D894862C11100013A9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_t4C903F2C50AC06D87EED024E5024FECA2BA46A7A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IReadOnlyList_1_t7405F7B7CB498AFB609E0BB4CCCD51CC89B80956_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t66BE3113D7E04164931C32784C59E7265F646C8B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringBuilder_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7____6EC4D10A8F26D2A885DCF0CABD8D975B1FA36EB5E98406EAA61F9D3FF39DA4F7_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7____F1750B6CAD22BFE5D4F34D5F6D4615FB688C842D077E2B40BD7758C02B47BC61_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0607D33677D53F90B2A2CB10052615526239A26D;
+IL2CPP_EXTERN_C String_t* _stringLiteral0DB90F7948A839C198D58CAEA70A7BD6B4F0339A;
+IL2CPP_EXTERN_C String_t* _stringLiteral15559671DB2563AF3AAACFE170756988A76D3925;
+IL2CPP_EXTERN_C String_t* _stringLiteral1CEBADDDB0F2A20BBEA2C75306E87648B9DA60C4;
+IL2CPP_EXTERN_C String_t* _stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E;
+IL2CPP_EXTERN_C String_t* _stringLiteral24FB7423F1A9AA7D37B80D277C6D34049DE208D8;
+IL2CPP_EXTERN_C String_t* _stringLiteral25255EC7E3D151AF73581E8E13EFEF76792B7E85;
+IL2CPP_EXTERN_C String_t* _stringLiteral252F63B4500B49BF509BC17062E2E10C55716018;
+IL2CPP_EXTERN_C String_t* _stringLiteral29A84CF467DD3102B994CEDE75F8A2F8A0AFB9AF;
+IL2CPP_EXTERN_C String_t* _stringLiteral2DCE55DBD7CA1AC030AEFE476272E817806509DB;
+IL2CPP_EXTERN_C String_t* _stringLiteral2DE807CE9D3C3B1B600D688E531BE2832CD0CE74;
+IL2CPP_EXTERN_C String_t* _stringLiteral3A247D5B7FE0F3CE42F14014DC5928A2E44FFBA5;
+IL2CPP_EXTERN_C String_t* _stringLiteral408A7FEEF18E62525D121FFF1E2A97EA607EB0BF;
+IL2CPP_EXTERN_C String_t* _stringLiteral4987CBB8B108193F4DA07E6C8D37C1DC2B1983A7;
+IL2CPP_EXTERN_C String_t* _stringLiteral4C60DFD45F14AEC016F7B8D0164B412FD521921B;
+IL2CPP_EXTERN_C String_t* _stringLiteral5CA7BB64B311B73CE03F97E6F6ADC0A7C96E6CFA;
+IL2CPP_EXTERN_C String_t* _stringLiteral5D4AC5235EB715C651CED2ABD6C8E6AB6FAF5560;
+IL2CPP_EXTERN_C String_t* _stringLiteral6038D48C19C4C39A13508A11C31FDD2A954A05C2;
+IL2CPP_EXTERN_C String_t* _stringLiteral6174B5DCB468F444F2A5CAAF713C1E6A246E4A53;
+IL2CPP_EXTERN_C String_t* _stringLiteral61DF29590143EEB8A2F429BB8A24A09B21E3E044;
+IL2CPP_EXTERN_C String_t* _stringLiteral62E335536A7069D61E2439999A42FFBE95EAB8D4;
+IL2CPP_EXTERN_C String_t* _stringLiteral6975CA35F9534C969C50E11FF914B3434E9EBDE6;
+IL2CPP_EXTERN_C String_t* _stringLiteral69E651E2CF2BB4BB1C8BF4771698D5E433812B84;
+IL2CPP_EXTERN_C String_t* _stringLiteral6AD719A9ABAD6A13E8FC04E6D0E883BE4311DB91;
+IL2CPP_EXTERN_C String_t* _stringLiteral6C379854BE64F495042DF2C26D73DBF30568882D;
+IL2CPP_EXTERN_C String_t* _stringLiteral6FCAFEBF8FAEA1C0AB212057DF71D974150F3A06;
+IL2CPP_EXTERN_C String_t* _stringLiteral72DB5665C802115BFB2EE777B1F7788EA3374612;
+IL2CPP_EXTERN_C String_t* _stringLiteral74A3E1B1C60D8D1F72390F8292481281CA8F7FB6;
+IL2CPP_EXTERN_C String_t* _stringLiteral7518E035C0E6BC133C75B1D298CAD168E176A391;
+IL2CPP_EXTERN_C String_t* _stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D;
+IL2CPP_EXTERN_C String_t* _stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB;
+IL2CPP_EXTERN_C String_t* _stringLiteral7C0E2F1456A021900C232A3CEA3A9FA74F73D4BA;
+IL2CPP_EXTERN_C String_t* _stringLiteral7C73EA7086498D6078727C613B02C470F8AA6D52;
+IL2CPP_EXTERN_C String_t* _stringLiteral8080D2407554A816BB6DA6614C2762850EFD6058;
+IL2CPP_EXTERN_C String_t* _stringLiteral83596F7CDDCB185786F2637D49693471B8FADFFB;
+IL2CPP_EXTERN_C String_t* _stringLiteral8BC2B164B5456CFCAA64E3CF3287A8936F622B04;
+IL2CPP_EXTERN_C String_t* _stringLiteral98B45463BDDFF25FB31A77605E4A444B4211DC41;
+IL2CPP_EXTERN_C String_t* _stringLiteral9E208E06F3FAD0BE8B1F36F2412A194445F378D4;
+IL2CPP_EXTERN_C String_t* _stringLiteral9F70DE8156E50EB44AA955D25A4D53B14BB3C4A0;
+IL2CPP_EXTERN_C String_t* _stringLiteralA0C51747668E47CBD0527CC37F685A08199217BC;
+IL2CPP_EXTERN_C String_t* _stringLiteralA0E258658E75EFCE586512588DAF49D00A90BE38;
+IL2CPP_EXTERN_C String_t* _stringLiteralA167B90556A2F45E7669B5B02738AE9183A50529;
+IL2CPP_EXTERN_C String_t* _stringLiteralA177DFCA0E15E968D78B00E51E25AB818A10C792;
+IL2CPP_EXTERN_C String_t* _stringLiteralAC8297E6E29DE435D698CD50C750565362AA6FED;
+IL2CPP_EXTERN_C String_t* _stringLiteralAD0AFF3989F3D75C538E82D3A5D6D14399E9FEA1;
+IL2CPP_EXTERN_C String_t* _stringLiteralAE5EE6C3DBE0B78EFE89782584586CA6160C9742;
+IL2CPP_EXTERN_C String_t* _stringLiteralB345A4DB2D0FD351ACEEB0B25F4DDEE43BBB8451;
+IL2CPP_EXTERN_C String_t* _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2;
+IL2CPP_EXTERN_C String_t* _stringLiteralC39CA5FFC55D2272DC1E8528A0DA3C1B546FBD12;
+IL2CPP_EXTERN_C String_t* _stringLiteralC5F2406640F4F08577B3ADFE0B94DDC1B821F406;
+IL2CPP_EXTERN_C String_t* _stringLiteralCD879AAA8593D8269639CEA74F7AB1FC0C36343C;
+IL2CPP_EXTERN_C String_t* _stringLiteralCE2AB71ABEBA65327196DD5B566B2333EC27DA2E;
+IL2CPP_EXTERN_C String_t* _stringLiteralD2F06B95550B8EF3F1C42E89BE3830F98550EF9D;
+IL2CPP_EXTERN_C String_t* _stringLiteralD559C6D97E819D8E4EF7ACDC34C4E8D3DD314964;
+IL2CPP_EXTERN_C String_t* _stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C;
+IL2CPP_EXTERN_C String_t* _stringLiteralD99605E29810F93D7DAE4EFBB764C41AF4E80D32;
+IL2CPP_EXTERN_C String_t* _stringLiteralDE92258D76E8AE90A5B2808E9FE961A24A4FA1FA;
+IL2CPP_EXTERN_C String_t* _stringLiteralE0278CCBB3F020C2CA7F848EBA4AA4932F1CDC54;
+IL2CPP_EXTERN_C String_t* _stringLiteralE7EFF9526F26DBEBCE18C3C9519F73800B63546B;
+IL2CPP_EXTERN_C String_t* _stringLiteralEB59969F31AFD2EE41848697DFA40EC56AA7DD0A;
+IL2CPP_EXTERN_C String_t* _stringLiteralEE3C6C0447B7E2194165F2184777BC7AC5C208C7;
+IL2CPP_EXTERN_C String_t* _stringLiteralEE48B6C8D456B669E08C54C9738F00B08E788311;
+IL2CPP_EXTERN_C String_t* _stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7;
+IL2CPP_EXTERN_C String_t* _stringLiteralF3E3D3EC743AD0D0B2061627565C054E4E2FB1AB;
+IL2CPP_EXTERN_C String_t* _stringLiteralF44B12A22E8358E612529450FB993245FE14DFDF;
+IL2CPP_EXTERN_C String_t* _stringLiteralF57CF18391CF4171FC992D96541EC33A4BCAB40F;
+IL2CPP_EXTERN_C String_t* _stringLiteralF6604AEB690A320FA288D9C723E6311C2A4A477E;
+IL2CPP_EXTERN_C String_t* _stringLiteralF7B1769434FBDEBC402E940A3C61DB1F6C36E179;
+IL2CPP_EXTERN_C String_t* _stringLiteralFAD7FADE3F80F2972AA0841A78EEC46DBE5F9D21;
+IL2CPP_EXTERN_C String_t* _stringLiteralFC2CC610ED6A035F2E3453768D563DCD7D97F4EA;
+IL2CPP_EXTERN_C String_t* _stringLiteralFCA74A9060DDEE6A3ECAE73E6AB96086770BE7E2;
+IL2CPP_EXTERN_C const RuntimeMethod* AnalyticsErrorReporter_OnLogMessageReceived_m7132C0EEEB4D40A8192E1523BCB0C5E2AE3F04FB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Clear_m96A01966628B0B9F973D4E29050CC769B116A586_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Clear_mCE86149B354225B91BDDE00920D06FE4E256EAC9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_GetEnumerator_m46EC45F42CA2279D83568CD3F216AAABA8E749F6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m07B091862C6A506964EFBCD29DB2AE431367BBBF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m183C349B5FAE89D3D7B05AAF307299CB1370E1B9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m068DDFF5CAFBB15C8A0602DEADA7F10C5BB7ADCD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_mA93491D9B55547D066053F3BC0A69C635F877438_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m49070E88C2E34AB46E6292A3FB1C227576B8506E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Clear_m0181AAD373CCA0B6C26FE43A802121B3C0DE5F90_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Contains_mAE49939A0DE08C4864E8560F3F7FCDAC2E193853_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_get_Count_mAF52C76F83E02DA4DDF4B21CD4D2910BA7CF157F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KeyValuePair_2_get_Value_m7345512A32CB4DCAA0643050B18DC8DCD71B927A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m8031752B9C538E6230E1993E40D4338739D31BC9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Clear_m8E5EB45C73712DEA379E4D36550E2CB43682B960_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Contains_m13825BDB6B9DB2ECFACE5878F370FF3C4D7B93F2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Remove_m1AB58068D88680763C5DD7E3C20E9971CADB7CFC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m5A6460C2C0D7D894739584E596B9621E2EF76E2B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m9557AE69B00E6947AFE2DDFD5FD7328BD2AC3E0F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m661F8CDBC0E8E73867F909A658E8A21B724757F6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_m676E68D430C15F4D0775ABD3F7C576B4BFEDD9B3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_set_Item_mB7BD51DA4E3F7E8E76AFDFDB9BF19A1F439D1CEA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Enqueue_mA486BCC9AFC87E41614369D722D432DEDF34CBE7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1__ctor_m181C5FB1807E1F55EE7F1CD39F1093FA234568E2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec_U3CCompleteU3Eb__40_0_mB82262C1B98713BAA7A78B3C362D5868C1059ADD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass26_0_U3CInitialiseU3Eb__0_mADF13D1985A0E852A438AECBEEF625A1C6006D5B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass36_0_U3CSetUserPropertyU3Eb__0_mC102DC488CF69D69329828E9A1AE3E7259999EC3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass37_0_U3CSetUserIdU3Eb__0_mCA309F28004C64DAE6C056529808D20AEE5FB035_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass40_0_U3CCompleteU3Eb__1_mE1A20D937240F27711F2746E9776F1EF295A30E4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass41_0_U3CDeliverU3Eb__0_m9CEB0D7680916AF1C09F7F6EA2784A4196C57DB9_RuntimeMethod_var;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_t2BF574C4285EF589DEB30DAF65617E02E48A0665 
+{
+};
+struct Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t1AF33AD0B7330843448956EC4277517081658AE7* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t2EDD317F5771E575ACB63527B5AFB71291040342* ____keys;
+	ValueCollection_t238D0D2427C6B841A01F522A41540165A2C4AE76* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t3FDDB6DA47F25A07863D6D1389C80B37384FF27D* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t17FAED413BA48886A8FD46E53D32FF2B8254CB7A* ____keys;
+	ValueCollection_tE901C50827AE65F37E6E9CCD84A7C349F35A865F* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	SlotU5BU5D_tF596AD324082C553DB364C768406A40BB3C85343* ____slots;
+	int32_t ____count;
+	int32_t ____lastIndex;
+	int32_t ____freeList;
+	RuntimeObject* ____comparer;
+	int32_t ____version;
+	SerializationInfo_t3C47F63E24BEB9FCE2DC6309E027F238DC5C5E37* ____siInfo;
+};
+struct HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	SlotU5BU5D_t8B8EE191EEC1575F1F0CAC91A208DBFDF2821D01* ____slots;
+	int32_t ____count;
+	int32_t ____lastIndex;
+	int32_t ____freeList;
+	RuntimeObject* ____comparer;
+	int32_t ____version;
+	SerializationInfo_t3C47F63E24BEB9FCE2DC6309E027F238DC5C5E37* ____siInfo;
+};
+struct List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA  : public RuntimeObject
+{
+	AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t66BE3113D7E04164931C32784C59E7265F646C8B  : public RuntimeObject
+{
+	IAnalyticsContextU5BU5D_tDFE133424DC7A4AFE281FE360946F2C768435C9D* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D  : public RuntimeObject
+{
+	IAnalyticsProviderU5BU5D_t450E2E0A42F8D4711F1E02530A80808705D1BA55* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D  : public RuntimeObject
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703  : public RuntimeObject
+{
+	AnalyticsEventU5BU5D_tFCD62C647F499C151C9F7B2FB59D9666CA576607* ____array;
+	int32_t ____head;
+	int32_t ____tail;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5  : public RuntimeObject
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____array;
+	int32_t ____head;
+	int32_t ____tail;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7  : public RuntimeObject
+{
+};
+struct Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190  : public RuntimeObject
+{
+};
+struct AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79  : public RuntimeObject
+{
+	HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* ___reportedErrors;
+	int32_t ___limit;
+	bool ___isEnabled;
+};
+struct AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9  : public RuntimeObject
+{
+	List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* ___parameters;
+	String_t* ___U3CNameU3Ek__BackingField;
+};
+struct AnalyticsEvents_t1A9568321F31C4E72D11D5F373F792A4C0B060C9  : public RuntimeObject
+{
+};
+struct AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B  : public RuntimeObject
+{
+	float ___interval;
+	float ___elapsedTime;
+	int32_t ___frames;
+	float ___windowTime;
+	int32_t ___windowFrames;
+	float ___minimalFps;
+};
+struct AnalyticsProviders_t0305AF587B8D6C6EBF3D2E7332A4EB7A40F1252F  : public RuntimeObject
+{
+};
+struct AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4  : public RuntimeObject
+{
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0  : public RuntimeObject
+{
+	bool ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	bool ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	String_t* ___m_name;
+	String_t* ___englishname;
+	String_t* ___nativename;
+	String_t* ___iso3lang;
+	String_t* ___iso2lang;
+	String_t* ___win3lang;
+	String_t* ___territory;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___parent_culture;
+	bool ___constructed;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D* ___m_cultureData;
+	bool ___m_isInherited;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke
+{
+	int32_t ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	int32_t ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	char* ___m_name;
+	char* ___englishname;
+	char* ___nativename;
+	char* ___iso3lang;
+	char* ___iso2lang;
+	char* ___win3lang;
+	char* ___territory;
+	char** ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke* ___parent_culture;
+	int32_t ___constructed;
+	Il2CppSafeArray* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke* ___m_cultureData;
+	int32_t ___m_isInherited;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com
+{
+	int32_t ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	int32_t ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	Il2CppChar* ___m_name;
+	Il2CppChar* ___englishname;
+	Il2CppChar* ___nativename;
+	Il2CppChar* ___iso3lang;
+	Il2CppChar* ___iso2lang;
+	Il2CppChar* ___win3lang;
+	Il2CppChar* ___territory;
+	Il2CppChar** ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com* ___parent_culture;
+	int32_t ___constructed;
+	Il2CppSafeArray* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com* ___m_cultureData;
+	int32_t ___m_isInherited;
+};
+struct DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D  : public RuntimeObject
+{
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct StringBuilder_t  : public RuntimeObject
+{
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_ChunkChars;
+	StringBuilder_t* ___m_ChunkPrevious;
+	int32_t ___m_ChunkLength;
+	int32_t ___m_ChunkOffset;
+	int32_t ___m_MaxCapacity;
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t44146A1623AB411B047719680DF76C1F0360A6CE  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8  : public RuntimeObject
+{
+};
+struct U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C  : public RuntimeObject
+{
+	RuntimeObject* ___provider;
+};
+struct U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7  : public RuntimeObject
+{
+	String_t* ___name;
+	String_t* ___value;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* ___U3CU3E9__0;
+};
+struct U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B  : public RuntimeObject
+{
+	String_t* ___id;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* ___U3CU3E9__0;
+};
+struct U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99  : public RuntimeObject
+{
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___analyticsEvent;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* ___U3CU3E9__0;
+};
+struct KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 
+{
+	RuntimeObject* ___key;
+	RuntimeObject* ___value;
+};
+struct KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A 
+{
+	String_t* ___key;
+	String_t* ___value;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17 
+{
+	Il2CppChar ___m_value;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	int64_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A 
+{
+	int64_t ____ticks;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D1114_t1627AC606C96886723881E21D8281C9C0DA5AE64 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D1114_t1627AC606C96886723881E21D8281C9C0DA5AE64__padding[1114];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D441_t91398EF2DD163C611B0406CDEB785B14F7C64E7D 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D441_t91398EF2DD163C611B0406CDEB785B14F7C64E7D__padding[441];
+	};
+};
+#pragma pack(pop, tp)
+struct MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9 
+{
+	Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* ____dictionary;
+	int32_t ____version;
+	int32_t ____index;
+	KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ____current;
+	int32_t ____getEnumeratorRetType;
+};
+struct Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562 
+{
+	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ____dictionary;
+	int32_t ____version;
+	int32_t ____index;
+	KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A ____current;
+	int32_t ____getEnumeratorRetType;
+};
+struct AnalyticsParameterType_tF55AF79152DC2CA8FDCAD7A88DAB1D669E4448EB 
+{
+	int32_t ___value__;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct LogType_t9CC0F1B620DFBF3A01E8C2D2316A850D745EF331 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct RegexOptions_tE9DA9C4DF8FB26DD1C7E0F8AA022C1164A423F6B 
+{
+	int32_t ___value__;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct StringComparison_tE14A55CCFA001A5AC85D754179BF2888F45CC94D 
+{
+	int32_t ___value__;
+};
+struct U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25  : public RuntimeObject
+{
+	KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A ___property;
+};
+struct AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B 
+{
+	String_t* ___U3CNameU3Ek__BackingField;
+	int32_t ___U3CTypeU3Ek__BackingField;
+	String_t* ___U3CStringValueU3Ek__BackingField;
+	int64_t ___U3CLongValueU3Ek__BackingField;
+	double ___U3CDoubleValueU3Ek__BackingField;
+};
+struct AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_pinvoke
+{
+	char* ___U3CNameU3Ek__BackingField;
+	int32_t ___U3CTypeU3Ek__BackingField;
+	char* ___U3CStringValueU3Ek__BackingField;
+	int64_t ___U3CLongValueU3Ek__BackingField;
+	double ___U3CDoubleValueU3Ek__BackingField;
+};
+struct AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_com
+{
+	Il2CppChar* ___U3CNameU3Ek__BackingField;
+	int32_t ___U3CTypeU3Ek__BackingField;
+	Il2CppChar* ___U3CStringValueU3Ek__BackingField;
+	int64_t ___U3CLongValueU3Ek__BackingField;
+	double ___U3CDoubleValueU3Ek__BackingField;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772  : public RuntimeObject
+{
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___internalMatchTimeout;
+	String_t* ___pattern;
+	int32_t ___roptions;
+	RegexRunnerFactory_t72373B672C7D8785F63516DDD88834F286AF41E7* ___factory;
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___caps;
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___capnames;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___capslist;
+	int32_t ___capsize;
+	ExclusiveReference_t411F04D4CC440EB7399290027E1BBABEF4C28837* ____runnerref;
+	WeakReference_1_tDC6E83496181D1BAFA3B89CBC00BCD0B64450257* ____replref;
+	RegexCode_tA23175D9DA02AD6A79B073E10EC5D225372ED6C7* ____code;
+	bool ____refsInitialized;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA  : public MulticastDelegate_t
+{
+};
+struct Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C  : public MulticastDelegate_t
+{
+};
+struct Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559  : public MulticastDelegate_t
+{
+};
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87  : public MulticastDelegate_t
+{
+};
+struct Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C  : public MulticastDelegate_t
+{
+};
+struct Action_2_t156C43F079E7E68155FCDCD12DC77DD11AEF7E3C  : public MulticastDelegate_t
+{
+};
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	bool ___isEnabled;
+	bool ___logEvents;
+	float ___sessionTimeout;
+	bool ___trackErrors;
+	int32_t ___maxErrorsPerSession;
+	bool ___trackPerformance;
+	float ___performanceInterval;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413  : public MulticastDelegate_t
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct SDKBehavior_t156753C12CCF65E0ADC13C33505A700DD3E96435  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A  : public SDKBehavior_t156753C12CCF65E0ADC13C33505A700DD3E96435
+{
+	AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* ___settings;
+	AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* ___errorReporter;
+	AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* ___performanceSampler;
+	bool ___isSessionTracked;
+};
+struct List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA_StaticFields
+{
+	AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E* ___s_emptyArray;
+};
+struct List_1_t66BE3113D7E04164931C32784C59E7265F646C8B_StaticFields
+{
+	IAnalyticsContextU5BU5D_tDFE133424DC7A4AFE281FE360946F2C768435C9D* ___s_emptyArray;
+};
+struct List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D_StaticFields
+{
+	IAnalyticsProviderU5BU5D_t450E2E0A42F8D4711F1E02530A80808705D1BA55* ___s_emptyArray;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_StaticFields
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___s_emptyArray;
+};
+struct U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D1114_t1627AC606C96886723881E21D8281C9C0DA5AE64 ___6EC4D10A8F26D2A885DCF0CABD8D975B1FA36EB5E98406EAA61F9D3FF39DA4F7;
+	__StaticArrayInitTypeSizeU3D441_t91398EF2DD163C611B0406CDEB785B14F7C64E7D ___F1750B6CAD22BFE5D4F34D5F6D4615FB688C842D077E2B40BD7758C02B47BC61;
+};
+struct Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields
+{
+	Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* ___NamePattern;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___ReservedPrefixes;
+	HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* ___ReservedEventNames;
+	List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* ___providers;
+	List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* ___contexts;
+	Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889* ___converters;
+	Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* ___pendingEvents;
+	Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* ___userProperties;
+	HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* ___validatedEvents;
+	String_t* ___userId;
+	int32_t ___pendingInitialisations;
+	bool ___isInitialising;
+	bool ___U3CIsReadyU3Ek__BackingField;
+	bool ___U3CIsDispatchingU3Ek__BackingField;
+};
+struct AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields
+{
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___Started;
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* ___Ending;
+	int32_t ___U3CNumberU3Ek__BackingField;
+	bool ___U3CIsActiveU3Ek__BackingField;
+	float ___timeout;
+	float ___startTime;
+	float ___pauseTime;
+	bool ___isPaused;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticFields
+{
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___invariant_culture_info;
+	RuntimeObject* ___shared_table_lock;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___default_current_culture;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentUICulture;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentCulture;
+	Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3* ___shared_by_number;
+	Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28* ___shared_by_name;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_UserPreferredCultureInfoInAppX;
+	bool ___IsTaiwanSku;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_StaticFields
+{
+	U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8* ___U3CU3E9;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* ___U3CU3E9__40_0;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___s_categoryForLatin1;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_StaticFields
+{
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___enumSeperatorCharArray;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Exception_t_StaticFields
+{
+	RuntimeObject* ___s_EDILock;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_StaticFields
+{
+	int32_t ___s_cacheSize;
+	Dictionary_2_t5B5B38BB06341F50E1C75FB53208A2A66CAE57F7* ___s_cache;
+	int32_t ___s_cacheCount;
+	CachedCodeEntry_tE201C3AD65C234AD9ED7A78C95025824A7A9FF39* ___s_cacheFirst;
+	CachedCodeEntry_tE201C3AD65C234AD9ED7A78C95025824A7A9FF39* ___s_cacheLast;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___s_maximumMatchTimeout;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___s_defaultMatchTimeout;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___InfiniteMatchTimeout;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E  : public RuntimeArray
+{
+	ALIGN_FIELD (8) AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B m_Items[1];
+
+	inline AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CNameU3Ek__BackingField), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CStringValueU3Ek__BackingField), (void*)NULL);
+		#endif
+	}
+	inline AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CNameU3Ek__BackingField), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___U3CStringValueU3Ek__BackingField), (void*)NULL);
+		#endif
+	}
+};
+
+
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Clear_mCFB5EA7351D5860D2B91592B91A84CA265A41433_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Queue_1_Clear_m70861E24CF43ECFF3BC5C2AD4EE55963D54D8711_gshared (Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashSet_1_Clear_m75A6528F0B47448EB3B3A05EC379260E9BDFC2DD_gshared (HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501_gshared (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mD15380A4ED7CDEE99EA45881577D26BA9CE1B849_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, RuntimeObject** ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m7BFCE0BBCF67689D263059B56A8D79161B698587_gshared_inline (Action_2_t156C43F079E7E68155FCDCD12DC77DD11AEF7E3C* __this, RuntimeObject* ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m4C9139C2A6B23E9343D3F87807B32C6E2CFE660D_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m4DFA48F4CEB9169601E75FC28517C5C06EFA5AD7_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m1A840355E8EDAECEA9D0C6F5E51B248FAA449CBD_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m1768ADA9855B7CDA14C9C42E098A287F1A39C3A2_gshared_inline (Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Queue_1_Dequeue_m86B243DF9EC238316EC3D27DF3E0AB8DB0987E84_gshared (Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Queue_1_Enqueue_m5CB8CF3906F1289F92036F0973EC5BE3450402EF_gshared (Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9 Dictionary_2_GetEnumerator_m52AB12790B0B9B46B1DFB1F861C9DBEAB07C1FDA_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mEA5E01B81EB943B7003D87CEC1B6040524F0402C_gshared (Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 Enumerator_get_Current_mE3475384B761E1C7971D3639BD09117FE8363422_gshared_inline (Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mCD4950A75FFADD54AF354D48C6C0DB0B5A22A5F4_gshared (Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HashSet_1_Add_m2CD7657B3459B61DD4BBA47024AC71F7D319658B_gshared (HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HashSet_1_Contains_m9BACE52BFA0BD83C601529D3629118453E459BBB_gshared (HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashSet_1__ctor_m9132EE1422BAA45E44B7FFF495F378790D36D90E_gshared (HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Queue_1__ctor_m6E2A5A8173E0CC524496D5155C737DF8FD10D0EB_gshared (Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HashSet_1_get_Count_m41CC85EEB7855CEFA3BC7A32F115387939318ED3_gshared_inline (HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m9557AE69B00E6947AFE2DDFD5FD7328BD2AC3E0F_gshared (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mB7BD51DA4E3F7E8E76AFDFDB9BF19A1F439D1CEA_gshared (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, int32_t ___0_index, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_gshared_inline (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___0_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_gshared_inline (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7_gshared (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_gshared_inline (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* __this, bool ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m0F90DFDA05B0FB673103E39AA35FB4071AED5C25_gshared (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+inline void List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_inline (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D*, const RuntimeMethod*))List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline)(__this, method);
+}
+inline void List_1_Clear_m8E5EB45C73712DEA379E4D36550E2CB43682B960_inline (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*, const RuntimeMethod*))List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline)(__this, method);
+}
+inline void Dictionary_2_Clear_mCE86149B354225B91BDDE00920D06FE4E256EAC9 (Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889*, const RuntimeMethod*))Dictionary_2_Clear_mCFB5EA7351D5860D2B91592B91A84CA265A41433_gshared)(__this, method);
+}
+inline void Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528 (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703*, const RuntimeMethod*))Queue_1_Clear_m70861E24CF43ECFF3BC5C2AD4EE55963D54D8711_gshared)(__this, method);
+}
+inline void Dictionary_2_Clear_m96A01966628B0B9F973D4E29050CC769B116A586 (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, const RuntimeMethod*))Dictionary_2_Clear_mCFB5EA7351D5860D2B91592B91A84CA265A41433_gshared)(__this, method);
+}
+inline void HashSet_1_Clear_m0181AAD373CCA0B6C26FE43A802121B3C0DE5F90 (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, const RuntimeMethod* method)
+{
+	((  void (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, const RuntimeMethod*))HashSet_1_Clear_m75A6528F0B47448EB3B3A05EC379260E9BDFC2DD_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Analytics_set_IsReady_mDA5B871CAE2BE8B00EF96156D2418E5DD7865B69_inline (bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Analytics_set_IsDispatching_m963DAE0ADF60208E56AFBEF8CC1C2DD840FD4DFE_inline (bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_IsEnabled_m45EF6691B71781DB7FFF57DB55E7B115E0F26DDE_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Complete_mA84A6F4DCAF172D682D5EA839782B344D780A50C (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass26_0__ctor_m926866C783AB71C706F7AA160CCEA69CB8DDA901 (U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* __this, const RuntimeMethod* method) ;
+inline void Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501 (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0 (Exception_t* ___0_exception, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_OnProviderInitialised_mE5F54F5F6EC03295AF1B1FC59A8A4B78A59D3615 (RuntimeObject* ___0_provider, bool ___1_isSuccessful, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsEvent__ctor_m64688DD0BE67104F92FFF23399E17869DA4D777F (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4 (String_t* ___0_eventName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3 (RuntimeObject* __this, const RuntimeMethod* method) ;
+inline bool Dictionary_2_TryGetValue_m07B091862C6A506964EFBCD29DB2AE431367BBBF (Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889* __this, Type_t* ___0_key, Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889*, Type_t*, Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C**, const RuntimeMethod*))Dictionary_2_TryGetValue_mD15380A4ED7CDEE99EA45881577D26BA9CE1B849_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline void Action_2_Invoke_mCAF9DD8A227E52FCAEAC703C1AC72716A7842392_inline (Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C* __this, RuntimeObject* ___0_arg1, AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___1_arg2, const RuntimeMethod* method)
+{
+	((  void (*) (Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C*, RuntimeObject*, AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9*, const RuntimeMethod*))Action_2_Invoke_m7BFCE0BBCF67689D263059B56A8D79161B698587_gshared_inline)(__this, ___0_arg1, ___1_arg2, method);
+}
+inline bool List_1_Contains_m13825BDB6B9DB2ECFACE5878F370FF3C4D7B93F2 (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*, RuntimeObject*, const RuntimeMethod*))List_1_Contains_m4C9139C2A6B23E9343D3F87807B32C6E2CFE660D_gshared)(__this, ___0_item, method);
+}
+inline void List_1_Add_m8031752B9C538E6230E1993E40D4338739D31BC9_inline (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*, RuntimeObject*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___0_item, method);
+}
+inline bool List_1_Remove_m1AB58068D88680763C5DD7E3C20E9971CADB7CFC (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*, RuntimeObject*, const RuntimeMethod*))List_1_Remove_m4DFA48F4CEB9169601E75FC28517C5C06EFA5AD7_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m3B2730D9F5B0C1C57DCCC8B8DCFB8E5EC4E8979B (int32_t* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_SetUserProperty_m289CF00AFA10A9572B53EA59C7C4E55AE5FC3E55 (String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass36_0__ctor_mED9E05801E2C639487E48765D43A699B52829029 (U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
+inline bool Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, String_t* ___0_key, String_t** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, String_t*, String_t**, const RuntimeMethod*))Dictionary_2_TryGetValue_mD15380A4ED7CDEE99EA45881577D26BA9CE1B849_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+inline void Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2 (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, String_t* ___0_key, String_t* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, String_t*, String_t*, const RuntimeMethod*))Dictionary_2_set_Item_m1A840355E8EDAECEA9D0C6F5E51B248FAA449CBD_gshared)(__this, ___0_key, ___1_value, method);
+}
+inline RuntimeObject* List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992 (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
+}
+inline void Action_1__ctor_m0EF288BA77991C38DE2EC2D72F49E3E4E688957D (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_SafeCall_mC7C0A7F6D188DB53E561C33AA0A7A235AFF5363B (RuntimeObject* ___0_provider, Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* ___1_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass37_0__ctor_m985FB5F6B1B7778F62182129E236F6064446513E (U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_AppendContext_m6C2939472B4CF1F552F03D2062BECD7D664665D0 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) ;
+inline int32_t Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_inline (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703*, const RuntimeMethod*))Queue_1_get_Count_m1768ADA9855B7CDA14C9C42E098A287F1A39C3A2_gshared_inline)(__this, method);
+}
+inline AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* __this, const RuntimeMethod* method)
+{
+	return ((  AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* (*) (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703*, const RuntimeMethod*))Queue_1_Dequeue_m86B243DF9EC238316EC3D27DF3E0AB8DB0987E84_gshared)(__this, method);
+}
+inline void Queue_1_Enqueue_mA486BCC9AFC87E41614369D722D432DEDF34CBE7 (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* __this, AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703*, AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9*, const RuntimeMethod*))Queue_1_Enqueue_m5CB8CF3906F1289F92036F0973EC5BE3450402EF_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Deliver_m3EB74ECBF0A86C95843441044A0A898734030F2A (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) ;
+inline void List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_inline (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D*, RuntimeObject*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+inline Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562 Dictionary_2_GetEnumerator_m46EC45F42CA2279D83568CD3F216AAABA8E749F6 (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562 (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, const RuntimeMethod*))Dictionary_2_GetEnumerator_m52AB12790B0B9B46B1DFB1F861C9DBEAB07C1FDA_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m068DDFF5CAFBB15C8A0602DEADA7F10C5BB7ADCD (Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562*, const RuntimeMethod*))Enumerator_Dispose_mEA5E01B81EB943B7003D87CEC1B6040524F0402C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass40_0__ctor_m61C214AC4A06EAD9648441D05DC7D2BE8A5F49CD (U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25* __this, const RuntimeMethod* method) ;
+inline KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A Enumerator_get_Current_m49070E88C2E34AB46E6292A3FB1C227576B8506E_inline (Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562* __this, const RuntimeMethod* method)
+{
+	return ((  KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A (*) (Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562*, const RuntimeMethod*))Enumerator_get_Current_mE3475384B761E1C7971D3639BD09117FE8363422_gshared_inline)(__this, method);
+}
+inline bool Enumerator_MoveNext_mA93491D9B55547D066053F3BC0A69C635F877438 (Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562*, const RuntimeMethod*))Enumerator_MoveNext_mCD4950A75FFADD54AF354D48C6C0DB0B5A22A5F4_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass41_0__ctor_m7C402616E06E8E7B230F478E2DB1F2289788581A (U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnalyticsSession_get_Number_m3A36064F4A6AA2221369A4A2F3435436F3D07E58_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, int32_t ___1_value, const RuntimeMethod* method) ;
+inline RuntimeObject* List_1_get_Item_m676E68D430C15F4D0775ABD3F7C576B4BFEDD9B3 (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
+}
+inline int32_t List_1_get_Count_m661F8CDBC0E8E73867F909A658E8A21B724757F6_inline (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A_inline (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnalyticsEvent_Has_mE034A00DE03004A606FFB18EC1F5BF3DE1CA1415 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___0_parameter, const RuntimeMethod* method) ;
+inline void Action_1_Invoke_m1E0BF39C20E4436EBF80DD8AC7CC9824D95F9BA5_inline (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559*, RuntimeObject*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___0_obj, method);
+}
+inline bool HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, String_t* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, String_t*, const RuntimeMethod*))HashSet_1_Add_m2CD7657B3459B61DD4BBA47024AC71F7D319658B_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Analytics_IsValidName_m20D49F9E260780DDD2AF5D52B02D3399DB0EB541 (String_t* ___0_value, const RuntimeMethod* method) ;
+inline bool HashSet_1_Contains_mAE49939A0DE08C4864E8560F3F7FCDAC2E193853 (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, String_t* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, String_t*, const RuntimeMethod*))HashSet_1_Contains_m9BACE52BFA0BD83C601529D3629118453E459BBB_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, RuntimeObject* ___3_arg2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_values, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Regex_IsMatch_m7E96E666FBE7259D7638A3A6A21BE824D2406F49 (Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* __this, String_t* ___0_input, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_StartsWith_mA2A4405B1B9F3653A6A9AA7F223F68D86A0C6264 (String_t* __this, String_t* ___0_value, int32_t ___1_comparisonType, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Regex__ctor_m082970AA73B8236360F0CA651FA24A8D1EBF89CD (Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* __this, String_t* ___0_pattern, const RuntimeMethod* method) ;
+inline void HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03 (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, const RuntimeMethod* method)
+{
+	((  void (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, const RuntimeMethod*))HashSet_1__ctor_m9132EE1422BAA45E44B7FFF495F378790D36D90E_gshared)(__this, method);
+}
+inline void List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84 (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+inline void List_1__ctor_m5A6460C2C0D7D894739584E596B9621E2EF76E2B (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_m183C349B5FAE89D3D7B05AAF307299CB1370E1B9 (Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+inline void Queue_1__ctor_m181C5FB1807E1F55EE7F1CD39F1093FA234568E2 (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703*, const RuntimeMethod*))Queue_1__ctor_m6E2A5A8173E0CC524496D5155C737DF8FD10D0EB_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052 (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m1A083527E7FBB24F6E60A2FB2626B8C9047D84C4 (U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8* __this, const RuntimeMethod* method) ;
+inline String_t* KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_inline (KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A* __this, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A*, const RuntimeMethod*))KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline)(__this, method);
+}
+inline String_t* KeyValuePair_2_get_Value_m7345512A32CB4DCAA0643050B18DC8DCD71B927A_inline (KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A* __this, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A*, const RuntimeMethod*))KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogCallback__ctor_m327A4C69691F8A4B01D405858E48B8A7D9D2A79D (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_add_logMessageReceived_mE45B1D93B44D26B8FE979595D5346FC8C7B8E38C (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_remove_logMessageReceived_m559439A73DD283295DE44A21F6D3C92D157777CC (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Analytics_get_IsDispatching_mA3681A2088A774628169D679A1370348C9D507C0_inline (const RuntimeMethod* method) ;
+inline int32_t HashSet_1_get_Count_mAF52C76F83E02DA4DDF4B21CD4D2910BA7CF157F_inline (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*, const RuntimeMethod*))HashSet_1_get_Count_m41CC85EEB7855CEFA3BC7A32F115387939318ED3_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsErrorReporter_GetFirstLine_m740B34E162E8E033C9265667C13A89C02151BC3C (String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsErrorReporter_GetExceptionType_mBE483BC6D71D63BF71982AC580C4E297EBD2B85A (String_t* ___0_condition, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m80E9CF7DF36CAFD580216B3B8F99F95FCB2C5573 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966 (String_t* __this, Il2CppChar ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE (String_t* __this, int32_t ___0_startIndex, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5 (String_t* __this, const RuntimeMethod* method) ;
+inline void List_1__ctor_m9557AE69B00E6947AFE2DDFD5FD7328BD2AC3E0F (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA*, const RuntimeMethod*))List_1__ctor_m9557AE69B00E6947AFE2DDFD5FD7328BD2AC3E0F_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsParameter__ctor_m7A40CCF1789E1D3378B3E159AFE554DE90876521 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsParameter__ctor_m9A972520BA462B9FECED41DC1E8F915D4C57A1A6 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, String_t* ___0_name, int64_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsParameter__ctor_m9B53E5F2B1099BC71A606EDABB22EB4CF17B1985 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, String_t* ___0_name, double ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AnalyticsEvent_IndexOf_m4EBE3039B03229FE95210077EE7EA1AA2340FFDB (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+inline void List_1_set_Item_mB7BD51DA4E3F7E8E76AFDFDB9BF19A1F439D1CEA (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, int32_t ___0_index, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA*, int32_t, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B, const RuntimeMethod*))List_1_set_Item_mB7BD51DA4E3F7E8E76AFDFDB9BF19A1F439D1CEA_gshared)(__this, ___0_index, ___1_value, method);
+}
+inline void List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_inline (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA*, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B, const RuntimeMethod*))List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_gshared_inline)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Dispatch_mB95B95F9013BFDA5BE3A6DB83F5E4FFDFF769EB2 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_inline (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA*, const RuntimeMethod*))List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringBuilder__ctor_mCD797D942316CB356205FD96415B0B7581CDAD60 (StringBuilder_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D (StringBuilder_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+inline AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7 (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B (*) (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA*, int32_t, const RuntimeMethod*))List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m3A7D629DAA5E0E36B8A617A911E34F79AF84AE63 (StringBuilder_t* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1 (StringBuilder_t* __this, Il2CppChar ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnalyticsParameter_get_Type_m9E048455BBC1D51EF089D0CB5AA9F8F04C09EA74_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_get_StringValue_m053FC3D453FE434445D6111E194BFE4660BD2564_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t AnalyticsParameter_get_LongValue_m3C9197817D994206CFCD71BBF424DC77A70BD80F_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double AnalyticsParameter_get_DoubleValue_mB61CA8E7EE15C4EBA7E834AFD300FC9254B08646_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int64_ToString_m5250B67D3E89B8EB829FB26136E744F1F141B7FD (int64_t* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789 (double* __this, String_t* ___0_format, RuntimeObject* ___1_provider, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_FormatValue_m22E3BD25E8A1EE4B48A998BBFE565583D98169A9 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_ToString_m4AF87DC206A7F0C6DD9C58AD0454CD25858694B2 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler_Reset_mB53DFB35BFD34F000244CB64FB8B2DC7AE358BD5 (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler_SendSnapshot_m62DF09C1C6E81379D683B17918D4703C48BEC1E3 (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Profiler_GetTotalAllocatedMemoryLong_mBE21406608931B142B7CCA15525E55D47A4476DB (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SystemInfo_get_systemMemorySize_m3BFE40CF5A43FEAB94F5C552A47D04ECD88B771E (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t QualitySettings_GetQualityLevel_m01019D879AF250BE95341490BF704E4A69B0497B (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_LogEvents_mC1A97CA3C996AF115275541CA1C838CD1F3AB511_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Debug_get_isDebugBuild_m9277C4A9591F7E1D8B76340B4CAE5EA33D63AF01 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugAnalyticsProvider__ctor_m311A3177F8144F5F82952A865B7A7431D8DDF282 (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_TrackErrors_m27C8A20519F1BCE9E955D186A5BABC250498C372_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnalyticsSettings_get_MaxErrorsPerSession_m3F9870BF9DEA3182FB623CAC7F717138D3D1DB39_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsErrorReporter__ctor_m12D19289792268D53A51D30CC83C5EE4ADAF93D7 (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* __this, int32_t ___0_limit, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsErrorReporter_Enable_mB967EA9BFBF50E34E28CF0C597604602EBA59DD4 (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_TrackPerformance_m99D61DFC413221797C0FD685134206513BF4DCEA_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnalyticsSettings_get_PerformanceInterval_m3F96A2F22D2FF6F30BCDF7B4B1A827FB029B3047_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler__ctor_m0C271FC9B5FFF7FAEF021D5610B435E72A59524D (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, float ___0_interval, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnalyticsSettings_get_SessionTimeout_mABE9FE447BA531C7984AAE08332A46CC324D36F2_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_Begin_mF1571EB1A64C0549DA2AAE15FAA75D49398CA909 (float ___0_sessionTimeout, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AnalyticsProviders_Create_m923C1415335B61C7A83758453F483F8CAA5AAE36 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* ___0_settings, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Initialise_m729FDD4DB4405B7133049176A9DB021DBB9F837E (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* ___0_settings, RuntimeObject* ___1_candidates, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler_Tick_mEA7A1AEC920A3365E172877D76C86B644F61A8C6 (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, float ___0_deltaTime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_Pause_m24A2BE27F9F573F9068F0D62E772CAE2AC4928AF (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_Resume_m7442AFB11DD665F9389CCFD87F8CFDEF393D751F (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_End_m2AFF786B49DB29913616974C6F428AE1EE256775 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsErrorReporter_Disable_mC7EFD363277AB8B5DDC406FF3AAAEFD387A9AECE (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Unload_m327C6391286135008F1C5F0B120835DA101725A0 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SDKBehavior__ctor_mA951597CDDA831A0ACC52A4163232F1433AD12E1 (SDKBehavior_t156753C12CCF65E0ADC13C33505A700DD3E96435* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSession_get_IsActive_m85FF1DD569D421B2F2C28110E81C64693E393738_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnalyticsSession_get_CurrentTime_m05BE841A8D5451009F16647101D6E87C1827FAD1 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AnalyticsSession_set_Number_m5AD93DF6884760654FFF7A3090C468651902E708_inline (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AnalyticsSession_set_IsActive_m38584DF39AB4C89A736BAC19543CD98C3E7423B5_inline (bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D (String_t* ___0_key, int32_t ___1_defaultValue, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_ReportInterruptedSession_m5CB0840DF6FF6DE99E0A7CA5E8B11793EEEB9EBB (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948 (String_t* ___0_key, int32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_TrackEvent_mDE5B56E67C09472B8CF92F55D18255347CCC1782 (String_t* ___0_eventName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_StartSession_m9328939BCE53644F5E207C3A0E8895D7B2354B87 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnalyticsSession_get_Duration_m97F4A6B3F84BC952D99EBA3529EFC9C8FF383E98 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_SetFloat_m1E8EA662BB9D8CF339D7DA2C452FCDFED88C5285 (String_t* ___0_key, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_ClearPendingSession_mCB7FA1F15DF8504C89F86B4DECFC97CE709C833C (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_FinishSession_m79BE355B38DDA6DC0C32B3F666564560173301A1 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
+inline void Action_1_Invoke_m1D138767A47750F60051550494600590028BFB52_inline (Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* __this, AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*, AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___0_obj, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlayerPrefs_HasKey_mCA5C64BBA6BF8B230BC3BC92B4761DD3B11D4668 (String_t* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float PlayerPrefs_GetFloat_m4A9B511E92C8BDEBB64D9B2557126FB030895A4D (String_t* ___0_key, float ___1_defaultValue, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m7AA4FF81F10D0B2512C9CC8D3B491490C258E6E8 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, bool ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerPrefs_DeleteKey_mF3A7857B52DCEF4139843CD28716788624C2AD30 (String_t* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+inline void Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* __this, bool ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*, bool, const RuntimeMethod*))Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_gshared_inline)(__this, ___0_obj, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m093934F71A9B351911EE46311674ED463B180006 (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, String_t* ___3_str3, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB (RuntimeArray* ___0_array, int32_t ___1_index, int32_t ___2_length, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, RuntimeObject*, const RuntimeMethod*))List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared)(__this, ___0_item, method);
+}
+inline void List_1_AddWithResize_m0F90DFDA05B0FB673103E39AA35FB4071AED5C25 (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA*, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B, const RuntimeMethod*))List_1_AddWithResize_m0F90DFDA05B0FB673103E39AA35FB4071AED5C25_gshared)(__this, ___0_item, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130284
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m26ECA2A142332848D6A4DB073F60E66E7643F689 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7____6EC4D10A8F26D2A885DCF0CABD8D975B1FA36EB5E98406EAA61F9D3FF39DA4F7_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7____F1750B6CAD22BFE5D4F34D5F6D4615FB688C842D077E2B40BD7758C02B47BC61_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)1114));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7____6EC4D10A8F26D2A885DCF0CABD8D975B1FA36EB5E98406EAA61F9D3FF39DA4F7_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)441));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t554ECB54A4E91EB5FAEE05559D7B5669CA1EF7C7____F1750B6CAD22BFE5D4F34D5F6D4615FB688C842D077E2B40BD7758C02B47BC61_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = ((int32_t)13);
+		(&V_0)->___TotalTypes = ((int32_t)13);
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 130285
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m683FB22890DE3A1B8E35671E261590BED1AAB73D (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_t44146A1623AB411B047719680DF76C1F0360A6CE* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshal_pinvoke(const MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B& unmarshaled, MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshal_pinvoke_back(const MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_pinvoke& marshaled, MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshal_pinvoke_cleanup(MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshal_com(const MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B& unmarshaled, MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshal_com_back(const MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_com& marshaled, MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshal_com_cleanup(MonoScriptData_tA0ED1F75F3D878DC698EBCFB9CDABFDA7109389B_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130286
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:39>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsReadyU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130287
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_set_IsReady_mDA5B871CAE2BE8B00EF96156D2418E5DD7865B69 (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:39>
+		bool L_0 = ___0_value;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsReadyU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 130288
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Analytics_get_IsDispatching_mA3681A2088A774628169D679A1370348C9D507C0 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:40>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsDispatchingU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130289
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_set_IsDispatching_m963DAE0ADF60208E56AFBEF8CC1C2DD840FD4DFE (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:40>
+		bool L_0 = ___0_value;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsDispatchingU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 130290
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Analytics_get_HasProviders_mF29C9A3A2E535321A5A46972A4DC5A2F0DB204C5 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:41>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline(L_0, List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		return (bool)((((int32_t)L_1) > ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 130291
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_ResetState_m2686EAF4BC8C9AEE87EC95D5E0B823060C86C6DE (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Clear_m96A01966628B0B9F973D4E29050CC769B116A586_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Clear_mCE86149B354225B91BDDE00920D06FE4E256EAC9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Clear_m0181AAD373CCA0B6C26FE43A802121B3C0DE5F90_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_m8E5EB45C73712DEA379E4D36550E2CB43682B960_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:46>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_0);
+		List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_inline(L_0, List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:47>
+		List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* L_1 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts;
+		NullCheck(L_1);
+		List_1_Clear_m8E5EB45C73712DEA379E4D36550E2CB43682B960_inline(L_1, List_1_Clear_m8E5EB45C73712DEA379E4D36550E2CB43682B960_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:48>
+		Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889* L_2 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___converters;
+		NullCheck(L_2);
+		Dictionary_2_Clear_mCE86149B354225B91BDDE00920D06FE4E256EAC9(L_2, Dictionary_2_Clear_mCE86149B354225B91BDDE00920D06FE4E256EAC9_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:49>
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_3 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		NullCheck(L_3);
+		Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528(L_3, Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:50>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_4 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userProperties;
+		NullCheck(L_4);
+		Dictionary_2_Clear_m96A01966628B0B9F973D4E29050CC769B116A586(L_4, Dictionary_2_Clear_m96A01966628B0B9F973D4E29050CC769B116A586_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:51>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_5 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___validatedEvents;
+		NullCheck(L_5);
+		HashSet_1_Clear_m0181AAD373CCA0B6C26FE43A802121B3C0DE5F90(L_5, HashSet_1_Clear_m0181AAD373CCA0B6C26FE43A802121B3C0DE5F90_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:53>
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userId = (String_t*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userId), (void*)(String_t*)NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:54>
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingInitialisations = 0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:55>
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___isInitialising = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:57>
+		Analytics_set_IsReady_mDA5B871CAE2BE8B00EF96156D2418E5DD7865B69_inline((bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:58>
+		Analytics_set_IsDispatching_m963DAE0ADF60208E56AFBEF8CC1C2DD840FD4DFE_inline((bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:59>
+		return;
+	}
+}
+// Method Definition Index: 130292
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Initialise_m729FDD4DB4405B7133049176A9DB021DBB9F837E (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* ___0_settings, RuntimeObject* ___1_candidates, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_tCB21A2FD721400EF76CAD4D894862C11100013A9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t7405F7B7CB498AFB609E0BB4CCCD51CC89B80956_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass26_0_U3CInitialiseU3Eb__0_mADF13D1985A0E852A438AECBEEF625A1C6006D5B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* V_1 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:63>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_0;
+		L_0 = Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202_inline(NULL);
+		if (L_0)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_1 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___isInitialising;
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+
+IL_000e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:64>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:66>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___isInitialising = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:68>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_2 = ___0_settings;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_3)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_4 = ___0_settings;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = AnalyticsSettings_get_IsEnabled_m45EF6691B71781DB7FFF57DB55E7B115E0F26DDE_inline(L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		RuntimeObject* L_6 = ___1_candidates;
+		if (!L_6)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		RuntimeObject* L_7 = ___1_candidates;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_tCB21A2FD721400EF76CAD4D894862C11100013A9_il2cpp_TypeInfo_var, L_7);
+		if (L_8)
+		{
+			goto IL_0037;
+		}
+	}
+
+IL_0031:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:70>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_Complete_mA84A6F4DCAF172D682D5EA839782B344D780A50C(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:72>
+		return;
+	}
+
+IL_0037:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:75>
+		RuntimeObject* L_9 = ___1_candidates;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_tCB21A2FD721400EF76CAD4D894862C11100013A9_il2cpp_TypeInfo_var, L_9);
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingInitialisations = L_10;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:77>
+		V_0 = 0;
+		goto IL_008a;
+	}
+
+IL_0046:
+	{
+		U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* L_11 = (U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass26_0__ctor_m926866C783AB71C706F7AA160CCEA69CB8DDA901(L_11, NULL);
+		V_1 = L_11;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:79>
+		U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* L_12 = V_1;
+		RuntimeObject* L_13 = ___1_candidates;
+		int32_t L_14 = V_0;
+		NullCheck(L_13);
+		RuntimeObject* L_15;
+		L_15 = InterfaceFuncInvoker1< RuntimeObject*, int32_t >::Invoke(0, IReadOnlyList_1_t7405F7B7CB498AFB609E0BB4CCCD51CC89B80956_il2cpp_TypeInfo_var, L_13, L_14);
+		NullCheck(L_12);
+		L_12->___provider = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&L_12->___provider), (void*)L_15);
+	}
+	try
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:83>
+		U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* L_16 = V_1;
+		NullCheck(L_16);
+		RuntimeObject* L_17 = L_16->___provider;
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_18 = ___0_settings;
+		U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* L_19 = V_1;
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_20 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_20, L_19, (intptr_t)((void*)U3CU3Ec__DisplayClass26_0_U3CInitialiseU3Eb__0_mADF13D1985A0E852A438AECBEEF625A1C6006D5B_RuntimeMethod_var), NULL);
+		NullCheck(L_17);
+		InterfaceActionInvoker2< AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB*, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* >::Invoke(1, IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var, L_17, L_18, L_20);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:84>
+		goto IL_0086;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0073;
+		}
+		throw e;
+	}
+
+CATCH_0073:
+	{
+		Exception_t* L_21 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:87>
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
+		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_21, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:89>
+		U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* L_22 = V_1;
+		NullCheck(L_22);
+		RuntimeObject* L_23 = L_22->___provider;
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var)));
+		Analytics_OnProviderInitialised_mE5F54F5F6EC03295AF1B1FC59A8A4B78A59D3615(L_23, (bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:90>
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0086;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:77>
+		int32_t L_24 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_24, 1));
+	}
+
+IL_008a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:77>
+		int32_t L_25 = V_0;
+		RuntimeObject* L_26 = ___1_candidates;
+		NullCheck(L_26);
+		int32_t L_27;
+		L_27 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_tCB21A2FD721400EF76CAD4D894862C11100013A9_il2cpp_TypeInfo_var, L_26);
+		if ((((int32_t)L_25) < ((int32_t)L_27)))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:92>
+		return;
+	}
+}
+// Method Definition Index: 130293
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Unload_m327C6391286135008F1C5F0B120835DA101725A0 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:96>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_0);
+		List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_inline(L_0, List_1_Clear_m90E426FD01A32A7D83B0C970178EE588FD0CFE68_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:97>
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_1 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		NullCheck(L_1);
+		Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528(L_1, Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:99>
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingInitialisations = 0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:100>
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___isInitialising = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:102>
+		Analytics_set_IsReady_mDA5B871CAE2BE8B00EF96156D2418E5DD7865B69_inline((bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:103>
+		return;
+	}
+}
+// Method Definition Index: 130294
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4 (String_t* ___0_eventName, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:107>
+		String_t* L_0 = ___0_eventName;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_1 = (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9*)il2cpp_codegen_object_new(AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9_il2cpp_TypeInfo_var);
+		AnalyticsEvent__ctor_m64688DD0BE67104F92FFF23399E17869DA4D777F(L_1, L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 130295
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_TrackEvent_mDE5B56E67C09472B8CF92F55D18255347CCC1782 (String_t* ___0_eventName, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:112>
+		String_t* L_0 = ___0_eventName;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_1;
+		L_1 = Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4(L_0, NULL);
+		NullCheck(L_1);
+		AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:113>
+		return;
+	}
+}
+// Method Definition Index: 130296
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_TrackEvent_m363DDF57A286E619BF3DF6477F9E0537B2881493 (String_t* ___0_eventName, RuntimeObject* ___1_data, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m07B091862C6A506964EFBCD29DB2AE431367BBBF_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* V_0 = NULL;
+	Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C* V_1 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:117>
+		String_t* L_0 = ___0_eventName;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_1;
+		L_1 = Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:119>
+		RuntimeObject* L_2 = ___1_data;
+		if (!L_2)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889* L_3 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___converters;
+		RuntimeObject* L_4 = ___1_data;
+		NullCheck(L_4);
+		Type_t* L_5;
+		L_5 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(L_4, NULL);
+		NullCheck(L_3);
+		bool L_6;
+		L_6 = Dictionary_2_TryGetValue_m07B091862C6A506964EFBCD29DB2AE431367BBBF(L_3, L_5, (&V_1), Dictionary_2_TryGetValue_m07B091862C6A506964EFBCD29DB2AE431367BBBF_RuntimeMethod_var);
+		if (!L_6)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:120>
+		Action_2_tED5BA6D9692673186E0ADD1948757C4033B3141C* L_7 = V_1;
+		RuntimeObject* L_8 = ___1_data;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_9 = V_0;
+		NullCheck(L_7);
+		Action_2_Invoke_mCAF9DD8A227E52FCAEAC703C1AC72716A7842392_inline(L_7, L_8, L_9, NULL);
+	}
+
+IL_0026:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:122>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_10 = V_0;
+		NullCheck(L_10);
+		AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384(L_10, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:123>
+		return;
+	}
+}
+// Method Definition Index: 130298
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_AddContext_mCD0CD4356DBF46A0B1ED0DEA88A909860CC523AB (RuntimeObject* ___0_context, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m8031752B9C538E6230E1993E40D4338739D31BC9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Contains_m13825BDB6B9DB2ECFACE5878F370FF3C4D7B93F2_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:135>
+		RuntimeObject* L_0 = ___0_context;
+		if (!L_0)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* L_1 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts;
+		RuntimeObject* L_2 = ___0_context;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = List_1_Contains_m13825BDB6B9DB2ECFACE5878F370FF3C4D7B93F2(L_1, L_2, List_1_Contains_m13825BDB6B9DB2ECFACE5878F370FF3C4D7B93F2_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:136>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* L_4 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts;
+		RuntimeObject* L_5 = ___0_context;
+		NullCheck(L_4);
+		List_1_Add_m8031752B9C538E6230E1993E40D4338739D31BC9_inline(L_4, L_5, List_1_Add_m8031752B9C538E6230E1993E40D4338739D31BC9_RuntimeMethod_var);
+	}
+
+IL_001b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:137>
+		return;
+	}
+}
+// Method Definition Index: 130299
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_RemoveContext_m9615D77574F9793E9EDE0D318BD50C3F3D395D6E (RuntimeObject* ___0_context, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Remove_m1AB58068D88680763C5DD7E3C20E9971CADB7CFC_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:141>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts;
+		RuntimeObject* L_1 = ___0_context;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = List_1_Remove_m1AB58068D88680763C5DD7E3C20E9971CADB7CFC(L_0, L_1, List_1_Remove_m1AB58068D88680763C5DD7E3C20E9971CADB7CFC_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:142>
+		return;
+	}
+}
+// Method Definition Index: 130300
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_SetUserProperty_mDF59176A923832C795817C5EBC5D2B29D8C3D3D8 (String_t* ___0_name, int32_t ___1_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:146>
+		String_t* L_0 = ___0_name;
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_1;
+		L_1 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_2;
+		L_2 = Int32_ToString_m3B2730D9F5B0C1C57DCCC8B8DCFB8E5EC4E8979B((&___1_value), L_1, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_SetUserProperty_m289CF00AFA10A9572B53EA59C7C4E55AE5FC3E55(L_0, L_2, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:147>
+		return;
+	}
+}
+// Method Definition Index: 130301
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_SetUserProperty_m58D45725DB36A7CAD7088DFF5F947D61C2EC59CE (String_t* ___0_name, bool ___1_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	String_t* G_B1_0 = NULL;
+	String_t* G_B3_0 = NULL;
+	String_t* G_B3_1 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:151>
+		String_t* L_0 = ___0_name;
+		bool L_1 = ___1_value;
+		if (L_1)
+		{
+			G_B2_0 = L_0;
+			goto IL_000b;
+		}
+		G_B1_0 = L_0;
+	}
+	{
+		G_B3_0 = _stringLiteral77D38C0623F92B292B925F6E72CF5CF99A20D4EB;
+		G_B3_1 = G_B1_0;
+		goto IL_0010;
+	}
+
+IL_000b:
+	{
+		G_B3_0 = _stringLiteralB7C45DD316C68ABF3429C20058C2981C652192F2;
+		G_B3_1 = G_B2_0;
+	}
+
+IL_0010:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_SetUserProperty_m289CF00AFA10A9572B53EA59C7C4E55AE5FC3E55(G_B3_1, G_B3_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:152>
+		return;
+	}
+}
+// Method Definition Index: 130302
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_SetUserProperty_m289CF00AFA10A9572B53EA59C7C4E55AE5FC3E55 (String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass36_0_U3CSetUserPropertyU3Eb__0_mC102DC488CF69D69329828E9A1AE3E7259999EC3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* V_0 = NULL;
+	String_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* V_3 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B12_0 = NULL;
+	RuntimeObject* G_B12_1 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B11_0 = NULL;
+	RuntimeObject* G_B11_1 = NULL;
+	{
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_0 = (U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass36_0__ctor_mED9E05801E2C639487E48765D43A699B52829029(L_0, NULL);
+		V_0 = L_0;
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_1 = V_0;
+		String_t* L_2 = ___0_name;
+		NullCheck(L_1);
+		L_1->___name = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___name), (void*)L_2);
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_3 = V_0;
+		String_t* L_4 = ___1_value;
+		NullCheck(L_3);
+		L_3->___value = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&L_3->___value), (void*)L_4);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:156>
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_5 = V_0;
+		NullCheck(L_5);
+		String_t* L_6 = L_5->___name;
+		bool L_7;
+		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:157>
+		return;
+	}
+
+IL_0022:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:159>
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_8 = V_0;
+		NullCheck(L_8);
+		String_t* L_9 = L_8->___value;
+		if (L_9)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_10 = V_0;
+		String_t* L_11 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
+		NullCheck(L_10);
+		L_10->___value = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&L_10->___value), (void*)L_11);
+	}
+
+IL_0035:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:161>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_12 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userProperties;
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_13 = V_0;
+		NullCheck(L_13);
+		String_t* L_14 = L_13->___name;
+		NullCheck(L_12);
+		bool L_15;
+		L_15 = Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB(L_12, L_14, (&V_1), Dictionary_2_TryGetValue_mA86D965CB5F74CE8675B7995C61945BEB6E594CB_RuntimeMethod_var);
+		if (!L_15)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		String_t* L_16 = V_1;
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_17 = V_0;
+		NullCheck(L_17);
+		String_t* L_18 = L_17->___value;
+		bool L_19;
+		L_19 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_16, L_18, NULL);
+		if (!L_19)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:162>
+		return;
+	}
+
+IL_0058:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:164>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_20 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userProperties;
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_21 = V_0;
+		NullCheck(L_21);
+		String_t* L_22 = L_21->___name;
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_23 = V_0;
+		NullCheck(L_23);
+		String_t* L_24 = L_23->___value;
+		NullCheck(L_20);
+		Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2(L_20, L_22, L_24, Dictionary_2_set_Item_m9BF625649E96E60C1509898A992A6447E351D1A2_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:166>
+		bool L_25;
+		L_25 = Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202_inline(NULL);
+		if (L_25)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:167>
+		return;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:169>
+		V_2 = 0;
+		goto IL_00ad;
+	}
+
+IL_007a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:170>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_26 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		int32_t L_27 = V_2;
+		NullCheck(L_26);
+		RuntimeObject* L_28;
+		L_28 = List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992(L_26, L_27, List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_29 = V_0;
+		NullCheck(L_29);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_30 = L_29->___U3CU3E9__0;
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_31 = L_30;
+		if (L_31)
+		{
+			G_B12_0 = L_31;
+			G_B12_1 = L_28;
+			goto IL_00a4;
+		}
+		G_B11_0 = L_31;
+		G_B11_1 = L_28;
+	}
+	{
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_32 = V_0;
+		U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* L_33 = V_0;
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_34 = (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559*)il2cpp_codegen_object_new(Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+		Action_1__ctor_m0EF288BA77991C38DE2EC2D72F49E3E4E688957D(L_34, L_33, (intptr_t)((void*)U3CU3Ec__DisplayClass36_0_U3CSetUserPropertyU3Eb__0_mC102DC488CF69D69329828E9A1AE3E7259999EC3_RuntimeMethod_var), NULL);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_35 = L_34;
+		V_3 = L_35;
+		NullCheck(L_32);
+		L_32->___U3CU3E9__0 = L_35;
+		Il2CppCodeGenWriteBarrier((void**)(&L_32->___U3CU3E9__0), (void*)L_35);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_36 = V_3;
+		G_B12_0 = L_36;
+		G_B12_1 = G_B11_1;
+	}
+
+IL_00a4:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_SafeCall_mC7C0A7F6D188DB53E561C33AA0A7A235AFF5363B(G_B12_1, G_B12_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:169>
+		int32_t L_37 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_37, 1));
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:169>
+		int32_t L_38 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_39 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_39);
+		int32_t L_40;
+		L_40 = List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline(L_39, List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		if ((((int32_t)L_38) < ((int32_t)L_40)))
+		{
+			goto IL_007a;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:171>
+		return;
+	}
+}
+// Method Definition Index: 130303
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_SetUserId_m5200B0D699FE0F9A046A5DC3EA22A4E15465B6EE (String_t* ___0_id, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass37_0_U3CSetUserIdU3Eb__0_mCA309F28004C64DAE6C056529808D20AEE5FB035_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* V_0 = NULL;
+	int32_t V_1 = 0;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* V_2 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B7_0 = NULL;
+	RuntimeObject* G_B7_1 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B6_0 = NULL;
+	RuntimeObject* G_B6_1 = NULL;
+	{
+		U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* L_0 = (U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass37_0__ctor_m985FB5F6B1B7778F62182129E236F6064446513E(L_0, NULL);
+		V_0 = L_0;
+		U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* L_1 = V_0;
+		String_t* L_2 = ___0_id;
+		NullCheck(L_1);
+		L_1->___id = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___id), (void*)L_2);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:175>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		String_t* L_3 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userId;
+		U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* L_4 = V_0;
+		NullCheck(L_4);
+		String_t* L_5 = L_4->___id;
+		bool L_6;
+		L_6 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_3, L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:176>
+		return;
+	}
+
+IL_0020:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:178>
+		U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* L_7 = V_0;
+		NullCheck(L_7);
+		String_t* L_8 = L_7->___id;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userId = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userId), (void*)L_8);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:180>
+		bool L_9;
+		L_9 = Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202_inline(NULL);
+		if (L_9)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:181>
+		return;
+	}
+
+IL_0033:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:183>
+		V_1 = 0;
+		goto IL_006a;
+	}
+
+IL_0037:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:184>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_10 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		int32_t L_11 = V_1;
+		NullCheck(L_10);
+		RuntimeObject* L_12;
+		L_12 = List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992(L_10, L_11, List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+		U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* L_13 = V_0;
+		NullCheck(L_13);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_14 = L_13->___U3CU3E9__0;
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_15 = L_14;
+		if (L_15)
+		{
+			G_B7_0 = L_15;
+			G_B7_1 = L_12;
+			goto IL_0061;
+		}
+		G_B6_0 = L_15;
+		G_B6_1 = L_12;
+	}
+	{
+		U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* L_16 = V_0;
+		U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* L_17 = V_0;
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_18 = (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559*)il2cpp_codegen_object_new(Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+		Action_1__ctor_m0EF288BA77991C38DE2EC2D72F49E3E4E688957D(L_18, L_17, (intptr_t)((void*)U3CU3Ec__DisplayClass37_0_U3CSetUserIdU3Eb__0_mCA309F28004C64DAE6C056529808D20AEE5FB035_RuntimeMethod_var), NULL);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_19 = L_18;
+		V_2 = L_19;
+		NullCheck(L_16);
+		L_16->___U3CU3E9__0 = L_19;
+		Il2CppCodeGenWriteBarrier((void**)(&L_16->___U3CU3E9__0), (void*)L_19);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_20 = V_2;
+		G_B7_0 = L_20;
+		G_B7_1 = G_B6_1;
+	}
+
+IL_0061:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_SafeCall_mC7C0A7F6D188DB53E561C33AA0A7A235AFF5363B(G_B7_1, G_B7_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:183>
+		int32_t L_21 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_21, 1));
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:183>
+		int32_t L_22 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_23 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline(L_23, List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		if ((((int32_t)L_22) < ((int32_t)L_24)))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:185>
+		return;
+	}
+}
+// Method Definition Index: 130304
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Dispatch_mB95B95F9013BFDA5BE3A6DB83F5E4FFDFF769EB2 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Enqueue_mA486BCC9AFC87E41614369D722D432DEDF34CBE7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:189>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_0 = ___0_analyticsEvent;
+		if (!L_0)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_1 = ___0_analyticsEvent;
+		NullCheck(L_1);
+		String_t* L_2;
+		L_2 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_1, NULL);
+		bool L_3;
+		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0011;
+		}
+	}
+
+IL_0010:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:190>
+		return;
+	}
+
+IL_0011:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:192>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202_inline(NULL);
+		if (!L_4)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_5 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline(L_5, List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		if (L_6)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:193>
+		return;
+	}
+
+IL_0025:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:195>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_7 = ___0_analyticsEvent;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_AppendContext_m6C2939472B4CF1F552F03D2062BECD7D664665D0(L_7, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:198>
+		bool L_8;
+		L_8 = Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202_inline(NULL);
+		if (L_8)
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:200>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_9 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_inline(L_9, Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_RuntimeMethod_var);
+		if ((((int32_t)L_10) < ((int32_t)((int32_t)256))))
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:201>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_11 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		NullCheck(L_11);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_12;
+		L_12 = Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF(L_11, Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF_RuntimeMethod_var);
+	}
+
+IL_004e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:203>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_13 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_14 = ___0_analyticsEvent;
+		NullCheck(L_13);
+		Queue_1_Enqueue_mA486BCC9AFC87E41614369D722D432DEDF34CBE7(L_13, L_14, Queue_1_Enqueue_mA486BCC9AFC87E41614369D722D432DEDF34CBE7_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:205>
+		return;
+	}
+
+IL_005a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:208>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_15 = ___0_analyticsEvent;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_Deliver_m3EB74ECBF0A86C95843441044A0A898734030F2A(L_15, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:209>
+		return;
+	}
+}
+// Method Definition Index: 130305
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_OnProviderInitialised_mE5F54F5F6EC03295AF1B1FC59A8A4B78A59D3615 (RuntimeObject* ___0_provider, bool ___1_isSuccessful, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6FCAFEBF8FAEA1C0AB212057DF71D974150F3A06);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE0278CCBB3F020C2CA7F848EBA4AA4932F1CDC54);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:213>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___isInitialising;
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:214>
+		return;
+	}
+
+IL_0008:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:216>
+		bool L_1 = ___1_isSuccessful;
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:217>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_2 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		RuntimeObject* L_3 = ___0_provider;
+		NullCheck(L_2);
+		List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_inline(L_2, L_3, List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_RuntimeMethod_var);
+		goto IL_0032;
+	}
+
+IL_0018:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:219>
+		RuntimeObject* L_4 = ___0_provider;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var, L_4);
+		String_t* L_6;
+		L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralE0278CCBB3F020C2CA7F848EBA4AA4932F1CDC54, L_5, _stringLiteral6FCAFEBF8FAEA1C0AB212057DF71D974150F3A06, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_6, NULL);
+	}
+
+IL_0032:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:221>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		int32_t L_7 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingInitialisations;
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingInitialisations = ((int32_t)il2cpp_codegen_subtract(L_7, 1));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:223>
+		int32_t L_8 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingInitialisations;
+		if ((((int32_t)L_8) > ((int32_t)0)))
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:224>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_Complete_mA84A6F4DCAF172D682D5EA839782B344D780A50C(NULL);
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:225>
+		return;
+	}
+}
+// Method Definition Index: 130306
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Complete_mA84A6F4DCAF172D682D5EA839782B344D780A50C (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_GetEnumerator_m46EC45F42CA2279D83568CD3F216AAABA8E749F6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m068DDFF5CAFBB15C8A0602DEADA7F10C5BB7ADCD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_mA93491D9B55547D066053F3BC0A69C635F877438_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m49070E88C2E34AB46E6292A3FB1C227576B8506E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_U3CCompleteU3Eb__40_0_mB82262C1B98713BAA7A78B3C362D5868C1059ADD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass40_0_U3CCompleteU3Eb__1_mE1A20D937240F27711F2746E9776F1EF295A30E4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	RuntimeObject* V_1 = NULL;
+	Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25* V_3 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B6_0 = NULL;
+	RuntimeObject* G_B6_1 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B5_0 = NULL;
+	RuntimeObject* G_B5_1 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:229>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___isInitialising = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:230>
+		Analytics_set_IsReady_mDA5B871CAE2BE8B00EF96156D2418E5DD7865B69_inline((bool)1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:232>
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline(L_0, List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		if (L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:234>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_2 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		NullCheck(L_2);
+		Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528(L_2, Queue_1_Clear_mC807DE400487D9B612A00FCC74936E4F831CF528_RuntimeMethod_var);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:236>
+		return;
+	}
+
+IL_0023:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:239>
+		V_0 = 0;
+		goto IL_00b6;
+	}
+
+IL_002a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:241>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_3 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		int32_t L_4 = V_0;
+		NullCheck(L_3);
+		RuntimeObject* L_5;
+		L_5 = List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992(L_3, L_4, List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+		V_1 = L_5;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:243>
+		String_t* L_6 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userId;
+		bool L_7;
+		L_7 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_6, NULL);
+		if (L_7)
+		{
+			goto IL_0067;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:244>
+		RuntimeObject* L_8 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_9 = ((U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var))->___U3CU3E9__40_0;
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_10 = L_9;
+		if (L_10)
+		{
+			G_B6_0 = L_10;
+			G_B6_1 = L_8;
+			goto IL_0062;
+		}
+		G_B5_0 = L_10;
+		G_B5_1 = L_8;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var);
+		U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8* L_11 = ((U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var))->___U3CU3E9;
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_12 = (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559*)il2cpp_codegen_object_new(Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+		Action_1__ctor_m0EF288BA77991C38DE2EC2D72F49E3E4E688957D(L_12, L_11, (intptr_t)((void*)U3CU3Ec_U3CCompleteU3Eb__40_0_mB82262C1B98713BAA7A78B3C362D5868C1059ADD_RuntimeMethod_var), NULL);
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_13 = L_12;
+		((U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var))->___U3CU3E9__40_0 = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var))->___U3CU3E9__40_0), (void*)L_13);
+		G_B6_0 = L_13;
+		G_B6_1 = G_B5_1;
+	}
+
+IL_0062:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_SafeCall_mC7C0A7F6D188DB53E561C33AA0A7A235AFF5363B(G_B6_1, G_B6_0, NULL);
+	}
+
+IL_0067:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:246>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_14 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userProperties;
+		NullCheck(L_14);
+		Enumerator_t173E7BE1F35CA448C7E0EE77345C9E0EC0206562 L_15;
+		L_15 = Dictionary_2_GetEnumerator_m46EC45F42CA2279D83568CD3F216AAABA8E749F6(L_14, Dictionary_2_GetEnumerator_m46EC45F42CA2279D83568CD3F216AAABA8E749F6_RuntimeMethod_var);
+		V_2 = L_15;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_00a4:
+			{
+				Enumerator_Dispose_m068DDFF5CAFBB15C8A0602DEADA7F10C5BB7ADCD((&V_2), Enumerator_Dispose_m068DDFF5CAFBB15C8A0602DEADA7F10C5BB7ADCD_RuntimeMethod_var);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_0099_1;
+			}
+
+IL_0074_1:
+			{
+				U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25* L_16 = (U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25_il2cpp_TypeInfo_var);
+				U3CU3Ec__DisplayClass40_0__ctor_m61C214AC4A06EAD9648441D05DC7D2BE8A5F49CD(L_16, NULL);
+				V_3 = L_16;
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:246>
+				U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25* L_17 = V_3;
+				KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A L_18;
+				L_18 = Enumerator_get_Current_m49070E88C2E34AB46E6292A3FB1C227576B8506E_inline((&V_2), Enumerator_get_Current_m49070E88C2E34AB46E6292A3FB1C227576B8506E_RuntimeMethod_var);
+				NullCheck(L_17);
+				L_17->___property = L_18;
+				Il2CppCodeGenWriteBarrier((void**)&(((&L_17->___property))->___key), (void*)NULL);
+				#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+				Il2CppCodeGenWriteBarrier((void**)&(((&L_17->___property))->___value), (void*)NULL);
+				#endif
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:247>
+				RuntimeObject* L_19 = V_1;
+				U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25* L_20 = V_3;
+				Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_21 = (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559*)il2cpp_codegen_object_new(Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+				Action_1__ctor_m0EF288BA77991C38DE2EC2D72F49E3E4E688957D(L_21, L_20, (intptr_t)((void*)U3CU3Ec__DisplayClass40_0_U3CCompleteU3Eb__1_mE1A20D937240F27711F2746E9776F1EF295A30E4_RuntimeMethod_var), NULL);
+				il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+				Analytics_SafeCall_mC7C0A7F6D188DB53E561C33AA0A7A235AFF5363B(L_19, L_21, NULL);
+			}
+
+IL_0099_1:
+			{
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:246>
+				bool L_22;
+				L_22 = Enumerator_MoveNext_mA93491D9B55547D066053F3BC0A69C635F877438((&V_2), Enumerator_MoveNext_mA93491D9B55547D066053F3BC0A69C635F877438_RuntimeMethod_var);
+				if (L_22)
+				{
+					goto IL_0074_1;
+				}
+			}
+			{
+				goto IL_00b2;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00b2:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:239>
+		int32_t L_23 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_23, 1));
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:239>
+		int32_t L_24 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_25 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+		NullCheck(L_25);
+		int32_t L_26;
+		L_26 = List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline(L_25, List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		if ((((int32_t)L_24) < ((int32_t)L_26)))
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		goto IL_00d7;
+	}
+
+IL_00c8:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:251>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_27 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		NullCheck(L_27);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_28;
+		L_28 = Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF(L_27, Queue_1_Dequeue_m4FE4F4F1443C032ACF4DA4BB5E95D599B6A0E3CF_RuntimeMethod_var);
+		Analytics_Deliver_m3EB74ECBF0A86C95843441044A0A898734030F2A(L_28, NULL);
+	}
+
+IL_00d7:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:250>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_29 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents;
+		NullCheck(L_29);
+		int32_t L_30;
+		L_30 = Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_inline(L_29, Queue_1_get_Count_mC6F466A263EDE6335C7E8F27CE3B817531FCAA94_RuntimeMethod_var);
+		if ((((int32_t)L_30) > ((int32_t)0)))
+		{
+			goto IL_00c8;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:252>
+		return;
+	}
+}
+// Method Definition Index: 130307
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Deliver_m3EB74ECBF0A86C95843441044A0A898734030F2A (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass41_0_U3CDeliverU3Eb__0_m9CEB0D7680916AF1C09F7F6EA2784A4196C57DB9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* V_0 = NULL;
+	int32_t V_1 = 0;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* V_2 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B4_0 = NULL;
+	RuntimeObject* G_B4_1 = NULL;
+	Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* G_B3_0 = NULL;
+	RuntimeObject* G_B3_1 = NULL;
+	{
+		U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* L_0 = (U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass41_0__ctor_m7C402616E06E8E7B230F478E2DB1F2289788581A(L_0, NULL);
+		V_0 = L_0;
+		U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* L_1 = V_0;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_2 = ___0_analyticsEvent;
+		NullCheck(L_1);
+		L_1->___analyticsEvent = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___analyticsEvent), (void*)L_2);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:256>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_set_IsDispatching_m963DAE0ADF60208E56AFBEF8CC1C2DD840FD4DFE_inline((bool)1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0059:
+			{
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:265>
+				il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+				Analytics_set_IsDispatching_m963DAE0ADF60208E56AFBEF8CC1C2DD840FD4DFE_inline((bool)0, NULL);
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:266>
+				return;
+			}
+		});
+		try
+		{
+			{
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:260>
+				V_1 = 0;
+				goto IL_004a_1;
+			}
+
+IL_0017_1:
+			{
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:261>
+				il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+				List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_3 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+				int32_t L_4 = V_1;
+				NullCheck(L_3);
+				RuntimeObject* L_5;
+				L_5 = List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992(L_3, L_4, List_1_get_Item_m92E36A1A4AA309F40EA90A19916B4547E51BE992_RuntimeMethod_var);
+				U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* L_6 = V_0;
+				NullCheck(L_6);
+				Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_7 = L_6->___U3CU3E9__0;
+				Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_8 = L_7;
+				if (L_8)
+				{
+					G_B4_0 = L_8;
+					G_B4_1 = L_5;
+					goto IL_0041_1;
+				}
+				G_B3_0 = L_8;
+				G_B3_1 = L_5;
+			}
+			{
+				U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* L_9 = V_0;
+				U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* L_10 = V_0;
+				Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_11 = (Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559*)il2cpp_codegen_object_new(Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559_il2cpp_TypeInfo_var);
+				Action_1__ctor_m0EF288BA77991C38DE2EC2D72F49E3E4E688957D(L_11, L_10, (intptr_t)((void*)U3CU3Ec__DisplayClass41_0_U3CDeliverU3Eb__0_m9CEB0D7680916AF1C09F7F6EA2784A4196C57DB9_RuntimeMethod_var), NULL);
+				Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_12 = L_11;
+				V_2 = L_12;
+				NullCheck(L_9);
+				L_9->___U3CU3E9__0 = L_12;
+				Il2CppCodeGenWriteBarrier((void**)(&L_9->___U3CU3E9__0), (void*)L_12);
+				Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_13 = V_2;
+				G_B4_0 = L_13;
+				G_B4_1 = G_B3_1;
+			}
+
+IL_0041_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+				Analytics_SafeCall_mC7C0A7F6D188DB53E561C33AA0A7A235AFF5363B(G_B4_1, G_B4_0, NULL);
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:260>
+				int32_t L_14 = V_1;
+				V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+			}
+
+IL_004a_1:
+			{
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:260>
+				int32_t L_15 = V_1;
+				il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+				List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_16 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers;
+				NullCheck(L_16);
+				int32_t L_17;
+				L_17 = List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_inline(L_16, List_1_get_Count_m6173F35BB6665329E83CE5D6438148252EA3E75C_RuntimeMethod_var);
+				if ((((int32_t)L_15) < ((int32_t)L_17)))
+				{
+					goto IL_0017_1;
+				}
+			}
+			{
+				//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:262>
+				goto IL_0060;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0060:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:267>
+		return;
+	}
+}
+// Method Definition Index: 130308
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_AppendContext_m6C2939472B4CF1F552F03D2062BECD7D664665D0 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsContext_tA605335765E2F45E1D18030D96BC87C2E459ED62_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t71CF176070340AB02B1B934288666295ADA6EE67_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t4C903F2C50AC06D87EED024E5024FECA2BA46A7A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m661F8CDBC0E8E73867F909A658E8A21B724757F6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m676E68D430C15F4D0775ABD3F7C576B4BFEDD9B3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral252F63B4500B49BF509BC17062E2E10C55716018);
+		s_Il2CppMethodInitialized = true;
+	}
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:271>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_0 = ___0_analyticsEvent;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_0, NULL);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_2 = (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9*)il2cpp_codegen_object_new(AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9_il2cpp_TypeInfo_var);
+		AnalyticsEvent__ctor_m64688DD0BE67104F92FFF23399E17869DA4D777F(L_2, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:273>
+		int32_t L_3;
+		L_3 = AnalyticsSession_get_Number_m3A36064F4A6AA2221369A4A2F3435436F3D07E58_inline(NULL);
+		if ((((int32_t)L_3) <= ((int32_t)0)))
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:274>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_4 = V_0;
+		int32_t L_5;
+		L_5 = AnalyticsSession_get_Number_m3A36064F4A6AA2221369A4A2F3435436F3D07E58_inline(NULL);
+		NullCheck(L_4);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_6;
+		L_6 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(L_4, _stringLiteral252F63B4500B49BF509BC17062E2E10C55716018, L_5, NULL);
+	}
+
+IL_0025:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:276>
+		V_2 = 0;
+		goto IL_0048;
+	}
+
+IL_0029:
+	{
+	}
+	try
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:280>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* L_7 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts;
+		int32_t L_8 = V_2;
+		NullCheck(L_7);
+		RuntimeObject* L_9;
+		L_9 = List_1_get_Item_m676E68D430C15F4D0775ABD3F7C576B4BFEDD9B3(L_7, L_8, List_1_get_Item_m676E68D430C15F4D0775ABD3F7C576B4BFEDD9B3_RuntimeMethod_var);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_10 = V_0;
+		NullCheck(L_9);
+		InterfaceActionInvoker1< AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* >::Invoke(0, IAnalyticsContext_tA605335765E2F45E1D18030D96BC87C2E459ED62_il2cpp_TypeInfo_var, L_9, L_10);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:281>
+		goto IL_0044;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_003d;
+		}
+		throw e;
+	}
+
+CATCH_003d:
+	{
+		Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:284>
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
+		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_11, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:285>
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0044;
+	}
+
+IL_0044:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:276>
+		int32_t L_12 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_0048:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:276>
+		int32_t L_13 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* L_14 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts;
+		NullCheck(L_14);
+		int32_t L_15;
+		L_15 = List_1_get_Count_m661F8CDBC0E8E73867F909A658E8A21B724757F6_inline(L_14, List_1_get_Count_m661F8CDBC0E8E73867F909A658E8A21B724757F6_RuntimeMethod_var);
+		if ((((int32_t)L_13) < ((int32_t)L_15)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:288>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_16 = V_0;
+		NullCheck(L_16);
+		RuntimeObject* L_17;
+		L_17 = AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A_inline(L_16, NULL);
+		V_1 = L_17;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:290>
+		V_3 = 0;
+		goto IL_008a;
+	}
+
+IL_0060:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:292>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_18 = ___0_analyticsEvent;
+		RuntimeObject* L_19 = V_1;
+		int32_t L_20 = V_3;
+		NullCheck(L_19);
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_21;
+		L_21 = InterfaceFuncInvoker1< AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B, int32_t >::Invoke(0, IReadOnlyList_1_t4C903F2C50AC06D87EED024E5024FECA2BA46A7A_il2cpp_TypeInfo_var, L_19, L_20);
+		V_4 = L_21;
+		String_t* L_22;
+		L_22 = AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline((&V_4), NULL);
+		NullCheck(L_18);
+		bool L_23;
+		L_23 = AnalyticsEvent_Has_mE034A00DE03004A606FFB18EC1F5BF3DE1CA1415(L_18, L_22, NULL);
+		if (L_23)
+		{
+			goto IL_0086;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:293>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_24 = ___0_analyticsEvent;
+		RuntimeObject* L_25 = V_1;
+		int32_t L_26 = V_3;
+		NullCheck(L_25);
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_27;
+		L_27 = InterfaceFuncInvoker1< AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B, int32_t >::Invoke(0, IReadOnlyList_1_t4C903F2C50AC06D87EED024E5024FECA2BA46A7A_il2cpp_TypeInfo_var, L_25, L_26);
+		NullCheck(L_24);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_28;
+		L_28 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(L_24, L_27, NULL);
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:290>
+		int32_t L_29 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_29, 1));
+	}
+
+IL_008a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:290>
+		int32_t L_30 = V_3;
+		RuntimeObject* L_31 = V_1;
+		NullCheck(L_31);
+		int32_t L_32;
+		L_32 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t71CF176070340AB02B1B934288666295ADA6EE67_il2cpp_TypeInfo_var, L_31);
+		if ((((int32_t)L_30) < ((int32_t)L_32)))
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:295>
+		return;
+	}
+}
+// Method Definition Index: 130309
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_SafeCall_mC7C0A7F6D188DB53E561C33AA0A7A235AFF5363B (RuntimeObject* ___0_provider, Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* ___1_action, const RuntimeMethod* method) 
+{
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	try
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:301>
+		Action_1_tB4433D514E9C8B454AAD095844039D5FBFAC2559* L_0 = ___1_action;
+		RuntimeObject* L_1 = ___0_provider;
+		NullCheck(L_0);
+		Action_1_Invoke_m1E0BF39C20E4436EBF80DD8AC7CC9824D95F9BA5_inline(L_0, L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:302>
+		goto IL_0010;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0009;
+		}
+		throw e;
+	}
+
+CATCH_0009:
+	{
+		Exception_t* L_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:305>
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
+		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_2, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:306>
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:307>
+		return;
+	}
+}
+// Method Definition Index: 130310
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics_Validate_m443CC6CD92A133E7132FA50EB2C0B7F80C7AB642 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Contains_mAE49939A0DE08C4864E8560F3F7FCDAC2E193853_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t71CF176070340AB02B1B934288666295ADA6EE67_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t4C903F2C50AC06D87EED024E5024FECA2BA46A7A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral408A7FEEF18E62525D121FFF1E2A97EA607EB0BF);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral98B45463BDDFF25FB31A77605E4A444B4211DC41);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA177DFCA0E15E968D78B00E51E25AB818A10C792);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCE2AB71ABEBA65327196DD5B566B2333EC27DA2E);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF7B1769434FBDEBC402E940A3C61DB1F6C36E179);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	String_t* V_1 = NULL;
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:312>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___validatedEvents;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_1 = ___0_analyticsEvent;
+		NullCheck(L_1);
+		String_t* L_2;
+		L_2 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_1, NULL);
+		NullCheck(L_0);
+		bool L_3;
+		L_3 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_0, L_2, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:313>
+		return;
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:315>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_4 = ___0_analyticsEvent;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_4, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Analytics_IsValidName_m20D49F9E260780DDD2AF5D52B02D3399DB0EB541(L_5, NULL);
+		if (!L_6)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_7 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___ReservedEventNames;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_8 = ___0_analyticsEvent;
+		NullCheck(L_8);
+		String_t* L_9;
+		L_9 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_8, NULL);
+		NullCheck(L_7);
+		bool L_10;
+		L_10 = HashSet_1_Contains_mAE49939A0DE08C4864E8560F3F7FCDAC2E193853(L_7, L_9, HashSet_1_Contains_mAE49939A0DE08C4864E8560F3F7FCDAC2E193853_RuntimeMethod_var);
+		if (!L_10)
+		{
+			goto IL_004c;
+		}
+	}
+
+IL_0032:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:316>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_11 = ___0_analyticsEvent;
+		NullCheck(L_11);
+		String_t* L_12;
+		L_12 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_11, NULL);
+		String_t* L_13;
+		L_13 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralCE2AB71ABEBA65327196DD5B566B2333EC27DA2E, L_12, _stringLiteralA177DFCA0E15E968D78B00E51E25AB818A10C792, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_13, NULL);
+	}
+
+IL_004c:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:318>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_14 = ___0_analyticsEvent;
+		NullCheck(L_14);
+		RuntimeObject* L_15;
+		L_15 = AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A_inline(L_14, NULL);
+		NullCheck(L_15);
+		int32_t L_16;
+		L_16 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t71CF176070340AB02B1B934288666295ADA6EE67_il2cpp_TypeInfo_var, L_15);
+		if ((((int32_t)L_16) <= ((int32_t)((int32_t)25))))
+		{
+			goto IL_0087;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:319>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_17 = ___0_analyticsEvent;
+		NullCheck(L_17);
+		String_t* L_18;
+		L_18 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_17, NULL);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_19 = ___0_analyticsEvent;
+		NullCheck(L_19);
+		RuntimeObject* L_20;
+		L_20 = AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A_inline(L_19, NULL);
+		NullCheck(L_20);
+		int32_t L_21;
+		L_21 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t71CF176070340AB02B1B934288666295ADA6EE67_il2cpp_TypeInfo_var, L_20);
+		int32_t L_22 = L_21;
+		RuntimeObject* L_23 = Box(il2cpp_defaults.int32_class, &L_22);
+		int32_t L_24 = ((int32_t)25);
+		RuntimeObject* L_25 = Box(il2cpp_defaults.int32_class, &L_24);
+		String_t* L_26;
+		L_26 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteral408A7FEEF18E62525D121FFF1E2A97EA607EB0BF, L_18, L_23, L_25, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_26, NULL);
+	}
+
+IL_0087:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:321>
+		V_0 = 0;
+		goto IL_00e1;
+	}
+
+IL_008b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:323>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_27 = ___0_analyticsEvent;
+		NullCheck(L_27);
+		RuntimeObject* L_28;
+		L_28 = AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A_inline(L_27, NULL);
+		int32_t L_29 = V_0;
+		NullCheck(L_28);
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_30;
+		L_30 = InterfaceFuncInvoker1< AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B, int32_t >::Invoke(0, IReadOnlyList_1_t4C903F2C50AC06D87EED024E5024FECA2BA46A7A_il2cpp_TypeInfo_var, L_28, L_29);
+		V_2 = L_30;
+		String_t* L_31;
+		L_31 = AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline((&V_2), NULL);
+		V_1 = L_31;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:325>
+		String_t* L_32 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_33;
+		L_33 = Analytics_IsValidName_m20D49F9E260780DDD2AF5D52B02D3399DB0EB541(L_32, NULL);
+		if (L_33)
+		{
+			goto IL_00dd;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:326>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_34 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_35 = L_34;
+		NullCheck(L_35);
+		(L_35)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteral98B45463BDDFF25FB31A77605E4A444B4211DC41);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_36 = L_35;
+		String_t* L_37 = V_1;
+		NullCheck(L_36);
+		(L_36)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_37);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_38 = L_36;
+		NullCheck(L_38);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteralF7B1769434FBDEBC402E940A3C61DB1F6C36E179);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_39 = L_38;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_40 = ___0_analyticsEvent;
+		NullCheck(L_40);
+		String_t* L_41;
+		L_41 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(L_40, NULL);
+		NullCheck(L_39);
+		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_41);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_42 = L_39;
+		NullCheck(L_42);
+		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)_stringLiteralA177DFCA0E15E968D78B00E51E25AB818A10C792);
+		String_t* L_43;
+		L_43 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_42, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_43, NULL);
+	}
+
+IL_00dd:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:321>
+		int32_t L_44 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_44, 1));
+	}
+
+IL_00e1:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:321>
+		int32_t L_45 = V_0;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_46 = ___0_analyticsEvent;
+		NullCheck(L_46);
+		RuntimeObject* L_47;
+		L_47 = AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A_inline(L_46, NULL);
+		NullCheck(L_47);
+		int32_t L_48;
+		L_48 = InterfaceFuncInvoker0< int32_t >::Invoke(0, IReadOnlyCollection_1_t71CF176070340AB02B1B934288666295ADA6EE67_il2cpp_TypeInfo_var, L_47);
+		if ((((int32_t)L_45) < ((int32_t)L_48)))
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:328>
+		return;
+	}
+}
+// Method Definition Index: 130311
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Analytics_IsValidName_m20D49F9E260780DDD2AF5D52B02D3399DB0EB541 (String_t* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:332>
+		String_t* L_0 = ___0_value;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		String_t* L_2 = ___0_value;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_2, NULL);
+		if ((((int32_t)L_3) > ((int32_t)((int32_t)40))))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* L_4 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___NamePattern;
+		String_t* L_5 = ___0_value;
+		NullCheck(L_4);
+		bool L_6;
+		L_6 = Regex_IsMatch_m7E96E666FBE7259D7638A3A6A21BE824D2406F49(L_4, L_5, NULL);
+		if (L_6)
+		{
+			goto IL_0021;
+		}
+	}
+
+IL_001f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:333>
+		return (bool)0;
+	}
+
+IL_0021:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:335>
+		V_0 = 0;
+		goto IL_003b;
+	}
+
+IL_0025:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:337>
+		String_t* L_7 = ___0_value;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_8 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___ReservedPrefixes;
+		int32_t L_9 = V_0;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		String_t* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		NullCheck(L_7);
+		bool L_12;
+		L_12 = String_StartsWith_mA2A4405B1B9F3653A6A9AA7F223F68D86A0C6264(L_7, L_11, 4, NULL);
+		if (!L_12)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:338>
+		return (bool)0;
+	}
+
+IL_0037:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:335>
+		int32_t L_13 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+	}
+
+IL_003b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:335>
+		int32_t L_14 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___ReservedPrefixes;
+		NullCheck(L_15);
+		if ((((int32_t)L_14) < ((int32_t)((int32_t)(((RuntimeArray*)L_15)->max_length)))))
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:341>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 130312
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Analytics__cctor_m7A471F45DD3B045C07D2EE198DA652DC127D11CB (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m183C349B5FAE89D3D7B05AAF307299CB1370E1B9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m5A6460C2C0D7D894739584E596B9621E2EF76E2B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t66BE3113D7E04164931C32784C59E7265F646C8B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1__ctor_m181C5FB1807E1F55EE7F1CD39F1093FA234568E2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral15559671DB2563AF3AAACFE170756988A76D3925);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral24FB7423F1A9AA7D37B80D277C6D34049DE208D8);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral29A84CF467DD3102B994CEDE75F8A2F8A0AFB9AF);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2DE807CE9D3C3B1B600D688E531BE2832CD0CE74);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3A247D5B7FE0F3CE42F14014DC5928A2E44FFBA5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4987CBB8B108193F4DA07E6C8D37C1DC2B1983A7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4C60DFD45F14AEC016F7B8D0164B412FD521921B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6038D48C19C4C39A13508A11C31FDD2A954A05C2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral61DF29590143EEB8A2F429BB8A24A09B21E3E044);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral62E335536A7069D61E2439999A42FFBE95EAB8D4);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6975CA35F9534C969C50E11FF914B3434E9EBDE6);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6AD719A9ABAD6A13E8FC04E6D0E883BE4311DB91);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral72DB5665C802115BFB2EE777B1F7788EA3374612);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral74A3E1B1C60D8D1F72390F8292481281CA8F7FB6);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7518E035C0E6BC133C75B1D298CAD168E176A391);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8080D2407554A816BB6DA6614C2762850EFD6058);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral83596F7CDDCB185786F2637D49693471B8FADFFB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8BC2B164B5456CFCAA64E3CF3287A8936F622B04);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9E208E06F3FAD0BE8B1F36F2412A194445F378D4);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA0C51747668E47CBD0527CC37F685A08199217BC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA0E258658E75EFCE586512588DAF49D00A90BE38);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA167B90556A2F45E7669B5B02738AE9183A50529);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAC8297E6E29DE435D698CD50C750565362AA6FED);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAD0AFF3989F3D75C538E82D3A5D6D14399E9FEA1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAE5EE6C3DBE0B78EFE89782584586CA6160C9742);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB345A4DB2D0FD351ACEEB0B25F4DDEE43BBB8451);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC39CA5FFC55D2272DC1E8528A0DA3C1B546FBD12);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCD879AAA8593D8269639CEA74F7AB1FC0C36343C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE7EFF9526F26DBEBCE18C3C9519F73800B63546B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEB59969F31AFD2EE41848697DFA40EC56AA7DD0A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEE3C6C0447B7E2194165F2184777BC7AC5C208C7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEE48B6C8D456B669E08C54C9738F00B08E788311);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3E3D3EC743AD0D0B2061627565C054E4E2FB1AB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFC2CC610ED6A035F2E3453768D563DCD7D97F4EA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFCA74A9060DDEE6A3ECAE73E6AB96086770BE7E2);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:15>
+		Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* L_0 = (Regex_tE773142C2BE45C5D362B0F815AFF831707A51772*)il2cpp_codegen_object_new(Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		Regex__ctor_m082970AA73B8236360F0CA651FA24A8D1EBF89CD(L_0, _stringLiteral62E335536A7069D61E2439999A42FFBE95EAB8D4, NULL);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___NamePattern = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___NamePattern), (void*)L_0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:16>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)3);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = L_1;
+		NullCheck(L_2);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteralEE48B6C8D456B669E08C54C9738F00B08E788311);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = L_2;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)_stringLiteralA167B90556A2F45E7669B5B02738AE9183A50529);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = L_3;
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral6975CA35F9534C969C50E11FF914B3434E9EBDE6);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___ReservedPrefixes = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___ReservedPrefixes), (void*)L_4);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:17>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:18>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:19>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:20>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:21>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:22>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:23>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:24>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:25>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:26>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_5 = (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*)il2cpp_codegen_object_new(HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var);
+		HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03(L_5, HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_6 = L_5;
+		NullCheck(L_6);
+		bool L_7;
+		L_7 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_6, _stringLiteralB345A4DB2D0FD351ACEEB0B25F4DDEE43BBB8451, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_8 = L_6;
+		NullCheck(L_8);
+		bool L_9;
+		L_9 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_8, _stringLiteral72DB5665C802115BFB2EE777B1F7788EA3374612, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_10 = L_8;
+		NullCheck(L_10);
+		bool L_11;
+		L_11 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_10, _stringLiteralEB59969F31AFD2EE41848697DFA40EC56AA7DD0A, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_12 = L_10;
+		NullCheck(L_12);
+		bool L_13;
+		L_13 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_12, _stringLiteral9E208E06F3FAD0BE8B1F36F2412A194445F378D4, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_14 = L_12;
+		NullCheck(L_14);
+		bool L_15;
+		L_15 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_14, _stringLiteral61DF29590143EEB8A2F429BB8A24A09B21E3E044, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_16 = L_14;
+		NullCheck(L_16);
+		bool L_17;
+		L_17 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_16, _stringLiteral6038D48C19C4C39A13508A11C31FDD2A954A05C2, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_18 = L_16;
+		NullCheck(L_18);
+		bool L_19;
+		L_19 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_18, _stringLiteralAC8297E6E29DE435D698CD50C750565362AA6FED, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_20 = L_18;
+		NullCheck(L_20);
+		bool L_21;
+		L_21 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_20, _stringLiteral74A3E1B1C60D8D1F72390F8292481281CA8F7FB6, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_22 = L_20;
+		NullCheck(L_22);
+		bool L_23;
+		L_23 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_22, _stringLiteral8BC2B164B5456CFCAA64E3CF3287A8936F622B04, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_24 = L_22;
+		NullCheck(L_24);
+		bool L_25;
+		L_25 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_24, _stringLiteralAD0AFF3989F3D75C538E82D3A5D6D14399E9FEA1, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_26 = L_24;
+		NullCheck(L_26);
+		bool L_27;
+		L_27 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_26, _stringLiteralA0C51747668E47CBD0527CC37F685A08199217BC, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_28 = L_26;
+		NullCheck(L_28);
+		bool L_29;
+		L_29 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_28, _stringLiteral24FB7423F1A9AA7D37B80D277C6D34049DE208D8, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_30 = L_28;
+		NullCheck(L_30);
+		bool L_31;
+		L_31 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_30, _stringLiteralA0E258658E75EFCE586512588DAF49D00A90BE38, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_32 = L_30;
+		NullCheck(L_32);
+		bool L_33;
+		L_33 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_32, _stringLiteral29A84CF467DD3102B994CEDE75F8A2F8A0AFB9AF, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_34 = L_32;
+		NullCheck(L_34);
+		bool L_35;
+		L_35 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_34, _stringLiteral8080D2407554A816BB6DA6614C2762850EFD6058, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_36 = L_34;
+		NullCheck(L_36);
+		bool L_37;
+		L_37 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_36, _stringLiteral15559671DB2563AF3AAACFE170756988A76D3925, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_38 = L_36;
+		NullCheck(L_38);
+		bool L_39;
+		L_39 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_38, _stringLiteralEE3C6C0447B7E2194165F2184777BC7AC5C208C7, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_40 = L_38;
+		NullCheck(L_40);
+		bool L_41;
+		L_41 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_40, _stringLiteralFC2CC610ED6A035F2E3453768D563DCD7D97F4EA, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_42 = L_40;
+		NullCheck(L_42);
+		bool L_43;
+		L_43 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_42, _stringLiteralCD879AAA8593D8269639CEA74F7AB1FC0C36343C, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_44 = L_42;
+		NullCheck(L_44);
+		bool L_45;
+		L_45 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_44, _stringLiteralFCA74A9060DDEE6A3ECAE73E6AB96086770BE7E2, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_46 = L_44;
+		NullCheck(L_46);
+		bool L_47;
+		L_47 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_46, _stringLiteralAE5EE6C3DBE0B78EFE89782584586CA6160C9742, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_48 = L_46;
+		NullCheck(L_48);
+		bool L_49;
+		L_49 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_48, _stringLiteral7518E035C0E6BC133C75B1D298CAD168E176A391, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_50 = L_48;
+		NullCheck(L_50);
+		bool L_51;
+		L_51 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_50, _stringLiteral6AD719A9ABAD6A13E8FC04E6D0E883BE4311DB91, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_52 = L_50;
+		NullCheck(L_52);
+		bool L_53;
+		L_53 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_52, _stringLiteral4C60DFD45F14AEC016F7B8D0164B412FD521921B, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_54 = L_52;
+		NullCheck(L_54);
+		bool L_55;
+		L_55 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_54, _stringLiteral3A247D5B7FE0F3CE42F14014DC5928A2E44FFBA5, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_56 = L_54;
+		NullCheck(L_56);
+		bool L_57;
+		L_57 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_56, _stringLiteralE7EFF9526F26DBEBCE18C3C9519F73800B63546B, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_58 = L_56;
+		NullCheck(L_58);
+		bool L_59;
+		L_59 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_58, _stringLiteral4987CBB8B108193F4DA07E6C8D37C1DC2B1983A7, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_60 = L_58;
+		NullCheck(L_60);
+		bool L_61;
+		L_61 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_60, _stringLiteralC39CA5FFC55D2272DC1E8528A0DA3C1B546FBD12, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_62 = L_60;
+		NullCheck(L_62);
+		bool L_63;
+		L_63 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_62, _stringLiteral2DE807CE9D3C3B1B600D688E531BE2832CD0CE74, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_64 = L_62;
+		NullCheck(L_64);
+		bool L_65;
+		L_65 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_64, _stringLiteral83596F7CDDCB185786F2637D49693471B8FADFFB, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_66 = L_64;
+		NullCheck(L_66);
+		bool L_67;
+		L_67 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_66, _stringLiteralF3E3D3EC743AD0D0B2061627565C054E4E2FB1AB, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___ReservedEventNames = L_66;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___ReservedEventNames), (void*)L_66);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:28>
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_68 = (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D*)il2cpp_codegen_object_new(List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D_il2cpp_TypeInfo_var);
+		List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84(L_68, List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84_RuntimeMethod_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers = L_68;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___providers), (void*)L_68);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:29>
+		List_1_t66BE3113D7E04164931C32784C59E7265F646C8B* L_69 = (List_1_t66BE3113D7E04164931C32784C59E7265F646C8B*)il2cpp_codegen_object_new(List_1_t66BE3113D7E04164931C32784C59E7265F646C8B_il2cpp_TypeInfo_var);
+		List_1__ctor_m5A6460C2C0D7D894739584E596B9621E2EF76E2B(L_69, List_1__ctor_m5A6460C2C0D7D894739584E596B9621E2EF76E2B_RuntimeMethod_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts = L_69;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___contexts), (void*)L_69);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:30>
+		Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889* L_70 = (Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889*)il2cpp_codegen_object_new(Dictionary_2_tE414C407A7D5206B2B763032B6F0B9E629251889_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m183C349B5FAE89D3D7B05AAF307299CB1370E1B9(L_70, Dictionary_2__ctor_m183C349B5FAE89D3D7B05AAF307299CB1370E1B9_RuntimeMethod_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___converters = L_70;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___converters), (void*)L_70);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:31>
+		Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703* L_71 = (Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703*)il2cpp_codegen_object_new(Queue_1_t59B4E7EB75C3174DEED496B3B78A2A940DE62703_il2cpp_TypeInfo_var);
+		Queue_1__ctor_m181C5FB1807E1F55EE7F1CD39F1093FA234568E2(L_71, Queue_1__ctor_m181C5FB1807E1F55EE7F1CD39F1093FA234568E2_RuntimeMethod_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents = L_71;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___pendingEvents), (void*)L_71);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:32>
+		Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83* L_72 = (Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83*)il2cpp_codegen_object_new(Dictionary_2_t46B2DB028096FA2B828359E52F37F3105A83AD83_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052(L_72, Dictionary_2__ctor_m768E076F1E804CE4959F4E71D3E6A9ADE2F55052_RuntimeMethod_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userProperties = L_72;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userProperties), (void*)L_72);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:33>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_73 = (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*)il2cpp_codegen_object_new(HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var);
+		HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03(L_73, HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___validatedEvents = L_73;
+		Il2CppCodeGenWriteBarrier((void**)(&((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___validatedEvents), (void*)L_73);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130313
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_mA1A86D12ED0B4449B5DAAC604537A886DD8AAF67 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8* L_0 = (U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8*)il2cpp_codegen_object_new(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var);
+		U3CU3Ec__ctor_m1A083527E7FBB24F6E60A2FB2626B8C9047D84C4(L_0, NULL);
+		((U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var))->___U3CU3E9 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8_il2cpp_TypeInfo_var))->___U3CU3E9), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 130314
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m1A083527E7FBB24F6E60A2FB2626B8C9047D84C4 (U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 130315
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CCompleteU3Eb__40_0_mB82262C1B98713BAA7A78B3C362D5868C1059ADD (U3CU3Ec_t698FEEE36CA89873FAF000A3809298E5B98A51D8* __this, RuntimeObject* ___0_target, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:244>
+		RuntimeObject* L_0 = ___0_target;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		String_t* L_1 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___userId;
+		NullCheck(L_0);
+		InterfaceActionInvoker1< String_t* >::Invoke(4, IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var, L_0, L_1);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130316
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass26_0__ctor_m926866C783AB71C706F7AA160CCEA69CB8DDA901 (U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 130317
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass26_0_U3CInitialiseU3Eb__0_mADF13D1985A0E852A438AECBEEF625A1C6006D5B (U3CU3Ec__DisplayClass26_0_t4D78D79B0EAB8D6A3FD6F15ADB9920B28EFD624C* __this, bool ___0_isSuccessful, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:83>
+		RuntimeObject* L_0 = __this->___provider;
+		bool L_1 = ___0_isSuccessful;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_OnProviderInitialised_mE5F54F5F6EC03295AF1B1FC59A8A4B78A59D3615(L_0, L_1, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130320
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass36_0__ctor_mED9E05801E2C639487E48765D43A699B52829029 (U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 130321
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass36_0_U3CSetUserPropertyU3Eb__0_mC102DC488CF69D69329828E9A1AE3E7259999EC3 (U3CU3Ec__DisplayClass36_0_t0EA3243719E0F331603FD2185345B4CACB4107B7* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:170>
+		RuntimeObject* L_0 = ___0_provider;
+		String_t* L_1 = __this->___name;
+		String_t* L_2 = __this->___value;
+		NullCheck(L_0);
+		InterfaceActionInvoker2< String_t*, String_t* >::Invoke(3, IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var, L_0, L_1, L_2);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130322
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass37_0__ctor_m985FB5F6B1B7778F62182129E236F6064446513E (U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 130323
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass37_0_U3CSetUserIdU3Eb__0_mCA309F28004C64DAE6C056529808D20AEE5FB035 (U3CU3Ec__DisplayClass37_0_tFD4BDC06D9A7080CABDE1ADF1513CD13C6CE9C3B* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:184>
+		RuntimeObject* L_0 = ___0_provider;
+		String_t* L_1 = __this->___id;
+		NullCheck(L_0);
+		InterfaceActionInvoker1< String_t* >::Invoke(4, IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var, L_0, L_1);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130324
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass40_0__ctor_m61C214AC4A06EAD9648441D05DC7D2BE8A5F49CD (U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 130325
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass40_0_U3CCompleteU3Eb__1_mE1A20D937240F27711F2746E9776F1EF295A30E4 (U3CU3Ec__DisplayClass40_0_t75677464EAF6FD34E53CDE37AB77345C8ED8FA25* __this, RuntimeObject* ___0_target, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyValuePair_2_get_Value_m7345512A32CB4DCAA0643050B18DC8DCD71B927A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:247>
+		RuntimeObject* L_0 = ___0_target;
+		KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A* L_1 = (KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A*)(&__this->___property);
+		String_t* L_2;
+		L_2 = KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_inline(L_1, KeyValuePair_2_get_Key_m654BCCAE2F20CB11D8E8C2D2C886A0C8A13EB1C4_RuntimeMethod_var);
+		KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A* L_3 = (KeyValuePair_2_t47AB280304B50F542FD7E14F25DB2C374AEDD80A*)(&__this->___property);
+		String_t* L_4;
+		L_4 = KeyValuePair_2_get_Value_m7345512A32CB4DCAA0643050B18DC8DCD71B927A_inline(L_3, KeyValuePair_2_get_Value_m7345512A32CB4DCAA0643050B18DC8DCD71B927A_RuntimeMethod_var);
+		NullCheck(L_0);
+		InterfaceActionInvoker2< String_t*, String_t* >::Invoke(3, IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var, L_0, L_2, L_4);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130326
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass41_0__ctor_m7C402616E06E8E7B230F478E2DB1F2289788581A (U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 130327
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass41_0_U3CDeliverU3Eb__0_m9CEB0D7680916AF1C09F7F6EA2784A4196C57DB9 (U3CU3Ec__DisplayClass41_0_t038906E48F7B492BB3DFE44A0141A575634A3E99* __this, RuntimeObject* ___0_provider, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:261>
+		RuntimeObject* L_0 = ___0_provider;
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_1 = __this->___analyticsEvent;
+		NullCheck(L_0);
+		InterfaceActionInvoker1< AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* >::Invoke(2, IAnalyticsProvider_tBE4D0FB135B356472384A75FBCF46E85AA62ECA8_il2cpp_TypeInfo_var, L_0, L_1);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130328
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsErrorReporter__ctor_m12D19289792268D53A51D30CC83C5EE4ADAF93D7 (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* __this, int32_t ___0_limit, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:12>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_0 = (HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178*)il2cpp_codegen_object_new(HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178_il2cpp_TypeInfo_var);
+		HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03(L_0, HashSet_1__ctor_m780CFB8A2D23543157D1A0E1FADF781E1AF81E03_RuntimeMethod_var);
+		__this->___reportedErrors = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___reportedErrors), (void*)L_0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:17>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:19>
+		int32_t L_1 = ___0_limit;
+		__this->___limit = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:20>
+		return;
+	}
+}
+// Method Definition Index: 130329
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsErrorReporter_Enable_mB967EA9BFBF50E34E28CF0C597604602EBA59DD4 (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsErrorReporter_OnLogMessageReceived_m7132C0EEEB4D40A8192E1523BCB0C5E2AE3F04FB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:24>
+		bool L_0 = __this->___isEnabled;
+		if (!L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:25>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:27>
+		__this->___isEnabled = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:29>
+		LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* L_1 = (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413*)il2cpp_codegen_object_new(LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		LogCallback__ctor_m327A4C69691F8A4B01D405858E48B8A7D9D2A79D(L_1, __this, (intptr_t)((void*)AnalyticsErrorReporter_OnLogMessageReceived_m7132C0EEEB4D40A8192E1523BCB0C5E2AE3F04FB_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_add_logMessageReceived_mE45B1D93B44D26B8FE979595D5346FC8C7B8E38C(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 130330
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsErrorReporter_Disable_mC7EFD363277AB8B5DDC406FF3AAAEFD387A9AECE (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsErrorReporter_OnLogMessageReceived_m7132C0EEEB4D40A8192E1523BCB0C5E2AE3F04FB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:34>
+		bool L_0 = __this->___isEnabled;
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:35>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:37>
+		__this->___isEnabled = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:39>
+		LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413* L_1 = (LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413*)il2cpp_codegen_object_new(LogCallback_tCFFF3C009186124A6A83A1E6BB7E360C5674C413_il2cpp_TypeInfo_var);
+		LogCallback__ctor_m327A4C69691F8A4B01D405858E48B8A7D9D2A79D(L_1, __this, (intptr_t)((void*)AnalyticsErrorReporter_OnLogMessageReceived_m7132C0EEEB4D40A8192E1523BCB0C5E2AE3F04FB_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_remove_logMessageReceived_m559439A73DD283295DE44A21F6D3C92D157777CC(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:40>
+		return;
+	}
+}
+// Method Definition Index: 130331
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsErrorReporter_OnLogMessageReceived_m7132C0EEEB4D40A8192E1523BCB0C5E2AE3F04FB (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* __this, String_t* ___0_condition, String_t* ___1_stackTrace, int32_t ___2_type, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_get_Count_mAF52C76F83E02DA4DDF4B21CD4D2910BA7CF157F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2DCE55DBD7CA1AC030AEFE476272E817806509DB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD559C6D97E819D8E4EF7ACDC34C4E8D3DD314964);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF57CF18391CF4171FC992D96541EC33A4BCAB40F);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:44>
+		int32_t L_0 = ___2_type;
+		if ((!(((uint32_t)L_0) == ((uint32_t)4))))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Analytics_get_IsDispatching_mA3681A2088A774628169D679A1370348C9D507C0_inline(NULL);
+		if (L_1)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_2 = __this->___reportedErrors;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = HashSet_1_get_Count_mAF52C76F83E02DA4DDF4B21CD4D2910BA7CF157F_inline(L_2, HashSet_1_get_Count_mAF52C76F83E02DA4DDF4B21CD4D2910BA7CF157F_RuntimeMethod_var);
+		int32_t L_4 = __this->___limit;
+		if ((((int32_t)L_3) < ((int32_t)L_4)))
+		{
+			goto IL_001f;
+		}
+	}
+
+IL_001e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:45>
+		return;
+	}
+
+IL_001f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:47>
+		String_t* L_5 = ___1_stackTrace;
+		String_t* L_6;
+		L_6 = AnalyticsErrorReporter_GetFirstLine_m740B34E162E8E033C9265667C13A89C02151BC3C(L_5, NULL);
+		V_0 = L_6;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:49>
+		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_7 = __this->___reportedErrors;
+		String_t* L_8 = ___0_condition;
+		String_t* L_9 = V_0;
+		String_t* L_10;
+		L_10 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_8, L_9, NULL);
+		NullCheck(L_7);
+		bool L_11;
+		L_11 = HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D(L_7, L_10, HashSet_1_Add_mF3D4CF6D0150392127D5561A87DCDEDA9A81BE5D_RuntimeMethod_var);
+		if (L_11)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:50>
+		return;
+	}
+
+IL_003b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:52>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:53>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:54>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:55>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:56>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_12;
+		L_12 = Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4(_stringLiteral2DCE55DBD7CA1AC030AEFE476272E817806509DB, NULL);
+		String_t* L_13 = ___0_condition;
+		String_t* L_14;
+		L_14 = AnalyticsErrorReporter_GetExceptionType_mBE483BC6D71D63BF71982AC580C4E297EBD2B85A(L_13, NULL);
+		NullCheck(L_12);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_15;
+		L_15 = AnalyticsEvent_Add_m80E9CF7DF36CAFD580216B3B8F99F95FCB2C5573(L_12, _stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7, L_14, NULL);
+		String_t* L_16 = ___0_condition;
+		NullCheck(L_15);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_17;
+		L_17 = AnalyticsEvent_Add_m80E9CF7DF36CAFD580216B3B8F99F95FCB2C5573(L_15, _stringLiteralD559C6D97E819D8E4EF7ACDC34C4E8D3DD314964, L_16, NULL);
+		String_t* L_18 = V_0;
+		NullCheck(L_17);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_19;
+		L_19 = AnalyticsEvent_Add_m80E9CF7DF36CAFD580216B3B8F99F95FCB2C5573(L_17, _stringLiteralF57CF18391CF4171FC992D96541EC33A4BCAB40F, L_18, NULL);
+		NullCheck(L_19);
+		AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384(L_19, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:57>
+		return;
+	}
+}
+// Method Definition Index: 130332
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsErrorReporter_GetExceptionType_mBE483BC6D71D63BF71982AC580C4E297EBD2B85A (String_t* ___0_condition, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:61>
+		String_t* L_0 = ___0_condition;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:62>
+		String_t* L_2 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
+		return L_2;
+	}
+
+IL_000e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:64>
+		String_t* L_3 = ___0_condition;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(L_3, ((int32_t)58), NULL);
+		V_0 = L_4;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:66>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) > ((int32_t)0)))
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		String_t* L_6 = ___0_condition;
+		return L_6;
+	}
+
+IL_001d:
+	{
+		String_t* L_7 = ___0_condition;
+		int32_t L_8 = V_0;
+		NullCheck(L_7);
+		String_t* L_9;
+		L_9 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_7, 0, L_8, NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 130333
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsErrorReporter_GetFirstLine_m740B34E162E8E033C9265667C13A89C02151BC3C (String_t* ___0_value, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	String_t* G_B5_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:71>
+		String_t* L_0 = ___0_value;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:72>
+		String_t* L_2 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
+		return L_2;
+	}
+
+IL_000e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:74>
+		String_t* L_3 = ___0_value;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(L_3, ((int32_t)10), NULL);
+		V_0 = L_4;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsErrorReporter.cs:76>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) >= ((int32_t)0)))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		String_t* L_6 = ___0_value;
+		G_B5_0 = L_6;
+		goto IL_0026;
+	}
+
+IL_001e:
+	{
+		String_t* L_7 = ___0_value;
+		int32_t L_8 = V_0;
+		NullCheck(L_7);
+		String_t* L_9;
+		L_9 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_7, 0, L_8, NULL);
+		G_B5_0 = L_9;
+	}
+
+IL_0026:
+	{
+		NullCheck(G_B5_0);
+		String_t* L_10;
+		L_10 = String_Trim_mCD6D8C6D4CFD15225D12DB7D3E0544CA80FB8DA5(G_B5_0, NULL);
+		return L_10;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130334
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:11>
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130335
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:12>
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_0 = __this->___parameters;
+		return L_0;
+	}
+}
+// Method Definition Index: 130336
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsEvent__ctor_m64688DD0BE67104F92FFF23399E17869DA4D777F (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m9557AE69B00E6947AFE2DDFD5FD7328BD2AC3E0F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:9>
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_0 = (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA*)il2cpp_codegen_object_new(List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA_il2cpp_TypeInfo_var);
+		List_1__ctor_m9557AE69B00E6947AFE2DDFD5FD7328BD2AC3E0F(L_0, List_1__ctor_m9557AE69B00E6947AFE2DDFD5FD7328BD2AC3E0F_RuntimeMethod_var);
+		__this->___parameters = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___parameters), (void*)L_0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:14>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:16>
+		String_t* L_1 = ___0_name;
+		__this->___U3CNameU3Ek__BackingField = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_1);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:17>
+		return;
+	}
+}
+// Method Definition Index: 130337
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m80E9CF7DF36CAFD580216B3B8F99F95FCB2C5573 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:21>
+		String_t* L_0 = ___0_name;
+		String_t* L_1 = ___1_value;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		AnalyticsParameter__ctor_m7A40CCF1789E1D3378B3E159AFE554DE90876521((&L_2), L_0, L_1, NULL);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_3;
+		L_3 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(__this, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 130338
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, int32_t ___1_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:26>
+		String_t* L_0 = ___0_name;
+		int32_t L_1 = ___1_value;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		AnalyticsParameter__ctor_m9A972520BA462B9FECED41DC1E8F915D4C57A1A6((&L_2), L_0, ((int64_t)L_1), NULL);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_3;
+		L_3 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(__this, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 130339
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m46E88E99F4F4D28FDAB9256555DF11BC3D890D49 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, int64_t ___1_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:31>
+		String_t* L_0 = ___0_name;
+		int64_t L_1 = ___1_value;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		AnalyticsParameter__ctor_m9A972520BA462B9FECED41DC1E8F915D4C57A1A6((&L_2), L_0, L_1, NULL);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_3;
+		L_3 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(__this, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 130340
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m9FF9FFBC59923EB3B2D9DCD604A775443BDF6D4A (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, float ___1_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:36>
+		String_t* L_0 = ___0_name;
+		float L_1 = ___1_value;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		AnalyticsParameter__ctor_m9B53E5F2B1099BC71A606EDABB22EB4CF17B1985((&L_2), L_0, ((double)L_1), NULL);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_3;
+		L_3 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(__this, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 130341
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m3ED8A4D916B14A8B5332DD6E80424EC608BD34BC (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, double ___1_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:41>
+		String_t* L_0 = ___0_name;
+		double L_1 = ___1_value;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		AnalyticsParameter__ctor_m9B53E5F2B1099BC71A606EDABB22EB4CF17B1985((&L_2), L_0, L_1, NULL);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_3;
+		L_3 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(__this, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 130342
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m7AA4FF81F10D0B2512C9CC8D3B491490C258E6E8 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, bool ___1_value, const RuntimeMethod* method) 
+{
+	String_t* G_B2_0 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B1_1 = NULL;
+	int64_t G_B3_0 = 0;
+	String_t* G_B3_1 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B3_2 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:46>
+		String_t* L_0 = ___0_name;
+		bool L_1 = ___1_value;
+		if (L_1)
+		{
+			G_B2_0 = L_0;
+			G_B2_1 = __this;
+			goto IL_0009;
+		}
+		G_B1_0 = L_0;
+		G_B1_1 = __this;
+	}
+	{
+		G_B3_0 = ((int64_t)0);
+		G_B3_1 = G_B1_0;
+		G_B3_2 = G_B1_1;
+		goto IL_000b;
+	}
+
+IL_0009:
+	{
+		G_B3_0 = ((int64_t)1);
+		G_B3_1 = G_B2_0;
+		G_B3_2 = G_B2_1;
+	}
+
+IL_000b:
+	{
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		AnalyticsParameter__ctor_m9A972520BA462B9FECED41DC1E8F915D4C57A1A6((&L_2), G_B3_1, G_B3_0, NULL);
+		NullCheck(G_B3_2);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_3;
+		L_3 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(G_B3_2, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 130343
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_m040E1235F7D2AF3EC576ACD9259E744582B83AE0 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2* ___1_value, const RuntimeMethod* method) 
+{
+	String_t* G_B2_0 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B1_1 = NULL;
+	String_t* G_B3_0 = NULL;
+	String_t* G_B3_1 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B3_2 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:51>
+		String_t* L_0 = ___0_name;
+		Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2* L_1 = ___1_value;
+		if (L_1)
+		{
+			G_B2_0 = L_0;
+			G_B2_1 = __this;
+			goto IL_000c;
+		}
+		G_B1_0 = L_0;
+		G_B1_1 = __this;
+	}
+	{
+		String_t* L_2 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
+		G_B3_0 = L_2;
+		G_B3_1 = G_B1_0;
+		G_B3_2 = G_B1_1;
+		goto IL_0012;
+	}
+
+IL_000c:
+	{
+		Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2* L_3 = ___1_value;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_3);
+		G_B3_0 = L_4;
+		G_B3_1 = G_B2_0;
+		G_B3_2 = G_B2_1;
+	}
+
+IL_0012:
+	{
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		AnalyticsParameter__ctor_m7A40CCF1789E1D3378B3E159AFE554DE90876521((&L_5), G_B3_1, G_B3_0, NULL);
+		NullCheck(G_B3_2);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_6;
+		L_6 = AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA(G_B3_2, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 130344
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* AnalyticsEvent_Add_mAD4D2D35B85711B29B608ED258E3A4556CFFF3CA (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___0_parameter, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_set_Item_mB7BD51DA4E3F7E8E76AFDFDB9BF19A1F439D1CEA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:56>
+		String_t* L_0;
+		L_0 = AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline((&___0_parameter), NULL);
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:57>
+		return __this;
+	}
+
+IL_0010:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:59>
+		String_t* L_2;
+		L_2 = AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline((&___0_parameter), NULL);
+		int32_t L_3;
+		L_3 = AnalyticsEvent_IndexOf_m4EBE3039B03229FE95210077EE7EA1AA2340FFDB(__this, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:60>
+		int32_t L_4 = V_0;
+		if ((((int32_t)L_4) < ((int32_t)0)))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:61>
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_5 = __this->___parameters;
+		int32_t L_6 = V_0;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_7 = ___0_parameter;
+		NullCheck(L_5);
+		List_1_set_Item_mB7BD51DA4E3F7E8E76AFDFDB9BF19A1F439D1CEA(L_5, L_6, L_7, List_1_set_Item_mB7BD51DA4E3F7E8E76AFDFDB9BF19A1F439D1CEA_RuntimeMethod_var);
+		goto IL_003d;
+	}
+
+IL_0031:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:63>
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_8 = __this->___parameters;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_9 = ___0_parameter;
+		NullCheck(L_8);
+		List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_inline(L_8, L_9, List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_RuntimeMethod_var);
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:65>
+		return __this;
+	}
+}
+// Method Definition Index: 130345
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnalyticsEvent_Has_mE034A00DE03004A606FFB18EC1F5BF3DE1CA1415 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:70>
+		String_t* L_0 = ___0_name;
+		int32_t L_1;
+		L_1 = AnalyticsEvent_IndexOf_m4EBE3039B03229FE95210077EE7EA1AA2340FFDB(__this, L_0, NULL);
+		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 130346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384 (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:75>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_Dispatch_mB95B95F9013BFDA5BE3A6DB83F5E4FFDFF769EB2(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:76>
+		return;
+	}
+}
+// Method Definition Index: 130347
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsEvent_ToString_m9A7F39656AD299DBCD403A83F3A1F1EECE2579BF (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringBuilder_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD99605E29810F93D7DAE4EFBB764C41AF4E80D32);
+		s_Il2CppMethodInitialized = true;
+	}
+	StringBuilder_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:80>
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_0 = __this->___parameters;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_inline(L_0, List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_RuntimeMethod_var);
+		if (L_1)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:81>
+		String_t* L_2;
+		L_2 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(__this, NULL);
+		return L_2;
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:83>
+		String_t* L_3;
+		L_3 = AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline(__this, NULL);
+		StringBuilder_t* L_4 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+		StringBuilder__ctor_mCD797D942316CB356205FD96415B0B7581CDAD60(L_4, L_3, NULL);
+		V_0 = L_4;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:84>
+		StringBuilder_t* L_5 = V_0;
+		NullCheck(L_5);
+		StringBuilder_t* L_6;
+		L_6 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_5, _stringLiteralD99605E29810F93D7DAE4EFBB764C41AF4E80D32, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:86>
+		V_1 = 0;
+		goto IL_005c;
+	}
+
+IL_0030:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:88>
+		int32_t L_7 = V_1;
+		if ((((int32_t)L_7) <= ((int32_t)0)))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:89>
+		StringBuilder_t* L_8 = V_0;
+		NullCheck(L_8);
+		StringBuilder_t* L_9;
+		L_9 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_8, _stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D, NULL);
+	}
+
+IL_0040:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:91>
+		StringBuilder_t* L_10 = V_0;
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_11 = __this->___parameters;
+		int32_t L_12 = V_1;
+		NullCheck(L_11);
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_13;
+		L_13 = List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7(L_11, L_12, List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7_RuntimeMethod_var);
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_14 = L_13;
+		RuntimeObject* L_15 = Box(AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_il2cpp_TypeInfo_var, &L_14);
+		NullCheck(L_10);
+		StringBuilder_t* L_16;
+		L_16 = StringBuilder_Append_m3A7D629DAA5E0E36B8A617A911E34F79AF84AE63(L_10, L_15, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:86>
+		int32_t L_17 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_17, 1));
+	}
+
+IL_005c:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:86>
+		int32_t L_18 = V_1;
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_19 = __this->___parameters;
+		NullCheck(L_19);
+		int32_t L_20;
+		L_20 = List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_inline(L_19, List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_RuntimeMethod_var);
+		if ((((int32_t)L_18) < ((int32_t)L_20)))
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:94>
+		StringBuilder_t* L_21 = V_0;
+		NullCheck(L_21);
+		StringBuilder_t* L_22;
+		L_22 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_21, ((int32_t)41), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:96>
+		StringBuilder_t* L_23 = V_0;
+		NullCheck(L_23);
+		String_t* L_24;
+		L_24 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_23);
+		return L_24;
+	}
+}
+// Method Definition Index: 130348
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AnalyticsEvent_IndexOf_m4EBE3039B03229FE95210077EE7EA1AA2340FFDB (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:101>
+		V_0 = 0;
+		goto IL_0026;
+	}
+
+IL_0004:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:103>
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_0 = __this->___parameters;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_2;
+		L_2 = List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7(L_0, L_1, List_1_get_Item_mC0FAFC6E66A90CCA5B788D866F24C7C6A26D05B7_RuntimeMethod_var);
+		V_1 = L_2;
+		String_t* L_3;
+		L_3 = AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline((&V_1), NULL);
+		String_t* L_4 = ___0_name;
+		bool L_5;
+		L_5 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_3, L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:104>
+		int32_t L_6 = V_0;
+		return L_6;
+	}
+
+IL_0022:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:101>
+		int32_t L_7 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0026:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:101>
+		int32_t L_8 = V_0;
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_9 = __this->___parameters;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_inline(L_9, List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_RuntimeMethod_var);
+		if ((((int32_t)L_8) < ((int32_t)L_10)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:107>
+		return (-1);
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshal_pinvoke(const AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B& unmarshaled, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_pinvoke& marshaled)
+{
+	marshaled.___U3CNameU3Ek__BackingField = il2cpp_codegen_marshal_string(unmarshaled.___U3CNameU3Ek__BackingField);
+	marshaled.___U3CTypeU3Ek__BackingField = unmarshaled.___U3CTypeU3Ek__BackingField;
+	marshaled.___U3CStringValueU3Ek__BackingField = il2cpp_codegen_marshal_string(unmarshaled.___U3CStringValueU3Ek__BackingField);
+	marshaled.___U3CLongValueU3Ek__BackingField = unmarshaled.___U3CLongValueU3Ek__BackingField;
+	marshaled.___U3CDoubleValueU3Ek__BackingField = unmarshaled.___U3CDoubleValueU3Ek__BackingField;
+}
+IL2CPP_EXTERN_C void AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshal_pinvoke_back(const AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_pinvoke& marshaled, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B& unmarshaled)
+{
+	unmarshaled.___U3CNameU3Ek__BackingField = il2cpp_codegen_marshal_string_result(marshaled.___U3CNameU3Ek__BackingField);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CNameU3Ek__BackingField), (void*)il2cpp_codegen_marshal_string_result(marshaled.___U3CNameU3Ek__BackingField));
+	int32_t unmarshaledU3CTypeU3Ek__BackingField_temp_1 = 0;
+	unmarshaledU3CTypeU3Ek__BackingField_temp_1 = marshaled.___U3CTypeU3Ek__BackingField;
+	unmarshaled.___U3CTypeU3Ek__BackingField = unmarshaledU3CTypeU3Ek__BackingField_temp_1;
+	unmarshaled.___U3CStringValueU3Ek__BackingField = il2cpp_codegen_marshal_string_result(marshaled.___U3CStringValueU3Ek__BackingField);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CStringValueU3Ek__BackingField), (void*)il2cpp_codegen_marshal_string_result(marshaled.___U3CStringValueU3Ek__BackingField));
+	int64_t unmarshaledU3CLongValueU3Ek__BackingField_temp_3 = 0;
+	unmarshaledU3CLongValueU3Ek__BackingField_temp_3 = marshaled.___U3CLongValueU3Ek__BackingField;
+	unmarshaled.___U3CLongValueU3Ek__BackingField = unmarshaledU3CLongValueU3Ek__BackingField_temp_3;
+	double unmarshaledU3CDoubleValueU3Ek__BackingField_temp_4 = 0.0;
+	unmarshaledU3CDoubleValueU3Ek__BackingField_temp_4 = marshaled.___U3CDoubleValueU3Ek__BackingField;
+	unmarshaled.___U3CDoubleValueU3Ek__BackingField = unmarshaledU3CDoubleValueU3Ek__BackingField_temp_4;
+}
+IL2CPP_EXTERN_C void AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshal_pinvoke_cleanup(AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_marshal_free(marshaled.___U3CNameU3Ek__BackingField);
+	marshaled.___U3CNameU3Ek__BackingField = NULL;
+	il2cpp_codegen_marshal_free(marshaled.___U3CStringValueU3Ek__BackingField);
+	marshaled.___U3CStringValueU3Ek__BackingField = NULL;
+}
+IL2CPP_EXTERN_C void AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshal_com(const AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B& unmarshaled, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_com& marshaled)
+{
+	marshaled.___U3CNameU3Ek__BackingField = il2cpp_codegen_marshal_bstring(unmarshaled.___U3CNameU3Ek__BackingField);
+	marshaled.___U3CTypeU3Ek__BackingField = unmarshaled.___U3CTypeU3Ek__BackingField;
+	marshaled.___U3CStringValueU3Ek__BackingField = il2cpp_codegen_marshal_bstring(unmarshaled.___U3CStringValueU3Ek__BackingField);
+	marshaled.___U3CLongValueU3Ek__BackingField = unmarshaled.___U3CLongValueU3Ek__BackingField;
+	marshaled.___U3CDoubleValueU3Ek__BackingField = unmarshaled.___U3CDoubleValueU3Ek__BackingField;
+}
+IL2CPP_EXTERN_C void AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshal_com_back(const AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_com& marshaled, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B& unmarshaled)
+{
+	unmarshaled.___U3CNameU3Ek__BackingField = il2cpp_codegen_marshal_bstring_result(marshaled.___U3CNameU3Ek__BackingField);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CNameU3Ek__BackingField), (void*)il2cpp_codegen_marshal_bstring_result(marshaled.___U3CNameU3Ek__BackingField));
+	int32_t unmarshaledU3CTypeU3Ek__BackingField_temp_1 = 0;
+	unmarshaledU3CTypeU3Ek__BackingField_temp_1 = marshaled.___U3CTypeU3Ek__BackingField;
+	unmarshaled.___U3CTypeU3Ek__BackingField = unmarshaledU3CTypeU3Ek__BackingField_temp_1;
+	unmarshaled.___U3CStringValueU3Ek__BackingField = il2cpp_codegen_marshal_bstring_result(marshaled.___U3CStringValueU3Ek__BackingField);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___U3CStringValueU3Ek__BackingField), (void*)il2cpp_codegen_marshal_bstring_result(marshaled.___U3CStringValueU3Ek__BackingField));
+	int64_t unmarshaledU3CLongValueU3Ek__BackingField_temp_3 = 0;
+	unmarshaledU3CLongValueU3Ek__BackingField_temp_3 = marshaled.___U3CLongValueU3Ek__BackingField;
+	unmarshaled.___U3CLongValueU3Ek__BackingField = unmarshaledU3CLongValueU3Ek__BackingField_temp_3;
+	double unmarshaledU3CDoubleValueU3Ek__BackingField_temp_4 = 0.0;
+	unmarshaledU3CDoubleValueU3Ek__BackingField_temp_4 = marshaled.___U3CDoubleValueU3Ek__BackingField;
+	unmarshaled.___U3CDoubleValueU3Ek__BackingField = unmarshaledU3CDoubleValueU3Ek__BackingField_temp_4;
+}
+IL2CPP_EXTERN_C void AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshal_com_cleanup(AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B_marshaled_com& marshaled)
+{
+	il2cpp_codegen_marshal_free_bstring(marshaled.___U3CNameU3Ek__BackingField);
+	marshaled.___U3CNameU3Ek__BackingField = NULL;
+	il2cpp_codegen_marshal_free_bstring(marshaled.___U3CStringValueU3Ek__BackingField);
+	marshaled.___U3CStringValueU3Ek__BackingField = NULL;
+}
+// Method Definition Index: 130349
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:7>
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  String_t* AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	String_t* _returnValue;
+	_returnValue = AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 130350
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AnalyticsParameter_get_Type_m9E048455BBC1D51EF089D0CB5AA9F8F04C09EA74 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:8>
+		int32_t L_0 = __this->___U3CTypeU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int32_t AnalyticsParameter_get_Type_m9E048455BBC1D51EF089D0CB5AA9F8F04C09EA74_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = AnalyticsParameter_get_Type_m9E048455BBC1D51EF089D0CB5AA9F8F04C09EA74_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 130351
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_get_StringValue_m053FC3D453FE434445D6111E194BFE4660BD2564 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:10>
+		String_t* L_0 = __this->___U3CStringValueU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  String_t* AnalyticsParameter_get_StringValue_m053FC3D453FE434445D6111E194BFE4660BD2564_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	String_t* _returnValue;
+	_returnValue = AnalyticsParameter_get_StringValue_m053FC3D453FE434445D6111E194BFE4660BD2564_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 130352
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AnalyticsParameter_get_LongValue_m3C9197817D994206CFCD71BBF424DC77A70BD80F (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:11>
+		int64_t L_0 = __this->___U3CLongValueU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  int64_t AnalyticsParameter_get_LongValue_m3C9197817D994206CFCD71BBF424DC77A70BD80F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	int64_t _returnValue;
+	_returnValue = AnalyticsParameter_get_LongValue_m3C9197817D994206CFCD71BBF424DC77A70BD80F_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 130353
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AnalyticsParameter_get_DoubleValue_mB61CA8E7EE15C4EBA7E834AFD300FC9254B08646 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:12>
+		double L_0 = __this->___U3CDoubleValueU3Ek__BackingField;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C  double AnalyticsParameter_get_DoubleValue_mB61CA8E7EE15C4EBA7E834AFD300FC9254B08646_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	double _returnValue;
+	_returnValue = AnalyticsParameter_get_DoubleValue_mB61CA8E7EE15C4EBA7E834AFD300FC9254B08646_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 130354
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsParameter__ctor_m7A40CCF1789E1D3378B3E159AFE554DE90876521 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) 
+{
+	String_t* G_B2_0 = NULL;
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* G_B1_1 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:16>
+		String_t* L_0 = ___0_name;
+		__this->___U3CNameU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:17>
+		__this->___U3CTypeU3Ek__BackingField = 0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:18>
+		String_t* L_1 = ___1_value;
+		String_t* L_2 = L_1;
+		if (L_2)
+		{
+			G_B2_0 = L_2;
+			G_B2_1 = __this;
+			goto IL_0019;
+		}
+		G_B1_0 = L_2;
+		G_B1_1 = __this;
+	}
+	{
+		String_t* L_3 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_defaults.string_class))->___Empty;
+		G_B2_0 = L_3;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_0019:
+	{
+		G_B2_1->___U3CStringValueU3Ek__BackingField = G_B2_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___U3CStringValueU3Ek__BackingField), (void*)G_B2_0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:19>
+		__this->___U3CLongValueU3Ek__BackingField = ((int64_t)0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:20>
+		__this->___U3CDoubleValueU3Ek__BackingField = (0.0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:21>
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void AnalyticsParameter__ctor_m7A40CCF1789E1D3378B3E159AFE554DE90876521_AdjustorThunk (RuntimeObject* __this, String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	AnalyticsParameter__ctor_m7A40CCF1789E1D3378B3E159AFE554DE90876521(_thisAdjusted, ___0_name, ___1_value, method);
+}
+// Method Definition Index: 130355
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsParameter__ctor_m9A972520BA462B9FECED41DC1E8F915D4C57A1A6 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, String_t* ___0_name, int64_t ___1_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:25>
+		String_t* L_0 = ___0_name;
+		__this->___U3CNameU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:26>
+		__this->___U3CTypeU3Ek__BackingField = 1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:27>
+		__this->___U3CStringValueU3Ek__BackingField = (String_t*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CStringValueU3Ek__BackingField), (void*)(String_t*)NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:28>
+		int64_t L_1 = ___1_value;
+		__this->___U3CLongValueU3Ek__BackingField = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:29>
+		__this->___U3CDoubleValueU3Ek__BackingField = (0.0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:30>
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void AnalyticsParameter__ctor_m9A972520BA462B9FECED41DC1E8F915D4C57A1A6_AdjustorThunk (RuntimeObject* __this, String_t* ___0_name, int64_t ___1_value, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	AnalyticsParameter__ctor_m9A972520BA462B9FECED41DC1E8F915D4C57A1A6(_thisAdjusted, ___0_name, ___1_value, method);
+}
+// Method Definition Index: 130356
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsParameter__ctor_m9B53E5F2B1099BC71A606EDABB22EB4CF17B1985 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, String_t* ___0_name, double ___1_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:34>
+		String_t* L_0 = ___0_name;
+		__this->___U3CNameU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:35>
+		__this->___U3CTypeU3Ek__BackingField = 2;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:36>
+		__this->___U3CStringValueU3Ek__BackingField = (String_t*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CStringValueU3Ek__BackingField), (void*)(String_t*)NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:37>
+		__this->___U3CLongValueU3Ek__BackingField = ((int64_t)0);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:38>
+		double L_1 = ___1_value;
+		__this->___U3CDoubleValueU3Ek__BackingField = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:39>
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void AnalyticsParameter__ctor_m9B53E5F2B1099BC71A606EDABB22EB4CF17B1985_AdjustorThunk (RuntimeObject* __this, String_t* ___0_name, double ___1_value, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	AnalyticsParameter__ctor_m9B53E5F2B1099BC71A606EDABB22EB4CF17B1985(_thisAdjusted, ___0_name, ___1_value, method);
+}
+// Method Definition Index: 130357
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_FormatValue_m22E3BD25E8A1EE4B48A998BBFE565583D98169A9 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0607D33677D53F90B2A2CB10052615526239A26D);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int64_t V_1 = 0;
+	double V_2 = 0.0;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:43>
+		int32_t L_0;
+		L_0 = AnalyticsParameter_get_Type_m9E048455BBC1D51EF089D0CB5AA9F8F04C09EA74_inline(__this, NULL);
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		if ((((int32_t)L_1) == ((int32_t)1)))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) == ((int32_t)2)))
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		goto IL_003e;
+	}
+
+IL_0011:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:46>
+		int64_t L_3;
+		L_3 = AnalyticsParameter_get_LongValue_m3C9197817D994206CFCD71BBF424DC77A70BD80F_inline(__this, NULL);
+		V_1 = L_3;
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_4;
+		L_4 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_5;
+		L_5 = Int64_ToString_m5250B67D3E89B8EB829FB26136E744F1F141B7FD((&V_1), L_4, NULL);
+		return L_5;
+	}
+
+IL_0025:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:49>
+		double L_6;
+		L_6 = AnalyticsParameter_get_DoubleValue_mB61CA8E7EE15C4EBA7E834AFD300FC9254B08646_inline(__this, NULL);
+		V_2 = L_6;
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_7;
+		L_7 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_8;
+		L_8 = Double_ToString_m7E3930DDFB35B1919FE538A246A59C3FC62AF789((&V_2), _stringLiteral0607D33677D53F90B2A2CB10052615526239A26D, L_7, NULL);
+		return L_8;
+	}
+
+IL_003e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:52>
+		String_t* L_9;
+		L_9 = AnalyticsParameter_get_StringValue_m053FC3D453FE434445D6111E194BFE4660BD2564_inline(__this, NULL);
+		return L_9;
+	}
+}
+IL2CPP_EXTERN_C  String_t* AnalyticsParameter_FormatValue_m22E3BD25E8A1EE4B48A998BBFE565583D98169A9_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	String_t* _returnValue;
+	_returnValue = AnalyticsParameter_FormatValue_m22E3BD25E8A1EE4B48A998BBFE565583D98169A9(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 130358
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_ToString_m4AF87DC206A7F0C6DD9C58AD0454CD25858694B2 (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:58>
+		String_t* L_0;
+		L_0 = AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline(__this, NULL);
+		String_t* L_1;
+		L_1 = AnalyticsParameter_FormatValue_m22E3BD25E8A1EE4B48A998BBFE565583D98169A9(__this, NULL);
+		String_t* L_2;
+		L_2 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_0, _stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E, L_1, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  String_t* AnalyticsParameter_ToString_m4AF87DC206A7F0C6DD9C58AD0454CD25858694B2_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B*>(__this + _offset);
+	String_t* _returnValue;
+	_returnValue = AnalyticsParameter_ToString_m4AF87DC206A7F0C6DD9C58AD0454CD25858694B2(_thisAdjusted, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130359
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler__ctor_m0C271FC9B5FFF7FAEF021D5610B435E72A59524D (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, float ___0_interval, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:26>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:28>
+		float L_0 = ___0_interval;
+		__this->___interval = L_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:30>
+		AnalyticsPerformanceSampler_Reset_mB53DFB35BFD34F000244CB64FB8B2DC7AE358BD5(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 130360
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler_Tick_mEA7A1AEC920A3365E172877D76C86B644F61A8C6 (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, float ___0_deltaTime, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:35>
+		float L_0 = ___0_deltaTime;
+		if ((!(((float)L_0) <= ((float)(0.0f)))))
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:36>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:38>
+		float L_1 = __this->___elapsedTime;
+		float L_2 = ___0_deltaTime;
+		__this->___elapsedTime = ((float)il2cpp_codegen_add(L_1, L_2));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:39>
+		int32_t L_3 = __this->___frames;
+		__this->___frames = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:41>
+		float L_4 = __this->___windowTime;
+		float L_5 = ___0_deltaTime;
+		__this->___windowTime = ((float)il2cpp_codegen_add(L_4, L_5));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:42>
+		int32_t L_6 = __this->___windowFrames;
+		__this->___windowFrames = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:44>
+		float L_7 = __this->___windowTime;
+		if ((!(((float)L_7) >= ((float)(1.0f)))))
+		{
+			goto IL_007f;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:46>
+		float L_8 = __this->___minimalFps;
+		int32_t L_9 = __this->___windowFrames;
+		float L_10 = __this->___windowTime;
+		float L_11;
+		L_11 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_8, ((float)(((float)L_9)/L_10)), NULL);
+		__this->___minimalFps = L_11;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:48>
+		__this->___windowTime = (0.0f);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:49>
+		__this->___windowFrames = 0;
+	}
+
+IL_007f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:52>
+		float L_12 = __this->___elapsedTime;
+		float L_13 = __this->___interval;
+		if ((!(((float)L_12) >= ((float)L_13))))
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:53>
+		AnalyticsPerformanceSampler_SendSnapshot_m62DF09C1C6E81379D683B17918D4703C48BEC1E3(__this, NULL);
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:54>
+		return;
+	}
+}
+// Method Definition Index: 130361
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler_Reset_mB53DFB35BFD34F000244CB64FB8B2DC7AE358BD5 (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:58>
+		__this->___elapsedTime = (0.0f);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:59>
+		__this->___frames = 0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:61>
+		__this->___windowTime = (0.0f);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:62>
+		__this->___windowFrames = 0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:63>
+		__this->___minimalFps = ((std::numeric_limits<float>::max)());
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:64>
+		return;
+	}
+}
+// Method Definition Index: 130362
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsPerformanceSampler_SendSnapshot_m62DF09C1C6E81379D683B17918D4703C48BEC1E3 (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5CA7BB64B311B73CE03F97E6F6ADC0A7C96E6CFA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5D4AC5235EB715C651CED2ABD6C8E6AB6FAF5560);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6174B5DCB468F444F2A5CAAF713C1E6A246E4A53);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC5F2406640F4F08577B3ADFE0B94DDC1B821F406);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF44B12A22E8358E612529450FB993245FE14DFDF);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF6604AEB690A320FA288D9C723E6311C2A4A477E);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	String_t* G_B2_0 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B1_1 = NULL;
+	float G_B3_0 = 0.0f;
+	String_t* G_B3_1 = NULL;
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* G_B3_2 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:68>
+		int32_t L_0 = __this->___frames;
+		float L_1 = __this->___elapsedTime;
+		V_0 = ((float)(((float)L_0)/L_1));
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:70>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:71>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:72>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:73>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:74>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:75>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:76>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_2;
+		L_2 = Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4(_stringLiteralF44B12A22E8358E612529450FB993245FE14DFDF, NULL);
+		float L_3 = V_0;
+		int32_t L_4;
+		L_4 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_3, NULL);
+		NullCheck(L_2);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_5;
+		L_5 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(L_2, _stringLiteral5D4AC5235EB715C651CED2ABD6C8E6AB6FAF5560, L_4, NULL);
+		float L_6 = __this->___minimalFps;
+		if ((((float)L_6) < ((float)((std::numeric_limits<float>::max)()))))
+		{
+			G_B2_0 = _stringLiteral5CA7BB64B311B73CE03F97E6F6ADC0A7C96E6CFA;
+			G_B2_1 = L_5;
+			goto IL_003e;
+		}
+		G_B1_0 = _stringLiteral5CA7BB64B311B73CE03F97E6F6ADC0A7C96E6CFA;
+		G_B1_1 = L_5;
+	}
+	{
+		float L_7 = V_0;
+		G_B3_0 = L_7;
+		G_B3_1 = G_B1_0;
+		G_B3_2 = G_B1_1;
+		goto IL_0044;
+	}
+
+IL_003e:
+	{
+		float L_8 = __this->___minimalFps;
+		G_B3_0 = L_8;
+		G_B3_1 = G_B2_0;
+		G_B3_2 = G_B2_1;
+	}
+
+IL_0044:
+	{
+		int32_t L_9;
+		L_9 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(G_B3_0, NULL);
+		NullCheck(G_B3_2);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_10;
+		L_10 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(G_B3_2, G_B3_1, L_9, NULL);
+		int64_t L_11;
+		L_11 = Profiler_GetTotalAllocatedMemoryLong_mBE21406608931B142B7CCA15525E55D47A4476DB(NULL);
+		int32_t L_12;
+		L_12 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(((float)(((float)L_11)/(1048576.0f))), NULL);
+		NullCheck(L_10);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_13;
+		L_13 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(L_10, _stringLiteral6174B5DCB468F444F2A5CAAF713C1E6A246E4A53, L_12, NULL);
+		int32_t L_14;
+		L_14 = SystemInfo_get_systemMemorySize_m3BFE40CF5A43FEAB94F5C552A47D04ECD88B771E(NULL);
+		NullCheck(L_13);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_15;
+		L_15 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(L_13, _stringLiteralF6604AEB690A320FA288D9C723E6311C2A4A477E, L_14, NULL);
+		int32_t L_16;
+		L_16 = QualitySettings_GetQualityLevel_m01019D879AF250BE95341490BF704E4A69B0497B(NULL);
+		NullCheck(L_15);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_17;
+		L_17 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(L_15, _stringLiteralC5F2406640F4F08577B3ADFE0B94DDC1B821F406, L_16, NULL);
+		NullCheck(L_17);
+		AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384(L_17, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:78>
+		AnalyticsPerformanceSampler_Reset_mB53DFB35BFD34F000244CB64FB8B2DC7AE358BD5(__this, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsPerformanceSampler.cs:79>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130363
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AnalyticsProviders_Create_m923C1415335B61C7A83758453F483F8CAA5AAE36 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* ___0_settings, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* V_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsProviders.cs:10>
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_0 = (List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D*)il2cpp_codegen_object_new(List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D_il2cpp_TypeInfo_var);
+		List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84(L_0, List_1__ctor_m79488B9952B4EE585753E329028E557EE325AE84_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsProviders.cs:12>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_1 = ___0_settings;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_2)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_3 = ___0_settings;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = AnalyticsSettings_get_IsEnabled_m45EF6691B71781DB7FFF57DB55E7B115E0F26DDE_inline(L_3, NULL);
+		if (L_4)
+		{
+			goto IL_0019;
+		}
+	}
+
+IL_0017:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsProviders.cs:13>
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_5 = V_0;
+		return L_5;
+	}
+
+IL_0019:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsProviders.cs:19>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_6 = ___0_settings;
+		NullCheck(L_6);
+		bool L_7;
+		L_7 = AnalyticsSettings_get_LogEvents_mC1A97CA3C996AF115275541CA1C838CD1F3AB511_inline(L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Debug_get_isDebugBuild_m9277C4A9591F7E1D8B76340B4CAE5EA33D63AF01(NULL);
+		if (!L_8)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsProviders.cs:20>
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_9 = V_0;
+		DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* L_10 = (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D*)il2cpp_codegen_object_new(DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D_il2cpp_TypeInfo_var);
+		DebugAnalyticsProvider__ctor_m311A3177F8144F5F82952A865B7A7431D8DDF282(L_10, NULL);
+		NullCheck(L_9);
+		List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_inline(L_9, L_10, List_1_Add_m40B638BA0D91226907866FD1BD72B4F752DBE263_RuntimeMethod_var);
+	}
+
+IL_0033:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsProviders.cs:22>
+		List_1_t72F23753FBD74180DE1AAC3C6643DBDEB2A09A4D* L_11 = V_0;
+		return L_11;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130364
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSDKBehavior_Init_m22937A6A5690B73EE06E71994387F2DD7044B3F4 (AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:16>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_0 = __this->___settings;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_1)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_2 = __this->___settings;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = AnalyticsSettings_get_IsEnabled_m45EF6691B71781DB7FFF57DB55E7B115E0F26DDE_inline(L_2, NULL);
+		if (L_3)
+		{
+			goto IL_001c;
+		}
+	}
+
+IL_001b:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:17>
+		return;
+	}
+
+IL_001c:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:19>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_4 = __this->___settings;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = AnalyticsSettings_get_TrackErrors_m27C8A20519F1BCE9E955D186A5BABC250498C372_inline(L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:21>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_6 = __this->___settings;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = AnalyticsSettings_get_MaxErrorsPerSession_m3F9870BF9DEA3182FB623CAC7F717138D3D1DB39_inline(L_6, NULL);
+		AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* L_8 = (AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79*)il2cpp_codegen_object_new(AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79_il2cpp_TypeInfo_var);
+		AnalyticsErrorReporter__ctor_m12D19289792268D53A51D30CC83C5EE4ADAF93D7(L_8, L_7, NULL);
+		__this->___errorReporter = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___errorReporter), (void*)L_8);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:22>
+		AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* L_9 = __this->___errorReporter;
+		NullCheck(L_9);
+		AnalyticsErrorReporter_Enable_mB967EA9BFBF50E34E28CF0C597604602EBA59DD4(L_9, NULL);
+	}
+
+IL_004a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:25>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_10 = __this->___settings;
+		NullCheck(L_10);
+		bool L_11;
+		L_11 = AnalyticsSettings_get_TrackPerformance_m99D61DFC413221797C0FD685134206513BF4DCEA_inline(L_10, NULL);
+		if (!L_11)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:26>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_12 = __this->___settings;
+		NullCheck(L_12);
+		float L_13;
+		L_13 = AnalyticsSettings_get_PerformanceInterval_m3F96A2F22D2FF6F30BCDF7B4B1A827FB029B3047_inline(L_12, NULL);
+		AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* L_14 = (AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B*)il2cpp_codegen_object_new(AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B_il2cpp_TypeInfo_var);
+		AnalyticsPerformanceSampler__ctor_m0C271FC9B5FFF7FAEF021D5610B435E72A59524D(L_14, L_13, NULL);
+		__this->___performanceSampler = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___performanceSampler), (void*)L_14);
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:28>
+		__this->___isSessionTracked = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:30>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_15 = __this->___settings;
+		NullCheck(L_15);
+		float L_16;
+		L_16 = AnalyticsSettings_get_SessionTimeout_mABE9FE447BA531C7984AAE08332A46CC324D36F2_inline(L_15, NULL);
+		AnalyticsSession_Begin_mF1571EB1A64C0549DA2AAE15FAA75D49398CA909(L_16, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 130365
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSDKBehavior_OnUserConsentReceived_m0197A8192A33CFF9618C7A77E90599891B77E639 (AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:35>
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_0 = __this->___settings;
+		AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* L_1 = __this->___settings;
+		RuntimeObject* L_2;
+		L_2 = AnalyticsProviders_Create_m923C1415335B61C7A83758453F483F8CAA5AAE36(L_1, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_Initialise_m729FDD4DB4405B7133049176A9DB021DBB9F837E(L_0, L_2, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:36>
+		return;
+	}
+}
+// Method Definition Index: 130366
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSDKBehavior_Update_m556EB935B0F5A1A013FAFDACB88E1D7B407254E0 (AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A* __this, const RuntimeMethod* method) 
+{
+	AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* G_B2_0 = NULL;
+	AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* G_B1_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:40>
+		AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* L_0 = __this->___performanceSampler;
+		AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_000b:
+	{
+		float L_2;
+		L_2 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		NullCheck(G_B2_0);
+		AnalyticsPerformanceSampler_Tick_mEA7A1AEC920A3365E172877D76C86B644F61A8C6(G_B2_0, L_2, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:41>
+		return;
+	}
+}
+// Method Definition Index: 130367
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSDKBehavior_OnApplicationPause_mA3A840DA8DB94AD13EA0FABFCC59F480DD0C7EC9 (AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A* __this, bool ___0_isPaused, const RuntimeMethod* method) 
+{
+	AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* G_B5_0 = NULL;
+	AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* G_B4_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:45>
+		bool L_0 = __this->___isSessionTracked;
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:46>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:48>
+		bool L_1 = ___0_isPaused;
+		if (!L_1)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:50>
+		AnalyticsSession_Pause_m24A2BE27F9F573F9068F0D62E772CAE2AC4928AF(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:52>
+		AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* L_2 = __this->___performanceSampler;
+		AnalyticsPerformanceSampler_t63038120299E00563EE58AA1401B4CF82F028C9B* L_3 = L_2;
+		if (L_3)
+		{
+			G_B5_0 = L_3;
+			goto IL_001c;
+		}
+		G_B4_0 = L_3;
+	}
+	{
+		return;
+	}
+
+IL_001c:
+	{
+		NullCheck(G_B5_0);
+		AnalyticsPerformanceSampler_Reset_mB53DFB35BFD34F000244CB64FB8B2DC7AE358BD5(G_B5_0, NULL);
+		return;
+	}
+
+IL_0022:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:56>
+		AnalyticsSession_Resume_m7442AFB11DD665F9389CCFD87F8CFDEF393D751F(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 130368
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSDKBehavior_OnApplicationQuit_mFDF7BD8D7E935888DFC33C46E5C00E8574267E2D (AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:62>
+		bool L_0 = __this->___isSessionTracked;
+		if (!L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:63>
+		AnalyticsSession_End_m2AFF786B49DB29913616974C6F428AE1EE256775(NULL);
+	}
+
+IL_000d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:64>
+		return;
+	}
+}
+// Method Definition Index: 130369
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSDKBehavior_OnDestroy_m6740AE07CA8F4829DCDAA68D2CC1B6BB4B0F7167 (AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* G_B2_0 = NULL;
+	AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* G_B1_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:68>
+		AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* L_0 = __this->___errorReporter;
+		AnalyticsErrorReporter_t3CB643CF28A70628E7EA295E9AA9BA9F846B7D79* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000c;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		goto IL_0011;
+	}
+
+IL_000c:
+	{
+		NullCheck(G_B2_0);
+		AnalyticsErrorReporter_Disable_mC7EFD363277AB8B5DDC406FF3AAAEFD387A9AECE(G_B2_0, NULL);
+	}
+
+IL_0011:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:70>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_Unload_m327C6391286135008F1C5F0B120835DA101725A0(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSDKBehavior.cs:71>
+		return;
+	}
+}
+// Method Definition Index: 130370
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSDKBehavior__ctor_mFCAAE16546772AE68806EC111B4E20693D27FB64 (AnalyticsSDKBehavior_t4B1E9FD26CEC3153A2D39A118B34779477C87F2A* __this, const RuntimeMethod* method) 
+{
+	{
+		SDKBehavior__ctor_mA951597CDDA831A0ACC52A4163232F1433AD12E1(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130371
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_add_Started_m54FBBCD181775519B824D3C874CF55A2BCAEF5E6 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Started;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7;
+		L_7 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>((&((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Started), L_5, L_6);
+		V_0 = L_7;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_8) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 130372
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_remove_Started_m5BA02BEE555FE8547F81B5DFD3B03858CB04A131 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Started;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7;
+		L_7 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>((&((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Started), L_5, L_6);
+		V_0 = L_7;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_8) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 130373
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_add_Ending_m079ADC0FFA505C7C3CDD362E9742B1E632A484FB (Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* V_0 = NULL;
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* V_1 = NULL;
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* V_2 = NULL;
+	{
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Ending;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_2 = V_1;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)Castclass((RuntimeObject*)L_4, Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA_il2cpp_TypeInfo_var));
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_5 = V_2;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_6 = V_1;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_7;
+		L_7 = InterlockedCompareExchangeImpl<Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*>((&((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Ending), L_5, L_6);
+		V_0 = L_7;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_8 = V_0;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_9 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)L_8) == ((RuntimeObject*)(Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 130374
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_remove_Ending_m7A89D206881E9E58B8D54C1A3707ED6AB319A873 (Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* V_0 = NULL;
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* V_1 = NULL;
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* V_2 = NULL;
+	{
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Ending;
+		V_0 = L_0;
+	}
+
+IL_0006:
+	{
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_2 = V_1;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)Castclass((RuntimeObject*)L_4, Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA_il2cpp_TypeInfo_var));
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_5 = V_2;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_6 = V_1;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_7;
+		L_7 = InterlockedCompareExchangeImpl<Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*>((&((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Ending), L_5, L_6);
+		V_0 = L_7;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_8 = V_0;
+		Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_9 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)L_8) == ((RuntimeObject*)(Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)L_9))))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 130375
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AnalyticsSession_get_Number_m3A36064F4A6AA2221369A4A2F3435436F3D07E58 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:18>
+		int32_t L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CNumberU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130376
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_set_Number_m5AD93DF6884760654FFF7A3090C468651902E708 (int32_t ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:18>
+		int32_t L_0 = ___0_value;
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CNumberU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 130377
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnalyticsSession_get_IsActive_m85FF1DD569D421B2F2C28110E81C64693E393738 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:19>
+		bool L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CIsActiveU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130378
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_set_IsActive_m38584DF39AB4C89A736BAC19543CD98C3E7423B5 (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:19>
+		bool L_0 = ___0_value;
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CIsActiveU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 130379
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnalyticsSession_get_Duration_m97F4A6B3F84BC952D99EBA3529EFC9C8FF383E98 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:20>
+		bool L_0;
+		L_0 = AnalyticsSession_get_IsActive_m85FF1DD569D421B2F2C28110E81C64693E393738_inline(NULL);
+		if (L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		return (0.0f);
+	}
+
+IL_000d:
+	{
+		float L_1;
+		L_1 = AnalyticsSession_get_CurrentTime_m05BE841A8D5451009F16647101D6E87C1827FAD1(NULL);
+		float L_2 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___startTime;
+		float L_3;
+		L_3 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.0f), ((float)il2cpp_codegen_subtract(L_1, L_2)), NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 130380
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnalyticsSession_get_CurrentTime_m05BE841A8D5451009F16647101D6E87C1827FAD1 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:22>
+		bool L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused;
+		if (L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		float L_1;
+		L_1 = Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510(NULL);
+		return L_1;
+	}
+
+IL_000d:
+	{
+		float L_2 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___pauseTime;
+		return L_2;
+	}
+}
+// Method Definition Index: 130381
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_ResetState_m3B965335DAF31A33123919893D86176E1A553BB2 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:32>
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Started = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Started), (void*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:33>
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Ending = (Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Ending), (void*)(Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA*)NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:35>
+		AnalyticsSession_set_Number_m5AD93DF6884760654FFF7A3090C468651902E708_inline(0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:36>
+		AnalyticsSession_set_IsActive_m38584DF39AB4C89A736BAC19543CD98C3E7423B5_inline((bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:38>
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:39>
+		return;
+	}
+}
+// Method Definition Index: 130382
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_Begin_mF1571EB1A64C0549DA2AAE15FAA75D49398CA909 (float ___0_sessionTimeout, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0DB90F7948A839C198D58CAEA70A7BD6B4F0339A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7C73EA7086498D6078727C613B02C470F8AA6D52);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD2F06B95550B8EF3F1C42E89BE3830F98550EF9D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:43>
+		bool L_0;
+		L_0 = AnalyticsSession_get_IsActive_m85FF1DD569D421B2F2C28110E81C64693E393738_inline(NULL);
+		if (!L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:44>
+		return;
+	}
+
+IL_0008:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:46>
+		float L_1 = ___0_sessionTimeout;
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___timeout = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:47>
+		int32_t L_2;
+		L_2 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(_stringLiteral0DB90F7948A839C198D58CAEA70A7BD6B4F0339A, 0, NULL);
+		AnalyticsSession_set_Number_m5AD93DF6884760654FFF7A3090C468651902E708_inline(L_2, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:49>
+		AnalyticsSession_ReportInterruptedSession_m5CB0840DF6FF6DE99E0A7CA5E8B11793EEEB9EBB(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:51>
+		int32_t L_3;
+		L_3 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(_stringLiteral7C73EA7086498D6078727C613B02C470F8AA6D52, 0, NULL);
+		if (L_3)
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:53>
+		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(_stringLiteral7C73EA7086498D6078727C613B02C470F8AA6D52, 1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:55>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_TrackEvent_mDE5B56E67C09472B8CF92F55D18255347CCC1782(_stringLiteralD2F06B95550B8EF3F1C42E89BE3830F98550EF9D, NULL);
+	}
+
+IL_0045:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:58>
+		AnalyticsSession_StartSession_m9328939BCE53644F5E207C3A0E8895D7B2354B87(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:59>
+		return;
+	}
+}
+// Method Definition Index: 130383
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_Pause_m24A2BE27F9F573F9068F0D62E772CAE2AC4928AF (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:63>
+		bool L_0;
+		L_0 = AnalyticsSession_get_IsActive_m85FF1DD569D421B2F2C28110E81C64693E393738_inline(NULL);
+		if (!L_0)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		bool L_1 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused;
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+
+IL_000e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:64>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:66>
+		float L_2;
+		L_2 = Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510(NULL);
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___pauseTime = L_2;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:67>
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:69>
+		float L_3;
+		L_3 = AnalyticsSession_get_Duration_m97F4A6B3F84BC952D99EBA3529EFC9C8FF383E98(NULL);
+		PlayerPrefs_SetFloat_m1E8EA662BB9D8CF339D7DA2C452FCDFED88C5285(_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C, L_3, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:70>
+		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:71>
+		return;
+	}
+}
+// Method Definition Index: 130384
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_Resume_m7442AFB11DD665F9389CCFD87F8CFDEF393D751F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:75>
+		bool L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused;
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:76>
+		return;
+	}
+
+IL_0008:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:78>
+		float L_1;
+		L_1 = Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510(NULL);
+		float L_2 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___pauseTime;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:80>
+		float L_3 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___timeout;
+		if ((!(((float)((float)il2cpp_codegen_subtract(L_1, L_2))) < ((float)L_3))))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:82>
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:84>
+		AnalyticsSession_ClearPendingSession_mCB7FA1F15DF8504C89F86B4DECFC97CE709C833C(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:86>
+		return;
+	}
+
+IL_0026:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:89>
+		AnalyticsSession_FinishSession_m79BE355B38DDA6DC0C32B3F666564560173301A1(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:90>
+		AnalyticsSession_StartSession_m9328939BCE53644F5E207C3A0E8895D7B2354B87(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:91>
+		return;
+	}
+}
+// Method Definition Index: 130385
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_End_m2AFF786B49DB29913616974C6F428AE1EE256775 (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:95>
+		bool L_0;
+		L_0 = AnalyticsSession_get_IsActive_m85FF1DD569D421B2F2C28110E81C64693E393738_inline(NULL);
+		if (!L_0)
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:96>
+		AnalyticsSession_FinishSession_m79BE355B38DDA6DC0C32B3F666564560173301A1(NULL);
+	}
+
+IL_000c:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:97>
+		return;
+	}
+}
+// Method Definition Index: 130386
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_StartSession_m9328939BCE53644F5E207C3A0E8895D7B2354B87 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0DB90F7948A839C198D58CAEA70A7BD6B4F0339A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral69E651E2CF2BB4BB1C8BF4771698D5E433812B84);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:101>
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:103>
+		int32_t L_0;
+		L_0 = AnalyticsSession_get_Number_m3A36064F4A6AA2221369A4A2F3435436F3D07E58_inline(NULL);
+		AnalyticsSession_set_Number_m5AD93DF6884760654FFF7A3090C468651902E708_inline(((int32_t)il2cpp_codegen_add(L_0, 1)), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:105>
+		int32_t L_1;
+		L_1 = AnalyticsSession_get_Number_m3A36064F4A6AA2221369A4A2F3435436F3D07E58_inline(NULL);
+		PlayerPrefs_SetInt_m956D3E2DB966F20CF42F842880DDF9E2BE94D948(_stringLiteral0DB90F7948A839C198D58CAEA70A7BD6B4F0339A, L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:106>
+		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:108>
+		float L_2;
+		L_2 = Time_get_realtimeSinceStartup_m73B3CB73175D79A44333D59BB70F9EDE55EC9510(NULL);
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___startTime = L_2;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:109>
+		AnalyticsSession_set_IsActive_m38584DF39AB4C89A736BAC19543CD98C3E7423B5_inline((bool)1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:111>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		Analytics_TrackEvent_mDE5B56E67C09472B8CF92F55D18255347CCC1782(_stringLiteral69E651E2CF2BB4BB1C8BF4771698D5E433812B84, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:113>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Started;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_4 = L_3;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			goto IL_004a;
+		}
+		G_B1_0 = L_4;
+	}
+	{
+		return;
+	}
+
+IL_004a:
+	{
+		NullCheck(G_B2_0);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B2_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:114>
+		return;
+	}
+}
+// Method Definition Index: 130387
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_FinishSession_m79BE355B38DDA6DC0C32B3F666564560173301A1 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral25255EC7E3D151AF73581E8E13EFEF76792B7E85);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFAD7FADE3F80F2972AA0841A78EEC46DBE5F9D21);
+		s_Il2CppMethodInitialized = true;
+	}
+	AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* V_0 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* G_B3_0 = NULL;
+	Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* G_B2_0 = NULL;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:118>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:119>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_0;
+		L_0 = Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4(_stringLiteralFAD7FADE3F80F2972AA0841A78EEC46DBE5F9D21, NULL);
+		float L_1;
+		L_1 = AnalyticsSession_get_Duration_m97F4A6B3F84BC952D99EBA3529EFC9C8FF383E98(NULL);
+		int32_t L_2;
+		L_2 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_1, NULL);
+		NullCheck(L_0);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_3;
+		L_3 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(L_0, _stringLiteral25255EC7E3D151AF73581E8E13EFEF76792B7E85, L_2, NULL);
+		V_0 = L_3;
+	}
+	try
+	{
+		{
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:123>
+			Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_4 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___Ending;
+			Action_1_t543899D73DEE9E246E3C3C57763B7C1E7E1C0CAA* L_5 = L_4;
+			if (L_5)
+			{
+				G_B3_0 = L_5;
+				goto IL_002a_1;
+			}
+			G_B2_0 = L_5;
+		}
+		{
+			goto IL_0030_1;
+		}
+
+IL_002a_1:
+		{
+			AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_6 = V_0;
+			NullCheck(G_B3_0);
+			Action_1_Invoke_m1D138767A47750F60051550494600590028BFB52_inline(G_B3_0, L_6, NULL);
+		}
+
+IL_0030_1:
+		{
+			//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:124>
+			goto IL_0039;
+		}
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0032;
+		}
+		throw e;
+	}
+
+CATCH_0032:
+	{
+		Exception_t* L_7 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:127>
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var)));
+		Debug_LogException_mAB3F4DC7297ED8FBB49DAA718B70E59A6B0171B0(L_7, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:128>
+		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+		goto IL_0039;
+	}
+
+IL_0039:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:130>
+		AnalyticsSession_set_IsActive_m38584DF39AB4C89A736BAC19543CD98C3E7423B5_inline((bool)0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:131>
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___isPaused = (bool)0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:133>
+		AnalyticsSession_ClearPendingSession_mCB7FA1F15DF8504C89F86B4DECFC97CE709C833C(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:135>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_8 = V_0;
+		NullCheck(L_8);
+		AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384(L_8, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:136>
+		return;
+	}
+}
+// Method Definition Index: 130388
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_ReportInterruptedSession_m5CB0840DF6FF6DE99E0A7CA5E8B11793EEEB9EBB (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral25255EC7E3D151AF73581E8E13EFEF76792B7E85);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE92258D76E8AE90A5B2808E9FE961A24A4FA1FA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFAD7FADE3F80F2972AA0841A78EEC46DBE5F9D21);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:140>
+		bool L_0;
+		L_0 = PlayerPrefs_HasKey_mCA5C64BBA6BF8B230BC3BC92B4761DD3B11D4668(_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C, NULL);
+		if (L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:141>
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:143>
+		float L_1;
+		L_1 = PlayerPrefs_GetFloat_m4A9B511E92C8BDEBB64D9B2557126FB030895A4D(_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C, (0.0f), NULL);
+		V_0 = L_1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:145>
+		AnalyticsSession_ClearPendingSession_mCB7FA1F15DF8504C89F86B4DECFC97CE709C833C(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:147>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:148>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:149>
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:150>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_2;
+		L_2 = Analytics_Event_m4FE5C2298B31A77D6E56FA5F9E27C823E3EDD5C4(_stringLiteralFAD7FADE3F80F2972AA0841A78EEC46DBE5F9D21, NULL);
+		float L_3 = V_0;
+		int32_t L_4;
+		L_4 = Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline(L_3, NULL);
+		NullCheck(L_2);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_5;
+		L_5 = AnalyticsEvent_Add_m1EFB1A0012758BAB1D14F882A74F2C99184184E2(L_2, _stringLiteral25255EC7E3D151AF73581E8E13EFEF76792B7E85, L_4, NULL);
+		NullCheck(L_5);
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_6;
+		L_6 = AnalyticsEvent_Add_m7AA4FF81F10D0B2512C9CC8D3B491490C258E6E8(L_5, _stringLiteralDE92258D76E8AE90A5B2808E9FE961A24A4FA1FA, (bool)1, NULL);
+		NullCheck(L_6);
+		AnalyticsEvent_Send_m53B9CE5FA74776703EAD99A666D999DC65525384(L_6, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:151>
+		return;
+	}
+}
+// Method Definition Index: 130389
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSession_ClearPendingSession_mCB7FA1F15DF8504C89F86B4DECFC97CE709C833C (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:155>
+		bool L_0;
+		L_0 = PlayerPrefs_HasKey_mCA5C64BBA6BF8B230BC3BC92B4761DD3B11D4668(_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C, NULL);
+		if (L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:156>
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:158>
+		PlayerPrefs_DeleteKey_mF3A7857B52DCEF4139843CD28716788624C2AD30(_stringLiteralD76B2958D253DEAB035F9291A124960B8A50C83C, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:159>
+		PlayerPrefs_Save_m82567E045D69C838112EA204B60C144D4C1EA3AE(NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:160>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130390
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_IsEnabled_m45EF6691B71781DB7FFF57DB55E7B115E0F26DDE (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:10>
+		bool L_0 = __this->___isEnabled;
+		return L_0;
+	}
+}
+// Method Definition Index: 130391
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_LogEvents_mC1A97CA3C996AF115275541CA1C838CD1F3AB511 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:14>
+		bool L_0 = __this->___logEvents;
+		return L_0;
+	}
+}
+// Method Definition Index: 130392
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnalyticsSettings_get_SessionTimeout_mABE9FE447BA531C7984AAE08332A46CC324D36F2 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:18>
+		float L_0 = __this->___sessionTimeout;
+		return L_0;
+	}
+}
+// Method Definition Index: 130393
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_TrackErrors_m27C8A20519F1BCE9E955D186A5BABC250498C372 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:22>
+		bool L_0 = __this->___trackErrors;
+		return L_0;
+	}
+}
+// Method Definition Index: 130394
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AnalyticsSettings_get_MaxErrorsPerSession_m3F9870BF9DEA3182FB623CAC7F717138D3D1DB39 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:26>
+		int32_t L_0 = __this->___maxErrorsPerSession;
+		return L_0;
+	}
+}
+// Method Definition Index: 130395
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_TrackPerformance_m99D61DFC413221797C0FD685134206513BF4DCEA (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:30>
+		bool L_0 = __this->___trackPerformance;
+		return L_0;
+	}
+}
+// Method Definition Index: 130396
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnalyticsSettings_get_PerformanceInterval_m3F96A2F22D2FF6F30BCDF7B4B1A827FB029B3047 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:34>
+		float L_0 = __this->___performanceInterval;
+		return L_0;
+	}
+}
+// Method Definition Index: 130397
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSettings__ctor_m3A30E7E339F6B8409EFF99EAB91516E2E7846CF3 (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:9>
+		__this->___isEnabled = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:13>
+		__this->___logEvents = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:17>
+		__this->___sessionTimeout = (30.0f);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:21>
+		__this->___trackErrors = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:25>
+		__this->___maxErrorsPerSession = ((int32_t)10);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:29>
+		__this->___trackPerformance = (bool)1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:33>
+		__this->___performanceInterval = (300.0f);
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 130404
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DebugAnalyticsProvider_get_Name_mE4BAD94A0D6E52FBC5C1342F5BEC59AD26910FCC (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6C379854BE64F495042DF2C26D73DBF30568882D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:8>
+		return _stringLiteral6C379854BE64F495042DF2C26D73DBF30568882D;
+	}
+}
+// Method Definition Index: 130405
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugAnalyticsProvider_Initialise_mDC0F8F1819AA99FC9A3871394811AEAD237C4FDC (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* __this, AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* ___0_settings, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___1_onCompleted, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:12>
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = ___1_onCompleted;
+		if (!L_0)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = ___1_onCompleted;
+		NullCheck(L_1);
+		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(L_1, (bool)1, NULL);
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:13>
+		return;
+	}
+}
+// Method Definition Index: 130406
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugAnalyticsProvider_LogEvent_mE30CB8E4F12F6E72B125CAF5FC9E9F095B8CB6ED (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* __this, AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* ___0_analyticsEvent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9F70DE8156E50EB44AA955D25A4D53B14BB3C4A0);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:17>
+		AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* L_0 = ___0_analyticsEvent;
+		String_t* L_1;
+		L_1 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral9F70DE8156E50EB44AA955D25A4D53B14BB3C4A0, L_0, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:18>
+		return;
+	}
+}
+// Method Definition Index: 130407
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugAnalyticsProvider_SetUserProperty_m828516C94E1F17AD537E60FEDDFC724B80C3DE10 (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* __this, String_t* ___0_name, String_t* ___1_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1CEBADDDB0F2A20BBEA2C75306E87648B9DA60C4);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:22>
+		String_t* L_0 = ___0_name;
+		String_t* L_1 = ___1_value;
+		String_t* L_2;
+		L_2 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(_stringLiteral1CEBADDDB0F2A20BBEA2C75306E87648B9DA60C4, L_0, _stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E, L_1, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_2, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:23>
+		return;
+	}
+}
+// Method Definition Index: 130408
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugAnalyticsProvider_SetUserId_m33232FD105496D5242C6593610BFA9922281018F (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* __this, String_t* ___0_userId, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7C0E2F1456A021900C232A3CEA3A9FA74F73D4BA);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:27>
+		String_t* L_0 = ___0_userId;
+		String_t* L_1;
+		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral7C0E2F1456A021900C232A3CEA3A9FA74F73D4BA, L_0, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_1, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Providers/DebugAnalyticsProvider.cs:28>
+		return;
+	}
+}
+// Method Definition Index: 130409
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugAnalyticsProvider__ctor_m311A3177F8144F5F82952A865B7A7431D8DDF282 (DebugAnalyticsProvider_tFDD41B37E960541B6521149001F248484622424D* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 130287
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Analytics_set_IsReady_mDA5B871CAE2BE8B00EF96156D2418E5DD7865B69_inline (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:39>
+		bool L_0 = ___0_value;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsReadyU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 130289
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Analytics_set_IsDispatching_m963DAE0ADF60208E56AFBEF8CC1C2DD840FD4DFE_inline (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:40>
+		bool L_0 = ___0_value;
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsDispatchingU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 130286
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Analytics_get_IsReady_m05990A3285A08FB1E5F72045538496EE7070D202_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:39>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsReadyU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130390
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_IsEnabled_m45EF6691B71781DB7FFF57DB55E7B115E0F26DDE_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:10>
+		bool L_0 = __this->___isEnabled;
+		return L_0;
+	}
+}
+// Method Definition Index: 130334
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AnalyticsEvent_get_Name_mDD033FA675630FC7B824D8D502285887CDFC7AA7_inline (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:11>
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130375
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnalyticsSession_get_Number_m3A36064F4A6AA2221369A4A2F3435436F3D07E58_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:18>
+		int32_t L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CNumberU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130335
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* AnalyticsEvent_get_Parameters_m4440708878E789C06DEF1E9BA7CA5F3B8F44062A_inline (AnalyticsEvent_t294E1913D66D682EF7DB0CD8A333F8D82801FFD9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsEvent.cs:12>
+		List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* L_0 = __this->___parameters;
+		return L_0;
+	}
+}
+// Method Definition Index: 130349
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_get_Name_mECBBF217DA9E9C610FE21D648848045A7FCCC86D_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:7>
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 746
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____stringLength;
+		return L_0;
+	}
+}
+// Method Definition Index: 130288
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Analytics_get_IsDispatching_mA3681A2088A774628169D679A1370348C9D507C0_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/Analytics.cs:40>
+		il2cpp_codegen_runtime_class_init_inline(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var);
+		bool L_0 = ((Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_StaticFields*)il2cpp_codegen_static_fields_for(Analytics_t030B3437009A7B2E310DB59C03CE29541A8D0190_il2cpp_TypeInfo_var))->___U3CIsDispatchingU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130350
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnalyticsParameter_get_Type_m9E048455BBC1D51EF089D0CB5AA9F8F04C09EA74_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:8>
+		int32_t L_0 = __this->___U3CTypeU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130351
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AnalyticsParameter_get_StringValue_m053FC3D453FE434445D6111E194BFE4660BD2564_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:10>
+		String_t* L_0 = __this->___U3CStringValueU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130352
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t AnalyticsParameter_get_LongValue_m3C9197817D994206CFCD71BBF424DC77A70BD80F_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:11>
+		int64_t L_0 = __this->___U3CLongValueU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 130353
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double AnalyticsParameter_get_DoubleValue_mB61CA8E7EE15C4EBA7E834AFD300FC9254B08646_inline (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsParameter.cs:12>
+		double L_0 = __this->___U3CDoubleValueU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 60782
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float G_B3_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		G_B3_0 = L_2;
+		goto IL_0009;
+	}
+
+IL_0008:
+	{
+		float L_3 = ___0_a;
+		G_B3_0 = L_3;
+	}
+
+IL_0009:
+	{
+		V_0 = G_B3_0;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		float L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 60796
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		float L_0 = ___0_f;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_1;
+		L_1 = bankers_round(((double)L_0));
+		V_0 = il2cpp_codegen_cast_double_to_int<int32_t>(L_1);
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		int32_t L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 130391
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_LogEvents_mC1A97CA3C996AF115275541CA1C838CD1F3AB511_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:14>
+		bool L_0 = __this->___logEvents;
+		return L_0;
+	}
+}
+// Method Definition Index: 130393
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_TrackErrors_m27C8A20519F1BCE9E955D186A5BABC250498C372_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:22>
+		bool L_0 = __this->___trackErrors;
+		return L_0;
+	}
+}
+// Method Definition Index: 130394
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AnalyticsSettings_get_MaxErrorsPerSession_m3F9870BF9DEA3182FB623CAC7F717138D3D1DB39_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:26>
+		int32_t L_0 = __this->___maxErrorsPerSession;
+		return L_0;
+	}
+}
+// Method Definition Index: 130395
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSettings_get_TrackPerformance_m99D61DFC413221797C0FD685134206513BF4DCEA_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:30>
+		bool L_0 = __this->___trackPerformance;
+		return L_0;
+	}
+}
+// Method Definition Index: 130396
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnalyticsSettings_get_PerformanceInterval_m3F96A2F22D2FF6F30BCDF7B4B1A827FB029B3047_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:34>
+		float L_0 = __this->___performanceInterval;
+		return L_0;
+	}
+}
+// Method Definition Index: 130392
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AnalyticsSettings_get_SessionTimeout_mABE9FE447BA531C7984AAE08332A46CC324D36F2_inline (AnalyticsSettings_t65F391717028EE879D355871DC64BB5374EC81EB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSettings.cs:18>
+		float L_0 = __this->___sessionTimeout;
+		return L_0;
+	}
+}
+// Method Definition Index: 130377
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AnalyticsSession_get_IsActive_m85FF1DD569D421B2F2C28110E81C64693E393738_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:19>
+		bool L_0 = ((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CIsActiveU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 60784
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float G_B3_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		G_B3_0 = L_2;
+		goto IL_0009;
+	}
+
+IL_0008:
+	{
+		float L_3 = ___0_a;
+		G_B3_0 = L_3;
+	}
+
+IL_0009:
+	{
+		V_0 = G_B3_0;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		float L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 130376
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AnalyticsSession_set_Number_m5AD93DF6884760654FFF7A3090C468651902E708_inline (int32_t ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:18>
+		int32_t L_0 = ___0_value;
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CNumberU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 130378
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AnalyticsSession_set_IsActive_m38584DF39AB4C89A736BAC19543CD98C3E7423B5_inline (bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Analytics/Scripts/Runtime/AnalyticsSession.cs:19>
+		bool L_0 = ___0_value;
+		((AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSession_tC8BE6B6AC23A3B1C56074F80A9F48DA881EBF7A4_il2cpp_TypeInfo_var))->___U3CIsActiveU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 922
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 11872
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 11891
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+	}
+	{
+		int32_t L_1 = __this->____size;
+		V_0 = L_1;
+		__this->____size = 0;
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) <= ((int32_t)0)))
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = __this->____items;
+		int32_t L_4 = V_0;
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_3, 0, L_4, NULL);
+		return;
+	}
+
+IL_003c:
+	{
+		return;
+	}
+}
+// Method Definition Index: 926
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m7BFCE0BBCF67689D263059B56A8D79161B698587_gshared_inline (Action_2_t156C43F079E7E68155FCDCD12DC77DD11AEF7E3C* __this, RuntimeObject* ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 11883
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = V_0;
+		int32_t L_7 = V_1;
+		RuntimeObject* L_8 = ___0_item;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (RuntimeObject*)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		RuntimeObject* L_9 = ___0_item;
+		List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		return;
+	}
+}
+// Method Definition Index: 11978
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m1768ADA9855B7CDA14C9C42E098A287F1A39C3A2_gshared_inline (Queue_1_tE9EF546915795972C3BFD68FBB8FA859D3BAF3B5* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 11776
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 Enumerator_get_Current_mE3475384B761E1C7971D3639BD09117FE8363422_gshared_inline (Enumerator_tEA93FE2B778D098F590CA168BEFC4CD85D73A6B9* __this, const RuntimeMethod* method) 
+{
+	{
+		KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 924
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 11863
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___key;
+		return L_0;
+	}
+}
+// Method Definition Index: 11864
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Value_mC6BD8075F9C9DDEF7B4D731E5C38EC19103988E7_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___value;
+		return L_0;
+	}
+}
+// Method Definition Index: 96032
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HashSet_1_get_Count_m41CC85EEB7855CEFA3BC7A32F115387939318ED3_gshared_inline (HashSet_1_t2F33BEB06EEA4A872E2FAF464382422AA39AE885* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____count;
+		return L_0;
+	}
+}
+// Method Definition Index: 11883
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m1F9DAA70D24DAC935B03EB960632884F90A3DC29_gshared_inline (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B ___0_item, const RuntimeMethod* method) 
+{
+	AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		AnalyticsParameterU5BU5D_tAA37F1D177B609F505D7E2DA372D842B4C75051E* L_6 = V_0;
+		int32_t L_7 = V_1;
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_8 = ___0_item;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		AnalyticsParameter_tED313B2C18A80BDECADE1688D2DAA491DA166C8B L_9 = ___0_item;
+		List_1_AddWithResize_m0F90DFDA05B0FB673103E39AA35FB4071AED5C25(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		return;
+	}
+}
+// Method Definition Index: 11872
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m426223400E96FC06247A15B589607C5FE77F4AE6_gshared_inline (List_1_tAF192B73144001F5DD4BF6B1A4F2C1CACBBA4EBA* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 924
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_gshared_inline (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* __this, bool ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, bool, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}

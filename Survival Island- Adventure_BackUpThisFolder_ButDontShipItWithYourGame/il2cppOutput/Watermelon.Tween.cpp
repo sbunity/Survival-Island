@@ -892,7 +892,6 @@ struct U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1  : public R
 	RuntimeObject* ___U3CU3E2__current;
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___owner;
 	TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* ___U3CU3E4__this;
-	Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* ___U3CtweenU3E5__1;
 };
 struct U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44  : public RuntimeObject
 {
@@ -3583,7 +3582,7 @@ inline void TweenCaseFunction_2__ctor_mBDE322EE5CF822E5B225D84385F8B39F38C24085 
 {
 	((  void (*) (TweenCaseFunction_2_tFFC354AF2577567BBA4597BB3313ED7428260F70*, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E*, float, const RuntimeMethod*))TweenCaseFunction_2__ctor_mF44B6E160576B22083F38AA9896E8D22CBCD207E_gshared)(__this, ___0_tweenObject, ___1_resultValue, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Image_get_fillAmount_mDEE52490D07124E21E7CB36718A5E3714D8B9788 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Image_get_fillAmount_mDEE52490D07124E21E7CB36718A5E3714D8B9788_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_fillAmount_m8A9B55F47F966A3214EAC4ACBFE198776A98FAA7 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, float ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColor__ctor_m18A13BF9128DA4AFC9EC36F50776A2A666DE1A68 (MaterialColor_tF3CC3837A6E9CB8A19096BFB2346C221655C7BB6* __this, int32_t ___0_colorID, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_resultValue, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloat__ctor_m328CB51BD76097F2DDA8CA368307C3AA6EF11ACE (MaterialFloat_t00CC68035C141AD5E6A6C8AF312A83D515DF01D5* __this, int32_t ___0_floatID, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_tweenObject, float ___2_resultValue, const RuntimeMethod* method) ;
@@ -3690,7 +3689,7 @@ inline void TweenCaseFunction_2__ctor_m7DE28C761A762B45D57DECF5E740840BB6D4F2E6 
 {
 	((  void (*) (TweenCaseFunction_2_t9A9E8A2DAFBEB50D21990321BA7F40400F1576B4*, TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*, float, const RuntimeMethod*))TweenCaseFunction_2__ctor_mF44B6E160576B22083F38AA9896E8D22CBCD207E_gshared)(__this, ___0_tweenObject, ___1_resultValue, method);
 }
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TMP_Text_get_fontSize_m13A8365A56EA2B726EAD826B4A69C8918A528731 (TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TMP_Text_get_fontSize_m13A8365A56EA2B726EAD826B4A69C8918A528731_inline (TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMP_Text_set_fontSize_m1C3A3BA2BC88E5E1D89375FD35A0AA91E75D3AAD (TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* __this, float ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle__ctor_m756E7FAB7149921664BB3E2395D596AF81C1BB7C (RotateAngle_tA74BD6242128458323BD5AAC5A4B88B1E6380957* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateQuaternion__ctor_m4F226F60895FBE7ADF3DFF27FA5C7A0E10685755 (RotateQuaternion_t2356F340391BE67407A272F75ADF24DB4C40B6B2* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_resultValue, const RuntimeMethod* method) ;
@@ -3931,14 +3930,14 @@ inline void List_1__ctor_m618A91814856D3330CFF571A405E577899714382 (List_1_tB50A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCaseCollection_IsComplete_mDD6BA88B3CE79BD4BC4A4CE35BDC353632385BDE (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_Kill_m056A45CBBB3725A7D8C31BF809E0EF88875F1930 (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsCompleted_mB6C59336109820601B468CCEC713932A6E6C5C35_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9 (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenExtensions_SnapToTarget_m63110AE1CA7F9563EE242E2BBB5AEEECD9A25BD7 (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_scrollRect, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_target, float ___2_duration, float ___3_offsetX, float ___4_offsetY, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996 (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScrollRect_get_horizontal_mDA4358EF29CE64E6B346D6CC5D70E08F00D3D05B (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScrollRect_get_vertical_m43F2C650302CB71D53A0A373934CA9F9921CC38B (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ScrollRect_get_horizontal_mDA4358EF29CE64E6B346D6CC5D70E08F00D3D05B_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ScrollRect_get_vertical_m43F2C650302CB71D53A0A373934CA9F9921CC38B_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPosition_m1DDF51E8278545BF6D5118316CCCE1FFEF4F8676 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__6__ctor_mEA433CEFCFF69C0CD5F4AED6010C4DAB5850FD69 (U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) ;
@@ -4026,7 +4025,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99921
+// Method Definition Index: 120637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t249C43B5ED978A8661FA763130F6002D14C1B311 UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m5D3C331078932A030317C06963564FFF9C4651D2 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4039,8 +4038,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t249C43B5ED978A8661FA763130F60
 	}
 	MonoScriptData_t249C43B5ED978A8661FA763130F6002D14C1B311 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	MonoScriptData_t249C43B5ED978A8661FA763130F6002D14C1B311 V_1;
-	memset((&V_1), 0, sizeof(V_1));
 	{
 		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t249C43B5ED978A8661FA763130F6002D14C1B311));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)3073));
@@ -4059,17 +4056,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t249C43B5ED978A8661FA763130F60
 		(&V_0)->___TotalTypes = ((int32_t)135);
 		(&V_0)->___IsEditorOnly = (bool)0;
 		MonoScriptData_t249C43B5ED978A8661FA763130F6002D14C1B311 L_6 = V_0;
-		V_1 = L_6;
-		goto IL_0062;
-	}
-
-IL_0062:
-	{
-		MonoScriptData_t249C43B5ED978A8661FA763130F6002D14C1B311 L_7 = V_1;
-		return L_7;
+		return L_6;
 	}
 }
-// Method Definition Index: 99922
+// Method Definition Index: 120638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mC4B6A53EAC3F590B9262A115F5726C5B620B7A84 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tE6D6B6D59DA158FB68B3E615D7C175DA98904E71* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4155,7 +4145,7 @@ IL2CPP_EXTERN_C void MonoScriptData_t249C43B5ED978A8661FA763130F6002D14C1B311_ma
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99923
+// Method Definition Index: 120639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Init_m7CDB39ADD7C0766C7A402DDA9A314558043AD905 (FracturedExplosion_t5C3895A1A667FEB4FEB013DC030EE182E35D7658* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4168,7 +4158,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Init_m7CDB39ADD7C0766
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
 	int32_t V_1 = 0;
 	FractureData_t2AA0A4B93A944BE559D1A2589F706E778F098DC1* V_2 = NULL;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:25>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___fracturedObject;
@@ -4182,10 +4171,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Init_m7CDB39ADD7C0766
 		int32_t L_3;
 		L_3 = Transform_get_childCount_mE9C29C702AB662CC540CA053EDE48BDAFA35B4B0(L_2, NULL);
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_3, 1));
-		goto IL_0038;
+		goto IL_0034;
 	}
 
-IL_0018:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:28>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = V_0;
@@ -4206,33 +4195,31 @@ IL_0018:
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_10, 1));
 	}
 
-IL_0038:
+IL_0034:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:26>
 		int32_t L_11 = V_1;
-		V_3 = (bool)((((int32_t)((((int32_t)L_11) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_12 = V_3;
-		if (L_12)
+		if ((((int32_t)L_11) >= ((int32_t)0)))
 		{
-			goto IL_0018;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:33>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = __this->___solidObject;
-		NullCheck(L_13);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_13, (bool)1, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12 = __this->___solidObject;
+		NullCheck(L_12);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_12, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:34>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = __this->___fracturedObject;
-		NullCheck(L_14);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_14, (bool)0, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = __this->___fracturedObject;
+		NullCheck(L_13);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_13, (bool)0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:36>
 		__this->___isExploded = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:37>
 		return;
 	}
 }
-// Method Definition Index: 99924
+// Method Definition Index: 120640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Restore_mCD06E838D063033EE38DC5A4BA5640A11CD38BA7 (FracturedExplosion_t5C3895A1A667FEB4FEB013DC030EE182E35D7658* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4243,14 +4230,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Restore_mCD06E838D063
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:41>
 		V_0 = 0;
-		goto IL_001d;
+		goto IL_0019;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:43>
 		List_1_t98CB0F7F065A2A86CC7E56768DFFE240BFBA1ED2* L_0 = __this->___fractures;
@@ -4265,7 +4251,7 @@ IL_0005:
 		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
 	}
 
-IL_001d:
+IL_0019:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:41>
 		int32_t L_4 = V_0;
@@ -4273,33 +4259,31 @@ IL_001d:
 		NullCheck(L_5);
 		int32_t L_6;
 		L_6 = List_1_get_Count_mB0CB1EFA0EB259BB9F319FEB3E462D1F5F377D14_inline(L_5, List_1_get_Count_mB0CB1EFA0EB259BB9F319FEB3E462D1F5F377D14_RuntimeMethod_var);
-		V_1 = (bool)((((int32_t)L_4) < ((int32_t)L_6))? 1 : 0);
-		bool L_7 = V_1;
-		if (L_7)
+		if ((((int32_t)L_4) < ((int32_t)L_6)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:46>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = __this->___solidObject;
-		NullCheck(L_8);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)1, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = __this->___solidObject;
+		NullCheck(L_7);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:47>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = __this->___fracturedObject;
-		NullCheck(L_9);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_9, (bool)0, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = __this->___fracturedObject;
+		NullCheck(L_8);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_8, (bool)0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:49>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10 = __this->___explodeTweenCase;
-		bool L_11;
-		L_11 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_10, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = __this->___explodeTweenCase;
+		bool L_10;
+		L_10 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_9, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:51>
 		__this->___isExploded = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:52>
 		return;
 	}
 }
-// Method Definition Index: 99925
+// Method Definition Index: 120641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Explode_m277F6F9EF8B67A79BE5EED654FC14C637C09F50D (FracturedExplosion_t5C3895A1A667FEB4FEB013DC030EE182E35D7658* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_onExploded, const RuntimeMethod* method) 
 {
 	{
@@ -4317,7 +4301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Explode_m277F6F9EF8B6
 		return;
 	}
 }
-// Method Definition Index: 99926
+// Method Definition Index: 120642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Explode_mBB45A808D51AF1925247F95DB3E606C68E335668 (FracturedExplosion_t5C3895A1A667FEB4FEB013DC030EE182E35D7658* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_epicenterPosition, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___1_onExploded, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4327,105 +4311,96 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion_Explode_mBB45A808D51A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m440AEE12A1609ADC4578A43E2CAD5E8136251ECD_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	int32_t V_1 = 0;
-	bool V_2 = false;
-	bool V_3 = false;
+	int32_t V_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:61>
 		bool L_0 = __this->___isExploded;
-		V_0 = L_0;
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_0010;
+			goto IL_0009;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:61>
-		goto IL_009d;
+		return;
 	}
 
-IL_0010:
+IL_0009:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:63>
 		__this->___isExploded = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:65>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___solidObject;
-		NullCheck(L_2);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___solidObject;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:66>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___fracturedObject;
-		NullCheck(L_3);
-		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)1, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___fracturedObject;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:68>
-		V_1 = 0;
-		goto IL_0066;
+		V_0 = 0;
+		goto IL_005a;
 	}
 
-IL_0035:
+IL_002c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:70>
-		List_1_t98CB0F7F065A2A86CC7E56768DFFE240BFBA1ED2* L_4 = __this->___fractures;
-		int32_t L_5 = V_1;
-		NullCheck(L_4);
-		FractureData_t2AA0A4B93A944BE559D1A2589F706E778F098DC1* L_6;
-		L_6 = List_1_get_Item_m440AEE12A1609ADC4578A43E2CAD5E8136251ECD(L_4, L_5, List_1_get_Item_m440AEE12A1609ADC4578A43E2CAD5E8136251ECD_RuntimeMethod_var);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_epicenterPosition;
-		float L_8 = __this->___force;
-		float L_9 = __this->___scaleDuration;
-		float L_10 = __this->___scaleDelay;
-		int32_t L_11 = __this->___scaleEasing;
-		NullCheck(L_6);
-		FractureData_Explode_m9A660D8C9C88F637DD5EA8C687E00019DA9FD2E3(L_6, L_7, L_8, L_9, L_10, L_11, NULL);
+		List_1_t98CB0F7F065A2A86CC7E56768DFFE240BFBA1ED2* L_3 = __this->___fractures;
+		int32_t L_4 = V_0;
+		NullCheck(L_3);
+		FractureData_t2AA0A4B93A944BE559D1A2589F706E778F098DC1* L_5;
+		L_5 = List_1_get_Item_m440AEE12A1609ADC4578A43E2CAD5E8136251ECD(L_3, L_4, List_1_get_Item_m440AEE12A1609ADC4578A43E2CAD5E8136251ECD_RuntimeMethod_var);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_epicenterPosition;
+		float L_7 = __this->___force;
+		float L_8 = __this->___scaleDuration;
+		float L_9 = __this->___scaleDelay;
+		int32_t L_10 = __this->___scaleEasing;
+		NullCheck(L_5);
+		FractureData_Explode_m9A660D8C9C88F637DD5EA8C687E00019DA9FD2E3(L_5, L_6, L_7, L_8, L_9, L_10, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:68>
-		int32_t L_12 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+		int32_t L_11 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
-IL_0066:
+IL_005a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:68>
-		int32_t L_13 = V_1;
-		List_1_t98CB0F7F065A2A86CC7E56768DFFE240BFBA1ED2* L_14 = __this->___fractures;
-		NullCheck(L_14);
-		int32_t L_15;
-		L_15 = List_1_get_Count_mB0CB1EFA0EB259BB9F319FEB3E462D1F5F377D14_inline(L_14, List_1_get_Count_mB0CB1EFA0EB259BB9F319FEB3E462D1F5F377D14_RuntimeMethod_var);
-		V_2 = (bool)((((int32_t)L_13) < ((int32_t)L_15))? 1 : 0);
-		bool L_16 = V_2;
-		if (L_16)
+		int32_t L_12 = V_0;
+		List_1_t98CB0F7F065A2A86CC7E56768DFFE240BFBA1ED2* L_13 = __this->___fractures;
+		NullCheck(L_13);
+		int32_t L_14;
+		L_14 = List_1_get_Count_mB0CB1EFA0EB259BB9F319FEB3E462D1F5F377D14_inline(L_13, List_1_get_Count_mB0CB1EFA0EB259BB9F319FEB3E462D1F5F377D14_RuntimeMethod_var);
+		if ((((int32_t)L_12) < ((int32_t)L_14)))
 		{
-			goto IL_0035;
+			goto IL_002c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:73>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_17 = ___1_onExploded;
-		V_3 = (bool)((!(((RuntimeObject*)(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)L_17) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_18 = V_3;
-		if (!L_18)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = ___1_onExploded;
+		if (!L_15)
 		{
-			goto IL_009d;
+			goto IL_0086;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:75>
-		float L_19 = __this->___scaleDuration;
-		float L_20 = __this->___scaleDelay;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_21 = ___1_onExploded;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_22;
-		L_22 = Tween_DelayedCall_m5970E9BF7E57FC7D51C7779A4338C18C9E24265D(((float)il2cpp_codegen_add(L_19, L_20)), L_21, (bool)0, 0, NULL);
-		__this->___explodeTweenCase = L_22;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___explodeTweenCase), (void*)L_22);
+		float L_16 = __this->___scaleDuration;
+		float L_17 = __this->___scaleDelay;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_18 = ___1_onExploded;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_19;
+		L_19 = Tween_DelayedCall_m5970E9BF7E57FC7D51C7779A4338C18C9E24265D(((float)il2cpp_codegen_add(L_16, L_17)), L_18, (bool)0, 0, NULL);
+		__this->___explodeTweenCase = L_19;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___explodeTweenCase), (void*)L_19);
 	}
 
-IL_009d:
+IL_0086:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/FracturedExplosion.cs:77>
 		return;
 	}
 }
-// Method Definition Index: 99927
+// Method Definition Index: 120643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion__ctor_mA077DA08583DFC4E26CA7B1D91DF3791268E65AE (FracturedExplosion_t5C3895A1A667FEB4FEB013DC030EE182E35D7658* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4461,7 +4436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FracturedExplosion__ctor_mA077DA08583DFC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99928
+// Method Definition Index: 120644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FractureData__ctor_m6CF6F9A79AF7F6DD17F859D7E1783089632AF65D (FractureData_t2AA0A4B93A944BE559D1A2589F706E778F098DC1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4503,7 +4478,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FractureData__ctor_m6CF6F9A79AF7F6DD17F8
 		return;
 	}
 }
-// Method Definition Index: 99929
+// Method Definition Index: 120645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FractureData_Explode_m9A660D8C9C88F637DD5EA8C687E00019DA9FD2E3 (FractureData_t2AA0A4B93A944BE559D1A2589F706E778F098DC1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_epicenter, float ___1_force, float ___2_scaleTime, float ___3_scaleDelay, int32_t ___4_scaleEasing, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -4553,7 +4528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FractureData_Explode_m9A660D8C9C88F637DD
 		return;
 	}
 }
-// Method Definition Index: 99930
+// Method Definition Index: 120646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FractureData_Restore_m1037026695A6A9633429E585D1D3693329EEB12E (FractureData_t2AA0A4B93A944BE559D1A2589F706E778F098DC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4608,7 +4583,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FractureData_Restore_m1037026695A6A96334
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99931
+// Method Definition Index: 120647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_Init_m8A60D4500A2921EC512E80E3A82F887C0F27180C (JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, const RuntimeMethod* method) 
 {
 	{
@@ -4624,7 +4599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_Init_m8A60D4500A2921EC512E80
 		return;
 	}
 }
-// Method Definition Index: 99932
+// Method Definition Index: 120648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_Bounce_m4D895A3533A7612D7991C41DBC430F757A4D5295 (JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4635,15 +4610,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_Bounce_m4D895A3533A7612D7991
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	bool V_1 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:33>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = __this->___bounceCase;
 		if (!L_0)
 		{
-			goto IL_0016;
+			goto IL_004d;
 		}
 	}
 	{
@@ -4651,83 +4623,64 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_Bounce_m4D895A3533A7612D7991
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_1, NULL);
-		G_B3_0 = ((int32_t)(L_2));
-		goto IL_0017;
-	}
-
-IL_0016:
-	{
-		G_B3_0 = 0;
-	}
-
-IL_0017:
-	{
-		V_0 = (bool)G_B3_0;
-		bool L_3 = V_0;
-		if (!L_3)
+		if (!L_2)
 		{
-			goto IL_0059;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:35>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = __this->___bounceCase;
-		NullCheck(L_4);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5;
-		L_5 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_4, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3 = __this->___bounceCase;
+		NullCheck(L_3);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4;
+		L_4 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_3, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:37>
-		float L_6 = __this->___bounceDepth;
-		__this->___bounceDepth = ((float)il2cpp_codegen_add(L_6, (0.0500000007f)));
+		float L_5 = __this->___bounceDepth;
+		__this->___bounceDepth = ((float)il2cpp_codegen_add(L_5, (0.0500000007f)));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:39>
-		float L_7 = __this->___bounceDepth;
-		float L_8 = __this->___maxBounceDepth;
-		V_1 = (bool)((((float)L_7) > ((float)L_8))? 1 : 0);
-		bool L_9 = V_1;
-		if (!L_9)
+		float L_6 = __this->___bounceDepth;
+		float L_7 = __this->___maxBounceDepth;
+		if ((!(((float)L_6) > ((float)L_7))))
 		{
-			goto IL_0058;
+			goto IL_004d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:39>
-		float L_10 = __this->___maxBounceDepth;
-		__this->___bounceDepth = L_10;
+		float L_8 = __this->___maxBounceDepth;
+		__this->___bounceDepth = L_8;
 	}
 
-IL_0058:
-	{
-	}
-
-IL_0059:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:42>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:43>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:44>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:45>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:46>
-		float L_11;
-		L_11 = JuicyBounce_GetStartBounceTime_m2BEC6A0C9639077EC7D2798DDC966097F79B88C4(__this, 0, NULL);
-		TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F* L_12 = (TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F*)il2cpp_codegen_object_new(TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F_il2cpp_TypeInfo_var);
-		TweenCaseJuicyBounce__ctor_mFB0625341037B5699887AEE2E3B4C2C5D7CFB20B(L_12, __this, L_11, (1.0f), NULL);
-		float L_13 = __this->___bounceDuration;
+		float L_9;
+		L_9 = JuicyBounce_GetStartBounceTime_m2BEC6A0C9639077EC7D2798DDC966097F79B88C4(__this, 0, NULL);
+		TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F* L_10 = (TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F*)il2cpp_codegen_object_new(TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F_il2cpp_TypeInfo_var);
+		TweenCaseJuicyBounce__ctor_mFB0625341037B5699887AEE2E3B4C2C5D7CFB20B(L_10, __this, L_9, (1.0f), NULL);
+		float L_11 = __this->___bounceDuration;
+		NullCheck(L_10);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
+		L_12 = TweenCase_SetDuration_m2EF8885419F20FFC8C7DF232C4F12E1799154338(L_10, L_11, NULL);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_13 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_13, __this, (intptr_t)((void*)JuicyBounce_U3CBounceU3Eb__10_0_m86DA3CF5AED5851E3480A89900D9BF872ECF751F_RuntimeMethod_var), NULL);
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14;
-		L_14 = TweenCase_SetDuration_m2EF8885419F20FFC8C7DF232C4F12E1799154338(L_12, L_13, NULL);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_15, __this, (intptr_t)((void*)JuicyBounce_U3CBounceU3Eb__10_0_m86DA3CF5AED5851E3480A89900D9BF872ECF751F_RuntimeMethod_var), NULL);
+		L_14 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_12, L_13, NULL);
 		NullCheck(L_14);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16;
-		L_16 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_14, L_15, NULL);
-		NullCheck(L_16);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_17;
-		L_17 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_16);
-		__this->___bounceCase = L_17;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___bounceCase), (void*)L_17);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15;
+		L_15 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_14);
+		__this->___bounceCase = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bounceCase), (void*)L_15);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 99933
+// Method Definition Index: 120649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_BounceTween_m72366FC0DC44DB1211AD89865A82A87A153D1EB5 (JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -4769,16 +4722,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_BounceTween_m72366FC0DC44DB1
 		return;
 	}
 }
-// Method Definition Index: 99934
+// Method Definition Index: 120650
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float JuicyBounce_GetStartBounceTime_m2BEC6A0C9639077EC7D2798DDC966097F79B88C4 (JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* __this, int32_t ___0_depth, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
 	float V_3 = 0.0f;
-	bool V_4 = false;
-	float V_5 = 0.0f;
-	bool V_6 = false;
 	float G_B3_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:58>
@@ -4792,31 +4742,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float JuicyBounce_GetStartBounceTime_m2BEC6A0
 		int32_t L_3 = ___0_depth;
 		if (!L_3)
 		{
-			goto IL_0023;
+			goto IL_0022;
 		}
 	}
 	{
 		int32_t L_4 = ___0_depth;
 		G_B3_0 = ((float)((0.00999999978f)/((float)((int32_t)il2cpp_codegen_multiply(((int32_t)10), L_4)))));
-		goto IL_0028;
+		goto IL_0027;
 	}
 
-IL_0023:
+IL_0022:
 	{
 		G_B3_0 = (0.00999999978f);
 	}
 
-IL_0028:
+IL_0027:
 	{
 		V_1 = G_B3_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:62>
 		V_2 = (0.00999999978f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:64>
 		V_3 = (0.0f);
-		goto IL_005f;
+		goto IL_0052;
 	}
 
-IL_0037:
+IL_0036:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:66>
 		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_5 = __this->___bounceScaleY;
@@ -4828,75 +4778,59 @@ IL_0037:
 		float L_9;
 		L_9 = fabsf(((float)il2cpp_codegen_subtract(L_7, L_8)));
 		float L_10 = V_2;
-		V_4 = (bool)((((float)L_9) < ((float)L_10))? 1 : 0);
-		bool L_11 = V_4;
-		if (!L_11)
+		if ((!(((float)L_9) < ((float)L_10))))
 		{
-			goto IL_005a;
+			goto IL_004e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:68>
+		float L_11 = V_3;
+		return L_11;
+	}
+
+IL_004e:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:64>
 		float L_12 = V_3;
-		V_5 = L_12;
-		goto IL_007d;
+		float L_13 = V_1;
+		V_3 = ((float)il2cpp_codegen_add(L_12, L_13));
 	}
 
-IL_005a:
+IL_0052:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:64>
-		float L_13 = V_3;
-		float L_14 = V_1;
-		V_3 = ((float)il2cpp_codegen_add(L_13, L_14));
-	}
-
-IL_005f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:64>
-		float L_15 = V_3;
-		V_6 = (bool)((((int32_t)((!(((float)L_15) <= ((float)(1.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_16 = V_6;
-		if (L_16)
+		float L_14 = V_3;
+		if ((((float)L_14) <= ((float)(1.0f))))
 		{
-			goto IL_0037;
+			goto IL_0036;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:72>
-		int32_t L_17 = ___0_depth;
-		float L_18;
-		L_18 = JuicyBounce_GetStartBounceTime_m2BEC6A0C9639077EC7D2798DDC966097F79B88C4(__this, ((int32_t)il2cpp_codegen_add(L_17, 1)), NULL);
-		V_5 = L_18;
-		goto IL_007d;
-	}
-
-IL_007d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:73>
-		float L_19 = V_5;
-		return L_19;
+		int32_t L_15 = ___0_depth;
+		float L_16;
+		L_16 = JuicyBounce_GetStartBounceTime_m2BEC6A0C9639077EC7D2798DDC966097F79B88C4(__this, ((int32_t)il2cpp_codegen_add(L_15, 1)), NULL);
+		return L_16;
 	}
 }
-// Method Definition Index: 99935
+// Method Definition Index: 120651
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_Clear_m0544AED8BF8A30C3CBE0A5DE98A09CA439C7330B (JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:77>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = __this->___bounceCase;
-		V_0 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_0039;
+			goto IL_0031;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:79>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2 = __this->___bounceCase;
-		NullCheck(L_2);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3;
-		L_3 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_2, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = __this->___bounceCase;
+		NullCheck(L_1);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2;
+		L_2 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:81>
 		__this->___bounceValue = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:82>
@@ -4906,13 +4840,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_Clear_m0544AED8BF8A30C3CBE0A
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___bounceCase), (void*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
 	}
 
-IL_0039:
+IL_0031:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 99936
+// Method Definition Index: 120652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce__ctor_m5D136518DE9E4940403D43B767598F7E0CBA9771 (JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4922,7 +4856,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce__ctor_m5D136518DE9E4940403D4
 		return;
 	}
 }
-// Method Definition Index: 99937
+// Method Definition Index: 120653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_U3CBounceU3Eb__10_0_m86DA3CF5AED5851E3480A89900D9BF872ECF751F (JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* __this, const RuntimeMethod* method) 
 {
 	{
@@ -4942,7 +4876,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JuicyBounce_U3CBounceU3Eb__10_0_m86DA3CF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99938
+// Method Definition Index: 120654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseJuicyBounce__ctor_mFB0625341037B5699887AEE2E3B4C2C5D7CFB20B (TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F* __this, JuicyBounce_t1B1CC50C12B7C0C784251E577C088CC14D2BF002* ___0_juicyBounce, float ___1_startValue, float ___2_resultValue, const RuntimeMethod* method) 
 {
 	{
@@ -4971,7 +4905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseJuicyBounce__ctor_mFB0625341037
 		return;
 	}
 }
-// Method Definition Index: 99939
+// Method Definition Index: 120655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCaseJuicyBounce_Validate_mB5DFFB6AC6BC9E8A2FF14F3F6ECBF4EDF861773D (TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4980,25 +4914,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCaseJuicyBounce_Validate_mB5DFFB6AC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:108>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/JuicyBounce.cs:109>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 99940
+// Method Definition Index: 120656
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseJuicyBounce_DefaultComplete_mD1CCFBB9C383B0FD56016E1DA9DDE078118EFD46 (TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5011,7 +4936,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseJuicyBounce_DefaultComplete_mD1
 		return;
 	}
 }
-// Method Definition Index: 99941
+// Method Definition Index: 120657
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseJuicyBounce_Invoke_mC21F15EBEB55D64B8B4FF5214D62462BBADD2D22 (TweenCaseJuicyBounce_t15DE20D923BB83E00CCB609FD84FC7C07264644F* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -5038,7 +4963,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseJuicyBounce_Invoke_mC21F15EBEB5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99942
+// Method Definition Index: 120658
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_Init_m7CB37EBDF2861C6747AF63A4293EE289007B17FA (SimpleBounce_t8347A93ACDBE7011734CC5F18EBD61AE9B1051F7* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, const RuntimeMethod* method) 
 {
 	{
@@ -5050,7 +4975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_Init_m7CB37EBDF2861C6747AF6
 		return;
 	}
 }
-// Method Definition Index: 99943
+// Method Definition Index: 120659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_Bounce_m002599AB9401668105ACCCB8125E6B98AF938FBE (SimpleBounce_t8347A93ACDBE7011734CC5F18EBD61AE9B1051F7* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_onComplete, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5059,14 +4984,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_Bounce_m002599AB9401668105A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:25>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = __this->___bounceCase;
 		if (!L_0)
 		{
-			goto IL_0016;
+			goto IL_0021;
 		}
 	}
 	{
@@ -5074,57 +4997,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_Bounce_m002599AB9401668105A
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_1, NULL);
-		G_B3_0 = ((int32_t)(L_2));
-		goto IL_0017;
-	}
-
-IL_0016:
-	{
-		G_B3_0 = 0;
-	}
-
-IL_0017:
-	{
-		V_0 = (bool)G_B3_0;
-		bool L_3 = V_0;
-		if (!L_3)
+		if (!L_2)
 		{
-			goto IL_0027;
+			goto IL_0021;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:26>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = __this->___bounceCase;
-		NullCheck(L_4);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5;
-		L_5 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_4, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3 = __this->___bounceCase;
+		NullCheck(L_3);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4;
+		L_4 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_3, NULL);
 	}
 
-IL_0027:
+IL_0021:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:28>
-		TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C* L_6 = (TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C*)il2cpp_codegen_object_new(TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C_il2cpp_TypeInfo_var);
-		TweenCaseSimpleBounce__ctor_m7CF8A68F97BF13A40EAC8FB19B18388CF44F603B(L_6, __this, (0.0f), (1.0f), NULL);
-		float L_7 = __this->___bounceDuration;
-		NullCheck(L_6);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8;
-		L_8 = TweenCase_SetDuration_m2EF8885419F20FFC8C7DF232C4F12E1799154338(L_6, L_7, NULL);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_9 = ___0_onComplete;
-		NullCheck(L_8);
+		TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C* L_5 = (TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C*)il2cpp_codegen_object_new(TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C_il2cpp_TypeInfo_var);
+		TweenCaseSimpleBounce__ctor_m7CF8A68F97BF13A40EAC8FB19B18388CF44F603B(L_5, __this, (0.0f), (1.0f), NULL);
+		float L_6 = __this->___bounceDuration;
+		NullCheck(L_5);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7;
+		L_7 = TweenCase_SetDuration_m2EF8885419F20FFC8C7DF232C4F12E1799154338(L_5, L_6, NULL);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = ___0_onComplete;
+		NullCheck(L_7);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9;
+		L_9 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_7, L_8, NULL);
+		NullCheck(L_9);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10;
-		L_10 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_8, L_9, NULL);
-		NullCheck(L_10);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
-		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		__this->___bounceCase = L_11;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___bounceCase), (void*)L_11);
+		L_10 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_9);
+		__this->___bounceCase = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bounceCase), (void*)L_10);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:30>
 		SimpleBounce_BounceTween_m7E796471F513B491F4018CADC42781B2B3E0876B(__this, (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 99944
+// Method Definition Index: 120660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_BounceTween_m7E796471F513B491F4018CADC42781B2B3E0876B (SimpleBounce_t8347A93ACDBE7011734CC5F18EBD61AE9B1051F7* __this, float ___0_t, const RuntimeMethod* method) 
 {
 	{
@@ -5154,38 +5064,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_BounceTween_m7E796471F513B4
 		return;
 	}
 }
-// Method Definition Index: 99945
+// Method Definition Index: 120661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce_Clear_mF158E70959148A5D34C04DA35F1D0CF2A049287E (SimpleBounce_t8347A93ACDBE7011734CC5F18EBD61AE9B1051F7* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:40>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = __this->___bounceCase;
-		V_0 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_0023;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:42>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2 = __this->___bounceCase;
-		NullCheck(L_2);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3;
-		L_3 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_2, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = __this->___bounceCase;
+		NullCheck(L_1);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2;
+		L_2 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:43>
 		__this->___bounceCase = (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___bounceCase), (void*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
 	}
 
-IL_0023:
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:45>
 		return;
 	}
 }
-// Method Definition Index: 99946
+// Method Definition Index: 120662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce__ctor_m4B56BEDC4021938E4213FDBE6215BCDDB399A27D (SimpleBounce_t8347A93ACDBE7011734CC5F18EBD61AE9B1051F7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5201,7 +5108,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SimpleBounce__ctor_m4B56BEDC4021938E4213
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99947
+// Method Definition Index: 120663
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseSimpleBounce__ctor_m7CF8A68F97BF13A40EAC8FB19B18388CF44F603B (TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C* __this, SimpleBounce_t8347A93ACDBE7011734CC5F18EBD61AE9B1051F7* ___0_simpleBounce, float ___1_startValue, float ___2_resultValue, const RuntimeMethod* method) 
 {
 	{
@@ -5230,7 +5137,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseSimpleBounce__ctor_m7CF8A68F97B
 		return;
 	}
 }
-// Method Definition Index: 99948
+// Method Definition Index: 120664
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCaseSimpleBounce_Validate_m58647810A51E078AC4AA12C5D5CFC9CE18481195 (TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5239,25 +5146,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCaseSimpleBounce_Validate_m58647810
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:67>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/SimpleBounce.cs:68>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 99949
+// Method Definition Index: 120665
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseSimpleBounce_DefaultComplete_mF154B540216A7245622547997F8C07335F05DD5C (TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5270,7 +5168,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseSimpleBounce_DefaultComplete_mF
 		return;
 	}
 }
-// Method Definition Index: 99950
+// Method Definition Index: 120666
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseSimpleBounce_Invoke_mDAEA522B0B794CA8FE26356EC186EC29E7A7D7C3 (TweenCaseSimpleBounce_t3E6C1DDECF1A28A46B7CD05FE2B14F5B16D24A2C* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -5297,7 +5195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseSimpleBounce_Invoke_mDAEA522B0B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99951
+// Method Definition Index: 120667
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_mDA68F74E6716EA657E76D0D8E66EB8A05F497722 (UIFadeAnimation_t7CB791F9250EB1E3D5286630CABCC29668744E41* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5308,7 +5206,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_mDA68F74E6716EA657
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:14>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
@@ -5324,30 +5221,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_mDA68F74E6716EA657
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
 		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_3;
-		bool L_4 = V_0;
-		if (!L_4)
+		if (!L_3)
 		{
-			goto IL_0030;
+			goto IL_002c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:18>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = ___0_gameObject;
-		NullCheck(L_5);
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_6;
-		L_6 = GameObject_AddComponent_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m1C004B58918BA839B892637D46D95AF04D69DADA(L_5, GameObject_AddComponent_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m1C004B58918BA839B892637D46D95AF04D69DADA_RuntimeMethod_var);
-		__this->___fadeCanvasGroup = L_6;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeCanvasGroup), (void*)L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = ___0_gameObject;
+		NullCheck(L_4);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_5;
+		L_5 = GameObject_AddComponent_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m1C004B58918BA839B892637D46D95AF04D69DADA(L_4, GameObject_AddComponent_TisCanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094_m1C004B58918BA839B892637D46D95AF04D69DADA_RuntimeMethod_var);
+		__this->___fadeCanvasGroup = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeCanvasGroup), (void*)L_5);
 	}
 
-IL_0030:
+IL_002c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 99952
+// Method Definition Index: 120668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_mFE4F04C279DF7548D5D47C577E7A82A020339101 (UIFadeAnimation_t7CB791F9250EB1E3D5286630CABCC29668744E41* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, const RuntimeMethod* method) 
 {
 	{
@@ -5361,7 +5256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_mFE4F04C279DF7548D
 		return;
 	}
 }
-// Method Definition Index: 99953
+// Method Definition Index: 120669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_m87FEF2A8208F3381F94C5106AC663CFA01D72268 (UIFadeAnimation_t7CB791F9250EB1E3D5286630CABCC29668744E41* __this, MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E* ___0_graphics, const RuntimeMethod* method) 
 {
 	{
@@ -5375,7 +5270,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_m87FEF2A8208F3381F
 		return;
 	}
 }
-// Method Definition Index: 99954
+// Method Definition Index: 120670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_m86764E2DDED7BE4CF2487ECAE145121DD5F5AC0A (UIFadeAnimation_t7CB791F9250EB1E3D5286630CABCC29668744E41* __this, UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D* ___0_uiBehavior, const RuntimeMethod* method) 
 {
 	{
@@ -5389,7 +5284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation__ctor_m86764E2DDED7BE4CF
 		return;
 	}
 }
-// Method Definition Index: 99955
+// Method Definition Index: 120671
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Show_mCB6321A052412CFB83D35BDCBD8E28A358FAD087 (UIFadeAnimation_t7CB791F9250EB1E3D5286630CABCC29668744E41* __this, float ___0_duration, float ___1_delay, bool ___2_immediately, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___3_onCompleted, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5404,12 +5299,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Show_mCB6321A052412CFB83
 		s_Il2CppMethodInitialized = true;
 	}
 	U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* V_0 = NULL;
-	bool V_1 = false;
-	bool V_2 = false;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B3_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
-	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B8_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B7_0 = NULL;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B6_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* L_0 = (U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass6_0__ctor_m056906FD86CF13AE50575D012DA7FBE775D662AC(L_0, NULL);
@@ -5424,11 +5317,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Show_mCB6321A052412CFB83
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
 		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_003f;
+			goto IL_0037;
 		}
 	}
 	{
@@ -5436,113 +5327,99 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Show_mCB6321A052412CFB83
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral408372D55E5661D88CC97F945EDFE8A7C8BD1C5D, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:31>
-		U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* L_6 = V_0;
-		NullCheck(L_6);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = L_7;
-		if (L_8)
+		U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* L_5 = V_0;
+		NullCheck(L_5);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = L_5->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6;
+		if (L_7)
 		{
-			G_B3_0 = L_8;
-			goto IL_0037;
+			G_B3_0 = L_7;
+			goto IL_0031;
 		}
-		G_B2_0 = L_8;
+		G_B2_0 = L_7;
 	}
 	{
-		goto IL_003d;
+		return;
+	}
+
+IL_0031:
+	{
+		NullCheck(G_B3_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:33>
+		return;
 	}
 
 IL_0037:
 	{
-		NullCheck(G_B3_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
-	}
-
-IL_003d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:33>
-		goto IL_00b2;
-	}
-
-IL_003f:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:36>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = __this->___fadeTweenCase;
-		bool L_10;
-		L_10 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_9, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = __this->___fadeTweenCase;
+		bool L_9;
+		L_9 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:38>
-		bool L_11 = ___2_immediately;
-		V_2 = L_11;
-		bool L_12 = V_2;
-		if (!L_12)
+		bool L_10 = ___2_immediately;
+		if (!L_10)
 		{
-			goto IL_0076;
+			goto IL_0067;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:40>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_13 = __this->___fadeCanvasGroup;
-		NullCheck(L_13);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_13, (1.0f), NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_11 = __this->___fadeCanvasGroup;
+		NullCheck(L_11);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_11, (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:41>
-		U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* L_14 = V_0;
-		NullCheck(L_14);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = L_14->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_16 = L_15;
-		if (L_16)
+		U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* L_12 = V_0;
+		NullCheck(L_12);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_13 = L_12->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_14 = L_13;
+		if (L_14)
 		{
-			G_B8_0 = L_16;
-			goto IL_006e;
+			G_B7_0 = L_14;
+			goto IL_0061;
 		}
-		G_B7_0 = L_16;
+		G_B6_0 = L_14;
 	}
 	{
-		goto IL_0074;
-	}
-
-IL_006e:
-	{
-		NullCheck(G_B8_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B8_0, NULL);
+		return;
 	}
 
-IL_0074:
+IL_0061:
 	{
+		NullCheck(G_B7_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B7_0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:43>
-		goto IL_00b2;
+		return;
 	}
 
-IL_0076:
+IL_0067:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:46>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_17 = __this->___fadeCanvasGroup;
-		NullCheck(L_17);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_17, (0.0f), NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_15 = __this->___fadeCanvasGroup;
+		NullCheck(L_15);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_15, (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:47>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:48>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:49>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:50>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_18 = __this->___fadeCanvasGroup;
-		float L_19 = ___0_duration;
-		float L_20 = ___1_delay;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_21;
-		L_21 = UITweenCases_DOFade_m32CDAEE523008748068E100D855F8BE7DA72F5BE(L_18, (1.0f), L_19, L_20, (bool)1, 0, NULL);
-		U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* L_22 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_23 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_23, L_22, (intptr_t)((void*)U3CU3Ec__DisplayClass6_0_U3CShowU3Eb__0_mC91692D1B8EFA5481BE6A66DCC9E58A692BBE89D_RuntimeMethod_var), NULL);
-		NullCheck(L_21);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_24;
-		L_24 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_21, L_23, NULL);
-		__this->___fadeTweenCase = L_24;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeTweenCase), (void*)L_24);
-	}
-
-IL_00b2:
-	{
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_16 = __this->___fadeCanvasGroup;
+		float L_17 = ___0_duration;
+		float L_18 = ___1_delay;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_19;
+		L_19 = UITweenCases_DOFade_m32CDAEE523008748068E100D855F8BE7DA72F5BE(L_16, (1.0f), L_17, L_18, (bool)1, 0, NULL);
+		U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* L_20 = V_0;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_21 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_21, L_20, (intptr_t)((void*)U3CU3Ec__DisplayClass6_0_U3CShowU3Eb__0_mC91692D1B8EFA5481BE6A66DCC9E58A692BBE89D_RuntimeMethod_var), NULL);
+		NullCheck(L_19);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_22;
+		L_22 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_19, L_21, NULL);
+		__this->___fadeTweenCase = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeTweenCase), (void*)L_22);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 99956
+// Method Definition Index: 120672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Hide_m77FDEB8B0DCF8656C60C2B13C8A5506D20B56945 (UIFadeAnimation_t7CB791F9250EB1E3D5286630CABCC29668744E41* __this, float ___0_duration, float ___1_delay, bool ___2_immediately, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___3_onCompleted, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5557,12 +5434,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Hide_m77FDEB8B0DCF8656C6
 		s_Il2CppMethodInitialized = true;
 	}
 	U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* V_0 = NULL;
-	bool V_1 = false;
-	bool V_2 = false;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B3_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
-	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B8_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B7_0 = NULL;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B6_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* L_0 = (U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass7_0__ctor_m11B5F82176348E47D5482835E707BDA7A770B625(L_0, NULL);
@@ -5577,11 +5452,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Hide_m77FDEB8B0DCF8656C6
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
 		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_003f;
+			goto IL_0037;
 		}
 	}
 	{
@@ -5589,108 +5462,94 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIFadeAnimation_Hide_m77FDEB8B0DCF8656C6
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral408372D55E5661D88CC97F945EDFE8A7C8BD1C5D, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:59>
-		U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* L_6 = V_0;
-		NullCheck(L_6);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = L_7;
-		if (L_8)
+		U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* L_5 = V_0;
+		NullCheck(L_5);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = L_5->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6;
+		if (L_7)
 		{
-			G_B3_0 = L_8;
-			goto IL_0037;
+			G_B3_0 = L_7;
+			goto IL_0031;
 		}
-		G_B2_0 = L_8;
+		G_B2_0 = L_7;
 	}
 	{
-		goto IL_003d;
+		return;
+	}
+
+IL_0031:
+	{
+		NullCheck(G_B3_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:61>
+		return;
 	}
 
 IL_0037:
 	{
-		NullCheck(G_B3_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
-	}
-
-IL_003d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:61>
-		goto IL_00b2;
-	}
-
-IL_003f:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:64>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = __this->___fadeTweenCase;
-		bool L_10;
-		L_10 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_9, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = __this->___fadeTweenCase;
+		bool L_9;
+		L_9 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:66>
-		bool L_11 = ___2_immediately;
-		V_2 = L_11;
-		bool L_12 = V_2;
-		if (!L_12)
+		bool L_10 = ___2_immediately;
+		if (!L_10)
 		{
-			goto IL_0076;
+			goto IL_0067;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:68>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_13 = __this->___fadeCanvasGroup;
-		NullCheck(L_13);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_13, (0.0f), NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_11 = __this->___fadeCanvasGroup;
+		NullCheck(L_11);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_11, (0.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:69>
-		U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* L_14 = V_0;
-		NullCheck(L_14);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = L_14->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_16 = L_15;
-		if (L_16)
+		U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* L_12 = V_0;
+		NullCheck(L_12);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_13 = L_12->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_14 = L_13;
+		if (L_14)
 		{
-			G_B8_0 = L_16;
-			goto IL_006e;
+			G_B7_0 = L_14;
+			goto IL_0061;
 		}
-		G_B7_0 = L_16;
+		G_B6_0 = L_14;
 	}
 	{
-		goto IL_0074;
-	}
-
-IL_006e:
-	{
-		NullCheck(G_B8_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B8_0, NULL);
+		return;
 	}
 
-IL_0074:
+IL_0061:
 	{
+		NullCheck(G_B7_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B7_0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:71>
-		goto IL_00b2;
+		return;
 	}
 
-IL_0076:
+IL_0067:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:74>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_17 = __this->___fadeCanvasGroup;
-		NullCheck(L_17);
-		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_17, (1.0f), NULL);
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_15 = __this->___fadeCanvasGroup;
+		NullCheck(L_15);
+		CanvasGroup_set_alpha_m5C06839316D948BB4F75ED72C87FA1F1A20C333F(L_15, (1.0f), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:75>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:76>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:77>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:78>
-		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_18 = __this->___fadeCanvasGroup;
-		float L_19 = ___0_duration;
-		float L_20 = ___1_delay;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_21;
-		L_21 = UITweenCases_DOFade_m32CDAEE523008748068E100D855F8BE7DA72F5BE(L_18, (0.0f), L_19, L_20, (bool)1, 0, NULL);
-		U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* L_22 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_23 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_23, L_22, (intptr_t)((void*)U3CU3Ec__DisplayClass7_0_U3CHideU3Eb__0_m41247A209E5376B921373D4B2AB496EB598C74CE_RuntimeMethod_var), NULL);
-		NullCheck(L_21);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_24;
-		L_24 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_21, L_23, NULL);
-		__this->___fadeTweenCase = L_24;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeTweenCase), (void*)L_24);
-	}
-
-IL_00b2:
-	{
+		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_16 = __this->___fadeCanvasGroup;
+		float L_17 = ___0_duration;
+		float L_18 = ___1_delay;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_19;
+		L_19 = UITweenCases_DOFade_m32CDAEE523008748068E100D855F8BE7DA72F5BE(L_16, (0.0f), L_17, L_18, (bool)1, 0, NULL);
+		U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* L_20 = V_0;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_21 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_21, L_20, (intptr_t)((void*)U3CU3Ec__DisplayClass7_0_U3CHideU3Eb__0_m41247A209E5376B921373D4B2AB496EB598C74CE_RuntimeMethod_var), NULL);
+		NullCheck(L_19);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_22;
+		L_22 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_19, L_21, NULL);
+		__this->___fadeTweenCase = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___fadeTweenCase), (void*)L_22);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:79>
 		return;
 	}
@@ -5703,7 +5562,7 @@ IL_00b2:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99957
+// Method Definition Index: 120673
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass6_0__ctor_m056906FD86CF13AE50575D012DA7FBE775D662AC (U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5711,7 +5570,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass6_0__ctor_m056906FD
 		return;
 	}
 }
-// Method Definition Index: 99958
+// Method Definition Index: 120674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass6_0_U3CShowU3Eb__0_mC91692D1B8EFA5481BE6A66DCC9E58A692BBE89D (U3CU3Ec__DisplayClass6_0_t8D0168C0A076A8E6CD5711FC05CA298B8DC37E44* __this, const RuntimeMethod* method) 
 {
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
@@ -5723,22 +5582,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass6_0_U3CShowU3Eb__0_
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000d;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0013;
+		return;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B2_0, NULL);
-	}
-
-IL_0013:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:50>
 		return;
 	}
@@ -5751,7 +5606,7 @@ IL_0013:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99959
+// Method Definition Index: 120675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0__ctor_m11B5F82176348E47D5482835E707BDA7A770B625 (U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5759,7 +5614,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0__ctor_m11B5F821
 		return;
 	}
 }
-// Method Definition Index: 99960
+// Method Definition Index: 120676
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0_U3CHideU3Eb__0_m41247A209E5376B921373D4B2AB496EB598C74CE (U3CU3Ec__DisplayClass7_0_t0792DEEF96566012BB5242640D9199809A8434C2* __this, const RuntimeMethod* method) 
 {
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
@@ -5771,22 +5626,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0_U3CHideU3Eb__0_
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000d;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0013;
+		return;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B2_0, NULL);
-	}
-
-IL_0013:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIFadeAnimation.cs:78>
 		return;
 	}
@@ -5799,7 +5650,7 @@ IL_0013:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99961
+// Method Definition Index: 120677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* UIScaleAnimation_get_Transform_m0D0D119C7DAF4F4C37FB7D9B2540D3EAEE338D8D (UIScaleAnimation_t26DABF5D15E3827F30BAF32DAA189037A11AB607* __this, const RuntimeMethod* method) 
 {
 	{
@@ -5808,7 +5659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99
 		return L_0;
 	}
 }
-// Method Definition Index: 99962
+// Method Definition Index: 120678
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation__ctor_m975F597D25802575031FE0844C8A4914B84DD855 (UIScaleAnimation_t26DABF5D15E3827F30BAF32DAA189037A11AB607* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, const RuntimeMethod* method) 
 {
 	{
@@ -5822,7 +5673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation__ctor_m975F597D25802575
 		return;
 	}
 }
-// Method Definition Index: 99963
+// Method Definition Index: 120679
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation__ctor_m02913C343177C337898A99FD4A13759FC78FA840 (UIScaleAnimation_t26DABF5D15E3827F30BAF32DAA189037A11AB607* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) 
 {
 	{
@@ -5836,7 +5687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation__ctor_m02913C343177C337
 		return;
 	}
 }
-// Method Definition Index: 99964
+// Method Definition Index: 120680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation__ctor_m8A2371D9471320404EFEA256948378A8E80E363F (UIScaleAnimation_t26DABF5D15E3827F30BAF32DAA189037A11AB607* __this, Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_component, const RuntimeMethod* method) 
 {
 	{
@@ -5850,7 +5701,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation__ctor_m8A2371D947132040
 		return;
 	}
 }
-// Method Definition Index: 99965
+// Method Definition Index: 120681
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Show_mF2516C394088944AA2122294F7BE67815625C1A7 (UIScaleAnimation_t26DABF5D15E3827F30BAF32DAA189037A11AB607* __this, float ___0_scaleMultiplier, float ___1_duration, float ___2_delay, bool ___3_immediately, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___4_onCompleted, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5865,12 +5716,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Show_mF2516C394088944AA
 		s_Il2CppMethodInitialized = true;
 	}
 	U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* V_0 = NULL;
-	bool V_1 = false;
-	bool V_2 = false;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B3_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
-	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B8_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B7_0 = NULL;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B6_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* L_0 = (U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass7_0__ctor_mF840F5E957D70F93E01230E7616B1CCC524EC364(L_0, NULL);
@@ -5885,11 +5734,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Show_mF2516C394088944AA
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
 		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_0042;
+			goto IL_0037;
 		}
 	}
 	{
@@ -5897,125 +5744,111 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Show_mF2516C394088944AA
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral233CBC55D72D75E8A44D96C5B3926E5C73027301, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:27>
-		U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* L_6 = V_0;
-		NullCheck(L_6);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = L_7;
-		if (L_8)
+		U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* L_5 = V_0;
+		NullCheck(L_5);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = L_5->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6;
+		if (L_7)
 		{
-			G_B3_0 = L_8;
-			goto IL_0037;
+			G_B3_0 = L_7;
+			goto IL_0031;
 		}
-		G_B2_0 = L_8;
+		G_B2_0 = L_7;
 	}
 	{
-		goto IL_003d;
+		return;
+	}
+
+IL_0031:
+	{
+		NullCheck(G_B3_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:29>
+		return;
 	}
 
 IL_0037:
 	{
-		NullCheck(G_B3_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
-	}
-
-IL_003d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:29>
-		goto IL_00d0;
-	}
-
-IL_0042:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:32>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = __this->___scaleTweenCase;
-		bool L_10;
-		L_10 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_9, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = __this->___scaleTweenCase;
+		bool L_9;
+		L_9 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:34>
-		bool L_11 = ___3_immediately;
-		V_2 = L_11;
-		bool L_12 = V_2;
-		if (!L_12)
+		bool L_10 = ___3_immediately;
+		if (!L_10)
 		{
-			goto IL_007a;
+			goto IL_0068;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:36>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = __this->___transform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
-		L_14 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
-		NullCheck(L_13);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_13, L_14, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		NullCheck(L_11);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_11, L_12, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:38>
-		U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* L_15 = V_0;
-		NullCheck(L_15);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_16 = L_15->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_17 = L_16;
-		if (L_17)
+		U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* L_13 = V_0;
+		NullCheck(L_13);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_14 = L_13->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = L_14;
+		if (L_15)
 		{
-			G_B8_0 = L_17;
-			goto IL_0072;
+			G_B7_0 = L_15;
+			goto IL_0062;
 		}
-		G_B7_0 = L_17;
+		G_B6_0 = L_15;
 	}
 	{
-		goto IL_0078;
-	}
-
-IL_0072:
-	{
-		NullCheck(G_B8_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B8_0, NULL);
+		return;
 	}
 
-IL_0078:
+IL_0062:
 	{
+		NullCheck(G_B7_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B7_0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:40>
-		goto IL_00d0;
+		return;
 	}
 
-IL_007a:
+IL_0068:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:44>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = __this->___transform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
-		L_19 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		NullCheck(L_18);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_18, L_19, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = __this->___transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_16);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_16, L_17, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:45>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:46>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:47>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:48>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = __this->___transform;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = __this->___transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		float L_20 = ___0_scaleMultiplier;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
-		L_21 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
-		float L_22 = ___0_scaleMultiplier;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
-		L_23 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_21, L_22, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
-		L_24 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
-		float L_25 = ___1_duration;
-		float L_26 = ___1_duration;
-		float L_27 = ___2_delay;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_28;
-		L_28 = TransformTweenCases_DOPushScale_mEEE12F5CE42B555187D3385F432E26D1C620F0E1(L_20, L_23, L_24, ((float)il2cpp_codegen_multiply(L_25, (0.639999986f))), ((float)il2cpp_codegen_multiply(L_26, (0.360000014f))), 5, 4, L_27, (bool)0, 0, NULL);
-		U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* L_29 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_30 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_30, L_29, (intptr_t)((void*)U3CU3Ec__DisplayClass7_0_U3CShowU3Eb__0_m82252328BCEE189C2D22BE5A7975044BEEBA01EF_RuntimeMethod_var), NULL);
-		NullCheck(L_28);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_31;
-		L_31 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_28, L_30, NULL);
-		__this->___scaleTweenCase = L_31;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___scaleTweenCase), (void*)L_31);
-	}
-
-IL_00d0:
-	{
+		L_21 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_19, L_20, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		float L_23 = ___1_duration;
+		float L_24 = ___1_duration;
+		float L_25 = ___2_delay;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_26;
+		L_26 = TransformTweenCases_DOPushScale_mEEE12F5CE42B555187D3385F432E26D1C620F0E1(L_18, L_21, L_22, ((float)il2cpp_codegen_multiply(L_23, (0.639999986f))), ((float)il2cpp_codegen_multiply(L_24, (0.360000014f))), 5, 4, L_25, (bool)0, 0, NULL);
+		U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* L_27 = V_0;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_28 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_28, L_27, (intptr_t)((void*)U3CU3Ec__DisplayClass7_0_U3CShowU3Eb__0_m82252328BCEE189C2D22BE5A7975044BEEBA01EF_RuntimeMethod_var), NULL);
+		NullCheck(L_26);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_29;
+		L_29 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_26, L_28, NULL);
+		__this->___scaleTweenCase = L_29;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___scaleTweenCase), (void*)L_29);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 99966
+// Method Definition Index: 120682
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Hide_mEF3629A6DA491F3CF39130D9176001F6C2E81CFD (UIScaleAnimation_t26DABF5D15E3827F30BAF32DAA189037A11AB607* __this, float ___0_scaleMultiplier, float ___1_duration, float ___2_delay, bool ___3_immediately, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___4_onCompleted, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6030,12 +5863,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Hide_mEF3629A6DA491F3CF
 		s_Il2CppMethodInitialized = true;
 	}
 	U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* V_0 = NULL;
-	bool V_1 = false;
-	bool V_2 = false;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B3_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
-	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B8_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B7_0 = NULL;
+	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B6_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* L_0 = (U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass8_0__ctor_mBF51EA1771DA11A07CCD78A59ED57A03941FF124(L_0, NULL);
@@ -6050,11 +5881,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Hide_mEF3629A6DA491F3CF
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_4;
 		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_003f;
+			goto IL_0037;
 		}
 	}
 	{
@@ -6062,119 +5891,105 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Hide_mEF3629A6DA491F3CF
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral233CBC55D72D75E8A44D96C5B3926E5C73027301, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:57>
-		U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* L_6 = V_0;
-		NullCheck(L_6);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = L_7;
-		if (L_8)
+		U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* L_5 = V_0;
+		NullCheck(L_5);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_6 = L_5->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_7 = L_6;
+		if (L_7)
 		{
-			G_B3_0 = L_8;
-			goto IL_0037;
+			G_B3_0 = L_7;
+			goto IL_0031;
 		}
-		G_B2_0 = L_8;
+		G_B2_0 = L_7;
 	}
 	{
-		goto IL_003d;
+		return;
+	}
+
+IL_0031:
+	{
+		NullCheck(G_B3_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:59>
+		return;
 	}
 
 IL_0037:
 	{
-		NullCheck(G_B3_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
-	}
-
-IL_003d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:59>
-		goto IL_00bc;
-	}
-
-IL_003f:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:62>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = __this->___scaleTweenCase;
-		bool L_10;
-		L_10 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_9, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = __this->___scaleTweenCase;
+		bool L_9;
+		L_9 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(L_8, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:64>
-		bool L_11 = ___3_immediately;
-		V_2 = L_11;
-		bool L_12 = V_2;
-		if (!L_12)
+		bool L_10 = ___3_immediately;
+		if (!L_10)
 		{
-			goto IL_0077;
+			goto IL_0068;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:66>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = __this->___transform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
-		L_14 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		NullCheck(L_13);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_13, L_14, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_11);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_11, L_12, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:67>
-		U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* L_15 = V_0;
-		NullCheck(L_15);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_16 = L_15->___onCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_17 = L_16;
-		if (L_17)
+		U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* L_13 = V_0;
+		NullCheck(L_13);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_14 = L_13->___onCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = L_14;
+		if (L_15)
 		{
-			G_B8_0 = L_17;
-			goto IL_006f;
+			G_B7_0 = L_15;
+			goto IL_0062;
 		}
-		G_B7_0 = L_17;
+		G_B6_0 = L_15;
 	}
 	{
-		goto IL_0075;
-	}
-
-IL_006f:
-	{
-		NullCheck(G_B8_0);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B8_0, NULL);
+		return;
 	}
 
-IL_0075:
+IL_0062:
 	{
+		NullCheck(G_B7_0);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B7_0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:69>
-		goto IL_00bc;
+		return;
 	}
 
-IL_0077:
+IL_0068:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:72>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:73>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:74>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:75>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = __this->___transform;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = __this->___transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		float L_18 = ___0_scaleMultiplier;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
-		L_19 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
-		float L_20 = ___0_scaleMultiplier;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
-		L_21 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_19, L_20, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
-		L_22 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
-		float L_23 = ___1_duration;
-		float L_24 = ___1_duration;
-		float L_25 = ___2_delay;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_26;
-		L_26 = TransformTweenCases_DOPushScale_mEEE12F5CE42B555187D3385F432E26D1C620F0E1(L_18, L_21, L_22, ((float)il2cpp_codegen_multiply(L_23, (0.360000014f))), ((float)il2cpp_codegen_multiply(L_24, (0.639999986f))), 5, 4, L_25, (bool)0, 0, NULL);
-		U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* L_27 = V_0;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_28 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
-		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_28, L_27, (intptr_t)((void*)U3CU3Ec__DisplayClass8_0_U3CHideU3Eb__0_m0844ADAA82E34D9ACE4021C92C39565903DD6580_RuntimeMethod_var), NULL);
-		NullCheck(L_26);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_29;
-		L_29 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_26, L_28, NULL);
-		__this->___scaleTweenCase = L_29;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___scaleTweenCase), (void*)L_29);
-	}
-
-IL_00bc:
-	{
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_17, L_18, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		float L_21 = ___1_duration;
+		float L_22 = ___1_duration;
+		float L_23 = ___2_delay;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_24;
+		L_24 = TransformTweenCases_DOPushScale_mEEE12F5CE42B555187D3385F432E26D1C620F0E1(L_16, L_19, L_20, ((float)il2cpp_codegen_multiply(L_21, (0.360000014f))), ((float)il2cpp_codegen_multiply(L_22, (0.639999986f))), 5, 4, L_23, (bool)0, 0, NULL);
+		U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* L_25 = V_0;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_26 = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)il2cpp_codegen_object_new(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A_il2cpp_TypeInfo_var);
+		SimpleCallback__ctor_m04CB2FCA2E02060AB815575D93F70A51542A7DE6(L_26, L_25, (intptr_t)((void*)U3CU3Ec__DisplayClass8_0_U3CHideU3Eb__0_m0844ADAA82E34D9ACE4021C92C39565903DD6580_RuntimeMethod_var), NULL);
+		NullCheck(L_24);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_27;
+		L_27 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_24, L_26, NULL);
+		__this->___scaleTweenCase = L_27;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___scaleTweenCase), (void*)L_27);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:76>
 		return;
 	}
 }
-// Method Definition Index: 99967
+// Method Definition Index: 120683
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Unload_m4AAC0AECCDEA9D2D02702C6FE4EDDD1394A57A58 (UIScaleAnimation_t26DABF5D15E3827F30BAF32DAA189037A11AB607* __this, const RuntimeMethod* method) 
 {
 	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* G_B2_0 = NULL;
@@ -6186,22 +6001,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIScaleAnimation_Unload_m4AAC0AECCDEA9D2
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000d;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0013;
+		return;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		bool L_2;
 		L_2 = TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0(G_B2_0, NULL);
-	}
-
-IL_0013:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:81>
 		return;
 	}
@@ -6214,7 +6025,7 @@ IL_0013:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99968
+// Method Definition Index: 120684
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0__ctor_mF840F5E957D70F93E01230E7616B1CCC524EC364 (U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6222,7 +6033,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0__ctor_mF840F5E9
 		return;
 	}
 }
-// Method Definition Index: 99969
+// Method Definition Index: 120685
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0_U3CShowU3Eb__0_m82252328BCEE189C2D22BE5A7975044BEEBA01EF (U3CU3Ec__DisplayClass7_0_tC8205399C74075B2DF52C0D034F9EB358A54CDE8* __this, const RuntimeMethod* method) 
 {
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
@@ -6234,22 +6045,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass7_0_U3CShowU3Eb__0_
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000d;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0013;
+		return;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B2_0, NULL);
-	}
-
-IL_0013:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:48>
 		return;
 	}
@@ -6262,7 +6069,7 @@ IL_0013:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99970
+// Method Definition Index: 120686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0__ctor_mBF51EA1771DA11A07CCD78A59ED57A03941FF124 (U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6270,7 +6077,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0__ctor_mBF51EA17
 		return;
 	}
 }
-// Method Definition Index: 99971
+// Method Definition Index: 120687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0_U3CHideU3Eb__0_m0844ADAA82E34D9ACE4021C92C39565903DD6580 (U3CU3Ec__DisplayClass8_0_t8089437DA228E1F4ED6419CCA5682795EDFA40BA* __this, const RuntimeMethod* method) 
 {
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
@@ -6282,22 +6089,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass8_0_U3CHideU3Eb__0_
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000d;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0013;
+		return;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B2_0, NULL);
-	}
-
-IL_0013:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Animations/UIScaleAnimation.cs:75>
 		return;
 	}
@@ -6310,7 +6113,7 @@ IL_0013:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99972
+// Method Definition Index: 120688
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 AnchoredPositionTweenBehavior_get_TargetValue_mE53CA99F3E81D5FAC71CAA27040984036CDC98C2 (AnchoredPositionTweenBehavior_t1E703769A3459DF9C6B37FC38310D28C1514A739* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6329,7 +6132,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 99973
+// Method Definition Index: 120689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior_set_TargetValue_m7E694DA2A3D9E56D6A2E00529FE59CA5D1866AB6 (AnchoredPositionTweenBehavior_t1E703769A3459DF9C6B37FC38310D28C1514A739* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6348,7 +6151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior_set_Target
 		return;
 	}
 }
-// Method Definition Index: 99974
+// Method Definition Index: 120690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior_StartLoop_m949F90050C90EC8AC8EBBB2AFAA7AD4050FE0120 (AnchoredPositionTweenBehavior_t1E703769A3459DF9C6B37FC38310D28C1514A739* __this, float ___0_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6378,7 +6181,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior_StartLoop_
 		return;
 	}
 }
-// Method Definition Index: 99975
+// Method Definition Index: 120691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior_IncrementLoopChangeValues_mC582EADA450A2D0C763D660823DED2FC2782210E (AnchoredPositionTweenBehavior_t1E703769A3459DF9C6B37FC38310D28C1514A739* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -6403,7 +6206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior_IncrementL
 		return;
 	}
 }
-// Method Definition Index: 99976
+// Method Definition Index: 120692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior__ctor_m4CE0B9C4519BE3B49EC496D193ADABAD8944FC27 (AnchoredPositionTweenBehavior_t1E703769A3459DF9C6B37FC38310D28C1514A739* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6425,7 +6228,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionTweenBehavior__ctor_m4CE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99977
+// Method Definition Index: 120693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ColorTweenBehavior_get_TargetValue_m7791E8ACC62E517406EB4DF850825D94198BD1EC (ColorTweenBehavior_t40E26B49BEC11B4545889236FF48988F1AEDE7E2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6444,7 +6247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C
 		return L_1;
 	}
 }
-// Method Definition Index: 99978
+// Method Definition Index: 120694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior_set_TargetValue_mB45AC85C3F85AFBDF75DB4D9676529384AA474CC (ColorTweenBehavior_t40E26B49BEC11B4545889236FF48988F1AEDE7E2* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6463,7 +6266,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior_set_TargetValue_mB45A
 		return;
 	}
 }
-// Method Definition Index: 99979
+// Method Definition Index: 120695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior_StartLoop_mA5061D15BF31D67854861180DDE7DFABA58887BE (ColorTweenBehavior_t40E26B49BEC11B4545889236FF48988F1AEDE7E2* __this, float ___0_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6493,7 +6296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior_StartLoop_mA5061D15BF
 		return;
 	}
 }
-// Method Definition Index: 99980
+// Method Definition Index: 120696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior_IncrementLoopChangeValues_mBB0227AFA4862E31DE2B2CBD3B4E2D6947F5E2C8 (ColorTweenBehavior_t40E26B49BEC11B4545889236FF48988F1AEDE7E2* __this, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -6518,7 +6321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior_IncrementLoopChangeVa
 		return;
 	}
 }
-// Method Definition Index: 99981
+// Method Definition Index: 120697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior__ctor_mA45A87D9DB87DEB77547A353B684CC9FEAE39BB3 (ColorTweenBehavior_t40E26B49BEC11B4545889236FF48988F1AEDE7E2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6540,7 +6343,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorTweenBehavior__ctor_mA45A87D9DB87DE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99982
+// Method Definition Index: 120698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float FadeTweenBehavior_get_TargetValue_mA66A354ADFCA5B88F32C0F249F7302219D65CA58 (FadeTweenBehavior_t5B138549BD292552AD1156837D72E4F166F77419* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6559,7 +6362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float FadeTweenBehavior_get_TargetValue_mA66A
 		return L_1;
 	}
 }
-// Method Definition Index: 99983
+// Method Definition Index: 120699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior_set_TargetValue_mCD3B22ABACAF3EA36533F2606733B46D108E074F (FadeTweenBehavior_t5B138549BD292552AD1156837D72E4F166F77419* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6578,7 +6381,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior_set_TargetValue_mCD3B2
 		return;
 	}
 }
-// Method Definition Index: 99984
+// Method Definition Index: 120700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior_StartLoop_m486A96F850AC410D424F4F879C7CF97131F61310 (FadeTweenBehavior_t5B138549BD292552AD1156837D72E4F166F77419* __this, float ___0_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6608,7 +6411,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior_StartLoop_m486A96F850A
 		return;
 	}
 }
-// Method Definition Index: 99985
+// Method Definition Index: 120701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior_IncrementLoopChangeValues_mA8039819BFFA4A854576A85E22B3F31088D513EF (FadeTweenBehavior_t5B138549BD292552AD1156837D72E4F166F77419* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -6628,7 +6431,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior_IncrementLoopChangeVal
 		return;
 	}
 }
-// Method Definition Index: 99986
+// Method Definition Index: 120702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior__ctor_m61C46D012A85D17CFDE35A87717A1200BF2C3BFC (FadeTweenBehavior_t5B138549BD292552AD1156837D72E4F166F77419* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6650,7 +6453,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FadeTweenBehavior__ctor_m61C46D012A85D17
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99987
+// Method Definition Index: 120703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 RotateTweenBehavior_get_TargetValue_m00D3C916BA41C8CF3D659D395865538D7548189B (RotateTweenBehavior_tE1C5F4029B4187127B2015BA96286E525D61E809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6669,7 +6472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 99988
+// Method Definition Index: 120704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior_set_TargetValue_mFFD4A0810F4158256AE1BB7329586734AC1901C9 (RotateTweenBehavior_tE1C5F4029B4187127B2015BA96286E525D61E809* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6688,7 +6491,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior_set_TargetValue_mFFD
 		return;
 	}
 }
-// Method Definition Index: 99989
+// Method Definition Index: 120705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior_StartLoop_mB605201EB1C9B3CAD8FBBA0000566AA6731B0264 (RotateTweenBehavior_tE1C5F4029B4187127B2015BA96286E525D61E809* __this, float ___0_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6718,7 +6521,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior_StartLoop_mB605201EB
 		return;
 	}
 }
-// Method Definition Index: 99990
+// Method Definition Index: 120706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior_IncrementLoopChangeValues_m91016466A04E4B191797EDC655E4BE93757D8D70 (RotateTweenBehavior_tE1C5F4029B4187127B2015BA96286E525D61E809* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -6743,7 +6546,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior_IncrementLoopChangeV
 		return;
 	}
 }
-// Method Definition Index: 99991
+// Method Definition Index: 120707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior__ctor_m5213E0BB0EB5583C1AD0E013962CDC07930E6FA3 (RotateTweenBehavior_tE1C5F4029B4187127B2015BA96286E525D61E809* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6765,7 +6568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateTweenBehavior__ctor_m5213E0BB0EB55
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 99992
+// Method Definition Index: 120708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ScaleTweenBehavior_get_TargetValue_mE5BA21283CFF021052A33D04DB60A79B5252EB4C (ScaleTweenBehavior_t30A2C96DA4971E7AC7BE8F11FDF39047F22882AA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6784,7 +6587,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_1;
 	}
 }
-// Method Definition Index: 99993
+// Method Definition Index: 120709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior_set_TargetValue_m540B841C283782A2DDD44CD8439D2498BABB7840 (ScaleTweenBehavior_t30A2C96DA4971E7AC7BE8F11FDF39047F22882AA* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6803,7 +6606,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior_set_TargetValue_m540B
 		return;
 	}
 }
-// Method Definition Index: 99994
+// Method Definition Index: 120710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior_StartLoop_mE5FCE1AF63BAFBD6794D3FF08335055B4A36E732 (ScaleTweenBehavior_t30A2C96DA4971E7AC7BE8F11FDF39047F22882AA* __this, float ___0_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6833,7 +6636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior_StartLoop_mE5FCE1AF63
 		return;
 	}
 }
-// Method Definition Index: 99995
+// Method Definition Index: 120711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior_IncrementLoopChangeValues_mD2A06504E1D9915CBF2BDF125ABD5753CDD5DC7B (ScaleTweenBehavior_t30A2C96DA4971E7AC7BE8F11FDF39047F22882AA* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -6858,7 +6661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior_IncrementLoopChangeVa
 		return;
 	}
 }
-// Method Definition Index: 99996
+// Method Definition Index: 120712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior__ctor_mD2B2F83DD965F29709E3C44F192E2B939EA4BDE2 (ScaleTweenBehavior_t30A2C96DA4971E7AC7BE8F11FDF39047F22882AA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6880,7 +6683,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleTweenBehavior__ctor_mD2B2F83DD965F2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100007
+// Method Definition Index: 120723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* AnimationTweenCases_WaitForEnd_m6D0B305FCB09838EF1746E4D2A94B1D8E18D8D9F (Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* ___0_tweenObject, float ___1_delay, bool ___2_unscaledTime, int32_t ___3_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6889,7 +6692,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Wait_t20962D764F1B54A4717FDD61772EF773471C3243_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:14>
 		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_0 = ___0_tweenObject;
@@ -6910,18 +6712,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_7);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8;
 		L_8 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_7);
-		V_0 = L_8;
-		goto IL_0021;
-	}
-
-IL_0021:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:15>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = V_0;
-		return L_9;
+		return L_8;
 	}
 }
-// Method Definition Index: 100008
+// Method Definition Index: 120724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* AnimationTweenCases_DOLayerWeight_m2B35E68D4AF4E22D230E0829329FB3EC82493402 (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___0_tweenObject, String_t* ___1_layerName, float ___2_resultValue, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6930,7 +6724,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnimatorWeight_t9327F59A6D574816328F6D41624EAA9A81DE4D0C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:20>
 		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_0 = ___0_tweenObject;
@@ -6961,18 +6754,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_13);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14;
 		L_14 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_13);
-		V_0 = L_14;
-		goto IL_0032;
-	}
-
-IL_0032:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:21>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15 = V_0;
-		return L_15;
+		return L_14;
 	}
 }
-// Method Definition Index: 100009
+// Method Definition Index: 120725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* AnimationTweenCases_DOLayerWeight_mB320F497792D5637A94D553FB2A870783881ADFC (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___0_tweenObject, int32_t ___1_layerID, float ___2_resultValue, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6981,7 +6766,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnimatorWeight_t9327F59A6D574816328F6D41624EAA9A81DE4D0C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:26>
 		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_0 = ___0_tweenObject;
@@ -7008,15 +6792,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002c;
-	}
-
-IL_002c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:27>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
 #ifdef __clang__
@@ -7027,7 +6803,7 @@ IL_002c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100010
+// Method Definition Index: 120726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait__ctor_m9A59AD6E0A20F507C964ECBDEF42FA7A3787C5D8 (Wait_t20962D764F1B54A4717FDD61772EF773471C3243* __this, Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* ___0_animation, const RuntimeMethod* method) 
 {
 	{
@@ -7044,7 +6820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait__ctor_m9A59AD6E0A20F507C964ECBDEF42
 		return;
 	}
 }
-// Method Definition Index: 100011
+// Method Definition Index: 120727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait_DefaultComplete_m7F2D77E79F06920070F7A47EBC1E14A2E36DD3E2 (Wait_t20962D764F1B54A4717FDD61772EF773471C3243* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7052,50 +6828,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait_DefaultComplete_m7F2D77E79F06920070
 		return;
 	}
 }
-// Method Definition Index: 100012
+// Method Definition Index: 120728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait_Invoke_m98BD1B65CE731B5D61CA04DFE5E94128C2958420 (Wait_t20962D764F1B54A4717FDD61772EF773471C3243* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:46>
 		Animation_t6593B06C39E3B139808B19F2C719C860F3F61040* L_0 = __this->___animation;
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = Animation_get_isPlaying_mF0C19818820AF3FC7BD4B335B86D11043A64F3F9(L_0, NULL);
-		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
-		bool L_2 = V_0;
-		if (!L_2)
+		if (L_1)
 		{
-			goto IL_001a;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:47>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3;
-		L_3 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2;
+		L_2 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
 	}
 
-IL_001a:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 100013
+// Method Definition Index: 120729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Wait_Validate_m487CCCEEF60213B3B4C7C145C779FE284ED03094 (Wait_t20962D764F1B54A4717FDD61772EF773471C3243* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:52>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:53>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
 #ifdef __clang__
@@ -7106,7 +6870,7 @@ IL_0005:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100014
+// Method Definition Index: 120730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorWeight__ctor_m40E4D002514F66150E5AA0E0493487E7149B0892 (AnimatorWeight_t9327F59A6D574816328F6D41624EAA9A81DE4D0C* __this, Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___0_tweenObject, float ___1_resultValue, int32_t ___2_layerID, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7141,7 +6905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorWeight__ctor_m40E4D002514F66150E
 		return;
 	}
 }
-// Method Definition Index: 100015
+// Method Definition Index: 120731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnimatorWeight_Validate_m1C910E1ACC1B017415CA9B355D2CAD6DE9079E73 (AnimatorWeight_t9327F59A6D574816328F6D41624EAA9A81DE4D0C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7150,25 +6914,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnimatorWeight_Validate_m1C910E1ACC1B017
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:72>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AnimationTweenCases.cs:73>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100016
+// Method Definition Index: 120732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorWeight_DefaultComplete_m7D35B2EB4622F585F9262394C8062732BD059B74 (AnimatorWeight_t9327F59A6D574816328F6D41624EAA9A81DE4D0C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7182,7 +6937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorWeight_DefaultComplete_m7D35B2EB
 		return;
 	}
 }
-// Method Definition Index: 100017
+// Method Definition Index: 120733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorWeight_Invoke_mE07CA41E761F668688081311992A85F921A994A8 (AnimatorWeight_t9327F59A6D574816328F6D41624EAA9A81DE4D0C* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -7210,7 +6965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimatorWeight_Invoke_mE07CA41E761F66868
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100018
+// Method Definition Index: 120734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* AudioTweenCases_DOVolume_mC728C0FC2F034539AD2A46360CC82CC52E4F3460 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7219,7 +6974,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Volume_tA96BEDB4D3D4701A6A3891D63119E228F8A68141_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AudioTweenCases.cs:14>
 		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = ___0_tweenObject;
@@ -7245,15 +6999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AudioTweenCases.cs:15>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
 #ifdef __clang__
@@ -7264,7 +7010,7 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100019
+// Method Definition Index: 120735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Volume__ctor_mA228B7E8F1C58B51B72BF34C6BDBA275C584FCD4 (Volume_tA96BEDB4D3D4701A6A3891D63119E228F8A68141* __this, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7295,7 +7041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Volume__ctor_mA228B7E8F1C58B51B72BF34C6B
 		return;
 	}
 }
-// Method Definition Index: 100020
+// Method Definition Index: 120736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Volume_Validate_mEB4EBA33FC01D5804D39E87CFBA7F9B36F29B52D (Volume_tA96BEDB4D3D4701A6A3891D63119E228F8A68141* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7304,25 +7050,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Volume_Validate_mEB4EBA33FC01D5804D39E87
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AudioTweenCases.cs:30>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/AudioTweenCases.cs:31>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100021
+// Method Definition Index: 120737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Volume_DefaultComplete_m4E4345044C7F5FFBA7BE2EFF81AD2698679CD86D (Volume_tA96BEDB4D3D4701A6A3891D63119E228F8A68141* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7335,7 +7072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Volume_DefaultComplete_m4E4345044C7F5FFB
 		return;
 	}
 }
-// Method Definition Index: 100022
+// Method Definition Index: 120738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Volume_Invoke_mC01FF1A46D7B15CD4EFBFFC58B7947E31B71DF0C (Volume_tA96BEDB4D3D4701A6A3891D63119E228F8A68141* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -7362,7 +7099,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Volume_Invoke_mC01FF1A46D7B15CD4EFBFFC58
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100023
+// Method Definition Index: 120739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* CameraTweenCases_DOSize_mF27A09D8C7853B9CC80CE9AB7623B56B633081EB (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7371,7 +7108,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraSize_tDB8B862A0C389DD00C85DD6478624E983649E211_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:14>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_tweenObject;
@@ -7397,18 +7133,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:15>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100024
+// Method Definition Index: 120740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* CameraTweenCases_DOFieldOfView_m5423395C6905E4F364E65D184285E4F8338AB105 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7417,7 +7145,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraFOV_tC6F65E7F294AEE0CB36FDB8967444AE17DEAF881_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:20>
 		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_tweenObject;
@@ -7443,15 +7170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:21>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
 #ifdef __clang__
@@ -7462,7 +7181,7 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100025
+// Method Definition Index: 120741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraSize__ctor_mD080BC1520B8228B50D097E5ED09A9CF9B1B21CF (CameraSize_tDB8B862A0C389DD00C85DD6478624E983649E211* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7493,7 +7212,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraSize__ctor_mD080BC1520B8228B50D097
 		return;
 	}
 }
-// Method Definition Index: 100026
+// Method Definition Index: 120742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CameraSize_Validate_m409E5C4E289C7EE55D5508C0B5D3A964727B99BC (CameraSize_tDB8B862A0C389DD00C85DD6478624E983649E211* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7502,25 +7221,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CameraSize_Validate_m409E5C4E289C7EE55D5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:36>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:37>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100027
+// Method Definition Index: 120743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraSize_DefaultComplete_m56F0B49860BEF57A9703CAE37F2B3894894011A0 (CameraSize_tDB8B862A0C389DD00C85DD6478624E983649E211* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7533,7 +7243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraSize_DefaultComplete_m56F0B49860BE
 		return;
 	}
 }
-// Method Definition Index: 100028
+// Method Definition Index: 120744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraSize_Invoke_m646BDD3416396A535FC3AB0E331D730D43F514A4 (CameraSize_tDB8B862A0C389DD00C85DD6478624E983649E211* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -7560,7 +7270,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraSize_Invoke_m646BDD3416396A535FC3A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100029
+// Method Definition Index: 120745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFOV__ctor_m483576ECBDA28270F2D18392C314873791BF6FF5 (CameraFOV_tC6F65E7F294AEE0CB36FDB8967444AE17DEAF881* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7591,7 +7301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFOV__ctor_m483576ECBDA28270F2D1839
 		return;
 	}
 }
-// Method Definition Index: 100030
+// Method Definition Index: 120746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CameraFOV_Validate_mA0138D1C19899C12C80D44347A8EA46D7D6FF3D7 (CameraFOV_tC6F65E7F294AEE0CB36FDB8967444AE17DEAF881* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7600,25 +7310,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CameraFOV_Validate_mA0138D1C19899C12C80D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:62>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/CameraTweenCases.cs:63>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100031
+// Method Definition Index: 120747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFOV_DefaultComplete_mEFF1F597E883547D2571768B6517819115125792 (CameraFOV_tC6F65E7F294AEE0CB36FDB8967444AE17DEAF881* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7631,7 +7332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFOV_DefaultComplete_mEFF1F597E8835
 		return;
 	}
 }
-// Method Definition Index: 100032
+// Method Definition Index: 120748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFOV_Invoke_m60839A0CF644C5169D83EE2469E896D9070CEFF7 (CameraFOV_tC6F65E7F294AEE0CB36FDB8967444AE17DEAF881* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -7658,7 +7359,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFOV_Invoke_m60839A0CF644C5169D83EE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100033
+// Method Definition Index: 120749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* GraphicTweenCases_DOColor_mCFC8F6E390C87586139231B8AB6689B7009815D4 (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7667,7 +7368,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GraphicColor_t694289511C6F6D2B823267A34E46B21C8C895E34_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:15>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = ___0_tweenObject;
@@ -7693,18 +7393,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:16>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100034
+// Method Definition Index: 120750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* GraphicTweenCases_DOFade_m61F37A55AEFC24F2D4F8839C90B2679ED379C109 (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7713,7 +7405,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Fade_t0FE44A43A2187F0283BE102EB04B0EC1162C2CAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:21>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = ___0_tweenObject;
@@ -7739,15 +7430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:22>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
 #ifdef __clang__
@@ -7758,7 +7441,7 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100035
+// Method Definition Index: 120751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicColor__ctor_mA2FD78D1BBC833A4C5644715BA3579A697C9FE69 (GraphicColor_t694289511C6F6D2B823267A34E46B21C8C895E34* __this, Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7789,7 +7472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicColor__ctor_mA2FD78D1BBC833A4C564
 		return;
 	}
 }
-// Method Definition Index: 100036
+// Method Definition Index: 120752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GraphicColor_Validate_m05DDAB9FD8C114DCF20466FBBC1A11BC29C3E087 (GraphicColor_t694289511C6F6D2B823267A34E46B21C8C895E34* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7798,25 +7481,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GraphicColor_Validate_m05DDAB9FD8C114DCF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:37>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:38>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100037
+// Method Definition Index: 120753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicColor_DefaultComplete_m97D4505CC8AA09ABA6B334C51B7540DBBB3345FD (GraphicColor_t694289511C6F6D2B823267A34E46B21C8C895E34* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7829,7 +7503,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicColor_DefaultComplete_m97D4505CC8
 		return;
 	}
 }
-// Method Definition Index: 100038
+// Method Definition Index: 120754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicColor_Invoke_m318084516395B96FF16D14A39E40746F148168FE (GraphicColor_t694289511C6F6D2B823267A34E46B21C8C895E34* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -7856,7 +7530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GraphicColor_Invoke_m318084516395B96FF16
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100039
+// Method Definition Index: 120755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade__ctor_mAAB36FE6FB6A91EF4BB35DAA168C370858C03EE3 (Fade_t0FE44A43A2187F0283BE102EB04B0EC1162C2CAA* __this, Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7888,7 +7562,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade__ctor_mAAB36FE6FB6A91EF4BB35DAA168C
 		return;
 	}
 }
-// Method Definition Index: 100040
+// Method Definition Index: 120756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Fade_Validate_m86DF64998B3C14F7EAF2C55C63677F289734AF9D (Fade_t0FE44A43A2187F0283BE102EB04B0EC1162C2CAA* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7897,25 +7571,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Fade_Validate_m86DF64998B3C14F7EAF2C55C6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:63>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/GraphicTweenCases.cs:64>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100041
+// Method Definition Index: 120757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_DefaultComplete_mB7499437FAA1FF3F0C400DDCAE19E196C4A5FE37 (Fade_t0FE44A43A2187F0283BE102EB04B0EC1162C2CAA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7946,7 +7611,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_DefaultComplete_mB7499437FAA1FF3F0C
 		return;
 	}
 }
-// Method Definition Index: 100042
+// Method Definition Index: 120758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_Invoke_m61F3BE1C8D38C631EAA100AD5ED6AA4776BEC5DB (Fade_t0FE44A43A2187F0283BE102EB04B0EC1162C2CAA* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -7991,7 +7656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_Invoke_m61F3BE1C8D38C631EAA100AD5ED
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100043
+// Method Definition Index: 120759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ImageTweenCases_DOFillAmount_m5F7C2405A074D1AE11EA68FDACAD242A5A491382 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8000,7 +7665,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ImageFill_t4632C04234A0A5AE96A01AC7C0B92BF22C642111_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ImageTweenCases.cs:14>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_0 = ___0_tweenObject;
@@ -8026,15 +7690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ImageTweenCases.cs:15>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
 #ifdef __clang__
@@ -8045,7 +7701,7 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100044
+// Method Definition Index: 120760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImageFill__ctor_m2A99825E47BB16CE1831E9C5BBD909825252960D (ImageFill_t4632C04234A0A5AE96A01AC7C0B92BF22C642111* __this, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8070,13 +7726,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImageFill__ctor_m2A99825E47BB16CE1831E9C
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_4 = ___0_tweenObject;
 		NullCheck(L_4);
 		float L_5;
-		L_5 = Image_get_fillAmount_mDEE52490D07124E21E7CB36718A5E3714D8B9788(L_4, NULL);
+		L_5 = Image_get_fillAmount_mDEE52490D07124E21E7CB36718A5E3714D8B9788_inline(L_4, NULL);
 		((TweenCaseFunction_2_tFFC354AF2577567BBA4597BB3313ED7428260F70*)__this)->___startValue = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ImageTweenCases.cs:26>
 		return;
 	}
 }
-// Method Definition Index: 100045
+// Method Definition Index: 120761
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ImageFill_Validate_m0B8B6C7119A322D8C344235A4ED566FD65127BA1 (ImageFill_t4632C04234A0A5AE96A01AC7C0B92BF22C642111* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8085,25 +7741,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ImageFill_Validate_m0B8B6C7119A322D8C344
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ImageTweenCases.cs:30>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ImageTweenCases.cs:31>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100046
+// Method Definition Index: 120762
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImageFill_DefaultComplete_m51210D3CF96699CBE0D5193D5FAF87D15B2E95C3 (ImageFill_t4632C04234A0A5AE96A01AC7C0B92BF22C642111* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8116,7 +7763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImageFill_DefaultComplete_m51210D3CF9669
 		return;
 	}
 }
-// Method Definition Index: 100047
+// Method Definition Index: 120763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImageFill_Invoke_m394BAF2F2C3D3F90DC9EBDD2C3E855DE4A1E7600 (ImageFill_t4632C04234A0A5AE96A01AC7C0B92BF22C642111* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -8142,7 +7789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImageFill_Invoke_m394BAF2F2C3D3F90DC9EBD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100048
+// Method Definition Index: 120764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* MaterialTweenCases_DOColor_mB1A3815BF71C8E214EA6C29C8884DCCDDFFFB443 (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___0_tweenObject, int32_t ___1_colorID, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_resultValue, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8151,7 +7798,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialColor_tF3CC3837A6E9CB8A19096BFB2346C221655C7BB6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:15>
 		int32_t L_0 = ___1_colorID;
@@ -8178,18 +7824,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002c;
-	}
-
-IL_002c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:16>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100049
+// Method Definition Index: 120765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* MaterialTweenCases_DoFloat_m23EA61A914D11940C3FEC49C1A0F299A43C6402A (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___0_material, int32_t ___1_floatId, float ___2_resultValue, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8198,7 +7836,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialFloat_t00CC68035C141AD5E6A6C8AF312A83D515DF01D5_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:21>
 		int32_t L_0 = ___1_floatId;
@@ -8225,15 +7862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002c;
-	}
-
-IL_002c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:22>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
 #ifdef __clang__
@@ -8244,7 +7873,7 @@ IL_002c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100050
+// Method Definition Index: 120766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColor__ctor_m18A13BF9128DA4AFC9EC36F50776A2A666DE1A68 (MaterialColor_tF3CC3837A6E9CB8A19096BFB2346C221655C7BB6* __this, int32_t ___0_colorID, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8272,24 +7901,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColor__ctor_m18A13BF9128DA4AFC9E
 		return;
 	}
 }
-// Method Definition Index: 100051
+// Method Definition Index: 120767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MaterialColor_Validate_m713145DDC2ABA685F8355DB861DEC3670FF58CE0 (MaterialColor_tF3CC3837A6E9CB8A19096BFB2346C221655C7BB6* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:39>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:40>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
-// Method Definition Index: 100052
+// Method Definition Index: 120768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColor_DefaultComplete_m4E44730A909946D15852035C77FCA6A3CAE371F1 (MaterialColor_tF3CC3837A6E9CB8A19096BFB2346C221655C7BB6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8303,7 +7923,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColor_DefaultComplete_m4E44730A9
 		return;
 	}
 }
-// Method Definition Index: 100053
+// Method Definition Index: 120769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColor_Invoke_mDD4CCBA5EE0D167A06E50C462F5044CAE7B3F06C (MaterialColor_tF3CC3837A6E9CB8A19096BFB2346C221655C7BB6* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -8332,7 +7952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialColor_Invoke_mDD4CCBA5EE0D167A06
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100054
+// Method Definition Index: 120770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloat__ctor_m328CB51BD76097F2DDA8CA368307C3AA6EF11ACE (MaterialFloat_t00CC68035C141AD5E6A6C8AF312A83D515DF01D5* __this, int32_t ___0_floatID, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___1_tweenObject, float ___2_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8360,24 +7980,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloat__ctor_m328CB51BD76097F2DDA
 		return;
 	}
 }
-// Method Definition Index: 100055
+// Method Definition Index: 120771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MaterialFloat_Validate_mC419C343CD92FC73C7A03F1842A04DF0D3EAA859 (MaterialFloat_t00CC68035C141AD5E6A6C8AF312A83D515DF01D5* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:67>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/MaterialTweenCases.cs:68>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
-// Method Definition Index: 100056
+// Method Definition Index: 120772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloat_DefaultComplete_m733B72D8858944CBE282AF922CC22F8BB71F0E1E (MaterialFloat_t00CC68035C141AD5E6A6C8AF312A83D515DF01D5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8391,7 +8002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloat_DefaultComplete_m733B72D88
 		return;
 	}
 }
-// Method Definition Index: 100057
+// Method Definition Index: 120773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloat_Invoke_mCA60107F0AF23685BF3796614C208E228F9A681A (MaterialFloat_t00CC68035C141AD5E6A6C8AF312A83D515DF01D5* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -8419,7 +8030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialFloat_Invoke_mCA60107F0AF23685BF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100058
+// Method Definition Index: 120774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ParticleTweenCases_WaitForEnd_mE12313F20532EDDD1CABDC28984DD64B539582ED (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___0_tweenObject, float ___1_delay, bool ___2_unscaledTime, int32_t ___3_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8428,7 +8039,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Wait_t23EE92B950C2F0BFC9BFB7361C9720F35F5E566D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ParticleTweenCases.cs:14>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = ___0_tweenObject;
@@ -8449,15 +8059,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_7);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8;
 		L_8 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_7);
-		V_0 = L_8;
-		goto IL_0021;
-	}
-
-IL_0021:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ParticleTweenCases.cs:15>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = V_0;
-		return L_9;
+		return L_8;
 	}
 }
 #ifdef __clang__
@@ -8468,7 +8070,7 @@ IL_0021:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100059
+// Method Definition Index: 120775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait__ctor_mD8114F4E298CA4905842386134C18794F1FBDF45 (Wait_t23EE92B950C2F0BFC9BFB7361C9720F35F5E566D* __this, ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___0_particleSystem, const RuntimeMethod* method) 
 {
 	{
@@ -8485,7 +8087,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait__ctor_mD8114F4E298CA4905842386134C1
 		return;
 	}
 }
-// Method Definition Index: 100060
+// Method Definition Index: 120776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait_DefaultComplete_m842DC34F180E81F90576415F30368C95AE76BDAF (Wait_t23EE92B950C2F0BFC9BFB7361C9720F35F5E566D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8493,36 +8095,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait_DefaultComplete_m842DC34F180E81F905
 		return;
 	}
 }
-// Method Definition Index: 100061
+// Method Definition Index: 120777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Wait_Invoke_mD8BED158C8015995F040BD1C68D86928B22F613E (Wait_t23EE92B950C2F0BFC9BFB7361C9720F35F5E566D* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ParticleTweenCases.cs:37>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___particleSystem;
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = ParticleSystem_IsAlive_mF1B0F10ED9EDCB5D971471DDEB0C55C9638FAE56(L_0, NULL);
-		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
-		bool L_2 = V_0;
-		if (!L_2)
+		if (L_1)
 		{
-			goto IL_001a;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ParticleTweenCases.cs:38>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3;
-		L_3 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2;
+		L_2 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
 	}
 
-IL_001a:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ParticleTweenCases.cs:39>
 		return;
 	}
 }
-// Method Definition Index: 100062
+// Method Definition Index: 120778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Wait_Validate_m506339C0139B7838097F876247E2AE4C4D042C92 (Wait_t23EE92B950C2F0BFC9BFB7361C9720F35F5E566D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8531,22 +8130,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Wait_Validate_m506339C0139B7838097F87624
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ParticleTweenCases.cs:43>
 		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_0 = __this->___particleSystem;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/ParticleTweenCases.cs:44>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
 #ifdef __clang__
@@ -8557,7 +8147,7 @@ IL_0010:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100063
+// Method Definition Index: 120779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPosition_m1DDF51E8278545BF6D5118316CCCE1FFEF4F8676 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8566,7 +8156,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnchoredPosition_tD8EC581320422050B3C87AD218E63E2200E4DC52_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:17>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_tweenObject;
@@ -8592,18 +8181,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:18>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100064
+// Method Definition Index: 120780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPosition_m424386B782411BA68007EBF4F545072CFBFEAD02 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8612,7 +8193,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnchoredPosition3D_t3E167ACEDA2C602E05AB3C5E446B7DC84BF0948B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:23>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_tweenObject;
@@ -8638,18 +8218,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:24>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100065
+// Method Definition Index: 120781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPosition_mD273DD5483C38F943EC5D97DBA1AB2E72B1146F2 (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8658,7 +8230,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnchoredPosition_tD8EC581320422050B3C87AD218E63E2200E4DC52_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:29>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = ___0_tweenObject;
@@ -8687,18 +8258,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:30>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100066
+// Method Definition Index: 120782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPosition_m37B4AFC2370BE1D6B3DBDD9821C90ECBFE1772D0 (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8707,7 +8270,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnchoredPosition3D_t3E167ACEDA2C602E05AB3C5E446B7DC84BF0948B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:35>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = ___0_tweenObject;
@@ -8736,18 +8298,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:36>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100067
+// Method Definition Index: 120783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPositionWithVerticalOffset_mF6ACE17D67252542A1B0B175F5811D51142C4F44 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_resultValue, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___2_verticalOffset, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8756,7 +8310,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnchoredPositionWithVerticalOffset_t443A0570ED7ACD9C664BF01E030AD2E2488DD2C8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:45>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_tweenObject;
@@ -8783,18 +8336,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002c;
-	}
-
-IL_002c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:46>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100068
+// Method Definition Index: 120784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPositionShake_mF10B84D6D919EB1C26ACAE80566FE4FD1F7CA282 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, float ___1_magnitude, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8803,7 +8348,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Shake_t963B9431938061793DAB4CFB8DB2A596585BC282_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:54>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_tweenObject;
@@ -8829,18 +8373,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:55>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100069
+// Method Definition Index: 120785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOAnchoredPositionShake_mE68611784C70255E18AA26619D2E591647D81610 (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, float ___1_magnitude, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8849,7 +8385,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Shake_t963B9431938061793DAB4CFB8DB2A596585BC282_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:63>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = ___0_tweenObject;
@@ -8878,18 +8413,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:64>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100070
+// Method Definition Index: 120786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOSizeScale_mB8E21F62C62A7F596E31D2534CE52B460B89CC36 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8898,7 +8425,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:72>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_tweenObject;
@@ -8930,18 +8456,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_13);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14;
 		L_14 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_13);
-		V_0 = L_14;
-		goto IL_0035;
-	}
-
-IL_0035:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:73>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15 = V_0;
-		return L_15;
+		return L_14;
 	}
 }
-// Method Definition Index: 100071
+// Method Definition Index: 120787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOSizeScale_mAD2D5C8E562C6434CC6612612B7D8BF38B00FAD1 (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8950,7 +8468,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:80>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = ___0_tweenObject;
@@ -8988,18 +8505,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_15);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16;
 		L_16 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_15);
-		V_0 = L_16;
-		goto IL_003f;
-	}
-
-IL_003f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:81>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_17 = V_0;
-		return L_17;
+		return L_16;
 	}
 }
-// Method Definition Index: 100072
+// Method Definition Index: 120788
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOSize_mA714AF8BECAD4785D30633EC649BAC999FE6B734 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9008,7 +8517,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:86>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___0_tweenObject;
@@ -9036,18 +8544,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:87>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100073
+// Method Definition Index: 120789
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RectTransformTweenCases_DOSize_m320F61001CFA14BD10876D1C922E944F0FABD1FD (Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9056,7 +8556,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:92>
 		Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931* L_0 = ___0_tweenObject;
@@ -9087,15 +8586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:93>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
 #ifdef __clang__
@@ -9106,7 +8597,7 @@ IL_0034:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100074
+// Method Definition Index: 120790
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition__ctor_m938FBBE78455C7B0B06E3DF1CDBFAE31316AEA25 (AnchoredPosition_tD8EC581320422050B3C87AD218E63E2200E4DC52* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9137,7 +8628,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition__ctor_m938FBBE78455C7B0
 		return;
 	}
 }
-// Method Definition Index: 100075
+// Method Definition Index: 120791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnchoredPosition_Validate_mD6E68F188A0F558AFE0F747EFEA4165671BB09E7 (AnchoredPosition_tD8EC581320422050B3C87AD218E63E2200E4DC52* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9146,25 +8637,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnchoredPosition_Validate_mD6E68F188A0F5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:108>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:109>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100076
+// Method Definition Index: 120792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition_DefaultComplete_m1C525A41C8CBCDB308BD2AEB6810081F908C7269 (AnchoredPosition_tD8EC581320422050B3C87AD218E63E2200E4DC52* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9177,7 +8659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition_DefaultComplete_m1C525A
 		return;
 	}
 }
-// Method Definition Index: 100077
+// Method Definition Index: 120793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition_Invoke_m87409EC9FBCA1C3CF7E7C0AD315C3303E444302C (AnchoredPosition_tD8EC581320422050B3C87AD218E63E2200E4DC52* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -9204,7 +8686,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition_Invoke_m87409EC9FBCA1C3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100078
+// Method Definition Index: 120794
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition3D__ctor_m9D017C0B83D99F1D7B78607E8940E00ED7F5FBA6 (AnchoredPosition3D_t3E167ACEDA2C602E05AB3C5E446B7DC84BF0948B* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9235,7 +8717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition3D__ctor_m9D017C0B83D99F
 		return;
 	}
 }
-// Method Definition Index: 100079
+// Method Definition Index: 120795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnchoredPosition3D_Validate_m49E21BBCAE55D3B6846EEC6F5E83C52F333C5750 (AnchoredPosition3D_t3E167ACEDA2C602E05AB3C5E446B7DC84BF0948B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9244,25 +8726,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnchoredPosition3D_Validate_m49E21BBCAE5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:134>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:135>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100080
+// Method Definition Index: 120796
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition3D_DefaultComplete_mD19B5A32783158D403E41C011C479C8D69B72A74 (AnchoredPosition3D_t3E167ACEDA2C602E05AB3C5E446B7DC84BF0948B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9275,7 +8748,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition3D_DefaultComplete_mD19B
 		return;
 	}
 }
-// Method Definition Index: 100081
+// Method Definition Index: 120797
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition3D_Invoke_m18BAEB38922E76FF6B63A3261D3053AFB58E9E6B (AnchoredPosition3D_t3E167ACEDA2C602E05AB3C5E446B7DC84BF0948B* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -9302,7 +8775,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPosition3D_Invoke_m18BAEB38922E7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100082
+// Method Definition Index: 120798
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionWithVerticalOffset__ctor_m9385008BAB26A254254A2B3D26293C25137A9EA3 (AnchoredPositionWithVerticalOffset_t443A0570ED7ACD9C664BF01E030AD2E2488DD2C8* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_resultValue, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___2_verticalOffset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9337,7 +8810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionWithVerticalOffset__ctor
 		return;
 	}
 }
-// Method Definition Index: 100083
+// Method Definition Index: 120799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnchoredPositionWithVerticalOffset_Validate_m011E38CDD6B0843001D707CD3FF6EE1B33EA4C1C (AnchoredPositionWithVerticalOffset_t443A0570ED7ACD9C664BF01E030AD2E2488DD2C8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9346,25 +8819,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AnchoredPositionWithVerticalOffset_Valid
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:168>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:169>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100084
+// Method Definition Index: 120800
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionWithVerticalOffset_DefaultComplete_m18C170A128D650237BC1A4CA5FE0DA6EEBE42517 (AnchoredPositionWithVerticalOffset_t443A0570ED7ACD9C664BF01E030AD2E2488DD2C8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9377,7 +8841,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionWithVerticalOffset_Defau
 		return;
 	}
 }
-// Method Definition Index: 100085
+// Method Definition Index: 120801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionWithVerticalOffset_Invoke_m76C3FE833EBD481518640C89C36A8E62459CB2F9 (AnchoredPositionWithVerticalOffset_t443A0570ED7ACD9C664BF01E030AD2E2488DD2C8* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -9415,7 +8879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnchoredPositionWithVerticalOffset_Invok
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100086
+// Method Definition Index: 120802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeScale__ctor_mDCE16EA89D50495F90F65E85C061AF9550CF1406 (SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9446,7 +8910,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeScale__ctor_mDCE16EA89D50495F90F65E8
 		return;
 	}
 }
-// Method Definition Index: 100087
+// Method Definition Index: 120803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SizeScale_Validate_m332756C4DE5EA6B35920821FC18A5ABF56B0F90C (SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9455,25 +8919,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SizeScale_Validate_m332756C4DE5EA6B35920
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:197>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:198>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100088
+// Method Definition Index: 120804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeScale_DefaultComplete_m6F48967199CA096E65B1B5C46CFA4AEF1E0C5B5F (SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9486,7 +8941,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeScale_DefaultComplete_m6F48967199CA0
 		return;
 	}
 }
-// Method Definition Index: 100089
+// Method Definition Index: 120805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeScale_Invoke_m708C011F014FB375EBFC1C125D61ABE98128AE4D (SizeScale_tE1859D7372BB2CCDB354A4C15F4137DC2D526A1B* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -9513,7 +8968,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SizeScale_Invoke_m708C011F014FB375EBFC1C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100090
+// Method Definition Index: 120806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake__ctor_mCC335137E4C716F517AD71DA3912D49B700C016D (Shake_t963B9431938061793DAB4CFB8DB2A596585BC282* __this, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_tweenObject, float ___1_magnitude, const RuntimeMethod* method) 
 {
 	{
@@ -9543,7 +8998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake__ctor_mCC335137E4C716F517AD71DA391
 		return;
 	}
 }
-// Method Definition Index: 100091
+// Method Definition Index: 120807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Shake_Validate_mA8DA6690F7A2BA34E2432A9428D3738A545C37BE (Shake_t963B9431938061793DAB4CFB8DB2A596585BC282* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9552,25 +9007,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Shake_Validate_mA8DA6690F7A2BA34E2432A94
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:233>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RectTransformTweenCases.cs:234>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100092
+// Method Definition Index: 120808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_DefaultComplete_m7F50C9569067FA2B506C3F4CE3A68FFCCE6AAD34 (Shake_t963B9431938061793DAB4CFB8DB2A596585BC282* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9583,7 +9029,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_DefaultComplete_m7F50C9569067FA2B5
 		return;
 	}
 }
-// Method Definition Index: 100093
+// Method Definition Index: 120809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_Invoke_m3A530CA593109840786264FB9AD00FCAB6FE56CD (Shake_t963B9431938061793DAB4CFB8DB2A596585BC282* __this, float ___0_timeDelta, const RuntimeMethod* method) 
 {
 	{
@@ -9616,7 +9062,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_Invoke_m3A530CA593109840786264FB9A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100094
+// Method Definition Index: 120810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RendererTweenCases_DOPropertyBlockColor_m16F2DBB16E7317F00608226580F79818E4A407BE (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* ___0_tweenObject, int32_t ___1_colorID, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___2_materialPropertyBlock, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___3_resultValue, float ___4_time, float ___5_delay, bool ___6_unscaledTime, int32_t ___7_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9625,7 +9071,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PropertyBlockColor_tEFB4B5EA7909908EC78F4C7CAB5D6B803203C255_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:18>
 		int32_t L_0 = ___1_colorID;
@@ -9653,18 +9098,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_002e;
-	}
-
-IL_002e:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:19>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
-// Method Definition Index: 100095
+// Method Definition Index: 120811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* RendererTweenCases_DOPropertyBlockFloat_m5E296CC4A9301604E1DD66E7572034066F7F6F74 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* ___0_tweenObject, int32_t ___1_floatID, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___2_materialPropertyBlock, float ___3_resultValue, float ___4_time, float ___5_delay, bool ___6_unscaledTime, int32_t ___7_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9673,7 +9110,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PropertyBlockFloat_t269F835173920A727F6508F5ACBD7548723FBAE2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:27>
 		int32_t L_0 = ___1_floatID;
@@ -9701,15 +9137,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_002e;
-	}
-
-IL_002e:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:28>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
 #ifdef __clang__
@@ -9720,7 +9148,7 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100096
+// Method Definition Index: 120812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockFloat__ctor_mF0FF8936BB03E88DD6FC2F8DC94B55C1C8B390AC (PropertyBlockFloat_t269F835173920A727F6508F5ACBD7548723FBAE2* __this, int32_t ___0_floatID, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___1_materialPropertyBlock, Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* ___2_tweenObject, float ___3_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9759,7 +9187,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockFloat__ctor_mF0FF8936BB03E8
 		return;
 	}
 }
-// Method Definition Index: 100097
+// Method Definition Index: 120813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PropertyBlockFloat_Validate_m29DA751AE45ABA9BCDC6C209C6683B6F1D5B98DC (PropertyBlockFloat_t269F835173920A727F6508F5ACBD7548723FBAE2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9768,25 +9196,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PropertyBlockFloat_Validate_m29DA751AE45
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:49>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:50>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100098
+// Method Definition Index: 120814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockFloat_DefaultComplete_m8A2DC04A21D09BCF7AEB53E76C79E7B53988EC2E (PropertyBlockFloat_t269F835173920A727F6508F5ACBD7548723FBAE2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9810,7 +9229,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockFloat_DefaultComplete_m8A2D
 		return;
 	}
 }
-// Method Definition Index: 100099
+// Method Definition Index: 120815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockFloat_Invoke_m532DCBF276C7CDA063C59727AE1AF29AD1B26EC7 (PropertyBlockFloat_t269F835173920A727F6508F5ACBD7548723FBAE2* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -9848,7 +9267,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockFloat_Invoke_m532DCBF276C7C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100100
+// Method Definition Index: 120816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockColor__ctor_mE6A3FD3FF97EBF97CF96E1A55E179C17EE5B4C1F (PropertyBlockColor_tEFB4B5EA7909908EC78F4C7CAB5D6B803203C255* __this, int32_t ___0_colorID, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___1_materialPropertyBlock, Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* ___2_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___3_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9887,7 +9306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockColor__ctor_mE6A3FD3FF97EBF
 		return;
 	}
 }
-// Method Definition Index: 100101
+// Method Definition Index: 120817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PropertyBlockColor_Validate_m7AF06E8EB2EB314B2C54432AE0A6795280F80E20 (PropertyBlockColor_tEFB4B5EA7909908EC78F4C7CAB5D6B803203C255* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9896,25 +9315,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PropertyBlockColor_Validate_m7AF06E8EB2E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:85>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/RendererTweenCases.cs:86>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100102
+// Method Definition Index: 120818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockColor_DefaultComplete_mAACCB1C6CCC2806D0B7438290340977E922612EB (PropertyBlockColor_tEFB4B5EA7909908EC78F4C7CAB5D6B803203C255* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9938,7 +9348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockColor_DefaultComplete_mAACC
 		return;
 	}
 }
-// Method Definition Index: 100103
+// Method Definition Index: 120819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockColor_Invoke_mC70C3CB3EBEE3378ED9EF826ACE821A5E22F3B90 (PropertyBlockColor_tEFB4B5EA7909908EC78F4C7CAB5D6B803203C255* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -9976,7 +9386,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyBlockColor_Invoke_mC70C3CB3EBEE3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100104
+// Method Definition Index: 120820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* SpriteRendererTweenCases_DOColor_m004659D8B7CBE0811A70BE72A0ACB956B7E984B6 (SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* ___0_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9985,7 +9395,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ColorChange_t0754BB736074C919FA8C174CA96599091FA1910C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:14>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = ___0_tweenObject;
@@ -10011,18 +9420,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:15>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100105
+// Method Definition Index: 120821
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* SpriteRendererTweenCases_DOFade_m5A30D96A4377C79477DDAD34278553369E7B6287 (SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10031,7 +9432,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Fade_tC60D5557306D335C45B6A1312C143A559AA6FE0A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:20>
 		SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* L_0 = ___0_tweenObject;
@@ -10057,15 +9457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:21>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
 #ifdef __clang__
@@ -10076,7 +9468,7 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100106
+// Method Definition Index: 120822
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorChange__ctor_m42F355C6632F90A1467ECC3A75B953BBA8BF05C4 (ColorChange_t0754BB736074C919FA8C174CA96599091FA1910C* __this, SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* ___0_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10107,7 +9499,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorChange__ctor_m42F355C6632F90A1467EC
 		return;
 	}
 }
-// Method Definition Index: 100107
+// Method Definition Index: 120823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColorChange_Validate_m52E59608CC07CC0F5D39CB85BFB72BC4219EC92C (ColorChange_t0754BB736074C919FA8C174CA96599091FA1910C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10116,25 +9508,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColorChange_Validate_m52E59608CC07CC0F5D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:36>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:37>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100108
+// Method Definition Index: 120824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorChange_DefaultComplete_mFAEADF0A3D973E14424C5FF4E1967F021609AB96 (ColorChange_t0754BB736074C919FA8C174CA96599091FA1910C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10147,7 +9530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorChange_DefaultComplete_mFAEADF0A3D9
 		return;
 	}
 }
-// Method Definition Index: 100109
+// Method Definition Index: 120825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorChange_Invoke_m4AB74E98B838EF9BBF924581682FCCB5950D868D (ColorChange_t0754BB736074C919FA8C174CA96599091FA1910C* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -10174,7 +9557,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorChange_Invoke_m4AB74E98B838EF9BBF92
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100110
+// Method Definition Index: 120826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade__ctor_mC19CE30B2095ED3D542C04503302046D9BA9AB83 (Fade_tC60D5557306D335C45B6A1312C143A559AA6FE0A* __this, SpriteRenderer_t1DD7FE258F072E1FA87D6577BA27225892B8047B* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10206,7 +9589,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade__ctor_mC19CE30B2095ED3D542C04503302
 		return;
 	}
 }
-// Method Definition Index: 100111
+// Method Definition Index: 120827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Fade_Validate_m2A1346D56E474075D5AC2100DCD8D8B353B35963 (Fade_tC60D5557306D335C45B6A1312C143A559AA6FE0A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10215,25 +9598,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Fade_Validate_m2A1346D56E474075D5AC2100D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:62>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SpriteRendererTweenCases.cs:63>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100112
+// Method Definition Index: 120828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_DefaultComplete_m7D908EAEEB4E5A0C7AC9105EA9FDE5903FB03DF3 (Fade_tC60D5557306D335C45B6A1312C143A559AA6FE0A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10264,7 +9638,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_DefaultComplete_m7D908EAEEB4E5A0C7A
 		return;
 	}
 }
-// Method Definition Index: 100113
+// Method Definition Index: 120829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_Invoke_m773AF1F74CF1A45E1553E64604C0E38E1A969892 (Fade_tC60D5557306D335C45B6A1312C143A559AA6FE0A* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -10309,7 +9683,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Fade_Invoke_m773AF1F74CF1A45E1553E64604C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100115
+// Method Definition Index: 120831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* SystemTweenCases_OnCompleted_m571FA1CB77A96AB20830256FFCB09DE8BDB24BD1 (AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0_tweenObject, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___1_onCompleted, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10318,7 +9692,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AsyncOperationTweenCase_t62B96B28D83D5C32880F439D34EBA59903503AA7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:29>
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_0 = ___0_tweenObject;
@@ -10337,15 +9710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_5);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
 		L_6 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_5);
-		V_0 = L_6;
-		goto IL_0021;
-	}
-
-IL_0021:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:30>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = V_0;
-		return L_7;
+		return L_6;
 	}
 }
 #ifdef __clang__
@@ -10356,7 +9721,7 @@ IL_0021:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100116
+// Method Definition Index: 120832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Default_DefaultComplete_mF6C2442CEFAD793F65CE56B7761BAF411D64D33C (Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10364,7 +9729,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Default_DefaultComplete_mF6C2442CEFAD793
 		return;
 	}
 }
-// Method Definition Index: 100117
+// Method Definition Index: 120833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Default_Invoke_m8E93E8F1DFE6B70D99BC545971E8FF288E50F2F1 (Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -10372,24 +9737,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Default_Invoke_m8E93E8F1DFE6B70D99BC5459
 		return;
 	}
 }
-// Method Definition Index: 100118
+// Method Definition Index: 120834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Default_Validate_m3F7E4F6D20E74A84E8E93439B31897FB3A7DBD23 (Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:44>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:45>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
-// Method Definition Index: 100119
+// Method Definition Index: 120835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Default__ctor_m0D61A22A8ACE41A680208932EA1A1994EC147379 (Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10405,7 +9761,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Default__ctor_m0D61A22A8ACE41A680208932E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100120
+// Method Definition Index: 120836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Condition__ctor_m079214888468D2E679494E28E5BC7126E4BEC457 (Condition_t7677C6C35CE68E7328A69C3493B09F375C546351* __this, TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* ___0_callback, const RuntimeMethod* method) 
 {
 	{
@@ -10419,7 +9775,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Condition__ctor_m079214888468D2E679494E2
 		return;
 	}
 }
-// Method Definition Index: 100121
+// Method Definition Index: 120837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Condition_DefaultComplete_m9F59001390E706C7BA0DD4AE54C57E8F87A00500 (Condition_t7677C6C35CE68E7328A69C3493B09F375C546351* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10427,7 +9783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Condition_DefaultComplete_m9F59001390E70
 		return;
 	}
 }
-// Method Definition Index: 100122
+// Method Definition Index: 120838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Condition_Invoke_m4B89F3AEC4E345B4E0ECE96DA62A918011C44554 (Condition_t7677C6C35CE68E7328A69C3493B09F375C546351* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -10439,21 +9795,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Condition_Invoke_m4B89F3AEC4E345B4E0ECE9
 		return;
 	}
 }
-// Method Definition Index: 100123
+// Method Definition Index: 120839
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Condition_Validate_m1A1861EF35E35D2E4B969CEE5B56AF46A57B2D83 (Condition_t7677C6C35CE68E7328A69C3493B09F375C546351* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:70>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:71>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
 #ifdef __clang__
@@ -10506,7 +9853,7 @@ void TweenConditionCallback_Invoke_m2734318192A082700EAED73596E99B6500F85F29_Ope
 	NullCheck(___0_tweenCase);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_tweenCase);
 }
-// Method Definition Index: 100124
+// Method Definition Index: 120840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenConditionCallback__ctor_mD5F5C6F34237EADBDB4F69DBD3B925C333AD052F (TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -10559,20 +9906,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenConditionCallback__ctor_mD5F5C6F342
 	}
 	__this->___extra_arg = (intptr_t)&TweenConditionCallback_Invoke_m2734318192A082700EAED73596E99B6500F85F29_Multicast;
 }
-// Method Definition Index: 100125
+// Method Definition Index: 120841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenConditionCallback_Invoke_m2734318192A082700EAED73596E99B6500F85F29 (TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* __this, Condition_t7677C6C35CE68E7328A69C3493B09F375C546351* ___0_tweenCase, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Condition_t7677C6C35CE68E7328A69C3493B09F375C546351*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_tweenCase, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 100126
+// Method Definition Index: 120842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TweenConditionCallback_BeginInvoke_m09950C3C08BFE4A00F43A48D57AB479C927FEB44 (TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* __this, Condition_t7677C6C35CE68E7328A69C3493B09F375C546351* ___0_tweenCase, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = ___0_tweenCase;
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 100127
+// Method Definition Index: 120843
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenConditionCallback_EndInvoke_m800D233444321D1BBA015D181C71C86B7D5B7427 (TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -10585,7 +9932,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenConditionCallback_EndInvoke_m800D23
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100132
+// Method Definition Index: 120848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NextFrame__ctor_m67F2F0CB0A693DD3C7155D33620B634A963C7D8D (NextFrame_t02E4BAACE30DF5D9D3A54B11CEEE710F5C944CC1* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, int32_t ___1_framesOffset, const RuntimeMethod* method) 
 {
 	{
@@ -10602,36 +9949,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NextFrame__ctor_m67F2F0CB0A693DD3C7155D3
 		return;
 	}
 }
-// Method Definition Index: 100133
+// Method Definition Index: 120849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NextFrame_Invoke_m47F2A99A125D0AF0C4C2A14603A98B94C3324E58 (NextFrame_t02E4BAACE30DF5D9D3A54B11CEEE710F5C944CC1* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:130>
 		int32_t L_0 = __this->___framesOffset;
 		__this->___framesOffset = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:132>
 		int32_t L_1 = __this->___framesOffset;
-		V_0 = (bool)((((int32_t)((((int32_t)L_1) > ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_2 = V_0;
-		if (!L_2)
+		if ((((int32_t)L_1) > ((int32_t)0)))
 		{
-			goto IL_0026;
+			goto IL_001e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:133>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3;
-		L_3 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2;
+		L_2 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
 	}
 
-IL_0026:
+IL_001e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:134>
 		return;
 	}
 }
-// Method Definition Index: 100134
+// Method Definition Index: 120850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NextFrame_DefaultComplete_m43DB87EFD471985FC094963F9FA952000929D35F (NextFrame_t02E4BAACE30DF5D9D3A54B11CEEE710F5C944CC1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10643,21 +9987,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NextFrame_DefaultComplete_m43DB87EFD4719
 		return;
 	}
 }
-// Method Definition Index: 100135
+// Method Definition Index: 120851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NextFrame_Validate_m544BA5A790503BAA8B09BEEDC47882E190E60BF0 (NextFrame_t02E4BAACE30DF5D9D3A54B11CEEE710F5C944CC1* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:143>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:144>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
 #ifdef __clang__
@@ -10668,7 +10003,7 @@ IL_0005:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100136
+// Method Definition Index: 120852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Float__ctor_mD7209A87D11A0EDCBDD34CBA7DEC31166432667E (Float_tD38D8610E71696A8C2F12350C6A4C1E97EC69100* __this, float ___0_startValue, float ___1_resultValue, TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* ___2_callback, const RuntimeMethod* method) 
 {
 	{
@@ -10688,24 +10023,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Float__ctor_mD7209A87D11A0EDCBDD34CBA7DE
 		return;
 	}
 }
-// Method Definition Index: 100137
+// Method Definition Index: 120853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Float_Validate_mC9174085ACA8B2237E3A5FC1233BC0FE9B419865 (Float_tD38D8610E71696A8C2F12350C6A4C1E97EC69100* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:168>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:169>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
-// Method Definition Index: 100138
+// Method Definition Index: 120854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Float_DefaultComplete_mA57FBD5D94A5E6F529BC92988762E75A3AFE62BC (Float_tD38D8610E71696A8C2F12350C6A4C1E97EC69100* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10718,7 +10044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Float_DefaultComplete_mA57FBD5D94A5E6F52
 		return;
 	}
 }
-// Method Definition Index: 100139
+// Method Definition Index: 120855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Float_Invoke_m6DF8CAC155D4CF38A1ED9541086DD0587DA06668 (Float_tD38D8610E71696A8C2F12350C6A4C1E97EC69100* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -10773,7 +10099,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_TweenFloatCallback_t5B545AEE5E610B6
 	il2cppPInvokeFunc(___0_value);
 
 }
-// Method Definition Index: 100140
+// Method Definition Index: 120856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenFloatCallback__ctor_m613F566925FDED01A03C93273CBC137C1E5D051E (TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -10802,20 +10128,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenFloatCallback__ctor_m613F566925FDED
 	}
 	__this->___extra_arg = (intptr_t)&TweenFloatCallback_Invoke_m3965999B4AA1D91CAD03BCD50B6462F517D96F21_Multicast;
 }
-// Method Definition Index: 100141
+// Method Definition Index: 120857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenFloatCallback_Invoke_m3965999B4AA1D91CAD03BCD50B6462F517D96F21 (TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 100142
+// Method Definition Index: 120858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TweenFloatCallback_BeginInvoke_m499A1D8D2BBF71A7DE099574529FAD93D2EDDD89 (TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* __this, float ___0_value, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	void *__d_args[2] = {0};
 	__d_args[0] = Box(il2cpp_defaults.single_class, &___0_value);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 100143
+// Method Definition Index: 120859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenFloatCallback_EndInvoke_m4C904BE101A72C232A80E74FF76DB5CB90FE423B (TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -10828,7 +10154,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenFloatCallback_EndInvoke_m4C904BE101
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100144
+// Method Definition Index: 120860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorCase__ctor_mA9225F82CFAD790685BB1CF41C5E1D1D1D8F6B1A (ColorCase_t51A5FF8D5226808832A5F8081BEA67736CE49237* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_startValue, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* ___2_callback, const RuntimeMethod* method) 
 {
 	{
@@ -10848,24 +10174,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorCase__ctor_mA9225F82CFAD790685BB1CF
 		return;
 	}
 }
-// Method Definition Index: 100145
+// Method Definition Index: 120861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ColorCase_Validate_mF506CD54530864925E78048F180E1D0E71D93234 (ColorCase_t51A5FF8D5226808832A5F8081BEA67736CE49237* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:206>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:207>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
-// Method Definition Index: 100146
+// Method Definition Index: 120862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorCase_DefaultComplete_mE903D54C6B3166E379A8DE5689A71C8DD27D1797 (ColorCase_t51A5FF8D5226808832A5F8081BEA67736CE49237* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10878,7 +10195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorCase_DefaultComplete_mE903D54C6B316
 		return;
 	}
 }
-// Method Definition Index: 100147
+// Method Definition Index: 120863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ColorCase_Invoke_m5F1991E2925A991EF2F106E7FD8EFAEBC55E122C (ColorCase_t51A5FF8D5226808832A5F8081BEA67736CE49237* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -10933,7 +10250,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_TweenColorCallback_t060A8BEDCD8DC1C
 	il2cppPInvokeFunc(___0_color);
 
 }
-// Method Definition Index: 100148
+// Method Definition Index: 120864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenColorCallback__ctor_m8E047F41448EFD96ABA6042642F72F62472374DB (TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_method_pointer((RuntimeMethod*)___1_method);
@@ -10962,13 +10279,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenColorCallback__ctor_m8E047F41448EFD
 	}
 	__this->___extra_arg = (intptr_t)&TweenColorCallback_Invoke_m71D825ADECDAA558D578FE6AED75B926E61802CB_Multicast;
 }
-// Method Definition Index: 100149
+// Method Definition Index: 120865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenColorCallback_Invoke_m71D825ADECDAA558D578FE6AED75B926E61802CB (TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_color, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 100150
+// Method Definition Index: 120866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TweenColorCallback_BeginInvoke_m4E70BDE6D7C164A6A950769CFC6DD798FBFF2466 (TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___1_callback, RuntimeObject* ___2_object, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10981,7 +10298,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TweenColorCallback_BeginInvoke
 	__d_args[0] = Box(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F_il2cpp_TypeInfo_var, &___0_color);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___1_callback, (RuntimeObject*)___2_object);
 }
-// Method Definition Index: 100151
+// Method Definition Index: 120867
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenColorCallback_EndInvoke_m8F05D508FB5716422F63155B9C5627FBFFC80F9F (TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_result, 0);
@@ -10994,7 +10311,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenColorCallback_EndInvoke_m8F05D508FB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100152
+// Method Definition Index: 120868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AsyncOperationTweenCase_get_Progress_mEA12442F6B49D9AE00EF497DEF9D4AB2118E35EC (AsyncOperationTweenCase_t62B96B28D83D5C32880F439D34EBA59903503AA7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11006,7 +10323,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AsyncOperationTweenCase_get_Progress_mE
 		return L_1;
 	}
 }
-// Method Definition Index: 100153
+// Method Definition Index: 120869
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AsyncOperationTweenCase_get_IsOperationDone_m9EE0B499B8EC4C2C0EBB21ECC5102245FCBF16B8 (AsyncOperationTweenCase_t62B96B28D83D5C32880F439D34EBA59903503AA7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11018,7 +10335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AsyncOperationTweenCase_get_IsOperationD
 		return L_1;
 	}
 }
-// Method Definition Index: 100154
+// Method Definition Index: 120870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncOperationTweenCase__ctor_mE1E56A4B74BE4EB9440F8ABDC9EAABE2BFDA547E (AsyncOperationTweenCase_t62B96B28D83D5C32880F439D34EBA59903503AA7* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0_asyncOperation, const RuntimeMethod* method) 
 {
 	{
@@ -11035,7 +10352,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncOperationTweenCase__ctor_mE1E56A4B7
 		return;
 	}
 }
-// Method Definition Index: 100155
+// Method Definition Index: 120871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncOperationTweenCase_DefaultComplete_m6A5B5F287DC07CB495552406B5D04A2E0243A8B1 (AsyncOperationTweenCase_t62B96B28D83D5C32880F439D34EBA59903503AA7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11043,50 +10360,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncOperationTweenCase_DefaultComplete_
 		return;
 	}
 }
-// Method Definition Index: 100156
+// Method Definition Index: 120872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncOperationTweenCase_Invoke_m24F4821AC8514498C107905C7C8273DB17AD4A2C (AsyncOperationTweenCase_t62B96B28D83D5C32880F439D34EBA59903503AA7* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:250>
 		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_0 = __this->___asyncOperation;
 		NullCheck(L_0);
 		bool L_1;
 		L_1 = AsyncOperation_get_isDone_m68A0682777E2132FC033182E9F50303566AA354D(L_0, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_0017;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:251>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3;
-		L_3 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2;
+		L_2 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
 	}
 
-IL_0017:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:252>
 		return;
 	}
 }
-// Method Definition Index: 100157
+// Method Definition Index: 120873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AsyncOperationTweenCase_Validate_m9DD1D49CF58AF16204CC49F501299642DA9779AA (AsyncOperationTweenCase_t62B96B28D83D5C32880F439D34EBA59903503AA7* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:256>
-		V_0 = (bool)1;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/SystemTweenCases.cs:257>
-		bool L_0 = V_0;
-		return L_0;
+		return (bool)1;
 	}
 }
 #ifdef __clang__
@@ -11097,7 +10402,7 @@ IL_0005:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100158
+// Method Definition Index: 120874
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TextTweenCases_DOFontSize_mB33B2B178CE7D281CBB88966656919197AE90E5F (Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___0_tweenObject, int32_t ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11106,7 +10411,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextFontSize_tA45872D84EBB9B629BC72BEBC4F0E033078B42F1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:19>
 		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = ___0_tweenObject;
@@ -11132,18 +10436,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:20>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100159
+// Method Definition Index: 120875
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TextTweenCases_DOFontSize_mF2E69213AB95749B190BCB5CA3AFD01F331CB683 (TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* ___0_tweenObject, int32_t ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11152,7 +10448,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextMeshFontSize_tA70C00FB1FA961ED0E91EAAAEEDEA6C430FE3C14_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:27>
 		TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_0 = ___0_tweenObject;
@@ -11178,18 +10473,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:28>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100160
+// Method Definition Index: 120876
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TextTweenCases_DOFade_m3869AF14C64FFD7B49C668E456398FA55A6A9E03 (TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11198,7 +10485,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextMeshFade_t65DB710E7FAA5A704B4AAB5766C8AD6C9A68BC75_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:35>
 		TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_0 = ___0_tweenObject;
@@ -11224,18 +10510,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:36>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100161
+// Method Definition Index: 120877
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TextTweenCases_DOColor_mF2AAE5907D3239C383BB132399CA05293129F939 (TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* ___0_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11244,7 +10522,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TextMeshColor_t85116AC344614550EFC76A196E4F775EC6E3EABB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:43>
 		TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* L_0 = ___0_tweenObject;
@@ -11270,15 +10547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:44>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
 #ifdef __clang__
@@ -11289,7 +10558,7 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100162
+// Method Definition Index: 120878
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextFontSize__ctor_m8469458A569D293C2F7C63B4057AF7737D2DC535 (TextFontSize_tA45872D84EBB9B629BC72BEBC4F0E033078B42F1* __this, Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___0_tweenObject, int32_t ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11320,7 +10589,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextFontSize__ctor_m8469458A569D293C2F7C
 		return;
 	}
 }
-// Method Definition Index: 100163
+// Method Definition Index: 120879
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextFontSize_Validate_mDCD7437F94CDC679759C1D1152B5C519B2FDABC0 (TextFontSize_tA45872D84EBB9B629BC72BEBC4F0E033078B42F1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11329,25 +10598,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextFontSize_Validate_mDCD7437F94CDC6797
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:59>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:60>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100164
+// Method Definition Index: 120880
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextFontSize_DefaultComplete_mC87D8FD31B2F04FBE9F7E0218B27FDEB0CE4951B (TextFontSize_tA45872D84EBB9B629BC72BEBC4F0E033078B42F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11360,7 +10620,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextFontSize_DefaultComplete_mC87D8FD31B
 		return;
 	}
 }
-// Method Definition Index: 100165
+// Method Definition Index: 120881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextFontSize_Invoke_mF23BA14B3D4FAD02A8DFF1CDF4038EA20CACE9A1 (TextFontSize_tA45872D84EBB9B629BC72BEBC4F0E033078B42F1* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -11387,7 +10647,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextFontSize_Invoke_mF23BA14B3D4FAD02A8D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100166
+// Method Definition Index: 120882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFontSize__ctor_mC375FC2206A1FCE9F9F6DDAD3C259A3A09B83DA6 (TextMeshFontSize_tA70C00FB1FA961ED0E91EAAAEEDEA6C430FE3C14* __this, TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* ___0_tweenObject, int32_t ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11418,7 +10678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFontSize__ctor_mC375FC2206A1FCE9
 		return;
 	}
 }
-// Method Definition Index: 100167
+// Method Definition Index: 120883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextMeshFontSize_Validate_m5754A46FFBBE046B6D680D54C5F5784CEEA336BF (TextMeshFontSize_tA70C00FB1FA961ED0E91EAAAEEDEA6C430FE3C14* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11427,25 +10687,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextMeshFontSize_Validate_m5754A46FFBBE0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:85>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:86>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100168
+// Method Definition Index: 120884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFontSize_DefaultComplete_m4BF79E83DFF5261238647578EC97F49E2CD7C766 (TextMeshFontSize_tA70C00FB1FA961ED0E91EAAAEEDEA6C430FE3C14* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11458,7 +10709,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFontSize_DefaultComplete_m4BF79E
 		return;
 	}
 }
-// Method Definition Index: 100169
+// Method Definition Index: 120885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFontSize_Invoke_m80F1E65F2268D7DA90229D396935028915CFF8CB (TextMeshFontSize_tA70C00FB1FA961ED0E91EAAAEEDEA6C430FE3C14* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -11485,7 +10736,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFontSize_Invoke_m80F1E65F2268D7D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100170
+// Method Definition Index: 120886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFade__ctor_mD74BBBB6974A0386A1C5E1A626754E82D6C176CC (TextMeshFade_t65DB710E7FAA5A704B4AAB5766C8AD6C9A68BC75* __this, TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11517,7 +10768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFade__ctor_mD74BBBB6974A0386A1C5
 		return;
 	}
 }
-// Method Definition Index: 100171
+// Method Definition Index: 120887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextMeshFade_Validate_m233168889C4CE92938C629DA670B1287C48A4A81 (TextMeshFade_t65DB710E7FAA5A704B4AAB5766C8AD6C9A68BC75* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11526,25 +10777,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextMeshFade_Validate_m233168889C4CE9293
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:111>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:112>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100172
+// Method Definition Index: 120888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFade_DefaultComplete_mE24EAEA4436C7E461F3E5DD073CB520020C4D1CD (TextMeshFade_t65DB710E7FAA5A704B4AAB5766C8AD6C9A68BC75* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11575,7 +10817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFade_DefaultComplete_mE24EAEA443
 		return;
 	}
 }
-// Method Definition Index: 100173
+// Method Definition Index: 120889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFade_Invoke_mD50509EAEE1824D5DBE8114EC19959065AB16397 (TextMeshFade_t65DB710E7FAA5A704B4AAB5766C8AD6C9A68BC75* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -11620,7 +10862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshFade_Invoke_mD50509EAEE1824D5DBE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100174
+// Method Definition Index: 120890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshColor__ctor_mD8340946B7AD1C344D26BD08E1E8B68DAA242568 (TextMeshColor_t85116AC344614550EFC76A196E4F775EC6E3EABB* __this, TextMesh_t7E1981C7B03E50D5CA5A3AD5B0D9BB0AB6EE91F8* ___0_tweenObject, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11651,7 +10893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshColor__ctor_mD8340946B7AD1C344D2
 		return;
 	}
 }
-// Method Definition Index: 100175
+// Method Definition Index: 120891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextMeshColor_Validate_mABFA9741C9F3ACDE42882A33E29BFE58700F38F5 (TextMeshColor_t85116AC344614550EFC76A196E4F775EC6E3EABB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11660,25 +10902,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TextMeshColor_Validate_mABFA9741C9F3ACDE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:137>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:138>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100176
+// Method Definition Index: 120892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshColor_DefaultComplete_m9160448E59B7AE7072910BE54321CB42FBC9A3C3 (TextMeshColor_t85116AC344614550EFC76A196E4F775EC6E3EABB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11691,7 +10924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshColor_DefaultComplete_m9160448E5
 		return;
 	}
 }
-// Method Definition Index: 100177
+// Method Definition Index: 120893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshColor_Invoke_mE1E831B6CB8E6A56353A26F6772B9C6A9FD1A4D2 (TextMeshColor_t85116AC344614550EFC76A196E4F775EC6E3EABB* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -11718,7 +10951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshColor_Invoke_mE1E831B6CB8E6A5635
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100178
+// Method Definition Index: 120894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPFontSize__ctor_m32D5155A8A6536D1175FC7456B8BCAC2B4B36369 (TMPFontSize_tBDF8C19A0AB5E13378C03770582D9C00F90FFE6C* __this, TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11743,13 +10976,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPFontSize__ctor_m32D5155A8A6536D1175FC
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_4 = ___0_tweenObject;
 		NullCheck(L_4);
 		float L_5;
-		L_5 = TMP_Text_get_fontSize_m13A8365A56EA2B726EAD826B4A69C8918A528731(L_4, NULL);
+		L_5 = TMP_Text_get_fontSize_m13A8365A56EA2B726EAD826B4A69C8918A528731_inline(L_4, NULL);
 		((TweenCaseFunction_2_t9A9E8A2DAFBEB50D21990321BA7F40400F1576B4*)__this)->___startValue = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:162>
 		return;
 	}
 }
-// Method Definition Index: 100179
+// Method Definition Index: 120895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TMPFontSize_Validate_m958396C6044C1E37659D8353FCE4B3B7ABD403BC (TMPFontSize_tBDF8C19A0AB5E13378C03770582D9C00F90FFE6C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11758,25 +10991,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TMPFontSize_Validate_m958396C6044C1E3765
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:166>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TextTweenCases.cs:167>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100180
+// Method Definition Index: 120896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPFontSize_DefaultComplete_m967B6C7560D58F7A953C284D51BDA7F41450A2BF (TMPFontSize_tBDF8C19A0AB5E13378C03770582D9C00F90FFE6C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11789,7 +11013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPFontSize_DefaultComplete_m967B6C7560D
 		return;
 	}
 }
-// Method Definition Index: 100181
+// Method Definition Index: 120897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPFontSize_Invoke_m6CBEC53BF297D1023140ECF284C9FF0A033DCC3C (TMPFontSize_tBDF8C19A0AB5E13378C03770582D9C00F90FFE6C* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -11816,7 +11040,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPFontSize_Invoke_m6CBEC53BF297D1023140
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100182
+// Method Definition Index: 120898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DORotate_m1E867DAF3DE6B23C03C03DD8F0A44ED9CFDE7393 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11825,7 +11049,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RotateAngle_tA74BD6242128458323BD5AAC5A4B88B1E6380957_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:25>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -11854,18 +11077,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:26>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100183
+// Method Definition Index: 120899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DORotate_m00D3BEAA106621963D4F853604976852CEACAD13 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11874,7 +11089,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RotateQuaternion_t2356F340391BE67407A272F75ADF24DB4C40B6B2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:33>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -11903,18 +11117,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:34>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100184
+// Method Definition Index: 120900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLocalRotate_mB822A6B8B9F9A060F21F60A96E229E91799AAE81 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11923,7 +11129,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LocalRotate_t3443D1B3A4E37094FF06199FCB3A98D96C7075D6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:41>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -11952,18 +11157,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:42>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100185
+// Method Definition Index: 120901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLocalRotate_mD2345BF151055AFA199F7B3D5A543C6F5F806DD2 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11972,7 +11169,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RotateAngle_tA74BD6242128458323BD5AAC5A4B88B1E6380957_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:49>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12001,18 +11197,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:50>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100186
+// Method Definition Index: 120902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DORotateConstant_mBB79313EAB64890E4487E941BFCD975BD68B2D4B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rotationVector, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12021,7 +11209,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RotateConstant_tEE392AB218B8EAEACE2FA4732AB2BDA4EFD8AEB9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:58>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12050,18 +11237,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:59>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100187
+// Method Definition Index: 120903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOMove_m42F849BFC8B8D70B299414CF98BF9311461F8DC7 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12070,7 +11249,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Position_t753BEE8BF7F99943310B3E0FC476BBAE768C1AE3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:66>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12099,18 +11277,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:67>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100188
+// Method Definition Index: 120904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOMove_m667C76B1602B6CF419BDE18F73BC89BE246A4BC7 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12119,7 +11289,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Position_t753BEE8BF7F99943310B3E0FC476BBAE768C1AE3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:74>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12151,18 +11320,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:75>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
-// Method Definition Index: 100189
+// Method Definition Index: 120905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOBezierMove_mB231057D8E34F6222CF2C6B0701470EC2781E395 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_upOffset, float ___3_rightOffset, float ___4_forwardOffset, float ___5_time, float ___6_delay, bool ___7_unscaledTime, int32_t ___8_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12171,7 +11332,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:83>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12203,18 +11363,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_14);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15;
 		L_15 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_14);
-		V_0 = L_15;
-		goto IL_0035;
-	}
-
-IL_0035:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:84>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16 = V_0;
-		return L_16;
+		return L_15;
 	}
 }
-// Method Definition Index: 100190
+// Method Definition Index: 120906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOBezierMove_mDB6983EE91649E2689F158FCDA5E46781F292229 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_controlPoint1, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12223,7 +11375,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:91>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12253,18 +11404,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_0031;
-	}
-
-IL_0031:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:92>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
-// Method Definition Index: 100191
+// Method Definition Index: 120907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOBezierMove_mE6BC173D732E623D7650B03F5F345CC21805ACC2 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_controlPoint1, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___3_controlPoint2, float ___4_time, float ___5_delay, bool ___6_unscaledTime, int32_t ___7_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12273,7 +11416,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:99>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12304,18 +11446,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_13);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14;
 		L_14 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_13);
-		V_0 = L_14;
-		goto IL_0033;
-	}
-
-IL_0033:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:100>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15 = V_0;
-		return L_15;
+		return L_14;
 	}
 }
-// Method Definition Index: 100192
+// Method Definition Index: 120908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DoFollow_m433B0CADBCD56F4E9A7656A38CD0BD913CB1A883 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_target, float ___2_speed, float ___3_minimumDistance, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12324,7 +11458,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Follow_t24107F9FF1FF82B123FB544F8D529055BEFB9289_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:109>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12354,18 +11487,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_0036;
-	}
-
-IL_0036:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:110>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
-// Method Definition Index: 100193
+// Method Definition Index: 120909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOBezierFollow_mC2145808B82E08A391A2C0B63D0A3DC1A8E05860 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_resultValue, float ___2_upOffset, float ___3_rightOffset, float ___4_forwardOffset, float ___5_time, float ___6_delay, bool ___7_unscaledTime, int32_t ___8_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12374,7 +11499,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BezierFollow_t4F522DB2C59A4551A830FE5559FFE32C4F96A6ED_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:118>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12406,18 +11530,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_14);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15;
 		L_15 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_14);
-		V_0 = L_15;
-		goto IL_0035;
-	}
-
-IL_0035:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:119>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16 = V_0;
-		return L_16;
+		return L_15;
 	}
 }
-// Method Definition Index: 100194
+// Method Definition Index: 120910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOMoveX_m8CC3BA64AE961054CC2D6689EB605D9AA3E56D52 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12426,7 +11542,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PositionX_t09C323850DB511AB7DE6B86C947156C1DB0101C8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:124>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12455,18 +11570,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:125>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100195
+// Method Definition Index: 120911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOMoveY_m30521563BAEAA3FEE6AAE4FDFB6668434A3E8A9A (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12475,7 +11582,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PositionY_t62347691E9C0CD0A1F56CF1930C3A7047A2855C6_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:130>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12504,18 +11610,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:131>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100196
+// Method Definition Index: 120912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOMoveZ_mBBA78DE959AC4DCEF9CC85756955BB3FEB1EFD12 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12524,7 +11622,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PositionZ_t798D61032D23A80C62D031A5E6A231DB9CF37B63_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:136>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12553,18 +11650,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:137>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100197
+// Method Definition Index: 120913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOMoveXZ_m4DC8460E9B99DD168BFA9BD81673910B9A3080EC (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValueX, float ___2_resultValueZ, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12573,7 +11662,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PositionXZ_t7D3FF6C1D1538ACFDD6F10EF9A2C5A32DA794887_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:142>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12603,18 +11691,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_0031;
-	}
-
-IL_0031:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:143>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
-// Method Definition Index: 100198
+// Method Definition Index: 120914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOScale_m09C4E3651D04CD04991D65D0DAE5DE2CD9E0FEE4 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12623,7 +11703,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Scale_t2359D211ECABB144E5AAD094C9CA8A2925B11503_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:148>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12652,18 +11731,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:149>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100199
+// Method Definition Index: 120915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOScale_mCF871202FB4BDFAF6B7A612E79D8B8B69859BA87 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12672,7 +11743,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Scale_t2359D211ECABB144E5AAD094C9CA8A2925B11503_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:154>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12706,18 +11776,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_14);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15;
 		L_15 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_14);
-		V_0 = L_15;
-		goto IL_0036;
-	}
-
-IL_0036:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:155>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16 = V_0;
-		return L_16;
+		return L_15;
 	}
 }
-// Method Definition Index: 100200
+// Method Definition Index: 120916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOPushScale_mEEE12F5CE42B555187D3385F432E26D1C620F0E1 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_firstScale, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_secondScale, float ___3_firstScaleTime, float ___4_secondScaleTime, int32_t ___5_firstScaleEasing, int32_t ___6_secondScaleEasing, float ___7_delay, bool ___8_unscaledTime, int32_t ___9_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12726,7 +11788,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PushScale_t3F28BECF71830F9E1B0E176E20345058345696F5_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:163>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12761,18 +11822,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_17);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_18;
 		L_18 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_17);
-		V_0 = L_18;
-		goto IL_003b;
-	}
-
-IL_003b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:164>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_19 = V_0;
-		return L_19;
+		return L_18;
 	}
 }
-// Method Definition Index: 100201
+// Method Definition Index: 120917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOPushScale_m0F817E82A9B7D216D98ED45B0ED11D3A9E6603D2 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_firstScale, float ___2_secondScale, float ___3_firstScaleTime, float ___4_secondScaleTime, int32_t ___5_firstScaleEasing, int32_t ___6_secondScaleEasing, float ___7_delay, bool ___8_unscaledTime, int32_t ___9_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12781,7 +11834,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PushScale_t3F28BECF71830F9E1B0E176E20345058345696F5_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:172>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12820,18 +11872,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_19);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_20;
 		L_20 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_19);
-		V_0 = L_20;
-		goto IL_0045;
-	}
-
-IL_0045:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:173>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_21 = V_0;
-		return L_21;
+		return L_20;
 	}
 }
-// Method Definition Index: 100202
+// Method Definition Index: 120918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOScaleX_m6FE293D1317D9045F42E3B8BC64F20ECE7FD2928 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12840,7 +11884,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScaleX_t1726316E1E369E58529C4FF5CFEC29E6734E1A8E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:178>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12869,18 +11912,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:179>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100203
+// Method Definition Index: 120919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOScaleY_m3228F19B166021C9C4415A6DC70961E24F515752 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12889,7 +11924,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScaleY_tE3ECCA417F36FD8D42BD8246311AB3ADEA207C12_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:184>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12918,18 +11952,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:185>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100204
+// Method Definition Index: 120920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOScaleZ_mFFEEDABC70661F782B48E17AEFB0F6F274BE51B9 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12938,7 +11964,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScaleZ_t1282BF0B095E59F93E8DC902F0FB70C220E74116_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:190>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -12967,18 +11992,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:191>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100205
+// Method Definition Index: 120921
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOPingPongScale_mA3C9866054B30340B0B8207F11C80E5E7B79981B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_minValue, float ___2_maxValue, float ___3_time, int32_t ___4_positiveScaleEasing, int32_t ___5_negativeScaleEasing, float ___6_delay, bool ___7_unscaledTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12987,7 +12004,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PingPongScale_tEFB63F751CE9AD69AE19A0EBF89D6607F585966E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:200>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13012,18 +12028,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_0029;
-	}
-
-IL_0029:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:201>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100206
+// Method Definition Index: 120922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLocalMove_m0A4AC7CD23B90B061D1F6AD2BF573C0A53B0AD18 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13032,7 +12040,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LocalMove_t037F62130D69487D1279BDCD60A0544D0BE87962_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:206>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13061,18 +12068,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:207>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100207
+// Method Definition Index: 120923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLocalMoveX_m8D7A403E3568F064DB7364F3541815C6B8977573 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13081,7 +12080,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LocalPositionX_t79233BF1E15D4C1E9ED598C13704C9F8E5C74EB9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:212>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13110,18 +12108,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:213>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100208
+// Method Definition Index: 120924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLocalMoveY_mB658CE3312E93976509F2E42C13C2175325BC6B8 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13130,7 +12120,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LocalPositionY_t4B6C2840474C8BBF7C698EF54576D85CBF7F945F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:218>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13159,18 +12148,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:219>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100209
+// Method Definition Index: 120925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLocalMoveZ_m483540D119FEDC426ADC44E352D75908FF52AE41 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13179,7 +12160,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LocalPositionZ_tD7EF489E3C1BF6EE0577797D69278D1485F3B3B4_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:224>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13208,18 +12188,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:225>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100210
+// Method Definition Index: 120926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLookAt_m35FF4A619F82C6F7F71CE9427B27DA1BDAD92563 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13228,7 +12200,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LookAt_t2A2D956567F6B5CD7430AA2768EADE02359197B2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:232>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13257,18 +12228,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:233>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100211
+// Method Definition Index: 120927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOLookAt2D_m3A1A1FFDCB2E38948300C0993B5D31F7E4D45645 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, int32_t ___2_type, float ___3_time, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13277,7 +12240,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LookAt2D_tDC175E8068C77D9DE0296CE8DCF53D38E9087663_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:241>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13307,18 +12269,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_12);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
 		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_0 = L_13;
-		goto IL_0031;
-	}
-
-IL_0031:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:242>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_0;
-		return L_14;
+		return L_13;
 	}
 }
-// Method Definition Index: 100212
+// Method Definition Index: 120928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TransformTweenCases_DOShake_mC2C9C8DD75DC97A4066998793EF3A4A709EC6487 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_tweenObject, float ___1_magnitude, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13327,7 +12281,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Shake_tB9838ECF5E04E4F6D538518AB1CA9270AFCEC98F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:250>
 		Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* L_0 = ___0_tweenObject;
@@ -13356,15 +12309,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002f;
-	}
-
-IL_002f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:251>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
 #ifdef __clang__
@@ -13375,7 +12320,7 @@ IL_002f:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100213
+// Method Definition Index: 120929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle__ctor_m756E7FAB7149921664BB3E2395D596AF81C1BB7C (RotateAngle_tA74BD6242128458323BD5AAC5A4B88B1E6380957* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13386,12 +12331,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle__ctor_m756E7FAB7149921664BB3
 	}
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	bool V_1 = false;
-	bool V_2 = false;
-	bool V_3 = false;
-	bool V_4 = false;
-	bool V_5 = false;
-	bool V_6 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:260>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_tweenObject;
@@ -13408,151 +12347,139 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle__ctor_m756E7FAB7149921664BB3
 		float L_5 = L_4.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
 		float L_7 = L_6.___x;
-		V_1 = (bool)((((float)((float)il2cpp_codegen_subtract(L_5, L_7))) > ((float)(180.0f)))? 1 : 0);
-		bool L_8 = V_1;
-		if (!L_8)
+		if ((!(((float)((float)il2cpp_codegen_subtract(L_5, L_7))) > ((float)(180.0f)))))
 		{
-			goto IL_0039;
+			goto IL_0033;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:265>
-		float* L_9 = (float*)(&(&___1_resultValue)->___x);
-		float* L_10 = L_9;
-		float L_11 = *((float*)L_10);
-		*((float*)L_10) = (float)((float)il2cpp_codegen_subtract(L_11, (360.0f)));
+		float* L_8 = (float*)(&(&___1_resultValue)->___x);
+		float* L_9 = L_8;
+		float L_10 = *((float*)L_9);
+		*((float*)L_9) = (float)((float)il2cpp_codegen_subtract(L_10, (360.0f)));
 	}
 
-IL_0039:
+IL_0033:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:266>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = ___1_resultValue;
-		float L_13 = L_12.___y;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_0;
-		float L_15 = L_14.___y;
-		V_2 = (bool)((((float)((float)il2cpp_codegen_subtract(L_13, L_15))) > ((float)(180.0f)))? 1 : 0);
-		bool L_16 = V_2;
-		if (!L_16)
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___1_resultValue;
+		float L_12 = L_11.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_0;
+		float L_14 = L_13.___y;
+		if ((!(((float)((float)il2cpp_codegen_subtract(L_12, L_14))) > ((float)(180.0f)))))
 		{
-			goto IL_0061;
+			goto IL_0057;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:267>
-		float* L_17 = (float*)(&(&___1_resultValue)->___y);
-		float* L_18 = L_17;
-		float L_19 = *((float*)L_18);
-		*((float*)L_18) = (float)((float)il2cpp_codegen_subtract(L_19, (360.0f)));
+		float* L_15 = (float*)(&(&___1_resultValue)->___y);
+		float* L_16 = L_15;
+		float L_17 = *((float*)L_16);
+		*((float*)L_16) = (float)((float)il2cpp_codegen_subtract(L_17, (360.0f)));
 	}
 
-IL_0061:
+IL_0057:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:268>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = ___1_resultValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___1_resultValue;
+		float L_19 = L_18.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_0;
 		float L_21 = L_20.___z;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_0;
-		float L_23 = L_22.___z;
-		V_3 = (bool)((((float)((float)il2cpp_codegen_subtract(L_21, L_23))) > ((float)(180.0f)))? 1 : 0);
-		bool L_24 = V_3;
-		if (!L_24)
+		if ((!(((float)((float)il2cpp_codegen_subtract(L_19, L_21))) > ((float)(180.0f)))))
 		{
-			goto IL_0089;
+			goto IL_007b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:269>
-		float* L_25 = (float*)(&(&___1_resultValue)->___z);
-		float* L_26 = L_25;
-		float L_27 = *((float*)L_26);
-		*((float*)L_26) = (float)((float)il2cpp_codegen_subtract(L_27, (360.0f)));
+		float* L_22 = (float*)(&(&___1_resultValue)->___z);
+		float* L_23 = L_22;
+		float L_24 = *((float*)L_23);
+		*((float*)L_23) = (float)((float)il2cpp_codegen_subtract(L_24, (360.0f)));
 	}
 
-IL_0089:
+IL_007b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:271>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = ___1_resultValue;
-		float L_29 = L_28.___x;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30 = V_0;
-		float L_31 = L_30.___x;
-		V_4 = (bool)((((float)((float)il2cpp_codegen_subtract(L_29, L_31))) < ((float)(-180.0f)))? 1 : 0);
-		bool L_32 = V_4;
-		if (!L_32)
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = ___1_resultValue;
+		float L_26 = L_25.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27 = V_0;
+		float L_28 = L_27.___x;
+		if ((!(((float)((float)il2cpp_codegen_subtract(L_26, L_28))) < ((float)(-180.0f)))))
 		{
-			goto IL_00b3;
+			goto IL_009f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:272>
-		float* L_33 = (float*)(&(&___1_resultValue)->___x);
-		float* L_34 = L_33;
-		float L_35 = *((float*)L_34);
-		*((float*)L_34) = (float)((float)il2cpp_codegen_add(L_35, (360.0f)));
+		float* L_29 = (float*)(&(&___1_resultValue)->___x);
+		float* L_30 = L_29;
+		float L_31 = *((float*)L_30);
+		*((float*)L_30) = (float)((float)il2cpp_codegen_add(L_31, (360.0f)));
 	}
 
-IL_00b3:
+IL_009f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:273>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = ___1_resultValue;
-		float L_37 = L_36.___y;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38 = V_0;
-		float L_39 = L_38.___y;
-		V_5 = (bool)((((float)((float)il2cpp_codegen_subtract(L_37, L_39))) < ((float)(-180.0f)))? 1 : 0);
-		bool L_40 = V_5;
-		if (!L_40)
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = ___1_resultValue;
+		float L_33 = L_32.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34 = V_0;
+		float L_35 = L_34.___y;
+		if ((!(((float)((float)il2cpp_codegen_subtract(L_33, L_35))) < ((float)(-180.0f)))))
 		{
-			goto IL_00dd;
+			goto IL_00c3;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:274>
-		float* L_41 = (float*)(&(&___1_resultValue)->___y);
-		float* L_42 = L_41;
-		float L_43 = *((float*)L_42);
-		*((float*)L_42) = (float)((float)il2cpp_codegen_add(L_43, (360.0f)));
+		float* L_36 = (float*)(&(&___1_resultValue)->___y);
+		float* L_37 = L_36;
+		float L_38 = *((float*)L_37);
+		*((float*)L_37) = (float)((float)il2cpp_codegen_add(L_38, (360.0f)));
 	}
 
-IL_00dd:
+IL_00c3:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:275>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_44 = ___1_resultValue;
-		float L_45 = L_44.___z;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46 = V_0;
-		float L_47 = L_46.___z;
-		V_6 = (bool)((((float)((float)il2cpp_codegen_subtract(L_45, L_47))) < ((float)(-180.0f)))? 1 : 0);
-		bool L_48 = V_6;
-		if (!L_48)
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39 = ___1_resultValue;
+		float L_40 = L_39.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = V_0;
+		float L_42 = L_41.___z;
+		if ((!(((float)((float)il2cpp_codegen_subtract(L_40, L_42))) < ((float)(-180.0f)))))
 		{
-			goto IL_0107;
+			goto IL_00e7;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:276>
-		float* L_49 = (float*)(&(&___1_resultValue)->___z);
-		float* L_50 = L_49;
-		float L_51 = *((float*)L_50);
-		*((float*)L_50) = (float)((float)il2cpp_codegen_add(L_51, (360.0f)));
+		float* L_43 = (float*)(&(&___1_resultValue)->___z);
+		float* L_44 = L_43;
+		float L_45 = *((float*)L_44);
+		*((float*)L_44) = (float)((float)il2cpp_codegen_add(L_45, (360.0f)));
 	}
 
-IL_0107:
+IL_00e7:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:278>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_52 = ___0_tweenObject;
-		NullCheck(L_52);
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_53;
-		L_53 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_52, NULL);
-		((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject = L_53;
-		Il2CppCodeGenWriteBarrier((void**)(&((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject), (void*)L_53);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_46 = ___0_tweenObject;
+		NullCheck(L_46);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_47;
+		L_47 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_46, NULL);
+		((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject = L_47;
+		Il2CppCodeGenWriteBarrier((void**)(&((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject), (void*)L_47);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:280>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_54 = ___0_tweenObject;
-		NullCheck(L_54);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55;
-		L_55 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_54, NULL);
-		((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue = L_55;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_48 = ___0_tweenObject;
+		NullCheck(L_48);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49;
+		L_49 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_48, NULL);
+		((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue = L_49;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:281>
 		return;
 	}
 }
-// Method Definition Index: 100214
+// Method Definition Index: 120930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RotateAngle_Validate_m90A92EDA1672E667CB2BD45BC60FA6AFEFF1D45B (RotateAngle_tA74BD6242128458323BD5AAC5A4B88B1E6380957* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13561,25 +12488,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RotateAngle_Validate_m90A92EDA1672E667CB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:285>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:286>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100215
+// Method Definition Index: 120931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle_DefaultComplete_m11270DA098C5145C7CF40E19465A32EF5683E244 (RotateAngle_tA74BD6242128458323BD5AAC5A4B88B1E6380957* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13592,7 +12510,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle_DefaultComplete_m11270DA098C
 		return;
 	}
 }
-// Method Definition Index: 100216
+// Method Definition Index: 120932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle_Invoke_mBFE247CFEA7884F7EE77ED72A7BE49E7974574B1 (RotateAngle_tA74BD6242128458323BD5AAC5A4B88B1E6380957* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -13619,7 +12537,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateAngle_Invoke_mBFE247CFEA7884F7EE77
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100217
+// Method Definition Index: 120933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateQuaternion__ctor_m4F226F60895FBE7ADF3DFF27FA5C7A0E10685755 (RotateQuaternion_t2356F340391BE67407A272F75ADF24DB4C40B6B2* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13650,7 +12568,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateQuaternion__ctor_m4F226F60895FBE7A
 		return;
 	}
 }
-// Method Definition Index: 100218
+// Method Definition Index: 120934
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RotateQuaternion_Validate_mBF5CEB3DD759742A78A999029960905D6244947C (RotateQuaternion_t2356F340391BE67407A272F75ADF24DB4C40B6B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13659,25 +12577,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RotateQuaternion_Validate_mBF5CEB3DD7597
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:311>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:312>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100219
+// Method Definition Index: 120935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateQuaternion_DefaultComplete_m2A88A0366BCD68D09EB8D4DCC67D5AC8E907B3C8 (RotateQuaternion_t2356F340391BE67407A272F75ADF24DB4C40B6B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13690,7 +12599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateQuaternion_DefaultComplete_m2A88A0
 		return;
 	}
 }
-// Method Definition Index: 100220
+// Method Definition Index: 120936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateQuaternion_Invoke_mCEAC916A29C10F0DD84471781F6829C9BC2F4238 (RotateQuaternion_t2356F340391BE67407A272F75ADF24DB4C40B6B2* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -13717,7 +12626,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateQuaternion_Invoke_mCEAC916A29C10F0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100221
+// Method Definition Index: 120937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotate__ctor_m85371B95EA190179E64630AEFA9181EB489DECE7 (LocalRotate_t3443D1B3A4E37094FF06199FCB3A98D96C7075D6* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13748,7 +12657,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotate__ctor_m85371B95EA190179E6463
 		return;
 	}
 }
-// Method Definition Index: 100222
+// Method Definition Index: 120938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalRotate_Validate_m598591FBE0E082C98CD015ECF4FB007C9625DC51 (LocalRotate_t3443D1B3A4E37094FF06199FCB3A98D96C7075D6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13757,25 +12666,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalRotate_Validate_m598591FBE0E082C98C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:337>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:338>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100223
+// Method Definition Index: 120939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotate_DefaultComplete_m1F5BB9AA7EF12C7365C533E05F05023FD3C4A5F2 (LocalRotate_t3443D1B3A4E37094FF06199FCB3A98D96C7075D6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13788,7 +12688,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotate_DefaultComplete_m1F5BB9AA7EF
 		return;
 	}
 }
-// Method Definition Index: 100224
+// Method Definition Index: 120940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotate_Invoke_mB3DD346FE3A55F64FB81F3EA78EC2FC6BC5B9003 (LocalRotate_t3443D1B3A4E37094FF06199FCB3A98D96C7075D6* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -13815,7 +12715,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotate_Invoke_mB3DD346FE3A55F64FB81
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100225
+// Method Definition Index: 120941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotateAngle__ctor_m376EBC17F103C480164055D11042F4F98AAE0CA5 (LocalRotateAngle_t1E8EA2D492961C1E09412273D86E6305801C305B* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13846,7 +12746,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotateAngle__ctor_m376EBC17F103C480
 		return;
 	}
 }
-// Method Definition Index: 100226
+// Method Definition Index: 120942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalRotateAngle_Validate_m2AFADD8A46F78739E71B97B9F60FD22254BE2027 (LocalRotateAngle_t1E8EA2D492961C1E09412273D86E6305801C305B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13855,8 +12755,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalRotateAngle_Validate_m2AFADD8A46F78
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:366>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
@@ -13865,7 +12763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalRotateAngle_Validate_m2AFADD8A46F78
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_1)
 		{
-			goto IL_001c;
+			goto IL_001a;
 		}
 	}
 	{
@@ -13873,29 +12771,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalRotateAngle_Validate_m2AFADD8A46F78
 		NullCheck(L_2);
 		bool L_3;
 		L_3 = GameObject_get_activeSelf_m4F3E5240E138B66AAA080EA30759A3D0517DA368(L_2, NULL);
-		G_B3_0 = ((int32_t)(L_3));
-		goto IL_001d;
+		return L_3;
 	}
 
-IL_001c:
+IL_001a:
 	{
-		G_B3_0 = 0;
-	}
-
-IL_001d:
-	{
-		V_0 = (bool)G_B3_0;
-		goto IL_0020;
-	}
-
-IL_0020:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:367>
-		bool L_4 = V_0;
-		return L_4;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 100227
+// Method Definition Index: 120943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotateAngle_DefaultComplete_m1B7ECE6E245F088902FC4EDBFE84E97D59C419BC (LocalRotateAngle_t1E8EA2D492961C1E09412273D86E6305801C305B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13908,7 +12792,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotateAngle_DefaultComplete_m1B7ECE
 		return;
 	}
 }
-// Method Definition Index: 100228
+// Method Definition Index: 120944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotateAngle_Invoke_m61FC3111A2FC4783FE755401CE6B7D8833495ED4 (LocalRotateAngle_t1E8EA2D492961C1E09412273D86E6305801C305B* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -13935,7 +12819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalRotateAngle_Invoke_m61FC3111A2FC478
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100229
+// Method Definition Index: 120945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateConstant__ctor_mEEB3708B667ECDAAC3910B5800A08AC2CE391967 (RotateConstant_tEE392AB218B8EAEACE2FA4732AB2BDA4EFD8AEB9* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rotationVector, const RuntimeMethod* method) 
 {
 	{
@@ -13952,7 +12836,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateConstant__ctor_mEEB3708B667ECDAAC3
 		return;
 	}
 }
-// Method Definition Index: 100230
+// Method Definition Index: 120946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RotateConstant_Validate_mB70070F4816A9EC7DDBB7CF214C9ED3C0BFFA352 (RotateConstant_tEE392AB218B8EAEACE2FA4732AB2BDA4EFD8AEB9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13961,25 +12845,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RotateConstant_Validate_mB70070F4816A9EC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:397>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:398>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100231
+// Method Definition Index: 120947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateConstant_DefaultComplete_mDC776B7EB8AC5EFE41A4C6278B8EFB546B24631A (RotateConstant_tEE392AB218B8EAEACE2FA4732AB2BDA4EFD8AEB9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13987,7 +12862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateConstant_DefaultComplete_mDC776B7E
 		return;
 	}
 }
-// Method Definition Index: 100232
+// Method Definition Index: 120948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateConstant_Invoke_mCD48C65D24C0CEBE7F3A353EFC88D7511C52D78D (RotateConstant_tEE392AB218B8EAEACE2FA4732AB2BDA4EFD8AEB9* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -14012,7 +12887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RotateConstant_Invoke_mCD48C65D24C0CEBE7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100233
+// Method Definition Index: 120949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Position__ctor_mB7C2AC952A86B15B1973415200D2EAA5D06CB12C (Position_t753BEE8BF7F99943310B3E0FC476BBAE768C1AE3* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14043,7 +12918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Position__ctor_mB7C2AC952A86B15B19734152
 		return;
 	}
 }
-// Method Definition Index: 100234
+// Method Definition Index: 120950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Position_Validate_mABE6CFC0D8ED1B0CDAEDCA2C656C984F92B09BFE (Position_t753BEE8BF7F99943310B3E0FC476BBAE768C1AE3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14052,25 +12927,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Position_Validate_mABE6CFC0D8ED1B0CDAEDC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:423>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:424>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100235
+// Method Definition Index: 120951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Position_DefaultComplete_m5FC8405E456FC31CAC0AF4DE6B5E73CD94000DAF (Position_t753BEE8BF7F99943310B3E0FC476BBAE768C1AE3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14083,7 +12949,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Position_DefaultComplete_m5FC8405E456FC3
 		return;
 	}
 }
-// Method Definition Index: 100236
+// Method Definition Index: 120952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Position_Invoke_m99E75A4F7FE9148284E73C16E8DD1EBCA560F605 (Position_t753BEE8BF7F99943310B3E0FC476BBAE768C1AE3* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -14110,7 +12976,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Position_Invoke_m99E75A4F7FE9148284E73C1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100237
+// Method Definition Index: 120953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionTransform__ctor_mAFFAB10786BC8F716D20FA99AD130C4631D48E03 (PositionTransform_t56A172672CB64F98B6256B7AB704D92342874D51* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14141,7 +13007,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionTransform__ctor_mAFFAB10786BC8F7
 		return;
 	}
 }
-// Method Definition Index: 100238
+// Method Definition Index: 120954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionTransform_Validate_mB44F4A589321A93AE9257FCD17BB0CB0BCA0E4F2 (PositionTransform_t56A172672CB64F98B6256B7AB704D92342874D51* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14150,25 +13016,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionTransform_Validate_mB44F4A589321
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:454>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:455>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100239
+// Method Definition Index: 120955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionTransform_DefaultComplete_mDF76A1371A99B6DCF5AC43EB2C13DE9C59449445 (PositionTransform_t56A172672CB64F98B6256B7AB704D92342874D51* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14184,7 +13041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionTransform_DefaultComplete_mDF76A
 		return;
 	}
 }
-// Method Definition Index: 100240
+// Method Definition Index: 120956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionTransform_Invoke_m8C24ED60582774504BFA9638E3C4AE58D7EE7537 (PositionTransform_t56A172672CB64F98B6256B7AB704D92342874D51* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -14214,7 +13071,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionTransform_Invoke_m8C24ED60582774
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100241
+// Method Definition Index: 120957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition__ctor_mCF93CC6476E34316D29BEDD05D02994942495667 (BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, float ___2_upOffset, float ___3_rightOffset, float ___4_forwardOffset, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14225,10 +13082,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition__ctor_mCF93CC6476E34316D2
 	}
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_1;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
-	memset((&V_2), 0, sizeof(V_2));
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:483>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_tweenObject;
@@ -14259,49 +13114,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition__ctor_mCF93CC6476E34316D2
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_11;
 		L_11 = Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline(L_9, L_10, NULL);
-		V_1 = L_11;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:493>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_12 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline(NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
-		L_13 = Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline(NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
-		L_14 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_12, L_13, NULL);
-		V_2 = L_14;
+		L_13 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_11, L_12, NULL);
+		V_1 = L_13;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:495>
 		__this->___isQuadratic = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:497>
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_15, (0.5f), NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
-		L_17 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_16, (0.5f), NULL);
+		L_17 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_14, L_16, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
-		L_18 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_15, L_17, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
-		L_19 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
-		float L_20 = ___2_upOffset;
+		L_18 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		float L_19 = ___2_upOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_18, L_19, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
-		L_21 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_19, L_20, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
-		L_22 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_18, L_21, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_2;
-		float L_24 = ___3_rightOffset;
+		L_21 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_17, L_20, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_1;
+		float L_23 = ___3_rightOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_22, L_23, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
-		L_25 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_23, L_24, NULL);
+		L_25 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_21, L_24, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
-		L_26 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_22, L_25, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
-		L_27 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_0), NULL);
-		float L_28 = ___4_forwardOffset;
+		L_26 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_0), NULL);
+		float L_27 = ___4_forwardOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_26, L_27, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
-		L_29 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_27, L_28, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30;
-		L_30 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_26, L_29, NULL);
-		__this->___controlPoint1 = L_30;
+		L_29 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_25, L_28, NULL);
+		__this->___controlPoint1 = L_29;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:498>
 		return;
 	}
 }
-// Method Definition Index: 100242
+// Method Definition Index: 120958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition__ctor_m9C7741406CECE5412C7E663BF42E5931468EC384 (BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_controlPoint, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14337,7 +13190,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition__ctor_m9C7741406CECE5412C
 		return;
 	}
 }
-// Method Definition Index: 100243
+// Method Definition Index: 120959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition__ctor_mCACB23AB148839242E41018DED3AE2E239E6FEAC (BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_controlPoint1, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___3_controlPoint2, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14376,7 +13229,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition__ctor_mCACB23AB148839242E
 		return;
 	}
 }
-// Method Definition Index: 100244
+// Method Definition Index: 120960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierPosition_Validate_m852E785B9692921E9DCFC12A1EAF807328C4272E (BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14385,25 +13238,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierPosition_Validate_m852E785B9692921
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:523>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:524>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100245
+// Method Definition Index: 120961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition_DefaultComplete_m8220FE37BDF9A80B26434CD5317B627D7CAE665C (BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14416,55 +13260,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition_DefaultComplete_m8220FE37
 		return;
 	}
 }
-// Method Definition Index: 100246
+// Method Definition Index: 120962
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierPosition_Invoke_m394EE42F031BE7A353C5F1296B569F1FD26DA739 (BezierPosition_t4258FA7977A17163F965A9813C7364BEC439C217* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:533>
 		bool L_0 = __this->___isQuadratic;
-		V_0 = L_0;
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_003e;
+			goto IL_0037;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:535>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___tweenObject;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = __this->___controlPoint1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___resultValue;
-		float L_6 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
-		float L_7;
-		L_7 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_6, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
-		L_8 = BezierUtils_EvaluateQuadratic_m0C3171C2C50265F94625C2CE80F53781E64AAE99(L_3, L_4, L_5, L_7, NULL);
-		NullCheck(L_2);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_2, L_8, NULL);
-		goto IL_0075;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___tweenObject;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = __this->___controlPoint1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___resultValue;
+		float L_5 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
+		float L_6;
+		L_6 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_5, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = BezierUtils_EvaluateQuadratic_m0C3171C2C50265F94625C2CE80F53781E64AAE99(L_2, L_3, L_4, L_6, NULL);
+		NullCheck(L_1);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_1, L_7, NULL);
+		return;
 	}
 
-IL_003e:
+IL_0037:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:539>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___tweenObject;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = __this->___controlPoint1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = __this->___controlPoint2;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___resultValue;
-		float L_14 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
-		float L_15;
-		L_15 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_14, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
-		L_16 = BezierUtils_EvaluateCubic_m27836B6967707D83CE51EB040BC7F6B9ED49B0D9(L_10, L_11, L_12, L_13, L_15, NULL);
-		NullCheck(L_9);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_9, L_16, NULL);
-	}
-
-IL_0075:
-	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___tweenObject;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___startValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = __this->___controlPoint1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = __this->___controlPoint2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = ((TweenCaseFunction_2_tCDC51C1109436E3D21F8A7E3710C434B900F3C33*)__this)->___resultValue;
+		float L_13 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
+		float L_14;
+		L_14 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_13, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = BezierUtils_EvaluateCubic_m27836B6967707D83CE51EB040BC7F6B9ED49B0D9(L_9, L_10, L_11, L_12, L_14, NULL);
+		NullCheck(L_8);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_8, L_15, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:541>
 		return;
 	}
@@ -14477,7 +13314,7 @@ IL_0075:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100247
+// Method Definition Index: 120963
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierFollow__ctor_m707E8D7A24AEF5E3DD788BF4C02F73A443DAF9A5 (BezierFollow_t4F522DB2C59A4551A830FE5559FFE32C4F96A6ED* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_followTarget, float ___2_upOffset, float ___3_rightOffset, float ___4_forwardOffset, const RuntimeMethod* method) 
 {
 	{
@@ -14521,15 +13358,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierFollow__ctor_m707E8D7A24AEF5E3DD78
 		return;
 	}
 }
-// Method Definition Index: 100248
+// Method Definition Index: 120964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierFollow_RecalculateKeyPoints_m409F47F7F73200E25B64691D6EE75AB7ED511987 (BezierFollow_t4F522DB2C59A4551A830FE5559FFE32C4F96A6ED* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_1;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
-	memset((&V_2), 0, sizeof(V_2));
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:584>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___toTransform;
@@ -14549,50 +13384,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierFollow_RecalculateKeyPoints_m409F4
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_7;
 		L_7 = Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline(L_5, L_6, NULL);
-		V_1 = L_7;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:588>
-		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline(NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
-		L_9 = Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline(NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
-		L_10 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_8, L_9, NULL);
-		V_2 = L_10;
+		L_9 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_7, L_8, NULL);
+		V_1 = L_9;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:590>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___fromTransform;
-		NullCheck(L_11);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
-		L_12 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_11, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_0;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___fromTransform;
+		NullCheck(L_10);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_10, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, (0.5f), NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
-		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_13, (0.5f), NULL);
+		L_14 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_11, L_13, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_12, L_14, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
-		L_16 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
-		float L_17 = __this->___upOffset;
+		L_15 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		float L_16 = __this->___upOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_15, L_16, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
-		L_18 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_16, L_17, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
-		L_19 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_15, L_18, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_2;
-		float L_21 = __this->___rightOffset;
+		L_18 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_14, L_17, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_1;
+		float L_20 = __this->___rightOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_19, L_20, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
-		L_22 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_20, L_21, NULL);
+		L_22 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_18, L_21, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
-		L_23 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_19, L_22, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
-		L_24 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_0), NULL);
-		float L_25 = __this->___forwardOffset;
+		L_23 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_0), NULL);
+		float L_24 = __this->___forwardOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
+		L_25 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_23, L_24, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
-		L_26 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_24, L_25, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
-		L_27 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_23, L_26, NULL);
-		__this->___keyPoint1 = L_27;
+		L_26 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_22, L_25, NULL);
+		__this->___keyPoint1 = L_26;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:591>
 		return;
 	}
 }
-// Method Definition Index: 100249
+// Method Definition Index: 120965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierFollow_Validate_m08658AFF6D7A9B9D224E62E29BA37B0271264A77 (BezierFollow_t4F522DB2C59A4551A830FE5559FFE32C4F96A6ED* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14601,25 +13434,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BezierFollow_Validate_m08658AFF6D7A9B9D2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:595>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:596>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100250
+// Method Definition Index: 120966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierFollow_DefaultComplete_m41721D20453336A3282CDB224360307678B27926 (BezierFollow_t4F522DB2C59A4551A830FE5559FFE32C4F96A6ED* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14635,61 +13459,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierFollow_DefaultComplete_m41721D2045
 		return;
 	}
 }
-// Method Definition Index: 100251
+// Method Definition Index: 120967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BezierFollow_Invoke_m29C2BB02E599E86685113E792AE9C5614920E0C8 (BezierFollow_t4F522DB2C59A4551A830FE5559FFE32C4F96A6ED* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:605>
 		bool L_0 = __this->___isQuadratic;
-		V_0 = L_0;
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_0043;
+			goto IL_003c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:607>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___fromTransform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = __this->___startPosition;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = __this->___keyPoint1;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___toTransform;
-		NullCheck(L_5);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
-		L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
-		float L_7 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
-		float L_8;
-		L_8 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_7, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
-		L_9 = BezierUtils_EvaluateQuadratic_m0C3171C2C50265F94625C2CE80F53781E64AAE99(L_3, L_4, L_6, L_8, NULL);
-		NullCheck(L_2);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_2, L_9, NULL);
-		goto IL_007f;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___fromTransform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = __this->___startPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = __this->___keyPoint1;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___toTransform;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
+		float L_6 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
+		float L_7;
+		L_7 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = BezierUtils_EvaluateQuadratic_m0C3171C2C50265F94625C2CE80F53781E64AAE99(L_2, L_3, L_5, L_7, NULL);
+		NullCheck(L_1);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_1, L_8, NULL);
+		return;
 	}
 
-IL_0043:
+IL_003c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:611>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___fromTransform;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = __this->___startPosition;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = __this->___keyPoint1;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = __this->___keyPoint2;
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___toTransform;
-		NullCheck(L_14);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
-		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
-		float L_16 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
-		float L_17;
-		L_17 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_16, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
-		L_18 = BezierUtils_EvaluateCubic_m27836B6967707D83CE51EB040BC7F6B9ED49B0D9(L_11, L_12, L_13, L_15, L_17, NULL);
-		NullCheck(L_10);
-		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_10, L_18, NULL);
-	}
-
-IL_007f:
-	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___fromTransform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = __this->___startPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = __this->___keyPoint1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = __this->___keyPoint2;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = __this->___toTransform;
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_13, NULL);
+		float L_15 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___state;
+		float L_16;
+		L_16 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, L_15, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = BezierUtils_EvaluateCubic_m27836B6967707D83CE51EB040BC7F6B9ED49B0D9(L_10, L_11, L_12, L_14, L_16, NULL);
+		NullCheck(L_9);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_9, L_17, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:613>
 		return;
 	}
@@ -14702,7 +13519,7 @@ IL_007f:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100252
+// Method Definition Index: 120968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Follow__ctor_mE6FD585FCC18012B5886D73DEB8BFBD83667D2B9 (Follow_t24107F9FF1FF82B123FB544F8D529055BEFB9289* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_target, float ___2_speed, float ___3_minimumDistance, const RuntimeMethod* method) 
 {
 	{
@@ -14735,7 +13552,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Follow__ctor_mE6FD585FCC18012B5886D73DEB
 		return;
 	}
 }
-// Method Definition Index: 100253
+// Method Definition Index: 120969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Follow_Validate_m527831F4D82E78DAFDCB52EC1ADCEF284A75D1A9 (Follow_t24107F9FF1FF82B123FB544F8D529055BEFB9289* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14744,8 +13561,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Follow_Validate_m527831F4D82E78DAFDCB52E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:641>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
@@ -14754,7 +13569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Follow_Validate_m527831F4D82E78DAFDCB52E
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_1)
 		{
-			goto IL_001d;
+			goto IL_001b;
 		}
 	}
 	{
@@ -14762,29 +13577,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Follow_Validate_m527831F4D82E78DAFDCB52E
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
 		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		G_B3_0 = ((int32_t)(L_3));
-		goto IL_001e;
+		return L_3;
 	}
 
-IL_001d:
+IL_001b:
 	{
-		G_B3_0 = 0;
-	}
-
-IL_001e:
-	{
-		V_0 = (bool)G_B3_0;
-		goto IL_0021;
-	}
-
-IL_0021:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:642>
-		bool L_4 = V_0;
-		return L_4;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 100254
+// Method Definition Index: 120970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Follow_DefaultComplete_mCF069AB2E5BEE9CF7C617888512C9DEC8B2B89F8 (Follow_t24107F9FF1FF82B123FB544F8D529055BEFB9289* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14800,10 +13601,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Follow_DefaultComplete_mCF069AB2E5BEE9CF
 		return;
 	}
 }
-// Method Definition Index: 100255
+// Method Definition Index: 120971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Follow_Invoke_m4B2C8DB424B056B6CC1D90CD750B04CE9D97B32E (Follow_t24107F9FF1FF82B123FB544F8D529055BEFB9289* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:651>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___tweenObject;
@@ -14835,20 +13635,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Follow_Invoke_m4B2C8DB424B056B6CC1D90CD7
 		float L_13;
 		L_13 = Vector3_SqrMagnitude_m5ED73273031577902F1BED4CA9C5A0E786A680D1_inline(L_12, NULL);
 		float L_14 = __this->___minimumDistanceSqr;
-		V_0 = (bool)((((int32_t)((!(((float)L_13) <= ((float)L_14)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_15 = V_0;
-		if (!L_15)
+		if ((!(((float)L_13) <= ((float)L_14))))
 		{
-			goto IL_0066;
+			goto IL_005d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:654>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16;
-		L_16 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15;
+		L_15 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(__this, NULL);
 	}
 
-IL_0066:
+IL_005d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:655>
 		return;
@@ -14862,7 +13660,7 @@ IL_0066:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100256
+// Method Definition Index: 120972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionX__ctor_m15266B85E3BEF6B230732B81BD85B5F1CA16530C (PositionX_t09C323850DB511AB7DE6B86C947156C1DB0101C8* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14894,7 +13692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionX__ctor_m15266B85E3BEF6B230732B8
 		return;
 	}
 }
-// Method Definition Index: 100257
+// Method Definition Index: 120973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionX_Validate_m37D38BE642381307171B3973B2DBE15B32BD1BD8 (PositionX_t09C323850DB511AB7DE6B86C947156C1DB0101C8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14903,25 +13701,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionX_Validate_m37D38BE642381307171B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:670>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:671>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100258
+// Method Definition Index: 120974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionX_DefaultComplete_m718252F8B792AD617A80F3658D5D6F38F4330325 (PositionX_t09C323850DB511AB7DE6B86C947156C1DB0101C8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14947,7 +13736,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionX_DefaultComplete_m718252F8B792A
 		return;
 	}
 }
-// Method Definition Index: 100259
+// Method Definition Index: 120975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionX_Invoke_m4FE4E2E70FDC0321AC6F0A5FD04C6AFBB8D9BCDB (PositionX_t09C323850DB511AB7DE6B86C947156C1DB0101C8* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -14987,7 +13776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionX_Invoke_m4FE4E2E70FDC0321AC6F0A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100260
+// Method Definition Index: 120976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionY__ctor_m128C35E6D4FCB0ADA2AB11FB5084D135136D059D (PositionY_t62347691E9C0CD0A1F56CF1930C3A7047A2855C6* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15019,7 +13808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionY__ctor_m128C35E6D4FCB0ADA2AB11F
 		return;
 	}
 }
-// Method Definition Index: 100261
+// Method Definition Index: 120977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionY_Validate_m9C5077AA283E4C683AC05D944DE218732649B488 (PositionY_t62347691E9C0CD0A1F56CF1930C3A7047A2855C6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15028,25 +13817,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionY_Validate_m9C5077AA283E4C683AC0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:696>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:697>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100262
+// Method Definition Index: 120978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionY_DefaultComplete_m3D3BAEF62B09C218949E633A0B0DDB033089FB38 (PositionY_t62347691E9C0CD0A1F56CF1930C3A7047A2855C6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15072,7 +13852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionY_DefaultComplete_m3D3BAEF62B09C
 		return;
 	}
 }
-// Method Definition Index: 100263
+// Method Definition Index: 120979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionY_Invoke_mB39DC5B98D6E1B5ABF4C8DBACED95591D4B69B99 (PositionY_t62347691E9C0CD0A1F56CF1930C3A7047A2855C6* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -15112,7 +13892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionY_Invoke_mB39DC5B98D6E1B5ABF4C8D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100264
+// Method Definition Index: 120980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionXZ__ctor_m643CD0B47096471259FE72261E4DF1AD9FF3849B (PositionXZ_t7D3FF6C1D1538ACFDD6F10EF9A2C5A32DA794887* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValueX, float ___2_resultValueZ, const RuntimeMethod* method) 
 {
 	{
@@ -15153,7 +13933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionXZ__ctor_m643CD0B47096471259FE72
 		return;
 	}
 }
-// Method Definition Index: 100265
+// Method Definition Index: 120981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionXZ_Validate_mFDA1B39A53523997AD7C72B0FAC6AF891C954587 (PositionXZ_t7D3FF6C1D1538ACFDD6F10EF9A2C5A32DA794887* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15162,25 +13942,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionXZ_Validate_mFDA1B39A53523997AD7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:741>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:742>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100266
+// Method Definition Index: 120982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionXZ_DefaultComplete_m2A7CE65D7B503E02ABEE50EF0A04E50BC0054817 (PositionXZ_t7D3FF6C1D1538ACFDD6F10EF9A2C5A32DA794887* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15202,7 +13973,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionXZ_DefaultComplete_m2A7CE65D7B50
 		return;
 	}
 }
-// Method Definition Index: 100267
+// Method Definition Index: 120983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionXZ_Invoke_m40EA89E3AAB55215E6C7FF9CDF429E58DA48934A (PositionXZ_t7D3FF6C1D1538ACFDD6F10EF9A2C5A32DA794887* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -15245,7 +14016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionXZ_Invoke_m40EA89E3AAB55215E6C7F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100268
+// Method Definition Index: 120984
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionZ__ctor_m3B6B040854F1D71EEE57A6936F2366CD976151AC (PositionZ_t798D61032D23A80C62D031A5E6A231DB9CF37B63* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15277,7 +14048,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionZ__ctor_m3B6B040854F1D71EEE57A69
 		return;
 	}
 }
-// Method Definition Index: 100269
+// Method Definition Index: 120985
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionZ_Validate_mD56C80DC34571D7FCCB7B0EC10047B30CC63B98F (PositionZ_t798D61032D23A80C62D031A5E6A231DB9CF37B63* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15286,25 +14057,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PositionZ_Validate_mD56C80DC34571D7FCCB7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:769>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:770>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100270
+// Method Definition Index: 120986
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionZ_DefaultComplete_m98E378D8686C828C7A36439AF84525FE75F433AD (PositionZ_t798D61032D23A80C62D031A5E6A231DB9CF37B63* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15330,7 +14092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionZ_DefaultComplete_m98E378D8686C8
 		return;
 	}
 }
-// Method Definition Index: 100271
+// Method Definition Index: 120987
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionZ_Invoke_m8D939249738370BDB24915C5AC5E332005604EF8 (PositionZ_t798D61032D23A80C62D031A5E6A231DB9CF37B63* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -15370,7 +14132,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PositionZ_Invoke_m8D939249738370BDB24915
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100272
+// Method Definition Index: 120988
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Scale__ctor_m2DED66A9399606E2FB8AB117342BF2367351B169 (Scale_t2359D211ECABB144E5AAD094C9CA8A2925B11503* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15401,7 +14163,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Scale__ctor_m2DED66A9399606E2FB8AB117342
 		return;
 	}
 }
-// Method Definition Index: 100273
+// Method Definition Index: 120989
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Scale_Validate_mE752975C4FE8BB803040CCCD43710EA14D868373 (Scale_t2359D211ECABB144E5AAD094C9CA8A2925B11503* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15410,25 +14172,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Scale_Validate_mE752975C4FE8BB803040CCCD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:795>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:796>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100274
+// Method Definition Index: 120990
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Scale_DefaultComplete_m53EABC4CFF46A5653AD1AA19D29304FBE406D56A (Scale_t2359D211ECABB144E5AAD094C9CA8A2925B11503* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15441,7 +14194,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Scale_DefaultComplete_m53EABC4CFF46A5653
 		return;
 	}
 }
-// Method Definition Index: 100275
+// Method Definition Index: 120991
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Scale_Invoke_m9E0F1BDC613BD5A6094CDFF1D6648252BC9F72FB (Scale_t2359D211ECABB144E5AAD094C9CA8A2925B11503* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -15468,7 +14221,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Scale_Invoke_m9E0F1BDC613BD5A6094CDFF1D6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100276
+// Method Definition Index: 120992
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PushScale__ctor_mC4EF00FD03DD35CFDF2DBFA1134F570C312151FF (PushScale_t3F28BECF71830F9E1B0E176E20345058345696F5* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_firstScaleValue, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_secondScaleValue, float ___3_firstTime, float ___4_secondTime, int32_t ___5_firstScaleEasing, int32_t ___6_secondScaleEasing, const RuntimeMethod* method) 
 {
 	{
@@ -15513,7 +14266,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PushScale__ctor_mC4EF00FD03DD35CFDF2DBFA
 		return;
 	}
 }
-// Method Definition Index: 100277
+// Method Definition Index: 120993
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PushScale_Validate_m55364BEB02D02C79297AC7E1E7B0A5350DDEA6D9 (PushScale_t3F28BECF71830F9E1B0E176E20345058345696F5* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15522,25 +14275,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PushScale_Validate_m55364BEB02D02C79297A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:852>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:853>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100278
+// Method Definition Index: 120994
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PushScale_DefaultComplete_m16336A69CBED0E3B60542F98E4AD9A6A73DB5B12 (PushScale_t3F28BECF71830F9E1B0E176E20345058345696F5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15553,7 +14297,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PushScale_DefaultComplete_m16336A69CBED0
 		return;
 	}
 }
-// Method Definition Index: 100279
+// Method Definition Index: 120995
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PushScale_Invoke_mA62FF5C8071C7581813676E99F8CA34ACC95F111 (PushScale_t3F28BECF71830F9E1B0E176E20345058345696F5* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15562,7 +14306,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PushScale_Invoke_mA62FF5C8071C7581813676
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:862>
 		float L_0;
@@ -15572,57 +14315,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PushScale_Invoke_mA62FF5C8071C7581813676
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:864>
 		float L_2 = __this->___relativeState;
 		float L_3 = __this->___firstTime;
-		V_0 = (bool)((((int32_t)((!(((float)L_2) <= ((float)L_3)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_4 = V_0;
-		if (!L_4)
+		if ((!(((float)L_2) <= ((float)L_3))))
 		{
-			goto IL_006b;
+			goto IL_005f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:866>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___tweenObject;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = __this->___startValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = __this->___firstScaleValue;
-		float L_8 = __this->___firstTime;
-		float L_9 = __this->___relativeState;
-		float L_10;
-		L_10 = Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline((0.0f), L_8, L_9, NULL);
-		int32_t L_11 = __this->___firstScaleEasing;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->___tweenObject;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = __this->___startValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = __this->___firstScaleValue;
+		float L_7 = __this->___firstTime;
+		float L_8 = __this->___relativeState;
+		float L_9;
+		L_9 = Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline((0.0f), L_7, L_8, NULL);
+		int32_t L_10 = __this->___firstScaleEasing;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		float L_12;
-		L_12 = Ease_Interpolate_m04E5BC9AE323BFED727636A82E147A2BB18B7258(L_10, L_11, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
-		L_13 = Vector3_LerpUnclamped_m4109A459C1DB823310A10B8B1E80CB6877418347_inline(L_6, L_7, L_12, NULL);
-		NullCheck(L_5);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_5, L_13, NULL);
-		goto IL_00ac;
+		float L_11;
+		L_11 = Ease_Interpolate_m04E5BC9AE323BFED727636A82E147A2BB18B7258(L_9, L_10, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_LerpUnclamped_m4109A459C1DB823310A10B8B1E80CB6877418347_inline(L_5, L_6, L_11, NULL);
+		NullCheck(L_4);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_4, L_12, NULL);
+		return;
 	}
 
-IL_006b:
+IL_005f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:870>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___tweenObject;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = __this->___firstScaleValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = __this->___secondScaleValue;
-		float L_17 = __this->___firstTime;
-		float L_18;
-		L_18 = TweenCase_get_Duration_m8A26C3040790F99D5A0E279E09FF930EB6846ABE_inline(__this, NULL);
-		float L_19 = __this->___relativeState;
-		float L_20;
-		L_20 = Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline(L_17, L_18, L_19, NULL);
-		int32_t L_21 = __this->___secondScaleEasing;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = __this->___tweenObject;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = __this->___firstScaleValue;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = __this->___secondScaleValue;
+		float L_16 = __this->___firstTime;
+		float L_17;
+		L_17 = TweenCase_get_Duration_m8A26C3040790F99D5A0E279E09FF930EB6846ABE_inline(__this, NULL);
+		float L_18 = __this->___relativeState;
+		float L_19;
+		L_19 = Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline(L_16, L_17, L_18, NULL);
+		int32_t L_20 = __this->___secondScaleEasing;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		float L_22;
-		L_22 = Ease_Interpolate_m04E5BC9AE323BFED727636A82E147A2BB18B7258(L_20, L_21, NULL);
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
-		L_23 = Vector3_LerpUnclamped_m4109A459C1DB823310A10B8B1E80CB6877418347_inline(L_15, L_16, L_22, NULL);
-		NullCheck(L_14);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_14, L_23, NULL);
-	}
-
-IL_00ac:
-	{
+		float L_21;
+		L_21 = Ease_Interpolate_m04E5BC9AE323BFED727636A82E147A2BB18B7258(L_19, L_20, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_LerpUnclamped_m4109A459C1DB823310A10B8B1E80CB6877418347_inline(L_14, L_15, L_21, NULL);
+		NullCheck(L_13);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_13, L_22, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:872>
 		return;
 	}
@@ -15635,7 +14372,7 @@ IL_00ac:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100280
+// Method Definition Index: 120996
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleX__ctor_m57917AD6ED6389F5825025BD815A5988A3AA9F8B (ScaleX_t1726316E1E369E58529C4FF5CFEC29E6734E1A8E* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15667,7 +14404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleX__ctor_m57917AD6ED6389F5825025BD81
 		return;
 	}
 }
-// Method Definition Index: 100281
+// Method Definition Index: 120997
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScaleX_Validate_m2C5E32C8A83C7F24D4914217E861909921485CBE (ScaleX_t1726316E1E369E58529C4FF5CFEC29E6734E1A8E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15676,25 +14413,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScaleX_Validate_m2C5E32C8A83C7F24D491421
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:887>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:888>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100282
+// Method Definition Index: 120998
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleX_DefaultComplete_mDF6D6CD3FB22AACDB9D376BE2A345EDFFBB72885 (ScaleX_t1726316E1E369E58529C4FF5CFEC29E6734E1A8E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15720,7 +14448,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleX_DefaultComplete_mDF6D6CD3FB22AACD
 		return;
 	}
 }
-// Method Definition Index: 100283
+// Method Definition Index: 120999
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleX_Invoke_mA9DE0475960CAFA4E4A00532BF6BE9FF55C93E11 (ScaleX_t1726316E1E369E58529C4FF5CFEC29E6734E1A8E* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -15760,7 +14488,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleX_Invoke_mA9DE0475960CAFA4E4A00532B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100284
+// Method Definition Index: 121000
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleY__ctor_m3B7EA265DD81B1E877DD6DCD2BAC2618D8545E44 (ScaleY_tE3ECCA417F36FD8D42BD8246311AB3ADEA207C12* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15792,7 +14520,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleY__ctor_m3B7EA265DD81B1E877DD6DCD2B
 		return;
 	}
 }
-// Method Definition Index: 100285
+// Method Definition Index: 121001
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScaleY_Validate_m627C3947EF19B146F426A0B4ED2B47E0B065DEE0 (ScaleY_tE3ECCA417F36FD8D42BD8246311AB3ADEA207C12* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15801,25 +14529,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScaleY_Validate_m627C3947EF19B146F426A0B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:913>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:914>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100286
+// Method Definition Index: 121002
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleY_DefaultComplete_m42B24E75996C9285C023729F6BEB13949D5F2615 (ScaleY_tE3ECCA417F36FD8D42BD8246311AB3ADEA207C12* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15845,7 +14564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleY_DefaultComplete_m42B24E75996C9285
 		return;
 	}
 }
-// Method Definition Index: 100287
+// Method Definition Index: 121003
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleY_Invoke_m01B62088B3B44DC33143F0FD4B5C3A90852C4E20 (ScaleY_tE3ECCA417F36FD8D42BD8246311AB3ADEA207C12* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -15885,7 +14604,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleY_Invoke_m01B62088B3B44DC33143F0FD4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100288
+// Method Definition Index: 121004
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleZ__ctor_mFC6A8D05DE331988B1D2792823AC3CFEBAECBBC6 (ScaleZ_t1282BF0B095E59F93E8DC902F0FB70C220E74116* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15917,7 +14636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleZ__ctor_mFC6A8D05DE331988B1D2792823
 		return;
 	}
 }
-// Method Definition Index: 100289
+// Method Definition Index: 121005
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScaleZ_Validate_m7EBE52DFFB0C60470211DC3221822217F8A64739 (ScaleZ_t1282BF0B095E59F93E8DC902F0FB70C220E74116* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15926,25 +14645,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScaleZ_Validate_m7EBE52DFFB0C60470211DC3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:939>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:940>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100290
+// Method Definition Index: 121006
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleZ_DefaultComplete_mC1943FB1C366C28C65D60B345CE5791CC885235B (ScaleZ_t1282BF0B095E59F93E8DC902F0FB70C220E74116* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15970,7 +14680,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleZ_DefaultComplete_mC1943FB1C366C28C
 		return;
 	}
 }
-// Method Definition Index: 100291
+// Method Definition Index: 121007
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleZ_Invoke_mF9476C58990D45754A1B387E3619C351CE439310 (ScaleZ_t1282BF0B095E59F93E8DC902F0FB70C220E74116* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -16010,7 +14720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScaleZ_Invoke_mF9476C58990D45754A1B387E3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100292
+// Method Definition Index: 121008
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingPongScale__ctor_m61414E405C71C78EDFD170A0C4AFA182FD0D02BF (PingPongScale_tEFB63F751CE9AD69AE19A0EBF89D6607F585966E* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_minValue, float ___2_maxValue, float ___3_duration, int32_t ___4_positiveScaleEasing, int32_t ___5_negativeScaleEasing, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16064,7 +14774,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingPongScale__ctor_m61414E405C71C78EDFD
 		return;
 	}
 }
-// Method Definition Index: 100293
+// Method Definition Index: 121009
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PingPongScale_Validate_m717E3F49B5A59F8DF7F113FA81B1C2991597EED2 (PingPongScale_tEFB63F751CE9AD69AE19A0EBF89D6607F585966E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16073,25 +14783,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PingPongScale_Validate_m717E3F49B5A59F8D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:994>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:995>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100294
+// Method Definition Index: 121010
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingPongScale_DefaultComplete_mDAEFF8357401A6872B43E1476F3DC1C2FDBFB037 (PingPongScale_tEFB63F751CE9AD69AE19A0EBF89D6607F585966E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16109,7 +14810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingPongScale_DefaultComplete_mDAEFF8357
 		return;
 	}
 }
-// Method Definition Index: 100295
+// Method Definition Index: 121011
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingPongScale_Invoke_m0287301743DBAB240A330CAD1E09CB9776AC969F (PingPongScale_tEFB63F751CE9AD69AE19A0EBF89D6607F585966E* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16118,7 +14819,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingPongScale_Invoke_m0287301743DBAB240A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEasingFunction_t60E83D178300465330FA6E466893DB94BB6F6229_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1004>
 		float L_0 = __this->___totalTime;
@@ -16130,56 +14830,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PingPongScale_Invoke_m0287301743DBAB240A
 		__this->___direction = (bool)((((int32_t)((!(((float)L_2) <= ((float)L_3)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1008>
 		bool L_4 = __this->___direction;
-		V_0 = L_4;
-		bool L_5 = V_0;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_005e;
+			goto IL_0059;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1010>
-		float L_6 = __this->___minValue;
-		float L_7 = __this->___maxValue;
-		float L_8 = __this->___totalTime;
-		float L_9 = __this->___halfTime;
+		float L_5 = __this->___minValue;
+		float L_6 = __this->___maxValue;
+		float L_7 = __this->___totalTime;
+		float L_8 = __this->___halfTime;
+		float L_9;
+		L_9 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, ((float)(L_7/L_8)), NULL);
 		float L_10;
-		L_10 = TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545(__this, ((float)(L_8/L_9)), NULL);
-		float L_11;
-		L_11 = Mathf_LerpUnclamped_mF35042F9D25A221BDD4B3FD6251224610AFC1F35_inline(L_6, L_7, L_10, NULL);
-		__this->___tempScaleValue = L_11;
-		goto IL_0096;
+		L_10 = Mathf_LerpUnclamped_mF35042F9D25A221BDD4B3FD6251224610AFC1F35_inline(L_5, L_6, L_9, NULL);
+		__this->___tempScaleValue = L_10;
+		goto IL_008f;
 	}
 
-IL_005e:
+IL_0059:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1014>
-		float L_12 = __this->___maxValue;
-		float L_13 = __this->___minValue;
-		RuntimeObject* L_14 = __this->___negativeEaseFunction;
-		float L_15 = __this->___totalTime;
+		float L_11 = __this->___maxValue;
+		float L_12 = __this->___minValue;
+		RuntimeObject* L_13 = __this->___negativeEaseFunction;
+		float L_14 = __this->___totalTime;
+		float L_15 = __this->___halfTime;
 		float L_16 = __this->___halfTime;
-		float L_17 = __this->___halfTime;
-		NullCheck(L_14);
+		NullCheck(L_13);
+		float L_17;
+		L_17 = InterfaceFuncInvoker1< float, float >::Invoke(0, IEasingFunction_t60E83D178300465330FA6E466893DB94BB6F6229_il2cpp_TypeInfo_var, L_13, ((float)(((float)il2cpp_codegen_subtract(L_14, L_15))/L_16)));
 		float L_18;
-		L_18 = InterfaceFuncInvoker1< float, float >::Invoke(0, IEasingFunction_t60E83D178300465330FA6E466893DB94BB6F6229_il2cpp_TypeInfo_var, L_14, ((float)(((float)il2cpp_codegen_subtract(L_15, L_16))/L_17)));
-		float L_19;
-		L_19 = Mathf_LerpUnclamped_mF35042F9D25A221BDD4B3FD6251224610AFC1F35_inline(L_12, L_13, L_18, NULL);
-		__this->___tempScaleValue = L_19;
+		L_18 = Mathf_LerpUnclamped_mF35042F9D25A221BDD4B3FD6251224610AFC1F35_inline(L_11, L_12, L_17, NULL);
+		__this->___tempScaleValue = L_18;
 	}
 
-IL_0096:
+IL_008f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1017>
-		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = __this->___tweenObject;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = __this->___tweenObject;
+		float L_20 = __this->___tempScaleValue;
 		float L_21 = __this->___tempScaleValue;
 		float L_22 = __this->___tempScaleValue;
-		float L_23 = __this->___tempScaleValue;
-		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
-		memset((&L_24), 0, sizeof(L_24));
-		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_24), L_21, L_22, L_23, NULL);
-		NullCheck(L_20);
-		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_20, L_24, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		memset((&L_23), 0, sizeof(L_23));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_23), L_20, L_21, L_22, NULL);
+		NullCheck(L_19);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_19, L_23, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1018>
 		return;
 	}
@@ -16192,7 +14890,7 @@ IL_0096:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100296
+// Method Definition Index: 121012
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalMove__ctor_m7BD6271B8EF0CDE7D7D5F184F2C4E903826BBA06 (LocalMove_t037F62130D69487D1279BDCD60A0544D0BE87962* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16223,7 +14921,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalMove__ctor_m7BD6271B8EF0CDE7D7D5F18
 		return;
 	}
 }
-// Method Definition Index: 100297
+// Method Definition Index: 121013
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalMove_Validate_m7E9E17DE86AA8F42DDF93851F762CB27BBD251A1 (LocalMove_t037F62130D69487D1279BDCD60A0544D0BE87962* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16232,25 +14930,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalMove_Validate_m7E9E17DE86AA8F42DDF9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1033>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1034>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100298
+// Method Definition Index: 121014
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalMove_DefaultComplete_mE6588A51A69B5D17E1B07369CB8107D23F1C1BFB (LocalMove_t037F62130D69487D1279BDCD60A0544D0BE87962* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16263,7 +14952,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalMove_DefaultComplete_mE6588A51A69B5
 		return;
 	}
 }
-// Method Definition Index: 100299
+// Method Definition Index: 121015
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalMove_Invoke_m58078C99001923E0ACDCFFDE1B1E18D47D25820A (LocalMove_t037F62130D69487D1279BDCD60A0544D0BE87962* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -16290,7 +14979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalMove_Invoke_m58078C99001923E0ACDCFF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100300
+// Method Definition Index: 121016
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionX__ctor_mD7CD7294132E1480581F9FA9B18D9CFDEE32EAB4 (LocalPositionX_t79233BF1E15D4C1E9ED598C13704C9F8E5C74EB9* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16322,7 +15011,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionX__ctor_mD7CD7294132E148058
 		return;
 	}
 }
-// Method Definition Index: 100301
+// Method Definition Index: 121017
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalPositionX_Validate_m39E918D45999BC3EE94A42E0ED6D4FF9E998F972 (LocalPositionX_t79233BF1E15D4C1E9ED598C13704C9F8E5C74EB9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16331,25 +15020,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalPositionX_Validate_m39E918D45999BC3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1059>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1060>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100302
+// Method Definition Index: 121018
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionX_DefaultComplete_mCD7862610BE785A12723E6A3D047D2DBEC987CDF (LocalPositionX_t79233BF1E15D4C1E9ED598C13704C9F8E5C74EB9* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16375,7 +15055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionX_DefaultComplete_mCD786261
 		return;
 	}
 }
-// Method Definition Index: 100303
+// Method Definition Index: 121019
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionX_Invoke_mD8A6AB906F0732E2B7BF4AEFE3872DE78815F79A (LocalPositionX_t79233BF1E15D4C1E9ED598C13704C9F8E5C74EB9* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -16415,7 +15095,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionX_Invoke_mD8A6AB906F0732E2B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100304
+// Method Definition Index: 121020
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionY__ctor_mE36D3E98A27841C7D9FA151E50A1B776EE5D375B (LocalPositionY_t4B6C2840474C8BBF7C698EF54576D85CBF7F945F* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16447,7 +15127,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionY__ctor_mE36D3E98A27841C7D9
 		return;
 	}
 }
-// Method Definition Index: 100305
+// Method Definition Index: 121021
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalPositionY_Validate_m4B34AC94D02C531CDE7512B9FB7250DEDAA4D8AF (LocalPositionY_t4B6C2840474C8BBF7C698EF54576D85CBF7F945F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16456,25 +15136,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalPositionY_Validate_m4B34AC94D02C531
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1085>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1086>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100306
+// Method Definition Index: 121022
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionY_DefaultComplete_m617EFACE34AFFB8FAC35FFEC68487382627A40FF (LocalPositionY_t4B6C2840474C8BBF7C698EF54576D85CBF7F945F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16500,7 +15171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionY_DefaultComplete_m617EFACE
 		return;
 	}
 }
-// Method Definition Index: 100307
+// Method Definition Index: 121023
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionY_Invoke_mBEA02EE128B0556DF5666C37797B915859B17487 (LocalPositionY_t4B6C2840474C8BBF7C698EF54576D85CBF7F945F* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -16540,7 +15211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionY_Invoke_mBEA02EE128B0556DF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100308
+// Method Definition Index: 121024
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionZ__ctor_mE63F78D2DB407BA37D420C9E0447EC17924EF0A8 (LocalPositionZ_tD7EF489E3C1BF6EE0577797D69278D1485F3B3B4* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16572,7 +15243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionZ__ctor_mE63F78D2DB407BA37D
 		return;
 	}
 }
-// Method Definition Index: 100309
+// Method Definition Index: 121025
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalPositionZ_Validate_mBEAB0B54997899F8F937F814408F5FC7789A7856 (LocalPositionZ_tD7EF489E3C1BF6EE0577797D69278D1485F3B3B4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16581,25 +15252,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LocalPositionZ_Validate_mBEAB0B54997899F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1111>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1112>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100310
+// Method Definition Index: 121026
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionZ_DefaultComplete_m0B9EC76078D1D5B78B18801F6797896354E04C32 (LocalPositionZ_tD7EF489E3C1BF6EE0577797D69278D1485F3B3B4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16625,7 +15287,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionZ_DefaultComplete_m0B9EC760
 		return;
 	}
 }
-// Method Definition Index: 100311
+// Method Definition Index: 121027
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionZ_Invoke_m17263F27C295DA384578FEA5C052FADC733761AF (LocalPositionZ_tD7EF489E3C1BF6EE0577797D69278D1485F3B3B4* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -16665,7 +15327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LocalPositionZ_Invoke_m17263F27C295DA384
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100312
+// Method Definition Index: 121028
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt__ctor_mCC91D4B7BA4B86E6D64C905E86265FD352C15E1F (LookAt_t2A2D956567F6B5CD7430AA2768EADE02359197B2* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16702,7 +15364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt__ctor_mCC91D4B7BA4B86E6D64C905E86
 		return;
 	}
 }
-// Method Definition Index: 100313
+// Method Definition Index: 121029
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LookAt_Validate_m1AC89063672C5AD9CAC81EF0093F780F586FA597 (LookAt_t2A2D956567F6B5CD7430AA2768EADE02359197B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16711,25 +15373,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LookAt_Validate_m1AC89063672C5AD9CAC81EF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1143>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1144>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100314
+// Method Definition Index: 121030
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt_DefaultComplete_mBF3B787DADDA2C388F78C7ED4B8ED4F9450923EA (LookAt_t2A2D956567F6B5CD7430AA2768EADE02359197B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16742,7 +15395,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt_DefaultComplete_mBF3B787DADDA2C38
 		return;
 	}
 }
-// Method Definition Index: 100315
+// Method Definition Index: 121031
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt_Invoke_mA842B1AD1E6D2DE55FDF1637F1BEC06E23C87B8D (LookAt_t2A2D956567F6B5CD7430AA2768EADE02359197B2* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
@@ -16779,7 +15432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt_Invoke_mA842B1AD1E6D2DE55FDF1637F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100316
+// Method Definition Index: 121032
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt2D__ctor_mEEE30D474D4BFC16EAEF201BB97F309B01C4B5DF (LookAt2D_tDC175E8068C77D9DE0296CE8DCF53D38E9087663* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_resultValue, int32_t ___2_type, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16790,7 +15443,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt2D__ctor_mEEE30D474D4BFC16EAEF201B
 	}
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1170>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_tweenObject;
@@ -16833,26 +15485,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt2D__ctor_mEEE30D474D4BFC16EAEF201B
 		__this->___rotationZ = ((float)il2cpp_codegen_multiply(L_15, (57.2957802f)));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1183>
 		int32_t L_16 = ___2_type;
-		V_1 = (bool)((((int32_t)L_16) == ((int32_t)0))? 1 : 0);
-		bool L_17 = V_1;
-		if (!L_17)
+		if (L_16)
 		{
-			goto IL_0075;
+			goto IL_006d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1184>
-		float L_18 = __this->___rotationZ;
-		__this->___rotationZ = ((float)il2cpp_codegen_subtract(L_18, (90.0f)));
+		float L_17 = __this->___rotationZ;
+		__this->___rotationZ = ((float)il2cpp_codegen_subtract(L_17, (90.0f)));
 	}
 
-IL_0075:
+IL_006d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1185>
 		return;
 	}
 }
-// Method Definition Index: 100317
+// Method Definition Index: 121033
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LookAt2D_Validate_mAB003D79221BA9DE79B2637F2FBFF809E78FA223 (LookAt2D_tDC175E8068C77D9DE0296CE8DCF53D38E9087663* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16861,25 +15511,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LookAt2D_Validate_mAB003D79221BA9DE79B26
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1189>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1190>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100318
+// Method Definition Index: 121034
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt2D_DefaultComplete_m79C0B14F2B30B259BC5E0823D92185070A5F77DC (LookAt2D_tDC175E8068C77D9DE0296CE8DCF53D38E9087663* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16892,7 +15533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt2D_DefaultComplete_m79C0B14F2B30B2
 		return;
 	}
 }
-// Method Definition Index: 100319
+// Method Definition Index: 121035
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt2D_Invoke_m6CB8395685D44A85A84E3E0ACD32FEC3DFB9C1E6 (LookAt2D_tDC175E8068C77D9DE0296CE8DCF53D38E9087663* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -16930,7 +15571,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LookAt2D_Invoke_m6CB8395685D44A85A84E3E0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100320
+// Method Definition Index: 121036
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake__ctor_m01A8810ADEEB5863B7CAE616AB5E24DA81591DEF (Shake_tB9838ECF5E04E4F6D538518AB1CA9270AFCEC98F* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_tweenObject, float ___1_magnitude, const RuntimeMethod* method) 
 {
 	{
@@ -16960,7 +15601,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake__ctor_m01A8810ADEEB5863B7CAE616AB5
 		return;
 	}
 }
-// Method Definition Index: 100321
+// Method Definition Index: 121037
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Shake_Validate_m919F97A46E018A9E240F3EA3A8337FF5026CC4F2 (Shake_tB9838ECF5E04E4F6D538518AB1CA9270AFCEC98F* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16969,25 +15610,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Shake_Validate_m919F97A46E018A9E240F3EA3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1236>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/TransformTweenCases.cs:1237>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100322
+// Method Definition Index: 121038
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_DefaultComplete_mB86B140126CF01AFC33FF594662DA2AE9C4315A8 (Shake_tB9838ECF5E04E4F6D538518AB1CA9270AFCEC98F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17000,7 +15632,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_DefaultComplete_mB86B140126CF01AFC
 		return;
 	}
 }
-// Method Definition Index: 100323
+// Method Definition Index: 121039
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_Invoke_mE73CC95A316126CC1C90C45497BD4B28AA241E38 (Shake_tB9838ECF5E04E4F6D538518AB1CA9270AFCEC98F* __this, float ___0_timeDelta, const RuntimeMethod* method) 
 {
 	{
@@ -17033,7 +15665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shake_Invoke_mE73CC95A316126CC1C90C45497
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100324
+// Method Definition Index: 121040
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* UITweenCases_DOPreferredHeight_m17CB451941B859A00C7DC49F83097FB0D55011A8 (LayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17042,7 +15674,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LayoutElementPrefferedHeight_t5A27EB2697A46167619EBD87A335F1EAE8F5C93E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:15>
 		LayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A* L_0 = ___0_tweenObject;
@@ -17068,18 +15699,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:16>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100325
+// Method Definition Index: 121041
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* UITweenCases_DOFade_m32CDAEE523008748068E100D855F8BE7DA72F5BE (CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17088,7 +15711,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CanvasGroupFade_tA401A3D8B1812D27F44F2390C59B8F1321B3FB96_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:21>
 		CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* L_0 = ___0_tweenObject;
@@ -17114,18 +15736,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:22>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100326
+// Method Definition Index: 121042
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* UITweenCases_DOHorizontalNormalizedPos_mA198BCBE3603A0C77054DED8016D8024AD648CA3 (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17134,7 +15748,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScrollRectNormPosHorizontal_t1E7B98524F1D8E3A2D0836DF0E7AD636D466765D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:27>
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_0 = ___0_tweenObject;
@@ -17160,18 +15773,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:28>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
-// Method Definition Index: 100327
+// Method Definition Index: 121043
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* UITweenCases_DOVerticalNormalizedPos_m866787954B01C88B117110ED6993335A2F2A26C2 (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_tweenObject, float ___1_resultValue, float ___2_time, float ___3_delay, bool ___4_unscaledTime, int32_t ___5_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17180,7 +15785,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScrollRectNormPosVertical_t9A7EF7832C47D45DF9242D5DCA9D33F90ED31B1B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:33>
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_0 = ___0_tweenObject;
@@ -17206,15 +15810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_10);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
 		L_11 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_10);
-		V_0 = L_11;
-		goto IL_002a;
-	}
-
-IL_002a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:34>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_0;
-		return L_12;
+		return L_11;
 	}
 }
 #ifdef __clang__
@@ -17225,7 +15821,7 @@ IL_002a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100328
+// Method Definition Index: 121044
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutElementPrefferedHeight__ctor_mC503B5719A658BD7183081A7593CD47C022317EA (LayoutElementPrefferedHeight_t5A27EB2697A46167619EBD87A335F1EAE8F5C93E* __this, LayoutElement_tB1F24CC11AF4AA87015C8D8EE06D22349C5BF40A* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17256,7 +15852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutElementPrefferedHeight__ctor_mC503
 		return;
 	}
 }
-// Method Definition Index: 100329
+// Method Definition Index: 121045
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LayoutElementPrefferedHeight_Validate_mFFE54652F104F43CA56891C6805A983064CDDD19 (LayoutElementPrefferedHeight_t5A27EB2697A46167619EBD87A335F1EAE8F5C93E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17265,25 +15861,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LayoutElementPrefferedHeight_Validate_mF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:49>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:50>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100330
+// Method Definition Index: 121046
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutElementPrefferedHeight_DefaultComplete_m1967443D02748331E722098E6F789215F905CEA7 (LayoutElementPrefferedHeight_t5A27EB2697A46167619EBD87A335F1EAE8F5C93E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17296,7 +15883,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutElementPrefferedHeight_DefaultComp
 		return;
 	}
 }
-// Method Definition Index: 100331
+// Method Definition Index: 121047
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutElementPrefferedHeight_Invoke_m7D52D4303B26D9A16773C60FF30AE852FA40C8D5 (LayoutElementPrefferedHeight_t5A27EB2697A46167619EBD87A335F1EAE8F5C93E* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -17323,7 +15910,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LayoutElementPrefferedHeight_Invoke_m7D5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100332
+// Method Definition Index: 121048
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CanvasGroupFade__ctor_mD67E3B2422AC562CCC67B7770311262AB2B007E8 (CanvasGroupFade_tA401A3D8B1812D27F44F2390C59B8F1321B3FB96* __this, CanvasGroup_t048C1461B14628CFAEBE6E7353093ADB04EBC094* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17354,7 +15941,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CanvasGroupFade__ctor_mD67E3B2422AC562CC
 		return;
 	}
 }
-// Method Definition Index: 100333
+// Method Definition Index: 121049
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CanvasGroupFade_Validate_mBBDE9E5121F9AF32B5973BCCD59E7AD7808CBCBE (CanvasGroupFade_tA401A3D8B1812D27F44F2390C59B8F1321B3FB96* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17363,25 +15950,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CanvasGroupFade_Validate_mBBDE9E5121F9AF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:75>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:76>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100334
+// Method Definition Index: 121050
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CanvasGroupFade_DefaultComplete_mC9C77A757401A0B059F5FB5CFFD515D2EF3254A6 (CanvasGroupFade_tA401A3D8B1812D27F44F2390C59B8F1321B3FB96* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17394,7 +15972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CanvasGroupFade_DefaultComplete_mC9C77A7
 		return;
 	}
 }
-// Method Definition Index: 100335
+// Method Definition Index: 121051
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CanvasGroupFade_Invoke_m9C8FBC0CBD03BC3090BAE1ABE19B51878AD6A9A8 (CanvasGroupFade_tA401A3D8B1812D27F44F2390C59B8F1321B3FB96* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -17421,7 +15999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CanvasGroupFade_Invoke_m9C8FBC0CBD03BC30
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100336
+// Method Definition Index: 121052
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosHorizontal__ctor_m99A267BC7E9289FD348DD88455F503F48C31064B (ScrollRectNormPosHorizontal_t1E7B98524F1D8E3A2D0836DF0E7AD636D466765D* __this, ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17452,7 +16030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosHorizontal__ctor_m99A26
 		return;
 	}
 }
-// Method Definition Index: 100337
+// Method Definition Index: 121053
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScrollRectNormPosHorizontal_Validate_m41D70496BEAB2C30A413649D23FD0B50880D892B (ScrollRectNormPosHorizontal_t1E7B98524F1D8E3A2D0836DF0E7AD636D466765D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17461,25 +16039,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScrollRectNormPosHorizontal_Validate_m41
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:101>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:102>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100338
+// Method Definition Index: 121054
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosHorizontal_DefaultComplete_mF2829CACFC03549FCFBCAE838F3AC21656326541 (ScrollRectNormPosHorizontal_t1E7B98524F1D8E3A2D0836DF0E7AD636D466765D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17492,7 +16061,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosHorizontal_DefaultCompl
 		return;
 	}
 }
-// Method Definition Index: 100339
+// Method Definition Index: 121055
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosHorizontal_Invoke_mBB19DDF375AF4FD7F68FFB0E84B5AAED3416E5FE (ScrollRectNormPosHorizontal_t1E7B98524F1D8E3A2D0836DF0E7AD636D466765D* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -17519,7 +16088,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosHorizontal_Invoke_mBB19
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100340
+// Method Definition Index: 121056
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosVertical__ctor_m704B8A09DC4FF929626B77A1C23647B5983FBA16 (ScrollRectNormPosVertical_t9A7EF7832C47D45DF9242D5DCA9D33F90ED31B1B* __this, ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_tweenObject, float ___1_resultValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17550,7 +16119,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosVertical__ctor_m704B8A0
 		return;
 	}
 }
-// Method Definition Index: 100341
+// Method Definition Index: 121057
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScrollRectNormPosVertical_Validate_mB332631B86F43A37F9C4EFB3CFF247C35EA83434 (ScrollRectNormPosVertical_t9A7EF7832C47D45DF9242D5DCA9D33F90ED31B1B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17559,25 +16128,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScrollRectNormPosVertical_Validate_mB332
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:127>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)__this)->___parentObject;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Cases/UITweenCases.cs:128>
-		bool L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100342
+// Method Definition Index: 121058
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosVertical_DefaultComplete_m4D57A68A80EDFBAEC5271EFF07FBA65D5D66FB49 (ScrollRectNormPosVertical_t9A7EF7832C47D45DF9242D5DCA9D33F90ED31B1B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17590,7 +16150,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosVertical_DefaultComplet
 		return;
 	}
 }
-// Method Definition Index: 100343
+// Method Definition Index: 121059
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosVertical_Invoke_mDEF4AFF0040A663643E6F3FCE20DCE951D80AB0E (ScrollRectNormPosVertical_t9A7EF7832C47D45DF9242D5DCA9D33F90ED31B1B* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -17617,7 +16177,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScrollRectNormPosVertical_Invoke_mDEF4AF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100344
+// Method Definition Index: 121060
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationCurveEasingFunction__ctor_mAD8282625697ACCF30849273628029142F876AF0 (AnimationCurveEasingFunction_t2D34EDD61EDF148451CE4FF1DCA4C6FC7A1E2731* __this, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___0_easingCurve, const RuntimeMethod* method) 
 {
 	{
@@ -17645,10 +16205,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationCurveEasingFunction__ctor_mAD82
 		return;
 	}
 }
-// Method Definition Index: 100345
+// Method Definition Index: 121061
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurveEasingFunction_Interpolate_m9A00C53B6D79ED2C7F471F03A5BB0C0CA7134E51 (AnimationCurveEasingFunction_t2D34EDD61EDF148451CE4FF1DCA4C6FC7A1E2731* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/AnimationCurveEasingFunction.cs:38>
 		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_0 = __this->___easingCurve;
@@ -17657,15 +16216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurveEasingFunction_Interpolat
 		NullCheck(L_0);
 		float L_3;
 		L_3 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_0, ((float)il2cpp_codegen_multiply(L_1, L_2)), NULL);
-		V_0 = L_3;
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/AnimationCurveEasingFunction.cs:39>
-		float L_4 = V_0;
-		return L_4;
+		return L_3;
 	}
 }
 #ifdef __clang__
@@ -17676,7 +16227,7 @@ IL_0017:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100346
+// Method Definition Index: 121062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CustomEasingFunction_get_Name_m4443A76B4628B47B5444A3611D25113A542B5C1D (CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17685,7 +16236,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CustomEasingFunction_get_Name_m4443
 		return L_0;
 	}
 }
-// Method Definition Index: 100347
+// Method Definition Index: 121063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomEasingFunction__ctor_mF2C38831250CC50DFEBBA64E2049C8D1A049CE9E (CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* __this, String_t* ___0_name, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___1_easingCurve, const RuntimeMethod* method) 
 {
 	{
@@ -17705,7 +16256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomEasingFunction__ctor_mF2C38831250C
 		return;
 	}
 }
-// Method Definition Index: 100348
+// Method Definition Index: 121064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomEasingFunction_Init_m5EA8B56948E214389F94D57D7BF764434A194B29 (CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17727,10 +16278,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CustomEasingFunction_Init_m5EA8B56948E21
 		return;
 	}
 }
-// Method Definition Index: 100349
+// Method Definition Index: 121065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CustomEasingFunction_Interpolate_mBD38374DC063B74B9A904E5428876AFA446F0966 (CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/CustomEasingFunction.cs:55>
 		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_0 = __this->___easingCurve;
@@ -17739,15 +16289,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CustomEasingFunction_Interpolate_mBD383
 		NullCheck(L_0);
 		float L_3;
 		L_3 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_0, ((float)il2cpp_codegen_multiply(L_1, L_2)), NULL);
-		V_0 = L_3;
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/CustomEasingFunction.cs:56>
-		float L_4 = V_0;
-		return L_4;
+		return L_3;
 	}
 }
 #ifdef __clang__
@@ -17758,7 +16300,7 @@ IL_0017:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100350
+// Method Definition Index: 121066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ease_Init_m144B4DA4E738AA8E1DEC7BF045154065984EB3A4 (CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* ___0_easingFunctions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17776,11 +16318,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ease_Init_m144B4DA4E738AA8E1DEC7BF045154
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6F5EC7239B41C242FCB23B64D91DA0070FC1C044);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
+	int32_t V_0 = 0;
 	int32_t V_1 = 0;
-	int32_t V_2 = 0;
-	bool V_3 = false;
-	bool V_4 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:117>
 		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_0 = (Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180*)il2cpp_codegen_object_new(Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180_il2cpp_TypeInfo_var);
@@ -17796,118 +16335,110 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ease_Init_m144B4DA4E738AA8E1DEC7BF045154
 		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_2 = ___0_easingFunctions;
 		bool L_3;
 		L_3 = CoreExtensions_IsNullOrEmpty_TisCustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0_mE7E39D2DDD220549D44348C07DB7361D6F10F233(L_2, CoreExtensions_IsNullOrEmpty_TisCustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0_mE7E39D2DDD220549D44348C07DB7361D6F10F233_RuntimeMethod_var);
-		V_0 = (bool)((((int32_t)L_3) == ((int32_t)0))? 1 : 0);
-		bool L_4 = V_0;
-		if (!L_4)
+		if (L_3)
 		{
-			goto IL_007a;
+			goto IL_0061;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:122>
-		V_1 = 0;
-		goto IL_0069;
+		V_0 = 0;
+		goto IL_0057;
 	}
 
-IL_0023:
+IL_001c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:124>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_5 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
-		int32_t L_6 = V_1;
-		NullCheck(L_5);
-		int32_t L_7 = L_6;
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_8 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
-		NullCheck(L_8);
-		CustomEasingFunction_Init_m5EA8B56948E214389F94D57D7BF764434A194B29(L_8, NULL);
+		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_4 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		NullCheck(L_7);
+		CustomEasingFunction_Init_m5EA8B56948E214389F94D57D7BF764434A194B29(L_7, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:126>
-		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_9 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
-		int32_t L_10 = V_1;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_8 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
+		int32_t L_9 = V_0;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		NullCheck(L_11);
+		String_t* L_12;
+		L_12 = CustomEasingFunction_get_Name_m4443A76B4628B47B5444A3611D25113A542B5C1D_inline(L_11, NULL);
 		NullCheck(L_12);
-		String_t* L_13;
-		L_13 = CustomEasingFunction_get_Name_m4443A76B4628B47B5444A3611D25113A542B5C1D_inline(L_12, NULL);
-		NullCheck(L_13);
-		int32_t L_14;
-		L_14 = VirtualFuncInvoker0< int32_t >::Invoke(2, L_13);
-		V_2 = L_14;
+		int32_t L_13;
+		L_13 = VirtualFuncInvoker0< int32_t >::Invoke(2, L_12);
+		V_1 = L_13;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:127>
-		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_15 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
-		int32_t L_16 = V_2;
-		NullCheck(L_15);
-		bool L_17;
-		L_17 = Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9(L_15, L_16, Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9_RuntimeMethod_var);
-		V_3 = (bool)((((int32_t)L_17) == ((int32_t)0))? 1 : 0);
-		bool L_18 = V_3;
-		if (!L_18)
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_14 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
+		int32_t L_15 = V_1;
+		NullCheck(L_14);
+		bool L_16;
+		L_16 = Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9(L_14, L_15, Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9_RuntimeMethod_var);
+		if (L_16)
 		{
-			goto IL_0064;
+			goto IL_0053;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:129>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_19 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
-		int32_t L_20 = V_2;
-		int32_t L_21 = V_1;
-		NullCheck(L_19);
-		Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C(L_19, L_20, L_21, Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C_RuntimeMethod_var);
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_17 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
+		int32_t L_18 = V_1;
+		int32_t L_19 = V_0;
+		NullCheck(L_17);
+		Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C(L_17, L_18, L_19, Dictionary_2_Add_m72902A2BCD2D0374D5A7C1E45739C6E95C42A59C_RuntimeMethod_var);
 	}
 
-IL_0064:
+IL_0053:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:122>
-		int32_t L_22 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 1));
+		int32_t L_20 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
-IL_0069:
+IL_0057:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:122>
-		int32_t L_23 = V_1;
+		int32_t L_21 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_24 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
-		NullCheck(L_24);
-		V_4 = (bool)((((int32_t)L_23) < ((int32_t)((int32_t)(((RuntimeArray*)L_24)->max_length))))? 1 : 0);
-		bool L_25 = V_4;
-		if (L_25)
+		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_22 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
+		NullCheck(L_22);
+		if ((((int32_t)L_21) < ((int32_t)((int32_t)(((RuntimeArray*)L_22)->max_length)))))
 		{
-			goto IL_0023;
+			goto IL_001c;
 		}
 	}
-	{
-	}
 
-IL_007a:
+IL_0061:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:134>
-		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_26 = (KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)SZArrayNew(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var, (uint32_t)2);
-		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_27 = L_26;
-		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_28;
-		memset((&L_28), 0, sizeof(L_28));
-		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_28), (0.0f), (0.0f), NULL);
-		NullCheck(L_27);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(0), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_28);
-		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_29 = L_27;
-		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_30;
-		memset((&L_30), 0, sizeof(L_30));
-		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_30), (1.0f), (1.0f), NULL);
-		NullCheck(L_29);
-		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(1), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_30);
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_31 = (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354*)il2cpp_codegen_object_new(AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
-		AnimationCurve__ctor_mEABC98C03805713354D61E50D9340766BD5B717E(L_31, L_29, NULL);
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_32 = (CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0*)il2cpp_codegen_object_new(CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0_il2cpp_TypeInfo_var);
-		CustomEasingFunction__ctor_mF2C38831250CC50DFEBBA64E2049C8D1A049CE9E(L_32, _stringLiteral6F5EC7239B41C242FCB23B64D91DA0070FC1C044, L_31, NULL);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_23 = (KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)SZArrayNew(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var, (uint32_t)2);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_24 = L_23;
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_25;
+		memset((&L_25), 0, sizeof(L_25));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_25), (0.0f), (0.0f), NULL);
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(0), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_25);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_26 = L_24;
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_27;
+		memset((&L_27), 0, sizeof(L_27));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_27), (1.0f), (1.0f), NULL);
+		NullCheck(L_26);
+		(L_26)->SetAt(static_cast<il2cpp_array_size_t>(1), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_27);
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_28 = (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354*)il2cpp_codegen_object_new(AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
+		AnimationCurve__ctor_mEABC98C03805713354D61E50D9340766BD5B717E(L_28, L_26, NULL);
+		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_29 = (CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0*)il2cpp_codegen_object_new(CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0_il2cpp_TypeInfo_var);
+		CustomEasingFunction__ctor_mF2C38831250CC50DFEBBA64E2049C8D1A049CE9E(L_29, _stringLiteral6F5EC7239B41C242FCB23B64D91DA0070FC1C044, L_28, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction = L_32;
-		Il2CppCodeGenWriteBarrier((void**)(&((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction), (void*)L_32);
+		((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction = L_29;
+		Il2CppCodeGenWriteBarrier((void**)(&((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction), (void*)L_29);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:135>
 		return;
 	}
 }
-// Method Definition Index: 100351
+// Method Definition Index: 121067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* Ease_GetCustomEasingFunction_m4EFE07A75411B033D8B5DD3C4EF29F586824398D (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17921,8 +16452,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomEasingFunction_t5449C7747251FEFFF664896
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:143>
 		String_t* L_0 = ___0_name;
@@ -17937,52 +16466,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomEasingFunction_t5449C7747251FEFFF664896
 		NullCheck(L_2);
 		bool L_4;
 		L_4 = Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9(L_2, L_3, Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9_RuntimeMethod_var);
-		V_1 = L_4;
-		bool L_5 = V_1;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_002c;
+			goto IL_0026;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:146>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_6 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
-		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_7 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
-		int32_t L_8 = V_0;
-		NullCheck(L_7);
-		int32_t L_9;
-		L_9 = Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F(L_7, L_8, Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F_RuntimeMethod_var);
+		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_5 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_6 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
+		int32_t L_7 = V_0;
 		NullCheck(L_6);
-		int32_t L_10 = L_9;
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_11 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
-		V_2 = L_11;
-		goto IL_0045;
+		int32_t L_8;
+		L_8 = Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F(L_6, L_7, Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F_RuntimeMethod_var);
+		NullCheck(L_5);
+		int32_t L_9 = L_8;
+		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_10 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		return L_10;
 	}
 
-IL_002c:
+IL_0026:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:149>
-		String_t* L_12 = ___0_name;
-		String_t* L_13;
-		L_13 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral9B1462D0E729FED74D6E421541C2C2F95D45536B, L_12, NULL);
+		String_t* L_11 = ___0_name;
+		String_t* L_12;
+		L_12 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral9B1462D0E729FED74D6E421541C2C2F95D45536B, L_11, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
-		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_13, NULL);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_12, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:151>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_14 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction;
-		V_2 = L_14;
-		goto IL_0045;
-	}
-
-IL_0045:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:152>
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_15 = V_2;
-		return L_15;
+		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_13 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction;
+		return L_13;
 	}
 }
-// Method Definition Index: 100352
+// Method Definition Index: 121068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* Ease_GetCustomEasingFunction_m4BC82AD64256538F7F30C0F78E98DA1ED2D1F17C (int32_t ___0_hash, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17995,8 +16513,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomEasingFunction_t5449C7747251FEFFF664896
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral53F66CA0F8BA2FF1D1105564CAFBF1FAC8EA585A);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:160>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
@@ -18005,49 +16521,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CustomEasingFunction_t5449C7747251FEFFF664896
 		NullCheck(L_0);
 		bool L_2;
 		L_2 = Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9(L_0, L_1, Dictionary_2_ContainsKey_m050AC0D9D6F681C25C12FBBC7DD71F926D206ED9_RuntimeMethod_var);
-		V_0 = L_2;
-		bool L_3 = V_0;
-		if (!L_3)
+		if (!L_2)
 		{
-			goto IL_0025;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:162>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_4 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
-		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_5 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
-		int32_t L_6 = ___0_hash;
-		NullCheck(L_5);
-		int32_t L_7;
-		L_7 = Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F(L_5, L_6, Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F_RuntimeMethod_var);
+		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_3 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctions;
+		Dictionary_2_tABE19B9C5C52F1DE14F0D3287B2696E7D7419180* L_4 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___customEasingFunctionsLink;
+		int32_t L_5 = ___0_hash;
 		NullCheck(L_4);
-		int32_t L_8 = L_7;
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_9 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
-		V_1 = L_9;
-		goto IL_0038;
+		int32_t L_6;
+		L_6 = Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F(L_4, L_5, Dictionary_2_get_Item_m8B87B804DF06D6420B1DCE028675738AA8F3310F_RuntimeMethod_var);
+		NullCheck(L_3);
+		int32_t L_7 = L_6;
+		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_8 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		return L_8;
 	}
 
-IL_0025:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:165>
 		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral53F66CA0F8BA2FF1D1105564CAFBF1FAC8EA585A, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:167>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_10 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction;
-		V_1 = L_10;
-		goto IL_0038;
-	}
-
-IL_0038:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:168>
-		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_11 = V_1;
-		return L_11;
+		CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* L_9 = ((Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_StaticFields*)il2cpp_codegen_static_fields_for(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var))->___defaultEasingFunction;
+		return L_9;
 	}
 }
-// Method Definition Index: 100353
+// Method Definition Index: 121069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_Interpolate_m04E5BC9AE323BFED727636A82E147A2BB18B7258 (float ___0_p, int32_t ___1_ease, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18057,7 +16562,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_Interpolate_m04E5BC9AE323BFED72763
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEasingFunction_t60E83D178300465330FA6E466893DB94BB6F6229_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:180>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
@@ -18070,18 +16574,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_Interpolate_m04E5BC9AE323BFED72763
 		NullCheck(L_3);
 		float L_5;
 		L_5 = InterfaceFuncInvoker1< float, float >::Invoke(0, IEasingFunction_t60E83D178300465330FA6E466893DB94BB6F6229_il2cpp_TypeInfo_var, L_3, L_4);
-		V_0 = L_5;
-		goto IL_0011;
-	}
-
-IL_0011:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:181>
-		float L_6 = V_0;
-		return L_6;
+		return L_5;
 	}
 }
-// Method Definition Index: 100354
+// Method Definition Index: 121070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Ease_GetFunction_m9F43B76FA14806201FD86C9876213E1BCBCA6796 (int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18090,7 +16586,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Ease_GetFunction_m9F43B76FA148
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	RuntimeObject* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:189>
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
@@ -18099,18 +16594,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Ease_GetFunction_m9F43B76FA148
 		NullCheck(L_0);
 		int32_t L_2 = L_1;
 		RuntimeObject* L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
-		V_0 = L_3;
-		goto IL_000b;
-	}
-
-IL_000b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:190>
-		RuntimeObject* L_4 = V_0;
-		return L_4;
+		return L_3;
 	}
 }
-// Method Definition Index: 100355
+// Method Definition Index: 121071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_BounceEaseIn_mD91288387CAF366D34F11B4EB2478F1BE505344A (float ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18119,107 +16606,77 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_BounceEaseIn_mD91288387CAF366D34F1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:195>
 		float L_0 = ___0_p;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		float L_1;
 		L_1 = Ease_BounceEaseOut_m2CA2E6E9D3EA91FE87BBADDC2542D0BD7CF1CB9B(((float)il2cpp_codegen_subtract((1.0f), L_0)), NULL);
-		V_0 = ((float)il2cpp_codegen_subtract((1.0f), L_1));
-		goto IL_0016;
-	}
-
-IL_0016:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:196>
-		float L_2 = V_0;
-		return L_2;
+		return ((float)il2cpp_codegen_subtract((1.0f), L_1));
 	}
 }
-// Method Definition Index: 100356
+// Method Definition Index: 121072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_BounceEaseOut_m2CA2E6E9D3EA91FE87BBADDC2542D0BD7CF1CB9B (float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
-	bool V_2 = false;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:200>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.363636374f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.363636374f)))))
 		{
-			goto IL_0020;
+			goto IL_0018;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:202>
+		float L_1 = ___0_p;
 		float L_2 = ___0_p;
-		float L_3 = ___0_p;
-		V_1 = ((float)(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((121.0f), L_2)), L_3))/(16.0f)));
-		goto IL_0089;
+		return ((float)(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((121.0f), L_1)), L_2))/(16.0f)));
 	}
 
-IL_0020:
+IL_0018:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:204>
-		float L_4 = ___0_p;
-		V_2 = (bool)((((float)L_4) < ((float)(0.727272749f)))? 1 : 0);
-		bool L_5 = V_2;
-		if (!L_5)
+		float L_3 = ___0_p;
+		if ((!(((float)L_3) < ((float)(0.727272749f)))))
 		{
-			goto IL_0047;
+			goto IL_0038;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:206>
+		float L_4 = ___0_p;
+		float L_5 = ___0_p;
 		float L_6 = ___0_p;
-		float L_7 = ___0_p;
-		float L_8 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((9.07499981f), L_6)), L_7)), ((float)il2cpp_codegen_multiply((9.89999962f), L_8)))), (3.4000001f)));
-		goto IL_0089;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((9.07499981f), L_4)), L_5)), ((float)il2cpp_codegen_multiply((9.89999962f), L_6)))), (3.4000001f)));
 	}
 
-IL_0047:
+IL_0038:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:208>
-		float L_9 = ___0_p;
-		V_3 = (bool)((((float)L_9) < ((float)(0.899999976f)))? 1 : 0);
-		bool L_10 = V_3;
-		if (!L_10)
+		float L_7 = ___0_p;
+		if ((!(((float)L_7) < ((float)(0.899999976f)))))
 		{
-			goto IL_006e;
+			goto IL_0058;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:210>
+		float L_8 = ___0_p;
+		float L_9 = ___0_p;
+		float L_10 = ___0_p;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((12.0664816f), L_8)), L_9)), ((float)il2cpp_codegen_multiply((19.635458f), L_10)))), (8.8980608f)));
+	}
+
+IL_0058:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:214>
 		float L_11 = ___0_p;
 		float L_12 = ___0_p;
 		float L_13 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((12.0664816f), L_11)), L_12)), ((float)il2cpp_codegen_multiply((19.635458f), L_13)))), (8.8980608f)));
-		goto IL_0089;
-	}
-
-IL_006e:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:214>
-		float L_14 = ___0_p;
-		float L_15 = ___0_p;
-		float L_16 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((10.8000002f), L_14)), L_15)), ((float)il2cpp_codegen_multiply((20.5200005f), L_16)))), (10.7200003f)));
-		goto IL_0089;
-	}
-
-IL_0089:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:216>
-		float L_17 = V_1;
-		return L_17;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((10.8000002f), L_11)), L_12)), ((float)il2cpp_codegen_multiply((20.5200005f), L_13)))), (10.7200003f)));
 	}
 }
-// Method Definition Index: 100357
+// Method Definition Index: 121073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_BounceEaseInOut_m67D2862061B660DD5237759B8918E231F1B3EC49 (float ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18228,47 +16685,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Ease_BounceEaseInOut_m67D2862061B660DD5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:220>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_0023;
+			goto IL_001b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:222>
-		float L_2 = ___0_p;
+		float L_1 = ___0_p;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		float L_3;
-		L_3 = Ease_BounceEaseIn_mD91288387CAF366D34F11B4EB2478F1BE505344A(((float)il2cpp_codegen_multiply(L_2, (2.0f))), NULL);
-		V_1 = ((float)il2cpp_codegen_multiply((0.5f), L_3));
-		goto IL_0045;
+		float L_2;
+		L_2 = Ease_BounceEaseIn_mD91288387CAF366D34F11B4EB2478F1BE505344A(((float)il2cpp_codegen_multiply(L_1, (2.0f))), NULL);
+		return ((float)il2cpp_codegen_multiply((0.5f), L_2));
 	}
 
-IL_0023:
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:226>
-		float L_4 = ___0_p;
+		float L_3 = ___0_p;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
-		float L_5;
-		L_5 = Ease_BounceEaseOut_m2CA2E6E9D3EA91FE87BBADDC2542D0BD7CF1CB9B(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_4, (2.0f))), (1.0f))), NULL);
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((0.5f), L_5)), (0.5f)));
-		goto IL_0045;
-	}
-
-IL_0045:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:228>
-		float L_6 = V_1;
-		return L_6;
+		float L_4;
+		L_4 = Ease_BounceEaseOut_m2CA2E6E9D3EA91FE87BBADDC2542D0BD7CF1CB9B(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_3, (2.0f))), (1.0f))), NULL);
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((0.5f), L_4)), (0.5f)));
 	}
 }
-// Method Definition Index: 100358
+// Method Definition Index: 121074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ease__ctor_m44F32525A7D81550EA3CA4380D5B23FACAFF1202 (Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18276,7 +16720,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ease__ctor_m44F32525A7D81550EA3CA4380D5B
 		return;
 	}
 }
-// Method Definition Index: 100359
+// Method Definition Index: 121075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ease__cctor_m76EF44314DEE0E88336C7CE4458ADF363E6B3A83 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18560,25 +17004,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Ease__cctor_m76EF44314DEE0E88336C7CE4458
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100360
+// Method Definition Index: 121076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LinearEasingFunction_Interpolate_m8FC3E39142F4F650CAF6785C9F44AF4030128B4A (LinearEasingFunction_t25E647AB7300D069FF2F299465CEC6486D03A004* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:231>
 		float L_0 = ___0_p;
-		V_0 = L_0;
-		goto IL_0005;
-	}
-
-IL_0005:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:231>
-		float L_1 = V_0;
-		return L_1;
+		return L_0;
 	}
 }
-// Method Definition Index: 100361
+// Method Definition Index: 121077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LinearEasingFunction__ctor_m4DA39E441EC5BAB2C06124C4DAA2DD58A446443F (LinearEasingFunction_t25E647AB7300D069FF2F299465CEC6486D03A004* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18594,26 +17029,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LinearEasingFunction__ctor_m4DA39E441EC5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100362
+// Method Definition Index: 121078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuadInEasingFunction_Interpolate_m8D2DC8BB9E2CFEFC0FFBEE1BD11E7C62FD2DF1B6 (QuadInEasingFunction_t9A6DADB929F7935095408631FCF551AE8B654CB5* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:233>
 		float L_0 = ___0_p;
 		float L_1 = ___0_p;
-		V_0 = ((float)il2cpp_codegen_multiply(L_0, L_1));
-		goto IL_0007;
-	}
-
-IL_0007:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:233>
-		float L_2 = V_0;
-		return L_2;
+		return ((float)il2cpp_codegen_multiply(L_0, L_1));
 	}
 }
-// Method Definition Index: 100363
+// Method Definition Index: 121079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuadInEasingFunction__ctor_m039025A0DCCF94AC45A047CED255188EFCA0115C (QuadInEasingFunction_t9A6DADB929F7935095408631FCF551AE8B654CB5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18629,26 +17055,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuadInEasingFunction__ctor_m039025A0DCCF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100364
+// Method Definition Index: 121080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuadOutEasingFunction_Interpolate_m1447DEE9C61292CF710F87AC5FE843B9D725EF62 (QuadOutEasingFunction_t70660A3E3E9010D11F46139C24F2D9B6FF54AE73* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:234>
 		float L_0 = ___0_p;
 		float L_1 = ___0_p;
-		V_0 = ((-((float)il2cpp_codegen_multiply(L_0, ((float)il2cpp_codegen_subtract(L_1, (2.0f)))))));
-		goto IL_000e;
-	}
-
-IL_000e:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:234>
-		float L_2 = V_0;
-		return L_2;
+		return ((-((float)il2cpp_codegen_multiply(L_0, ((float)il2cpp_codegen_subtract(L_1, (2.0f)))))));
 	}
 }
-// Method Definition Index: 100365
+// Method Definition Index: 121081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuadOutEasingFunction__ctor_m2E2469E34B7916680401FF78E144793FE3EC6C16 (QuadOutEasingFunction_t70660A3E3E9010D11F46139C24F2D9B6FF54AE73* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18664,47 +17081,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuadOutEasingFunction__ctor_m2E2469E34B7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100366
+// Method Definition Index: 121082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuadOutInEasingFunction_Interpolate_mB64ECDFBBF084CB3202068E45E564D96F5C1F59F (QuadOutInEasingFunction_t5647B9666D91F1E17ECD525E3657B9751CFE380D* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:235>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_001a;
+			goto IL_0012;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:235>
+		float L_1 = ___0_p;
 		float L_2 = ___0_p;
-		float L_3 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), L_2)), L_3));
-		goto IL_0035;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((2.0f), L_1)), L_2));
 	}
 
-IL_001a:
+IL_0012:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:235>
+		float L_3 = ___0_p;
 		float L_4 = ___0_p;
 		float L_5 = ___0_p;
-		float L_6 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((-2.0f), L_4)), L_5)), ((float)il2cpp_codegen_multiply((4.0f), L_6)))), (1.0f)));
-		goto IL_0035;
-	}
-
-IL_0035:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:235>
-		float L_7 = V_1;
-		return L_7;
+		return ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((-2.0f), L_3)), L_4)), ((float)il2cpp_codegen_multiply((4.0f), L_5)))), (1.0f)));
 	}
 }
-// Method Definition Index: 100367
+// Method Definition Index: 121083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuadOutInEasingFunction__ctor_mB2D9F035A73CD5649129BFABD0AA0A16BEC35B98 (QuadOutInEasingFunction_t5647B9666D91F1E17ECD525E3657B9751CFE380D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18720,27 +17124,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuadOutInEasingFunction__ctor_mB2D9F035A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100368
+// Method Definition Index: 121084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CubicInEasingFunction_Interpolate_m6874E7AD20DE3D163564556409430264F799AA97 (CubicInEasingFunction_t7AE91F99E4B3B7102ACDFE170020DC7BF0193E10* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:237>
 		float L_0 = ___0_p;
 		float L_1 = ___0_p;
 		float L_2 = ___0_p;
-		V_0 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2));
-		goto IL_0009;
-	}
-
-IL_0009:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:237>
-		float L_3 = V_0;
-		return L_3;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2));
 	}
 }
-// Method Definition Index: 100369
+// Method Definition Index: 121085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CubicInEasingFunction__ctor_m3F89D96C441151117128506B42B2572A67616585 (CubicInEasingFunction_t7AE91F99E4B3B7102ACDFE170020DC7BF0193E10* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18756,11 +17151,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CubicInEasingFunction__ctor_m3F89D96C441
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100370
+// Method Definition Index: 121086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CubicOutEasingFunction_Interpolate_m9BAFEC2B89DD463DB8F5CAD08AF3C4F7E0ADBB7F (CubicOutEasingFunction_t5E6057A5F0FF306FF26D6FEB3A277552F2DF5B57* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:238>
 		float L_0 = ___0_p;
@@ -18769,18 +17163,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CubicOutEasingFunction_Interpolate_m9BA
 		float L_1 = V_0;
 		float L_2 = V_0;
 		float L_3 = V_0;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), (1.0f)));
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:238>
-		float L_4 = V_1;
-		return L_4;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), (1.0f)));
 	}
 }
-// Method Definition Index: 100371
+// Method Definition Index: 121087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CubicOutEasingFunction__ctor_m54F614BF4B438B2A977C2E43247D0C928E3B75CA (CubicOutEasingFunction_t5E6057A5F0FF306FF26D6FEB3A277552F2DF5B57* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18796,52 +17182,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CubicOutEasingFunction__ctor_m54F614BF4B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100372
+// Method Definition Index: 121088
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CubicInOutEasingFunction_Interpolate_m9620CBC0499D93B17FF0F0A3E6E5964EA8E34ACD (CubicInOutEasingFunction_tFCA207C985889660A1663A330FDAF301B86C8869* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
-	float V_2 = 0.0f;
+	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:239>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_001c;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:239>
+		float L_1 = ___0_p;
 		float L_2 = ___0_p;
 		float L_3 = ___0_p;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((4.0f), L_1)), L_2)), L_3));
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:239>
 		float L_4 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((4.0f), L_2)), L_3)), L_4));
-		goto IL_003f;
-	}
-
-IL_001c:
-	{
+		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_4)), (2.0f)));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:239>
-		float L_5 = ___0_p;
-		V_2 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_5)), (2.0f)));
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:239>
-		float L_6 = V_2;
-		float L_7 = V_2;
-		float L_8 = V_2;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((0.5f), L_6)), L_7)), L_8)), (1.0f)));
-		goto IL_003f;
-	}
-
-IL_003f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:239>
-		float L_9 = V_1;
-		return L_9;
+		float L_5 = V_0;
+		float L_6 = V_0;
+		float L_7 = V_0;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((0.5f), L_5)), L_6)), L_7)), (1.0f)));
 	}
 }
-// Method Definition Index: 100373
+// Method Definition Index: 121089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CubicInOutEasingFunction__ctor_m2B0C9FFF865D9F9C3F1F01420732DF5808DE703D (CubicInOutEasingFunction_tFCA207C985889660A1663A330FDAF301B86C8869* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18857,28 +17230,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CubicInOutEasingFunction__ctor_m2B0C9FFF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100374
+// Method Definition Index: 121090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuartInEasingFunction_Interpolate_m64711D9CF0070B53AE95016A5E41D505F38ACCC2 (QuartInEasingFunction_t630B487203DE1C1B63F4258AB9D9203297E9F5C5* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:241>
 		float L_0 = ___0_p;
 		float L_1 = ___0_p;
 		float L_2 = ___0_p;
 		float L_3 = ___0_p;
-		V_0 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2)), L_3));
-		goto IL_000b;
-	}
-
-IL_000b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:241>
-		float L_4 = V_0;
-		return L_4;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2)), L_3));
 	}
 }
-// Method Definition Index: 100375
+// Method Definition Index: 121091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuartInEasingFunction__ctor_m64D7E61B108051612682D35D78845FF57D53CA4C (QuartInEasingFunction_t630B487203DE1C1B63F4258AB9D9203297E9F5C5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18894,11 +17258,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuartInEasingFunction__ctor_m64D7E61B108
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100376
+// Method Definition Index: 121092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuartOutEasingFunction_Interpolate_m3906EAC020B91476588EDBC62B708A99106A0CE8 (QuartOutEasingFunction_t458E40750415A9F69E52D7E74E43D64561540C55* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:242>
 		float L_0 = ___0_p;
@@ -18908,18 +17271,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuartOutEasingFunction_Interpolate_m390
 		float L_2 = V_0;
 		float L_3 = V_0;
 		float L_4 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), ((float)il2cpp_codegen_subtract((1.0f), L_4)))), (1.0f)));
-		goto IL_001f;
-	}
-
-IL_001f:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:242>
-		float L_5 = V_1;
-		return L_5;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), ((float)il2cpp_codegen_subtract((1.0f), L_4)))), (1.0f)));
 	}
 }
-// Method Definition Index: 100377
+// Method Definition Index: 121093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuartOutEasingFunction__ctor_m2C809976031C2054BFE402167ED5245CF7511909 (QuartOutEasingFunction_t458E40750415A9F69E52D7E74E43D64561540C55* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18935,54 +17290,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuartOutEasingFunction__ctor_m2C80997603
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100378
+// Method Definition Index: 121094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuartInOutEasingFunction_Interpolate_m53C5E2CC12847EA1204D3CC0A5BAD88702CB1553 (QuartInOutEasingFunction_t7D7092847D8EBD859EF235AEDF1B5F17768ADDAE* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
-	float V_2 = 0.0f;
+	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:243>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_001e;
+			goto IL_0016;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:243>
+		float L_1 = ___0_p;
 		float L_2 = ___0_p;
 		float L_3 = ___0_p;
 		float L_4 = ___0_p;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((8.0f), L_1)), L_2)), L_3)), L_4));
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:243>
 		float L_5 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((8.0f), L_2)), L_3)), L_4)), L_5));
-		goto IL_003d;
-	}
-
-IL_001e:
-	{
+		V_0 = ((float)il2cpp_codegen_subtract(L_5, (1.0f)));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:243>
-		float L_6 = ___0_p;
-		V_2 = ((float)il2cpp_codegen_subtract(L_6, (1.0f)));
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:243>
-		float L_7 = V_2;
-		float L_8 = V_2;
-		float L_9 = V_2;
-		float L_10 = V_2;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((-8.0f), L_7)), L_8)), L_9)), L_10)), (1.0f)));
-		goto IL_003d;
-	}
-
-IL_003d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:243>
-		float L_11 = V_1;
-		return L_11;
+		float L_6 = V_0;
+		float L_7 = V_0;
+		float L_8 = V_0;
+		float L_9 = V_0;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((-8.0f), L_6)), L_7)), L_8)), L_9)), (1.0f)));
 	}
 }
-// Method Definition Index: 100379
+// Method Definition Index: 121095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuartInOutEasingFunction__ctor_m24592BE841EA35240D380967A3EBC5343591C524 (QuartInOutEasingFunction_t7D7092847D8EBD859EF235AEDF1B5F17768ADDAE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18998,10 +17340,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuartInOutEasingFunction__ctor_m24592BE8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100380
+// Method Definition Index: 121096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuintInEasingFunction_Interpolate_m6346444BCF4205754A48074BF0305CD175DCA395 (QuintInEasingFunction_tB8A35E3A09D4C8CCBEFA3CE4DE8027E3AAF6E924* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:245>
 		float L_0 = ___0_p;
@@ -19009,18 +17350,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuintInEasingFunction_Interpolate_m6346
 		float L_2 = ___0_p;
 		float L_3 = ___0_p;
 		float L_4 = ___0_p;
-		V_0 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2)), L_3)), L_4));
-		goto IL_000d;
-	}
-
-IL_000d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:245>
-		float L_5 = V_0;
-		return L_5;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2)), L_3)), L_4));
 	}
 }
-// Method Definition Index: 100381
+// Method Definition Index: 121097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuintInEasingFunction__ctor_m8FF6C675C6556CB6D14D4385E11D4356C396CFE1 (QuintInEasingFunction_tB8A35E3A09D4C8CCBEFA3CE4DE8027E3AAF6E924* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19036,11 +17369,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuintInEasingFunction__ctor_m8FF6C675C65
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100382
+// Method Definition Index: 121098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuintOutEasingFunction_Interpolate_m739ABEF9F969F6F750FAD2BE2BAEF96B0ED909E5 (QuintOutEasingFunction_t61A92D41461DA7790F59F6E86A0B2799C97236FE* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:246>
 		float L_0 = ___0_p;
@@ -19051,18 +17383,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuintOutEasingFunction_Interpolate_m739
 		float L_3 = V_0;
 		float L_4 = V_0;
 		float L_5 = V_0;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), L_4)), L_5)), (1.0f)));
-		goto IL_001b;
-	}
-
-IL_001b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:246>
-		float L_6 = V_1;
-		return L_6;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), L_4)), L_5)), (1.0f)));
 	}
 }
-// Method Definition Index: 100383
+// Method Definition Index: 121099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuintOutEasingFunction__ctor_mB9514A977E9AF871FC8C88B7E69DA224F886D065 (QuintOutEasingFunction_t61A92D41461DA7790F59F6E86A0B2799C97236FE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19078,56 +17402,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuintOutEasingFunction__ctor_mB9514A977E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100384
+// Method Definition Index: 121100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float QuintInOutEasingFunction_Interpolate_m98F00E1C641675388237EDEFF24175A1C2520009 (QuintInOutEasingFunction_tF63FA31C083CFE95F7C4DD28FD8ECE61EEF1AB6C* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
-	float V_2 = 0.0f;
+	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:247>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_0020;
+			goto IL_0018;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:247>
+		float L_1 = ___0_p;
 		float L_2 = ___0_p;
 		float L_3 = ___0_p;
 		float L_4 = ___0_p;
 		float L_5 = ___0_p;
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((16.0f), L_1)), L_2)), L_3)), L_4)), L_5));
+	}
+
+IL_0018:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:247>
 		float L_6 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((16.0f), L_2)), L_3)), L_4)), L_5)), L_6));
-		goto IL_0047;
-	}
-
-IL_0020:
-	{
+		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_6)), (2.0f)));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:247>
-		float L_7 = ___0_p;
-		V_2 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_7)), (2.0f)));
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:247>
-		float L_8 = V_2;
-		float L_9 = V_2;
-		float L_10 = V_2;
-		float L_11 = V_2;
-		float L_12 = V_2;
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((0.5f), L_8)), L_9)), L_10)), L_11)), L_12)), (1.0f)));
-		goto IL_0047;
-	}
-
-IL_0047:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:247>
-		float L_13 = V_1;
-		return L_13;
+		float L_7 = V_0;
+		float L_8 = V_0;
+		float L_9 = V_0;
+		float L_10 = V_0;
+		float L_11 = V_0;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((0.5f), L_7)), L_8)), L_9)), L_10)), L_11)), (1.0f)));
 	}
 }
-// Method Definition Index: 100385
+// Method Definition Index: 121101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuintInOutEasingFunction__ctor_mB21B869BE5ACDEBACED1C0FF4AF4ED5B77B19D94 (QuintInOutEasingFunction_tF63FA31C083CFE95F7C4DD28FD8ECE61EEF1AB6C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19143,27 +17454,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QuintInOutEasingFunction__ctor_mB21B869B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100386
+// Method Definition Index: 121102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SineInEasingFunction_Interpolate_m477440CF47DFA5F53E0CE017B4A99678FAEEDD45 (SineInEasingFunction_tE2673B864B2AE6AAFCEDA0F4CD7C0BF2D8907E9A* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:249>
 		float L_0 = ___0_p;
 		float L_1;
 		L_1 = sinf(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_0, (1.0f))), (1.57079637f))));
-		V_0 = ((float)il2cpp_codegen_add(L_1, (1.0f)));
-		goto IL_001c;
-	}
-
-IL_001c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:249>
-		float L_2 = V_0;
-		return L_2;
+		return ((float)il2cpp_codegen_add(L_1, (1.0f)));
 	}
 }
-// Method Definition Index: 100387
+// Method Definition Index: 121103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SineInEasingFunction__ctor_m432D6D77D16B21BA06B8F15F2CAD070CC0E0A742 (SineInEasingFunction_tE2673B864B2AE6AAFCEDA0F4CD7C0BF2D8907E9A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19179,27 +17481,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SineInEasingFunction__ctor_m432D6D77D16B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100388
+// Method Definition Index: 121104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SineOutEasingFunction_Interpolate_mF5CD6A775DB921FADEC620EFF417C286D24D4035 (SineOutEasingFunction_tB927D89EF9AD5F3C88686E20D6B71F96C73A449D* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:250>
 		float L_0 = ___0_p;
 		float L_1;
 		L_1 = sinf(((float)il2cpp_codegen_multiply(L_0, (1.57079637f))));
-		V_0 = L_1;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:250>
-		float L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100389
+// Method Definition Index: 121105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SineOutEasingFunction__ctor_m2F6B6E5FE26ADA35F23F87044CA368509F4D7187 (SineOutEasingFunction_tB927D89EF9AD5F3C88686E20D6B71F96C73A449D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19215,27 +17508,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SineOutEasingFunction__ctor_m2F6B6E5FE26
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100390
+// Method Definition Index: 121106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SineInOutEasingFunction_Interpolate_mE0C6BDCD19FAC156B4A777674F636E963F7B1BE1 (SineInOutEasingFunction_t87C95EABEBB316B04CB94141FE7FF34C19BA6462* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:251>
 		float L_0 = ___0_p;
 		float L_1;
 		L_1 = cosf(((float)il2cpp_codegen_multiply(L_0, (3.14159274f))));
-		V_0 = ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract((1.0f), L_1))));
-		goto IL_001c;
-	}
-
-IL_001c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:251>
-		float L_2 = V_0;
-		return L_2;
+		return ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract((1.0f), L_1))));
 	}
 }
-// Method Definition Index: 100391
+// Method Definition Index: 121107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SineInOutEasingFunction__ctor_mC889F2BC9F4C08CC3E5B3EDE821C660403AC3A5A (SineInOutEasingFunction_t87C95EABEBB316B04CB94141FE7FF34C19BA6462* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19251,28 +17535,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SineInOutEasingFunction__ctor_mC889F2BC9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100392
+// Method Definition Index: 121108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CircInEasingFunction_Interpolate_m25D4295BDEC6C6692186499FFA948F97DAA85D6E (CircInEasingFunction_tDC2D0F3A6E7A546B1998BF52F7A04EAB394DB125* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:253>
 		float L_0 = ___0_p;
 		float L_1 = ___0_p;
 		float L_2;
 		L_2 = sqrtf(((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply(L_0, L_1)))));
-		V_0 = ((float)il2cpp_codegen_subtract((1.0f), L_2));
-		goto IL_0018;
-	}
-
-IL_0018:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:253>
-		float L_3 = V_0;
-		return L_3;
+		return ((float)il2cpp_codegen_subtract((1.0f), L_2));
 	}
 }
-// Method Definition Index: 100393
+// Method Definition Index: 121109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CircInEasingFunction__ctor_m0E83B1CF9C1BC84655221A4C8E615D8A430D6845 (CircInEasingFunction_tDC2D0F3A6E7A546B1998BF52F7A04EAB394DB125* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19288,28 +17563,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CircInEasingFunction__ctor_m0E83B1CF9C1B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100394
+// Method Definition Index: 121110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CircOutEasingFunction_Interpolate_mEA1E3B294F0E4FD72DCF1F60F1B0F0A73532FFF1 (CircOutEasingFunction_t1E9CD45918B23EC425107B263585619A6E7CD345* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:254>
 		float L_0 = ___0_p;
 		float L_1 = ___0_p;
 		float L_2;
 		L_2 = sqrtf(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract((2.0f), L_0)), L_1)));
-		V_0 = L_2;
-		goto IL_0012;
-	}
-
-IL_0012:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:254>
-		float L_3 = V_0;
-		return L_3;
+		return L_2;
 	}
 }
-// Method Definition Index: 100395
+// Method Definition Index: 121111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CircOutEasingFunction__ctor_m39121AEE956E5480145FBB9CFBE26795E6862F22 (CircOutEasingFunction_t1E9CD45918B23EC425107B263585619A6E7CD345* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19325,50 +17591,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CircOutEasingFunction__ctor_m39121AEE956
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100396
+// Method Definition Index: 121112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float CircInOutEasingFunction_Interpolate_m2602173277D689D4248561987765D203D0BAEA82 (CircInOutEasingFunction_tD902F795DF656BDD867DA505C2E15FAD22115A82* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:255>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_0031;
+			goto IL_0029;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:255>
+		float L_1 = ___0_p;
 		float L_2 = ___0_p;
-		float L_3 = ___0_p;
-		float L_4;
-		L_4 = sqrtf(((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply((4.0f), ((float)il2cpp_codegen_multiply(L_2, L_3)))))));
-		V_1 = ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract((1.0f), L_4))));
-		goto IL_0062;
+		float L_3;
+		L_3 = sqrtf(((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply((4.0f), ((float)il2cpp_codegen_multiply(L_1, L_2)))))));
+		return ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract((1.0f), L_3))));
 	}
 
-IL_0031:
+IL_0029:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:255>
+		float L_4 = ___0_p;
 		float L_5 = ___0_p;
-		float L_6 = ___0_p;
-		float L_7;
-		L_7 = sqrtf(((float)il2cpp_codegen_multiply(((-((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_5)), (3.0f))))), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_6)), (1.0f))))));
-		V_1 = ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_add(L_7, (1.0f)))));
-		goto IL_0062;
-	}
-
-IL_0062:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:255>
-		float L_8 = V_1;
-		return L_8;
+		float L_6;
+		L_6 = sqrtf(((float)il2cpp_codegen_multiply(((-((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_4)), (3.0f))))), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_5)), (1.0f))))));
+		return ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_add(L_6, (1.0f)))));
 	}
 }
-// Method Definition Index: 100397
+// Method Definition Index: 121113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CircInOutEasingFunction__ctor_m26AD822E2E319674BEC9C5A96EDEE8650AB5644C (CircInOutEasingFunction_tD902F795DF656BDD867DA505C2E15FAD22115A82* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19384,47 +17637,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CircInOutEasingFunction__ctor_m26AD822E2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100398
+// Method Definition Index: 121114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ExpoInEasingFunction_Interpolate_m864B05D1F20FCAB81B8659A884A9C5820F6828C3 (ExpoInEasingFunction_tB1EA70D77CFA7BAD10C0FCCCDA8CD8963DE442BA* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
-	float G_B3_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:257>
 		float L_0 = ___0_p;
 		if ((((float)L_0) == ((float)(0.0f))))
 		{
-			goto IL_0022;
+			goto IL_0020;
 		}
 	}
 	{
 		float L_1 = ___0_p;
 		float L_2;
 		L_2 = powf((2.0f), ((float)il2cpp_codegen_multiply((10.0f), ((float)il2cpp_codegen_subtract(L_1, (1.0f))))));
-		G_B3_0 = L_2;
-		goto IL_0023;
+		return L_2;
 	}
 
-IL_0022:
+IL_0020:
 	{
 		float L_3 = ___0_p;
-		G_B3_0 = L_3;
-	}
-
-IL_0023:
-	{
-		V_0 = G_B3_0;
-		goto IL_0026;
-	}
-
-IL_0026:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:257>
-		float L_4 = V_0;
-		return L_4;
+		return L_3;
 	}
 }
-// Method Definition Index: 100399
+// Method Definition Index: 121115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpoInEasingFunction__ctor_mB4F80B3635BBF2AE3BAA54D4DACF4D961A51A4A0 (ExpoInEasingFunction_tB1EA70D77CFA7BAD10C0FCCCDA8CD8963DE442BA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19440,47 +17677,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpoInEasingFunction__ctor_mB4F80B3635BB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100400
+// Method Definition Index: 121116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ExpoOutEasingFunction_Interpolate_m0AE002C75C4CEFEAEFC00A2C063560232AAFF9A9 (ExpoOutEasingFunction_tCF39D780AA66E55AE66AF5F9ABA92D4F6E50A9BD* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
-	float G_B3_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:258>
 		float L_0 = ___0_p;
 		if ((((float)L_0) == ((float)(1.0f))))
 		{
-			goto IL_0022;
+			goto IL_0020;
 		}
 	}
 	{
 		float L_1 = ___0_p;
 		float L_2;
 		L_2 = powf((2.0f), ((float)il2cpp_codegen_multiply((-10.0f), L_1)));
-		G_B3_0 = ((float)il2cpp_codegen_subtract((1.0f), L_2));
-		goto IL_0023;
+		return ((float)il2cpp_codegen_subtract((1.0f), L_2));
 	}
 
-IL_0022:
+IL_0020:
 	{
 		float L_3 = ___0_p;
-		G_B3_0 = L_3;
-	}
-
-IL_0023:
-	{
-		V_0 = G_B3_0;
-		goto IL_0026;
-	}
-
-IL_0026:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:258>
-		float L_4 = V_0;
-		return L_4;
+		return L_3;
 	}
 }
-// Method Definition Index: 100401
+// Method Definition Index: 121117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpoOutEasingFunction__ctor_m222E8EA4AA4B09FBF6F6227DD3654F63BB6831A2 (ExpoOutEasingFunction_tCF39D780AA66E55AE66AF5F9ABA92D4F6E50A9BD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19496,86 +17717,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpoOutEasingFunction__ctor_m222E8EA4AA4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100402
+// Method Definition Index: 121118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ExpoInOutEasingFunction_Interpolate_mCE3F61CFDBB557C532B63BCA1EC5C33141692776 (ExpoInOutEasingFunction_tCC266003E212FEBC4008B3387BA570932E7E0649* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
-	bool V_2 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:259>
 		float L_0 = ___0_p;
 		if ((((double)((double)L_0)) == ((double)(0.0))))
 		{
-			goto IL_001d;
+			goto IL_001a;
 		}
 	}
 	{
 		float L_1 = ___0_p;
-		G_B3_0 = ((((double)((double)L_1)) == ((double)(1.0)))? 1 : 0);
-		goto IL_001e;
-	}
-
-IL_001d:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_001e:
-	{
-		V_0 = (bool)G_B3_0;
-		bool L_2 = V_0;
-		if (!L_2)
+		if ((!(((double)((double)L_1)) == ((double)(1.0)))))
 		{
-			goto IL_0026;
+			goto IL_001c;
 		}
 	}
+
+IL_001a:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:259>
+		float L_2 = ___0_p;
+		return L_2;
+	}
+
+IL_001c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:259>
 		float L_3 = ___0_p;
-		V_1 = L_3;
-		goto IL_007a;
+		if ((!(((float)L_3) < ((float)(0.5f)))))
+		{
+			goto IL_0042;
+		}
 	}
-
-IL_0026:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:259>
 		float L_4 = ___0_p;
-		V_2 = (bool)((((float)L_4) < ((float)(0.5f)))? 1 : 0);
-		bool L_5 = V_2;
-		if (!L_5)
-		{
-			goto IL_0053;
-		}
+		float L_5;
+		L_5 = powf((2.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((20.0f), L_4)), (10.0f))));
+		return ((float)il2cpp_codegen_multiply((0.5f), L_5));
 	}
+
+IL_0042:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:259>
 		float L_6 = ___0_p;
 		float L_7;
-		L_7 = powf((2.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((20.0f), L_6)), (10.0f))));
-		V_1 = ((float)il2cpp_codegen_multiply((0.5f), L_7));
-		goto IL_007a;
-	}
-
-IL_0053:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:259>
-		float L_8 = ___0_p;
-		float L_9;
-		L_9 = powf((2.0f), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((-20.0f), L_8)), (10.0f))));
-		V_1 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((-0.5f), L_9)), (1.0f)));
-		goto IL_007a;
-	}
-
-IL_007a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:259>
-		float L_10 = V_1;
-		return L_10;
+		L_7 = powf((2.0f), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((-20.0f), L_6)), (10.0f))));
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((-0.5f), L_7)), (1.0f)));
 	}
 }
-// Method Definition Index: 100403
+// Method Definition Index: 121119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpoInOutEasingFunction__ctor_m474F4CD84FFD330794956F6B7FAAC30409E8AA90 (ExpoInOutEasingFunction_tCC266003E212FEBC4008B3387BA570932E7E0649* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19591,10 +17785,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExpoInOutEasingFunction__ctor_m474F4CD84
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100404
+// Method Definition Index: 121120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ElasticInEasingFunction_Interpolate_mB13F13A3C7D61B2E5418EBCCCA545D5ACC0A4BB8 (ElasticInEasingFunction_t2FFFB86F3F36EB15FEFB44A5D66D1A92203487E5* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:261>
 		float L_0 = ___0_p;
@@ -19603,18 +17796,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ElasticInEasingFunction_Interpolate_mB1
 		float L_2 = ___0_p;
 		float L_3;
 		L_3 = powf((2.0f), ((float)il2cpp_codegen_multiply((10.0f), ((float)il2cpp_codegen_subtract(L_2, (1.0f))))));
-		V_0 = ((float)il2cpp_codegen_multiply(L_1, L_3));
-		goto IL_0028;
-	}
-
-IL_0028:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:261>
-		float L_4 = V_0;
-		return L_4;
+		return ((float)il2cpp_codegen_multiply(L_1, L_3));
 	}
 }
-// Method Definition Index: 100405
+// Method Definition Index: 121121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ElasticInEasingFunction__ctor_m3A6BF2742C9828D9E6E7A73E634806AF76D27DD7 (ElasticInEasingFunction_t2FFFB86F3F36EB15FEFB44A5D66D1A92203487E5* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19630,10 +17815,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ElasticInEasingFunction__ctor_m3A6BF2742
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100406
+// Method Definition Index: 121122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ElasticOutEasingFunction_Interpolate_m497728304790E1EE25B19F40DBBA9543768E5B4A (ElasticOutEasingFunction_t8544B41E282806D6FC02E555EE631AB748080B65* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:262>
 		float L_0 = ___0_p;
@@ -19642,18 +17826,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ElasticOutEasingFunction_Interpolate_m4
 		float L_2 = ___0_p;
 		float L_3;
 		L_3 = powf((2.0f), ((float)il2cpp_codegen_multiply((-10.0f), L_2)));
-		V_0 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), (1.0f)));
-		goto IL_002e;
-	}
-
-IL_002e:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:262>
-		float L_4 = V_0;
-		return L_4;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), (1.0f)));
 	}
 }
-// Method Definition Index: 100407
+// Method Definition Index: 121123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ElasticOutEasingFunction__ctor_m9CC40909720DB1C40496E1B4209665588FA9C98B (ElasticOutEasingFunction_t8544B41E282806D6FC02E555EE631AB748080B65* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19669,54 +17845,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ElasticOutEasingFunction__ctor_m9CC40909
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100408
+// Method Definition Index: 121124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ElastinInOutEasingFunction_Interpolate_m63DCECF08374DFAC0408910B0D67D32CF15BF660 (ElastinInOutEasingFunction_tE12CFE97EB80AAC035320F9AB61B46610BCB17F1* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:263>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_0047;
+			goto IL_003f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:263>
-		float L_2 = ___0_p;
-		float L_3;
-		L_3 = sinf(((float)il2cpp_codegen_multiply((20.4203529f), ((float)il2cpp_codegen_multiply((2.0f), L_2)))));
-		float L_4 = ___0_p;
-		float L_5;
-		L_5 = powf((2.0f), ((float)il2cpp_codegen_multiply((10.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_4)), (1.0f))))));
-		V_1 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((0.5f), L_3)), L_5));
-		goto IL_0093;
+		float L_1 = ___0_p;
+		float L_2;
+		L_2 = sinf(((float)il2cpp_codegen_multiply((20.4203529f), ((float)il2cpp_codegen_multiply((2.0f), L_1)))));
+		float L_3 = ___0_p;
+		float L_4;
+		L_4 = powf((2.0f), ((float)il2cpp_codegen_multiply((10.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_3)), (1.0f))))));
+		return ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((0.5f), L_2)), L_4));
 	}
 
-IL_0047:
+IL_003f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:263>
-		float L_6 = ___0_p;
-		float L_7;
-		L_7 = sinf(((float)il2cpp_codegen_multiply((-20.4203529f), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_6)), (1.0f))), (1.0f))))));
-		float L_8 = ___0_p;
-		float L_9;
-		L_9 = powf((2.0f), ((float)il2cpp_codegen_multiply((-10.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_8)), (1.0f))))));
-		V_1 = ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_7, L_9)), (2.0f)))));
-		goto IL_0093;
-	}
-
-IL_0093:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:263>
-		float L_10 = V_1;
-		return L_10;
+		float L_5 = ___0_p;
+		float L_6;
+		L_6 = sinf(((float)il2cpp_codegen_multiply((-20.4203529f), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_5)), (1.0f))), (1.0f))))));
+		float L_7 = ___0_p;
+		float L_8;
+		L_8 = powf((2.0f), ((float)il2cpp_codegen_multiply((-10.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_7)), (1.0f))))));
+		return ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_6, L_8)), (2.0f)))));
 	}
 }
-// Method Definition Index: 100409
+// Method Definition Index: 121125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ElastinInOutEasingFunction__ctor_mD06FD1D509221A763C01C399797CF60D88640ED6 (ElastinInOutEasingFunction_tE12CFE97EB80AAC035320F9AB61B46610BCB17F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19732,10 +17895,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ElastinInOutEasingFunction__ctor_mD06FD1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100410
+// Method Definition Index: 121126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BackInEasingFunction_Interpolate_m9BB01EC39D46F5552CDF4DBB395037EBA89C7462 (BackInEasingFunction_t15317128AB870AD76B0D11EAF45D0FFEC7A65978* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:265>
 		float L_0 = ___0_p;
@@ -19745,18 +17907,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BackInEasingFunction_Interpolate_m9BB01
 		float L_4 = ___0_p;
 		float L_5;
 		L_5 = sinf(((float)il2cpp_codegen_multiply(L_4, (3.14159274f))));
-		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2)), ((float)il2cpp_codegen_multiply(L_3, L_5))));
-		goto IL_0018;
-	}
-
-IL_0018:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:265>
-		float L_6 = V_0;
-		return L_6;
+		return ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_0, L_1)), L_2)), ((float)il2cpp_codegen_multiply(L_3, L_5))));
 	}
 }
-// Method Definition Index: 100411
+// Method Definition Index: 121127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BackInEasingFunction__ctor_m2C13B14FA5C4815E697FD31CCEA6B3FC169DAA91 (BackInEasingFunction_t15317128AB870AD76B0D11EAF45D0FFEC7A65978* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19772,11 +17926,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BackInEasingFunction__ctor_m2C13B14FA5C4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100412
+// Method Definition Index: 121128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BackOutEasingFunction_Interpolate_m77E6E83CF49AA430AA0607955B9F15B29FD4D2D3 (BackOutEasingFunction_t745FC3CAA369E4BE23309F847C786DE9CD94ED34* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
-	float V_1 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:266>
 		float L_0 = ___0_p;
@@ -19789,18 +17942,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BackOutEasingFunction_Interpolate_m77E6
 		float L_5 = V_0;
 		float L_6;
 		L_6 = sinf(((float)il2cpp_codegen_multiply(L_5, (3.14159274f))));
-		V_1 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), ((float)il2cpp_codegen_multiply(L_4, L_6))))));
-		goto IL_0026;
-	}
-
-IL_0026:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:266>
-		float L_7 = V_1;
-		return L_7;
+		return ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1, L_2)), L_3)), ((float)il2cpp_codegen_multiply(L_4, L_6))))));
 	}
 }
-// Method Definition Index: 100413
+// Method Definition Index: 121129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BackOutEasingFunction__ctor_m5999B131E819950D9C66D9D4F9975CE3CB93AAB3 (BackOutEasingFunction_t745FC3CAA369E4BE23309F847C786DE9CD94ED34* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19816,64 +17961,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BackOutEasingFunction__ctor_m5999B131E81
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100414
+// Method Definition Index: 121130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BackInOutEasingFunction_Interpolate_mA109666BC98E052F914A2A77CF92AFD8A9F6905C (BackInOutEasingFunction_t56FF2247BDA719EA0F3EF7840AD14CD50E6128E6* __this, float ___0_p, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
+	float V_0 = 0.0f;
 	float V_1 = 0.0f;
-	float V_2 = 0.0f;
-	float V_3 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:267>
 		float L_0 = ___0_p;
-		V_0 = (bool)((((float)L_0) < ((float)(0.5f)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) < ((float)(0.5f)))))
 		{
-			goto IL_0033;
+			goto IL_002b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:267>
-		float L_2 = ___0_p;
-		V_1 = ((float)il2cpp_codegen_multiply((2.0f), L_2));
+		float L_1 = ___0_p;
+		V_0 = ((float)il2cpp_codegen_multiply((2.0f), L_1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:267>
-		float L_3 = V_1;
-		float L_4 = V_1;
-		float L_5 = V_1;
-		float L_6 = V_1;
-		float L_7 = V_1;
-		float L_8;
-		L_8 = sinf(((float)il2cpp_codegen_multiply(L_7, (3.14159274f))));
-		V_2 = ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_3, L_4)), L_5)), ((float)il2cpp_codegen_multiply(L_6, L_8))))));
-		goto IL_0071;
+		float L_2 = V_0;
+		float L_3 = V_0;
+		float L_4 = V_0;
+		float L_5 = V_0;
+		float L_6 = V_0;
+		float L_7;
+		L_7 = sinf(((float)il2cpp_codegen_multiply(L_6, (3.14159274f))));
+		return ((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_2, L_3)), L_4)), ((float)il2cpp_codegen_multiply(L_5, L_7))))));
 	}
 
-IL_0033:
+IL_002b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:267>
-		float L_9 = ___0_p;
-		V_3 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_9)), (1.0f)))));
+		float L_8 = ___0_p;
+		V_1 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply((2.0f), L_8)), (1.0f)))));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:267>
-		float L_10 = V_3;
-		float L_11 = V_3;
-		float L_12 = V_3;
-		float L_13 = V_3;
-		float L_14 = V_3;
-		float L_15;
-		L_15 = sinf(((float)il2cpp_codegen_multiply(L_14, (3.14159274f))));
-		V_2 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_10, L_11)), L_12)), ((float)il2cpp_codegen_multiply(L_13, L_15)))))))), (0.5f)));
-		goto IL_0071;
-	}
-
-IL_0071:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:267>
-		float L_16 = V_2;
-		return L_16;
+		float L_9 = V_1;
+		float L_10 = V_1;
+		float L_11 = V_1;
+		float L_12 = V_1;
+		float L_13 = V_1;
+		float L_14;
+		L_14 = sinf(((float)il2cpp_codegen_multiply(L_13, (3.14159274f))));
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply((0.5f), ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_9, L_10)), L_11)), ((float)il2cpp_codegen_multiply(L_12, L_14)))))))), (0.5f)));
 	}
 }
-// Method Definition Index: 100415
+// Method Definition Index: 121131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BackInOutEasingFunction__ctor_mAD4439916EA94EB17D7EBE09E110629DC54859FC (BackInOutEasingFunction_t56FF2247BDA719EA0F3EF7840AD14CD50E6128E6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19889,7 +18021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BackInOutEasingFunction__ctor_mAD4439916
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100416
+// Method Definition Index: 121132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BounceInEasingFunction_Interpolate_m08B99FB2FB019CEF2E170987287C3E7BBC10D7D1 (BounceInEasingFunction_t59759D46BD8447E39EDB86780D705CC5911A8E6F* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19898,25 +18030,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BounceInEasingFunction_Interpolate_m08B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:269>
 		float L_0 = ___0_p;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		float L_1;
 		L_1 = Ease_BounceEaseIn_mD91288387CAF366D34F11B4EB2478F1BE505344A(L_0, NULL);
-		V_0 = L_1;
-		goto IL_000a;
-	}
-
-IL_000a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:269>
-		float L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100417
+// Method Definition Index: 121133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BounceInEasingFunction__ctor_m298BAB7753D868EE5C1F3062CF2BBDA0B10EECFA (BounceInEasingFunction_t59759D46BD8447E39EDB86780D705CC5911A8E6F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19932,7 +18055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BounceInEasingFunction__ctor_m298BAB7753
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100418
+// Method Definition Index: 121134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BounceOutEasingFunction_Interpolate_mCA711E06B48D0D64638A36D534ECDFF1BC5F8803 (BounceOutEasingFunction_t5F397283EE5DA7FD4BB3F7EFA6B5E172B41BB412* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19941,25 +18064,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BounceOutEasingFunction_Interpolate_mCA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:270>
 		float L_0 = ___0_p;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		float L_1;
 		L_1 = Ease_BounceEaseOut_m2CA2E6E9D3EA91FE87BBADDC2542D0BD7CF1CB9B(L_0, NULL);
-		V_0 = L_1;
-		goto IL_000a;
-	}
-
-IL_000a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:270>
-		float L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100419
+// Method Definition Index: 121135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BounceOutEasingFunction__ctor_m58B5FC885A1EE43548666DE9B8C296779660D5BD (BounceOutEasingFunction_t5F397283EE5DA7FD4BB3F7EFA6B5E172B41BB412* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19975,7 +18089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BounceOutEasingFunction__ctor_m58B5FC885
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100420
+// Method Definition Index: 121136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BounceInOutEasingFunction_Interpolate_m6AF2CD81A6380C372F7B9619F5B5A531928E1573 (BounceInOutEasingFunction_t9C5DAE470E715270E4AA868910DC21900C6CEA5E* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19984,25 +18098,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BounceInOutEasingFunction_Interpolate_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	float V_0 = 0.0f;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:271>
 		float L_0 = ___0_p;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		float L_1;
 		L_1 = Ease_BounceEaseInOut_m67D2862061B660DD5237759B8918E231F1B3EC49(L_0, NULL);
-		V_0 = L_1;
-		goto IL_000a;
-	}
-
-IL_000a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Easing/Ease.cs:271>
-		float L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100421
+// Method Definition Index: 121137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BounceInOutEasingFunction__ctor_m246C6AEF8FD9829476D35AB45A595B8D0A03A98E (BounceInOutEasingFunction_t9C5DAE470E715270E4AA868910DC21900C6CEA5E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20018,7 +18123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BounceInOutEasingFunction__ctor_m246C6AE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100423
+// Method Definition Index: 121139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* Tween_get_Tweens_m54D07198422C5657EACD08599AE9D0DAB4BB622D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20029,7 +18134,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD
 	}
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B2_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B1_0 = NULL;
-	TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:24>
 		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
@@ -20037,29 +18141,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		G_B3_0 = ((TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40*)(NULL));
-		goto IL_0011;
+		return (TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40*)NULL;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_2;
 		L_2 = TweenManager_get_Holders_mE4098276249ACCA297D735F4D5C7E027BFDB16FC_inline(G_B2_0, NULL);
-		G_B3_0 = L_2;
-	}
-
-IL_0011:
-	{
-		return G_B3_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 100424
+// Method Definition Index: 121140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Init_mF3F8B3CC4BF1A3F50FC8AA3B306F3E4A7389A40A (Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* __this, int32_t ___0_tweensUpdateCount, int32_t ___1_tweensFixedUpdateCount, int32_t ___2_tweensLateUpdateCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20071,7 +18169,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Init_mF3F8B3CC4BF1A3F50FC8AA3B306F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:35>
 		((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance = __this;
@@ -20088,28 +18185,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Init_mF3F8B3CC4BF1A3F50FC8AA3B306F
 		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
 		bool L_4;
 		L_4 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
-		V_0 = L_4;
-		bool L_5 = V_0;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_0029;
+			goto IL_0025;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:41>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
-		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_6, NULL);
+		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_5, NULL);
 	}
 
-IL_0029:
+IL_0025:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:42>
 		return;
 	}
 }
-// Method Definition Index: 100425
+// Method Definition Index: 121141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Update_m5138415DE5FC69BAC7F2922BCC47A84367CE03F1 (Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20127,15 +18222,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Update_m5138415DE5FC69BAC7F2922BCC
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_001b;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		float L_2;
 		L_2 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -20143,14 +18238,10 @@ IL_000b:
 		L_3 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
 		NullCheck(G_B2_0);
 		TweenManager_UpdateRegular_m2A364F0C3EA749AD8B93E9DFB1946067A656777B(G_B2_0, L_2, L_3, NULL);
-	}
-
-IL_001b:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100426
+// Method Definition Index: 121142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_FixedUpdate_mC6BE2445F342C07C4190D56DE1F090692278AAEA (Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20168,15 +18259,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_FixedUpdate_mC6BE2445F342C07C4190D
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_001b;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		float L_2;
 		L_2 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
@@ -20184,14 +18275,10 @@ IL_000b:
 		L_3 = Time_get_fixedUnscaledDeltaTime_m191DDD32A1915CD386CD89449F09C1E14E95A5AB(NULL);
 		NullCheck(G_B2_0);
 		TweenManager_UpdateFixed_m51A64BC95A0F23D30402B90210A5950C486812E6(G_B2_0, L_2, L_3, NULL);
-	}
-
-IL_001b:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100427
+// Method Definition Index: 121143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_LateUpdate_m3DB0C743CCDF585B0ACED121693D018F2EA70502 (Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20209,15 +18296,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_LateUpdate_m3DB0C743CCDF585B0ACED1
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_001b;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		float L_2;
 		L_2 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
@@ -20225,14 +18312,10 @@ IL_000b:
 		L_3 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
 		NullCheck(G_B2_0);
 		TweenManager_UpdateLate_m9B545ECCC1C28A2D4C9B2B54434493F1751486F6(G_B2_0, L_2, L_3, NULL);
-	}
-
-IL_001b:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100428
+// Method Definition Index: 121144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_OnDestroy_mA44DE7EE02DC2A6E806D3067F2CB3B98746176E7 (Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20250,21 +18333,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_OnDestroy_mA44DE7EE02DC2A6E806D306
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0012;
+		goto IL_0010;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		TweenManager_Unload_mE73332B3F174B385321AEE6F2E539945FBE81DA1(G_B2_0, NULL);
 	}
 
-IL_0012:
+IL_0010:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:55>
 		((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager = (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0*)NULL;
@@ -20276,7 +18359,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 100429
+// Method Definition Index: 121145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_AddTween_mB4C0F8E04AAAD93FF2148B3B7B543B53401E8219 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tween, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20294,27 +18377,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_AddTween_mB4C0F8E04AAAD93FF2148B3B
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0012;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2 = ___0_tween;
 		NullCheck(G_B2_0);
 		TweenManager_AddTween_m5AC48D3C67155620D70C1F0C92B0C995B21B3733(G_B2_0, L_2, NULL);
-	}
-
-IL_0012:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100430
+// Method Definition Index: 121146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_MarkForKilling_m4FC096E87E08CA5D8CFACDF4970BF66B6501A989 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tween, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20332,27 +18411,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_MarkForKilling_m4FC096E87E08CA5D8C
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0012;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2 = ___0_tween;
 		NullCheck(G_B2_0);
 		TweenManager_MarkForKilling_m0D6D18C5D8338A057C1AF837D8C6698A3E6FFAE3(G_B2_0, L_2, NULL);
-	}
-
-IL_0012:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100431
+// Method Definition Index: 121147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Pause_m9695E6D4C48B1B13650FD59B4AF7744EDCF42BB0 (int32_t ___0_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20370,27 +18445,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Pause_m9695E6D4C48B1B13650FD59B4AF
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0012;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		int32_t L_2 = ___0_tweenType;
 		NullCheck(G_B2_0);
 		TweenManager_Pause_m906EF9275009D31D0EF5F3BACB82BE507234369A(G_B2_0, L_2, NULL);
-	}
-
-IL_0012:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100432
+// Method Definition Index: 121148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_PauseAll_m3C7E043CFE32B54F5A96B05A55478BC648000CAD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20408,26 +18479,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_PauseAll_m3C7E043CFE32B54F5A96B05A
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0011;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		NullCheck(G_B2_0);
 		TweenManager_PauseAll_m81AF50B06EEC53305A28B2232B172E03353064D4(G_B2_0, NULL);
-	}
-
-IL_0011:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100433
+// Method Definition Index: 121149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Resume_mCF67246157D799019E6A6BBAD68D275B4A2853A4 (int32_t ___0_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20445,27 +18512,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Resume_mCF67246157D799019E6A6BBAD6
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0012;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		int32_t L_2 = ___0_tweenType;
 		NullCheck(G_B2_0);
 		TweenManager_Resume_m0695FF404D2F02BFB36875CD6F1D9E6C85E42DC9(G_B2_0, L_2, NULL);
-	}
-
-IL_0012:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100434
+// Method Definition Index: 121150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_ResumeAll_mFC6D9FBA024522F08B24637E0FCD0D6630774D79 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20483,26 +18546,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_ResumeAll_mFC6D9FBA024522F08B24637
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0011;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		NullCheck(G_B2_0);
 		TweenManager_ResumeAll_mFFE3409823C0DF65F2F91EA27D70CB2279ADC53E(G_B2_0, NULL);
-	}
-
-IL_0011:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100435
+// Method Definition Index: 121151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Remove_m6004F70C23D73ECFC421A1961B8E928C4D4E3F3D (int32_t ___0_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20520,27 +18579,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_Remove_m6004F70C23D73ECFC421A1961B
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0012;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		int32_t L_2 = ___0_tweenType;
 		NullCheck(G_B2_0);
 		TweenManager_Remove_m700A0BE1F3CE900455ACBCEB886D44412C691CDB(G_B2_0, L_2, NULL);
-	}
-
-IL_0012:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100436
+// Method Definition Index: 121152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_RemoveAll_mFA2EBEB28998CA6069C7FE05959485C772A2C880 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20558,26 +18613,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_RemoveAll_mFA2EBEB28998CA6069C7FE0
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0011;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		NullCheck(G_B2_0);
 		TweenManager_RemoveAll_m8D073249F7733A31FCF9397F3FBD2A41D82C0FD1(G_B2_0, NULL);
-	}
-
-IL_0011:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100437
+// Method Definition Index: 121153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_KillAll_mA502B820B67AA59C08467B3285A51086B17C6D3F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20595,26 +18646,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_KillAll_mA502B820B67AA59C08467B328
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0011;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		NullCheck(G_B2_0);
 		TweenManager_Unload_mE73332B3F174B385321AEE6F2E539945FBE81DA1(G_B2_0, NULL);
-	}
-
-IL_0011:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100438
+// Method Definition Index: 121154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* Tween_BeginTweenCaseCollection_m715DF3D0C393445FC6846362F311E30435303DCD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20625,7 +18672,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D
 	}
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B2_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B1_0 = NULL;
-	TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:99>
 		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
@@ -20633,29 +18679,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		G_B3_0 = ((TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645*)(NULL));
-		goto IL_0011;
+		return (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645*)NULL;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_2;
 		L_2 = TweenManager_BeginCollection_m29467C81F9BE4D20B1C9960BE3A11F236CE81272(G_B2_0, NULL);
-		G_B3_0 = L_2;
-	}
-
-IL_0011:
-	{
-		return G_B3_0;
+		return L_2;
 	}
 }
-// Method Definition Index: 100439
+// Method Definition Index: 121155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_EndTweenCaseCollection_m5EB36B16416E384D32837A63280ADCF60E24C184 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20673,26 +18713,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_EndTweenCaseCollection_m5EB36B1641
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000b;
+			goto IL_000a;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0011;
+		return;
 	}
 
-IL_000b:
+IL_000a:
 	{
 		NullCheck(G_B2_0);
 		TweenManager_EndCollection_m3749039D7D3E417756FC67C573CB81D8C9B311A0(G_B2_0, NULL);
-	}
-
-IL_0011:
-	{
 		return;
 	}
 }
-// Method Definition Index: 100440
+// Method Definition Index: 121156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* Tween_DelayedCall_m5970E9BF7E57FC7D51C7779A4338C18C9E24265D (float ___0_delay, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___1_callback, bool ___2_unscaledTime, int32_t ___3_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20703,7 +18739,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 	}
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B2_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B1_0 = NULL;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:110>
 		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
@@ -20711,16 +18746,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		G_B3_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)(NULL));
-		goto IL_0015;
+		return (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		float L_2 = ___0_delay;
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___1_callback;
@@ -20729,15 +18763,10 @@ IL_000c:
 		NullCheck(G_B2_0);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
 		L_6 = TweenManager_DelayedCall_m622EBB154E62ED4E5F0F181DA7055C88510220B3(G_B2_0, L_2, L_3, L_4, L_5, NULL);
-		G_B3_0 = L_6;
-	}
-
-IL_0015:
-	{
-		return G_B3_0;
+		return L_6;
 	}
 }
-// Method Definition Index: 100441
+// Method Definition Index: 121157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* Tween_DoColor_mD38DCB72600275518451C59952B343207DF6404C (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_startValue, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, float ___2_time, TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* ___3_callback, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20748,7 +18777,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 	}
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B2_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B1_0 = NULL;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:114>
 		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
@@ -20756,16 +18784,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		G_B3_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)(NULL));
-		goto IL_0019;
+		return (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2 = ___0_startValue;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_3 = ___1_resultValue;
@@ -20776,15 +18803,10 @@ IL_000c:
 		NullCheck(G_B2_0);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8;
 		L_8 = TweenManager_DoColor_m91D35720C453DFC07A1690230199B41D0F68698D(G_B2_0, L_2, L_3, L_4, L_5, L_6, L_7, NULL);
-		G_B3_0 = L_8;
-	}
-
-IL_0019:
-	{
-		return G_B3_0;
+		return L_8;
 	}
 }
-// Method Definition Index: 100442
+// Method Definition Index: 121158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* Tween_DoFloat_m15914A3517E46EC94AC1E261AF78EBC9084A701E (float ___0_startValue, float ___1_resultValue, float ___2_time, TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* ___3_callback, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20795,7 +18817,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 	}
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B2_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B1_0 = NULL;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:118>
 		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
@@ -20803,16 +18824,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		G_B3_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)(NULL));
-		goto IL_001b;
+		return (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		float L_2 = ___0_startValue;
 		float L_3 = ___1_resultValue;
@@ -20824,15 +18844,10 @@ IL_000c:
 		NullCheck(G_B2_0);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9;
 		L_9 = TweenManager_DoFloat_m0D6D3AFAE35BB76F26EBB85A7875F241BAF57A75(G_B2_0, L_2, L_3, L_4, L_5, L_6, L_7, L_8, NULL);
-		G_B3_0 = L_9;
-	}
-
-IL_001b:
-	{
-		return G_B3_0;
+		return L_9;
 	}
 }
-// Method Definition Index: 100443
+// Method Definition Index: 121159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* Tween_DoWaitForCondition_m5F46410DABE809BF3B8E8E43A9FEB1AE05F633B7 (TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* ___0_callback, bool ___1_unscaledTime, int32_t ___2_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20843,7 +18858,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 	}
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B2_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B1_0 = NULL;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:125>
 		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
@@ -20851,16 +18865,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		G_B3_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)(NULL));
-		goto IL_0014;
+		return (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* L_2 = ___0_callback;
 		bool L_3 = ___1_unscaledTime;
@@ -20868,15 +18881,10 @@ IL_000c:
 		NullCheck(G_B2_0);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5;
 		L_5 = TweenManager_DoWaitForCondition_m3163720258D59DAE2D47D9CB8842DB4CBD0BE980(G_B2_0, L_2, L_3, L_4, NULL);
-		G_B3_0 = L_5;
-	}
-
-IL_0014:
-	{
-		return G_B3_0;
+		return L_5;
 	}
 }
-// Method Definition Index: 100444
+// Method Definition Index: 121160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* Tween_NextFrame_mA8B68D3D9CDC32ADD9F498C3E86E7297D2BA54C8 (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, int32_t ___1_framesOffset, bool ___2_unscaledTime, int32_t ___3_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20887,7 +18895,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 	}
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B2_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B1_0 = NULL;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* G_B3_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:132>
 		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
@@ -20895,16 +18902,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000c;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		G_B3_0 = ((TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)(NULL));
-		goto IL_0015;
+		return (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
 	}
 
-IL_000c:
+IL_000b:
 	{
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___0_callback;
 		int32_t L_3 = ___1_framesOffset;
@@ -20913,15 +18919,10 @@ IL_000c:
 		NullCheck(G_B2_0);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
 		L_6 = TweenManager_NextFrame_m3DF4B9A77A6E6B9C5722ABED70E95B3CFAA32E20(G_B2_0, L_2, L_3, L_4, L_5, NULL);
-		G_B3_0 = L_6;
-	}
-
-IL_0015:
-	{
-		return G_B3_0;
+		return L_6;
 	}
 }
-// Method Definition Index: 100445
+// Method Definition Index: 121161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* Tween_InvokeCoroutine_mCE5352F9595BAAC15E07E115C6DEA1042BD4B728 (RuntimeObject* ___0_enumerator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20931,47 +18932,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF87
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:137>
 		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_0014;
+			goto IL_000f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:137>
-		V_1 = (Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL;
-		goto IL_0022;
+		return (Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL;
 	}
 
-IL_0014:
+IL_000f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:138>
-		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_3 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
-		RuntimeObject* L_4 = ___0_enumerator;
-		NullCheck(L_3);
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_5;
-		L_5 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_3, L_4, NULL);
-		V_1 = L_5;
-		goto IL_0022;
-	}
-
-IL_0022:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:139>
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_6 = V_1;
-		return L_6;
+		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_2 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
+		RuntimeObject* L_3 = ___0_enumerator;
+		NullCheck(L_2);
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4;
+		L_4 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(L_2, L_3, NULL);
+		return L_4;
 	}
 }
-// Method Definition Index: 100446
+// Method Definition Index: 121162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_StopCustomCoroutine_m7D855745676BD6961C4EE0502B655F2946C1D95C (Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___0_coroutine, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20981,41 +18969,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_StopCustomCoroutine_m7D855745676BD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:144>
 		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_0 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_0012;
+			goto IL_000e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:144>
-		goto IL_001e;
+		return;
 	}
 
-IL_0012:
+IL_000e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:145>
-		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_3 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
-		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4 = ___0_coroutine;
-		NullCheck(L_3);
-		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(L_3, L_4, NULL);
-	}
-
-IL_001e:
-	{
+		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_2 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
+		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3 = ___0_coroutine;
+		NullCheck(L_2);
+		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(L_2, L_3, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:146>
 		return;
 	}
 }
-// Method Definition Index: 100447
+// Method Definition Index: 121163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_DestroyObject_m60F3D5BDF8A3CBFA68D4E04AC469D0867730D3B4 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21025,7 +19006,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_DestroyObject_m60F3D5BDF8A3CBFA68D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B4_0 = NULL;
 	TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* G_B3_0 = NULL;
 	{
@@ -21034,49 +19014,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween_DestroyObject_m60F3D5BDF8A3CBFA68D
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
 		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		V_0 = L_1;
-		bool L_2 = V_0;
-		if (!L_2)
+		if (!L_1)
 		{
-			goto IL_001b;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:152>
-		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_3 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
-		NullCheck(L_3);
-		MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(L_3, NULL);
+		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_2 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___instance;
+		NullCheck(L_2);
+		MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(L_2, NULL);
 	}
 
-IL_001b:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:154>
-		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_4 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
-		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_5 = L_4;
-		if (L_5)
+		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_3 = ((Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_StaticFields*)il2cpp_codegen_static_fields_for(Tween_t1449A85F50DF719A85877980CC9B70E7971797F8_il2cpp_TypeInfo_var))->___manager;
+		TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* L_4 = L_3;
+		if (L_4)
 		{
-			G_B4_0 = L_5;
-			goto IL_0026;
+			G_B4_0 = L_4;
+			goto IL_0021;
 		}
-		G_B3_0 = L_5;
+		G_B3_0 = L_4;
 	}
 	{
-		goto IL_002c;
+		return;
 	}
 
-IL_0026:
+IL_0021:
 	{
 		NullCheck(G_B4_0);
 		TweenManager_Unload_mE73332B3F174B385321AEE6F2E539945FBE81DA1(G_B4_0, NULL);
-	}
-
-IL_002c:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/Tween.cs:155>
 		return;
 	}
 }
-// Method Definition Index: 100448
+// Method Definition Index: 121164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween__ctor_mD54E15A174A53977C5DAFF08871BBD97D33420A3 (Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21092,7 +19066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tween__ctor_mD54E15A174A53977C5DAFF08871
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100449
+// Method Definition Index: 121165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TweenCase_get_ActiveID_m1936400AC52635654C46F03E6B241399093BB4BF (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21101,7 +19075,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TweenCase_get_ActiveID_m1936400AC5263
 		return L_0;
 	}
 }
-// Method Definition Index: 100450
+// Method Definition Index: 121166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21111,7 +19085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_set_ActiveID_mA919DCC09D40AB8F
 		return;
 	}
 }
-// Method Definition Index: 100451
+// Method Definition Index: 121167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21120,7 +19094,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsActive_mEE03E129F97BE37B
 		return L_0;
 	}
 }
-// Method Definition Index: 100452
+// Method Definition Index: 121168
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_set_IsActive_m3BB65938ABABC9249AA32F0A01501C324317EC53 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -21130,7 +19104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_set_IsActive_m3BB65938ABABC924
 		return;
 	}
 }
-// Method Definition Index: 100453
+// Method Definition Index: 121169
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_CurrentDelay_mC400988D0D93A8A98D319C480A04B44C0D9E83B0 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21139,7 +19113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_CurrentDelay_mC400988D0D9
 		return L_0;
 	}
 }
-// Method Definition Index: 100454
+// Method Definition Index: 121170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21148,7 +19122,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_Delay_m5051E386FCFE194445
 		return L_0;
 	}
 }
-// Method Definition Index: 100455
+// Method Definition Index: 121171
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_State_m6E8C2E97D5AA8C43F7E3943CA7D9464F5272D6E1 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21157,7 +19131,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_State_m6E8C2E97D5AA8C43F7
 		return L_0;
 	}
 }
-// Method Definition Index: 100456
+// Method Definition Index: 121172
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_Duration_m8A26C3040790F99D5A0E279E09FF930EB6846ABE (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21166,7 +19140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_get_Duration_m8A26C3040790F99
 		return L_0;
 	}
 }
-// Method Definition Index: 100457
+// Method Definition Index: 121173
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsPaused_mD5F300771995048E8F4508FBD05EE14F84B4D95A (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21175,7 +19149,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsPaused_mD5F300771995048E
 		return L_0;
 	}
 }
-// Method Definition Index: 100458
+// Method Definition Index: 121174
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsUnscaled_mA249459696B7E2D2E49FCE0BA0206F1C971486CD (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21184,7 +19158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsUnscaled_mA249459696B7E2
 		return L_0;
 	}
 }
-// Method Definition Index: 100459
+// Method Definition Index: 121175
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsCompleted_mB6C59336109820601B468CCEC713932A6E6C5C35 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21193,7 +19167,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsCompleted_mB6C5933610982
 		return L_0;
 	}
 }
-// Method Definition Index: 100460
+// Method Definition Index: 121176
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsKilling_mD869074CE0A0A43B8024BC8AA90346E193CE5ED1 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21202,7 +19176,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCase_get_IsKilling_mD869074CE0A0A43
 		return L_0;
 	}
 }
-// Method Definition Index: 100461
+// Method Definition Index: 121177
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TweenCase_get_UpdateMethodIndex_mB79F60464B703B042DBED8CDD4627F9149EBA136 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21211,7 +19185,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TweenCase_get_UpdateMethodIndex_mB79F
 		return L_0;
 	}
 }
-// Method Definition Index: 100462
+// Method Definition Index: 121178
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TweenCase_get_UpdateMethod_m23E47E9AAC71AFAE25E3607C3BFEC0C92FA1B8DC (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21220,7 +19194,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TweenCase_get_UpdateMethod_m23E47E9AA
 		return (int32_t)(L_0);
 	}
 }
-// Method Definition Index: 100463
+// Method Definition Index: 121179
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* TweenCase_get_ParentObject_m0E16AF27F23C3534BFB3A3479B8D7F8162CC2863 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21229,7 +19203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_0;
 	}
 }
-// Method Definition Index: 100464
+// Method Definition Index: 121180
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase__ctor_m69ECEC8D1C83DD4CF601759B639D754E906FB827 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -21242,40 +19216,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase__ctor_m69ECEC8D1C83DD4CF601759
 		return;
 	}
 }
-// Method Definition Index: 100465
+// Method Definition Index: 121181
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_StartTween_m25263B8882E7D6F7C7A3764826361BE0F1066A0D (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:106>
 		Tween_AddTween_mB4C0F8E04AAAD93FF2148B3B7B543B53401E8219(__this, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:107>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:108>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = V_0;
-		return L_0;
+		return __this;
 	}
 }
-// Method Definition Index: 100467
+// Method Definition Index: 121183
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B3_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:127>
 		bool L_0 = __this->___isKilling;
-		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_0046;
+			goto IL_003b;
 		}
 	}
 	{
@@ -21289,96 +19250,70 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		__this->___completedCallback = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___completedCallback), (void*)(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:133>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = __this->___terminatedCallback;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = L_2;
-		if (L_3)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_1 = __this->___terminatedCallback;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = L_1;
+		if (L_2)
 		{
-			G_B3_0 = L_3;
-			goto IL_0038;
+			G_B3_0 = L_2;
+			goto IL_002f;
 		}
-		G_B2_0 = L_3;
+		G_B2_0 = L_2;
 	}
 	{
-		goto IL_003e;
+		goto IL_0034;
 	}
 
-IL_0038:
+IL_002f:
 	{
 		NullCheck(G_B3_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B3_0, NULL);
 	}
 
-IL_003e:
+IL_0034:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:134>
 		__this->___terminatedCallback = (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___terminatedCallback), (void*)(SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A*)NULL);
 	}
 
-IL_0046:
+IL_003b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:136>
-		V_1 = __this;
-		goto IL_004a;
-	}
-
-IL_004a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:137>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = V_1;
-		return L_4;
+		return __this;
 	}
 }
-// Method Definition Index: 100468
+// Method Definition Index: 121184
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
-	bool V_2 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:146>
 		bool L_0 = __this->___isKilling;
 		if (L_0)
 		{
-			goto IL_0011;
+			goto IL_0010;
 		}
 	}
 	{
 		bool L_1 = __this->___isCompleted;
-		G_B3_0 = ((int32_t)(L_1));
-		goto IL_0012;
+		if (!L_1)
+		{
+			goto IL_0012;
+		}
 	}
 
-IL_0011:
+IL_0010:
 	{
-		G_B3_0 = 1;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:146>
+		return __this;
 	}
 
 IL_0012:
 	{
-		V_0 = (bool)G_B3_0;
-		bool L_2 = V_0;
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:148>
+		bool L_2 = __this->___isPaused;
 		if (!L_2)
 		{
-			goto IL_001a;
-		}
-	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:146>
-		V_1 = __this;
-		goto IL_0056;
-	}
-
-IL_001a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:148>
-		bool L_3 = __this->___isPaused;
-		V_2 = L_3;
-		bool L_4 = V_2;
-		if (!L_4)
-		{
-			goto IL_002b;
+			goto IL_0021;
 		}
 	}
 	{
@@ -21386,7 +19321,7 @@ IL_001a:
 		__this->___isPaused = (bool)0;
 	}
 
-IL_002b:
+IL_0021:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:150>
 		__this->___state = (1.0f);
@@ -21397,43 +19332,29 @@ IL_002b:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:154>
 		TweenCase_InvokeCompleteEvent_m6692C0290807578A979BA2B7A60DE458DD75A869(__this, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:155>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5;
-		L_5 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(__this, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3;
+		L_3 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(__this, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:157>
-		V_1 = __this;
-		goto IL_0056;
-	}
-
-IL_0056:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:158>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_1;
-		return L_6;
+		return __this;
 	}
 }
-// Method Definition Index: 100469
+// Method Definition Index: 121185
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_Restart_m1557A0351CC0BA672F6F5C05C1B7D2376FC09E47 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
-	bool V_2 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:167>
 		bool L_0 = __this->___isKilling;
-		V_0 = L_0;
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_000f;
+			goto IL_000a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:167>
-		V_1 = __this;
-		goto IL_004b;
+		return __this;
 	}
 
-IL_000f:
+IL_000a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:169>
 		__this->___state = (0.0f);
@@ -21444,77 +19365,48 @@ IL_000f:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:172>
 		__this->___isPaused = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:174>
-		bool L_2;
-		L_2 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(__this, NULL);
-		V_2 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-		bool L_3 = V_2;
-		if (!L_3)
+		bool L_1;
+		L_1 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(__this, NULL);
+		if (L_1)
 		{
-			goto IL_0047;
+			goto IL_003d;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:175>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4;
-		L_4 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, __this);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2;
+		L_2 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, __this);
 	}
 
-IL_0047:
+IL_003d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:177>
-		V_1 = __this;
-		goto IL_004b;
-	}
-
-IL_004b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:178>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = V_1;
-		return L_5;
+		return __this;
 	}
 }
-// Method Definition Index: 100470
+// Method Definition Index: 121186
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_Pause_mB6378594BF5A479A3432D4AD1BFA90A4BBA76722 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:183>
 		__this->___isPaused = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:184>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:185>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = V_0;
-		return L_0;
+		return __this;
 	}
 }
-// Method Definition Index: 100471
+// Method Definition Index: 121187
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_Resume_m0C0D4E5CC94578C658F42EAC50B96978BD658DE1 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:190>
 		__this->___isPaused = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:191>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:192>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = V_0;
-		return L_0;
+		return __this;
 	}
 }
-// Method Definition Index: 100472
+// Method Definition Index: 121188
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_SetDelay_m8302B39A0C06B3714FF9EAE80CCD1F9F1D47B53B (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, float ___0_delay, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:201>
 		float L_0 = ___0_delay;
@@ -21522,58 +19414,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:202>
 		__this->___currentDelay = (0.0f);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:203>
-		V_0 = __this;
-		goto IL_0017;
-	}
-
-IL_0017:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:204>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 100473
+// Method Definition Index: 121189
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_SetUpdateMethod_m91295AA6EF5BD588C7B1C42E2EFF836B59BA421D (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, int32_t ___0_updateMethod, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:213>
 		int32_t L_0 = ___0_updateMethod;
 		__this->___updateMethodIndex = L_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:214>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:215>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 100474
+// Method Definition Index: 121190
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_SetUnscaledMode_m375E8EC68EE9A6A3E233B481A3B60A75AD4CD084 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, bool ___0_isUnscaled, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:223>
 		bool L_0 = ___0_isUnscaled;
 		__this->___isUnscaled = L_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:224>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:225>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 100475
+// Method Definition Index: 121191
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_SetEasing_m04ADCC01CB89489A5DCC1E28E3B21FEA41D217AB (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21582,7 +19448,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:230>
 		int32_t L_0 = ___0_ease;
@@ -21592,18 +19457,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		__this->___easeFunction = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___easeFunction), (void*)L_1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:231>
-		V_0 = __this;
-		goto IL_0011;
-	}
-
-IL_0011:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:232>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2 = V_0;
-		return L_2;
+		return __this;
 	}
 }
-// Method Definition Index: 100476
+// Method Definition Index: 121192
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_SetCurveEasing_mDD3C3DE3A9C1278ADF266E3E194EF88437F66C73 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___0_easingCurve, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21612,7 +19469,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnimationCurveEasingFunction_t2D34EDD61EDF148451CE4FF1DCA4C6FC7A1E2731_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:237>
 		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_0 = ___0_easingCurve;
@@ -21621,101 +19477,57 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		__this->___easeFunction = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___easeFunction), (void*)L_1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:238>
-		V_0 = __this;
-		goto IL_0011;
-	}
-
-IL_0011:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:239>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_2 = V_0;
-		return L_2;
+		return __this;
 	}
 }
-// Method Definition Index: 100477
+// Method Definition Index: 121193
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_SetCustomEasing_m2A3C86F0008C341F43D5CB17A08BA9B6B37CFF26 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, RuntimeObject* ___0_easeFunction, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:244>
 		RuntimeObject* L_0 = ___0_easeFunction;
 		__this->___easeFunction = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___easeFunction), (void*)L_0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:245>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:246>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 100478
+// Method Definition Index: 121194
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_SetDuration_m2EF8885419F20FFC8C7DF232C4F12E1799154338 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, float ___0_duration, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:251>
 		float L_0 = ___0_duration;
 		__this->___duration = L_0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:252>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:253>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 100479
+// Method Definition Index: 121195
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:266>
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_0 = ___0_callback;
 		__this->___completedCallback = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___completedCallback), (void*)L_0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:267>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:268>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 100480
+// Method Definition Index: 121196
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_OnTerminated_m8B80BFBD03ECAF80CA87611E66A252649F40302E (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:276>
 		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_0 = ___0_callback;
 		__this->___terminatedCallback = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___terminatedCallback), (void*)L_0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:277>
-		V_0 = __this;
-		goto IL_000c;
-	}
-
-IL_000c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:278>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_1 = V_0;
-		return L_1;
+		return __this;
 	}
 }
-// Method Definition Index: 100481
+// Method Definition Index: 121197
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenCase_OnTimeReached_mD13723A8352861017B61C6646E57FA7D4D54D4CD (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, float ___0_t, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___1_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21726,13 +19538,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:288>
 		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_0 = __this->___callbackData;
 		if (L_0)
 		{
-			goto IL_0014;
+			goto IL_0013;
 		}
 	}
 	{
@@ -21742,7 +19553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___callbackData), (void*)L_1);
 	}
 
-IL_0014:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:289>
 		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_2 = __this->___callbackData;
@@ -21754,18 +19565,10 @@ IL_0014:
 		NullCheck(L_2);
 		List_1_Add_mE5B97516AC8DD5624C6F74A4CEF835FC955B93AA_inline(L_2, L_5, List_1_Add_mE5B97516AC8DD5624C6F74A4CEF835FC955B93AA_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:290>
-		V_0 = __this;
-		goto IL_002b;
-	}
-
-IL_002b:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:291>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_0;
-		return L_6;
+		return __this;
 	}
 }
-// Method Definition Index: 100482
+// Method Definition Index: 121198
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_Interpolate_mD2B7B8A3BAF16418B125D2D767E5A34E3B8B6545 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, float ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21784,7 +19587,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TweenCase_Interpolate_mD2B7B8A3BAF16418
 		return L_2;
 	}
 }
-// Method Definition Index: 100483
+// Method Definition Index: 121199
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_UpdateDelay_mC70B6932D39545078AB4E8D961B30BB31D534B32 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	{
@@ -21796,7 +19599,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_UpdateDelay_mC70B6932D39545078
 		return;
 	}
 }
-// Method Definition Index: 100484
+// Method Definition Index: 121200
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_UpdateState_mBB1B9B677CA7264436385666D490A1FC2DB8D121 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, float ___0_deltaTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21808,13 +19611,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_UpdateState_mBB1B9B677CA726443
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_mC9C52F88533CDF313A2D32BBD3EFDA1CA5C5638E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	int32_t V_1 = 0;
-	CallbackData_t072E001C747A610B720135962F428ED56536F31D V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	bool V_3 = false;
-	bool V_4 = false;
-	bool V_5 = false;
+	int32_t V_0 = 0;
+	CallbackData_t072E001C747A610B720135962F428ED56536F31D V_1;
+	memset((&V_1), 0, sizeof(V_1));
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B5_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B4_0 = NULL;
 	{
@@ -21829,107 +19628,97 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_UpdateState_mBB1B9B677CA726443
 		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_4 = __this->___callbackData;
 		bool L_5;
 		L_5 = CoreExtensions_IsNullOrEmpty_TisCallbackData_t072E001C747A610B720135962F428ED56536F31D_m47354E88177E49100C0175D2503385E9CE6F6F01(L_4, CoreExtensions_IsNullOrEmpty_TisCallbackData_t072E001C747A610B720135962F428ED56536F31D_m47354E88177E49100C0175D2503385E9CE6F6F01_RuntimeMethod_var);
-		V_0 = (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
-		bool L_6 = V_0;
-		if (!L_6)
+		if (L_5)
 		{
-			goto IL_0099;
+			goto IL_007e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:324>
-		V_1 = 0;
-		goto IL_0084;
+		V_0 = 0;
+		goto IL_0070;
 	}
 
-IL_0037:
+IL_0030:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:326>
-		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_7 = __this->___callbackData;
-		int32_t L_8 = V_1;
-		NullCheck(L_7);
-		CallbackData_t072E001C747A610B720135962F428ED56536F31D L_9;
-		L_9 = List_1_get_Item_mC9C52F88533CDF313A2D32BBD3EFDA1CA5C5638E(L_7, L_8, List_1_get_Item_mC9C52F88533CDF313A2D32BBD3EFDA1CA5C5638E_RuntimeMethod_var);
-		V_2 = L_9;
+		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_6 = __this->___callbackData;
+		int32_t L_7 = V_0;
+		NullCheck(L_6);
+		CallbackData_t072E001C747A610B720135962F428ED56536F31D L_8;
+		L_8 = List_1_get_Item_mC9C52F88533CDF313A2D32BBD3EFDA1CA5C5638E(L_6, L_7, List_1_get_Item_mC9C52F88533CDF313A2D32BBD3EFDA1CA5C5638E_RuntimeMethod_var);
+		V_1 = L_8;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:327>
-		float L_10 = __this->___state;
-		CallbackData_t072E001C747A610B720135962F428ED56536F31D L_11 = V_2;
-		float L_12 = L_11.___t;
-		V_3 = (bool)((((int32_t)((!(((float)L_10) >= ((float)L_12)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_13 = V_3;
-		if (!L_13)
+		float L_9 = __this->___state;
+		CallbackData_t072E001C747A610B720135962F428ED56536F31D L_10 = V_1;
+		float L_11 = L_10.___t;
+		if ((!(((float)L_9) >= ((float)L_11))))
 		{
-			goto IL_007f;
+			goto IL_006c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:329>
-		CallbackData_t072E001C747A610B720135962F428ED56536F31D L_14 = V_2;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_15 = L_14.___callback;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_16 = L_15;
-		if (L_16)
+		CallbackData_t072E001C747A610B720135962F428ED56536F31D L_12 = V_1;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_13 = L_12.___callback;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_14 = L_13;
+		if (L_14)
 		{
-			G_B5_0 = L_16;
-			goto IL_0067;
+			G_B5_0 = L_14;
+			goto IL_0057;
 		}
-		G_B4_0 = L_16;
+		G_B4_0 = L_14;
 	}
 	{
-		goto IL_006d;
+		goto IL_005c;
 	}
 
-IL_0067:
+IL_0057:
 	{
 		NullCheck(G_B5_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B5_0, NULL);
 	}
 
-IL_006d:
+IL_005c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:330>
-		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_17 = __this->___callbackData;
-		int32_t L_18 = V_1;
-		NullCheck(L_17);
-		List_1_RemoveAt_m28F3CE2C523E05C24FD40FB124444B510769E165(L_17, L_18, List_1_RemoveAt_m28F3CE2C523E05C24FD40FB124444B510769E165_RuntimeMethod_var);
+		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_15 = __this->___callbackData;
+		int32_t L_16 = V_0;
+		NullCheck(L_15);
+		List_1_RemoveAt_m28F3CE2C523E05C24FD40FB124444B510769E165(L_15, L_16, List_1_RemoveAt_m28F3CE2C523E05C24FD40FB124444B510769E165_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:331>
-		int32_t L_19 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_subtract(L_19, 1));
+		int32_t L_17 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_17, 1));
 	}
 
-IL_007f:
+IL_006c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:324>
-		int32_t L_20 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_20, 1));
+		int32_t L_18 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
-IL_0084:
+IL_0070:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:324>
-		int32_t L_21 = V_1;
-		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_22 = __this->___callbackData;
-		NullCheck(L_22);
-		int32_t L_23;
-		L_23 = List_1_get_Count_m8F3EC2B2B88B467D558133DD2E775A391BF6CCAA_inline(L_22, List_1_get_Count_m8F3EC2B2B88B467D558133DD2E775A391BF6CCAA_RuntimeMethod_var);
-		V_4 = (bool)((((int32_t)L_21) < ((int32_t)L_23))? 1 : 0);
-		bool L_24 = V_4;
-		if (L_24)
+		int32_t L_19 = V_0;
+		List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* L_20 = __this->___callbackData;
+		NullCheck(L_20);
+		int32_t L_21;
+		L_21 = List_1_get_Count_m8F3EC2B2B88B467D558133DD2E775A391BF6CCAA_inline(L_20, List_1_get_Count_m8F3EC2B2B88B467D558133DD2E775A391BF6CCAA_RuntimeMethod_var);
+		if ((((int32_t)L_19) < ((int32_t)L_21)))
 		{
-			goto IL_0037;
+			goto IL_0030;
 		}
 	}
-	{
-	}
 
-IL_0099:
+IL_007e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:336>
-		float L_25 = __this->___state;
-		V_5 = (bool)((((int32_t)((!(((float)L_25) >= ((float)(1.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_26 = V_5;
-		if (!L_26)
+		float L_22 = __this->___state;
+		if ((!(((float)L_22) >= ((float)(1.0f)))))
 		{
-			goto IL_00b6;
+			goto IL_0092;
 		}
 	}
 	{
@@ -21937,13 +19726,13 @@ IL_0099:
 		__this->___isCompleted = (bool)1;
 	}
 
-IL_00b6:
+IL_0092:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:338>
 		return;
 	}
 }
-// Method Definition Index: 100485
+// Method Definition Index: 121201
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_InvokeCompleteEvent_m6692C0290807578A979BA2B7A60DE458DD75A869 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B2_0 = NULL;
@@ -21955,27 +19744,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_InvokeCompleteEvent_m6692C0290
 		if (L_1)
 		{
 			G_B2_0 = L_1;
-			goto IL_000d;
+			goto IL_000b;
 		}
 		G_B1_0 = L_1;
 	}
 	{
-		goto IL_0013;
+		return;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		NullCheck(G_B2_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B2_0, NULL);
-	}
-
-IL_0013:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCase.cs:344>
 		return;
 	}
 }
-// Method Definition Index: 100486
+// Method Definition Index: 121202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCase_ResetKillingState_mA374D9A56098006AD2520BB4A079C27DFBDCB9CE (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22037,7 +19822,7 @@ IL2CPP_EXTERN_C void CallbackData_t072E001C747A610B720135962F428ED56536F31D_mars
 IL2CPP_EXTERN_C void CallbackData_t072E001C747A610B720135962F428ED56536F31D_marshal_com_cleanup(CallbackData_t072E001C747A610B720135962F428ED56536F31D_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 100489
+// Method Definition Index: 121205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CallbackData__ctor_mBD28FF0A8FF040B7723DA8B7A17A8AB5C721BACE (CallbackData_t072E001C747A610B720135962F428ED56536F31D* __this, float ___0_t, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___1_callback, const RuntimeMethod* method) 
 {
 	{
@@ -22067,7 +19852,7 @@ IL2CPP_EXTERN_C  void CallbackData__ctor_mBD28FF0A8FF040B7723DA8B7A17A8AB5C721BA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100490
+// Method Definition Index: 121206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* TweenCaseCollection_get_TweenCases_m876E3F618BEF02D021C24A45CA11AAC5B95C8169 (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) 
 {
 	{
@@ -22076,7 +19861,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB50A86CD944695242632CF22396C9A2A8C9CC
 		return L_0;
 	}
 }
-// Method Definition Index: 100491
+// Method Definition Index: 121207
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_AddTween_mBB5CEAA74E3DB744102ED78E78CA551DF30B1A8B (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tweenCase, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22104,7 +19889,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_AddTween_mBB5CEAA74E
 		return;
 	}
 }
-// Method Definition Index: 100492
+// Method Definition Index: 121208
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCaseCollection_IsComplete_mDD6BA88B3CE79BD4BC4A4CE35BDC353632385BDE (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22115,16 +19900,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenCaseCollection_IsComplete_mDD6BA88B
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	bool V_2 = false;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:53>
 		V_0 = 0;
-		goto IL_0024;
+		goto IL_001d;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:55>
 		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_0 = __this->___tweenCases;
@@ -22135,55 +19917,42 @@ IL_0005:
 		NullCheck(L_2);
 		bool L_3;
 		L_3 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_2, NULL);
-		V_1 = L_3;
-		bool L_4 = V_1;
-		if (!L_4)
+		if (!L_3)
 		{
-			goto IL_001f;
+			goto IL_0019;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:56>
-		V_2 = (bool)0;
-		goto IL_003a;
+		return (bool)0;
 	}
 
-IL_001f:
+IL_0019:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:53>
+		int32_t L_4 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
+	}
+
+IL_001d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:53>
 		int32_t L_5 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
-	}
-
-IL_0024:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:53>
-		int32_t L_6 = V_0;
-		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_7 = __this->___tweenCases;
-		NullCheck(L_7);
-		int32_t L_8;
-		L_8 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_7, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
-		V_3 = (bool)((((int32_t)L_6) < ((int32_t)L_8))? 1 : 0);
-		bool L_9 = V_3;
-		if (L_9)
+		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_6 = __this->___tweenCases;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_6, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:59>
-		V_2 = (bool)1;
-		goto IL_003a;
-	}
-
-IL_003a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:60>
-		bool L_10 = V_2;
-		return L_10;
+		return (bool)1;
 	}
 }
-// Method Definition Index: 100493
+// Method Definition Index: 121209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_Complete_mF14272D338792118D1082BFFA65B798D1B2A09BE (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22194,14 +19963,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_Complete_mF14272D338
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:65>
 		V_0 = 0;
-		goto IL_001d;
+		goto IL_001a;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:67>
 		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_0 = __this->___tweenCases;
@@ -22217,7 +19985,7 @@ IL_0005:
 		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
-IL_001d:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:65>
 		int32_t L_5 = V_0;
@@ -22225,11 +19993,9 @@ IL_001d:
 		NullCheck(L_6);
 		int32_t L_7;
 		L_7 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_6, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
-		V_1 = (bool)((((int32_t)L_5) < ((int32_t)L_7))? 1 : 0);
-		bool L_8 = V_1;
-		if (L_8)
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
@@ -22237,7 +20003,7 @@ IL_001d:
 		return;
 	}
 }
-// Method Definition Index: 100494
+// Method Definition Index: 121210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_Kill_m056A45CBBB3725A7D8C31BF809E0EF88875F1930 (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22248,14 +20014,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_Kill_m056A45CBBB3725
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:74>
 		V_0 = 0;
-		goto IL_001d;
+		goto IL_001a;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:76>
 		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_0 = __this->___tweenCases;
@@ -22271,7 +20036,7 @@ IL_0005:
 		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
-IL_001d:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:74>
 		int32_t L_5 = V_0;
@@ -22279,11 +20044,9 @@ IL_001d:
 		NullCheck(L_6);
 		int32_t L_7;
 		L_7 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_6, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
-		V_1 = (bool)((((int32_t)L_5) < ((int32_t)L_7))? 1 : 0);
-		bool L_8 = V_1;
-		if (L_8)
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
@@ -22291,7 +20054,7 @@ IL_001d:
 		return;
 	}
 }
-// Method Definition Index: 100495
+// Method Definition Index: 121211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_OnComplete_mB06D92B29D8C81590622A531545EA0F49EDE9FC6 (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22312,7 +20075,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_OnComplete_mB06D92B2
 		return;
 	}
 }
-// Method Definition Index: 100496
+// Method Definition Index: 121212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_OnTweenCaseTerminated_m68623EC2BC36D8246371A93887F319858D6F6DD1 (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22323,17 +20086,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection_OnTweenCaseTerminate
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	bool V_2 = false;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B7_0 = NULL;
 	SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* G_B6_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:95>
 		V_0 = 0;
-		goto IL_0022;
+		goto IL_001c;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:97>
 		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_0 = __this->___tweenCases;
@@ -22344,68 +20105,60 @@ IL_0005:
 		NullCheck(L_2);
 		bool L_3;
 		L_3 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_2, NULL);
-		V_1 = L_3;
-		bool L_4 = V_1;
-		if (!L_4)
+		if (!L_3)
 		{
-			goto IL_001d;
+			goto IL_0018;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:98>
-		goto IL_0046;
+		return;
 	}
 
-IL_001d:
+IL_0018:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:95>
+		int32_t L_4 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
+	}
+
+IL_001c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:95>
 		int32_t L_5 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
-	}
-
-IL_0022:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:95>
-		int32_t L_6 = V_0;
-		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_7 = __this->___tweenCases;
-		NullCheck(L_7);
-		int32_t L_8;
-		L_8 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_7, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
-		V_2 = (bool)((((int32_t)L_6) < ((int32_t)L_8))? 1 : 0);
-		bool L_9 = V_2;
-		if (L_9)
+		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_6 = __this->___tweenCases;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_6, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:101>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_10 = __this->___tweensCompleted;
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_11 = L_10;
-		if (L_11)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = __this->___tweensCompleted;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_9 = L_8;
+		if (L_9)
 		{
-			G_B7_0 = L_11;
-			goto IL_0040;
+			G_B7_0 = L_9;
+			goto IL_0035;
 		}
-		G_B6_0 = L_11;
+		G_B6_0 = L_9;
 	}
 	{
-		goto IL_0046;
+		return;
 	}
 
-IL_0040:
+IL_0035:
 	{
 		NullCheck(G_B7_0);
 		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(G_B7_0, NULL);
-	}
-
-IL_0046:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:102>
 		return;
 	}
 }
-// Method Definition Index: 100497
+// Method Definition Index: 121213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* TweenCaseCollection_op_Addition_m14A19DA8DDEED1FFD2EC5AE90AA724DCA02721F4 (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* ___0_caseCollection, TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___1_tweenCase, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22414,46 +20167,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:118>
 		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_0 = ___0_caseCollection;
-		V_0 = (bool)((((RuntimeObject*)(TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_0010;
+			goto IL_000a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:119>
-		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_2 = (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645*)il2cpp_codegen_object_new(TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645_il2cpp_TypeInfo_var);
-		TweenCaseCollection__ctor_m1D7A9B15CD332DF40F198C0BF2E15098F6E95D1D(L_2, NULL);
-		___0_caseCollection = L_2;
+		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_1 = (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645*)il2cpp_codegen_object_new(TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645_il2cpp_TypeInfo_var);
+		TweenCaseCollection__ctor_m1D7A9B15CD332DF40F198C0BF2E15098F6E95D1D(L_1, NULL);
+		___0_caseCollection = L_1;
 	}
 
-IL_0010:
+IL_000a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:121>
-		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_3 = ___0_caseCollection;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = ___1_tweenCase;
-		NullCheck(L_3);
-		TweenCaseCollection_AddTween_mBB5CEAA74E3DB744102ED78E78CA551DF30B1A8B(L_3, L_4, NULL);
+		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_2 = ___0_caseCollection;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3 = ___1_tweenCase;
+		NullCheck(L_2);
+		TweenCaseCollection_AddTween_mBB5CEAA74E3DB744102ED78E78CA551DF30B1A8B(L_2, L_3, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:123>
-		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_5 = ___0_caseCollection;
-		V_1 = L_5;
-		goto IL_001c;
-	}
-
-IL_001c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenCaseCollection.cs:124>
-		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_6 = V_1;
-		return L_6;
+		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_4 = ___0_caseCollection;
+		return L_4;
 	}
 }
-// Method Definition Index: 100498
+// Method Definition Index: 121214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection__ctor_m1D7A9B15CD332DF40F198C0BF2E15098F6E95D1D (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22481,17 +20222,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenCaseCollection__ctor_m1D7A9B15CD332
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100500
+// Method Definition Index: 121216
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_ExistsAndActive_mCC83492C638FCBF1B7FC37EA1260CF4AFB03FD4C (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tweenCase, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:20>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = ___0_tweenCase;
 		if (!L_0)
 		{
-			goto IL_000c;
+			goto IL_000a;
 		}
 	}
 	{
@@ -22499,40 +20238,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_ExistsAndActive_mCC83492
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_1, NULL);
-		G_B3_0 = ((int32_t)(L_2));
-		goto IL_000d;
+		return L_2;
 	}
 
-IL_000c:
+IL_000a:
 	{
-		G_B3_0 = 0;
-	}
-
-IL_000d:
-	{
-		V_0 = (bool)G_B3_0;
-		goto IL_0010;
-	}
-
-IL_0010:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:21>
-		bool L_3 = V_0;
-		return L_3;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 100501
+// Method Definition Index: 121217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_KillActive_m3A5AB11FB7EB65DF25BCA40BA5451109D60E49F0 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tweenCase, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	bool V_1 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:29>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = ___0_tweenCase;
 		if (!L_0)
 		{
-			goto IL_000c;
+			goto IL_0014;
 		}
 	}
 	{
@@ -22540,161 +20262,116 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_KillActive_m3A5AB11FB7EB
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_1, NULL);
-		G_B3_0 = ((int32_t)(L_2));
-		goto IL_000d;
-	}
-
-IL_000c:
-	{
-		G_B3_0 = 0;
-	}
-
-IL_000d:
-	{
-		V_0 = (bool)G_B3_0;
-		bool L_3 = V_0;
-		if (!L_3)
+		if (!L_2)
 		{
-			goto IL_001d;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:31>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = ___0_tweenCase;
-		NullCheck(L_4);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5;
-		L_5 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_4, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3 = ___0_tweenCase;
+		NullCheck(L_3);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4;
+		L_4 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_3, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:33>
-		V_1 = (bool)1;
-		goto IL_0021;
+		return (bool)1;
 	}
 
-IL_001d:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:36>
-		V_1 = (bool)0;
-		goto IL_0021;
-	}
-
-IL_0021:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:37>
-		bool L_6 = V_1;
-		return L_6;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 100502
+// Method Definition Index: 121218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenExtensions_KillActive_m3C9C4A4DD0E7A5E45F013E0FBA057FCBF350D0EC (TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* ___0_tweenCases, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* V_1 = NULL;
-	int32_t V_2 = 0;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_3 = NULL;
-	bool V_4 = false;
-	int32_t G_B5_0 = 0;
+	TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* V_0 = NULL;
+	int32_t V_1 = 0;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:42>
 		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_0 = ___0_tweenCases;
-		V_0 = (bool)((!(((RuntimeObject*)(TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_003d;
+			goto IL_0029;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:44>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_2 = ___0_tweenCases;
-		V_1 = L_2;
-		V_2 = 0;
-		goto IL_0036;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_1 = ___0_tweenCases;
+		V_0 = L_1;
+		V_1 = 0;
+		goto IL_0023;
 	}
 
-IL_0011:
+IL_0009:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:44>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_3 = V_1;
-		int32_t L_4 = V_2;
-		NullCheck(L_3);
-		int32_t L_5 = L_4;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
-		V_3 = L_6;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_2 = V_0;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		V_2 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:46>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = V_3;
-		if (!L_7)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_2;
+		if (!L_6)
 		{
-			goto IL_0021;
+			goto IL_001f;
 		}
 	}
 	{
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = V_3;
-		NullCheck(L_8);
-		bool L_9;
-		L_9 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_8, NULL);
-		G_B5_0 = ((int32_t)(L_9));
-		goto IL_0022;
-	}
-
-IL_0021:
-	{
-		G_B5_0 = 0;
-	}
-
-IL_0022:
-	{
-		V_4 = (bool)G_B5_0;
-		bool L_10 = V_4;
-		if (!L_10)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = V_2;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_7, NULL);
+		if (!L_8)
 		{
-			goto IL_0031;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:48>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11 = V_3;
-		NullCheck(L_11);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
-		L_12 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_11, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = V_2;
+		NullCheck(L_9);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10;
+		L_10 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_9, NULL);
 	}
 
-IL_0031:
+IL_001f:
 	{
-		int32_t L_13 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
-IL_0036:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:44>
-		int32_t L_14 = V_2;
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_15 = V_1;
-		NullCheck(L_15);
-		if ((((int32_t)L_14) < ((int32_t)((int32_t)(((RuntimeArray*)L_15)->max_length)))))
+		int32_t L_12 = V_1;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_13 = V_0;
+		NullCheck(L_13);
+		if ((((int32_t)L_12) < ((int32_t)((int32_t)(((RuntimeArray*)L_13)->max_length)))))
 		{
-			goto IL_0011;
+			goto IL_0009;
 		}
 	}
-	{
-	}
 
-IL_003d:
+IL_0029:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:52>
 		return;
 	}
 }
-// Method Definition Index: 100503
+// Method Definition Index: 121219
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_KillActive_m4121CF0DF9124AA4600C0FEA09A3A6A24B249798 (TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* ___0_tweenCase, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	bool V_1 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:60>
 		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_0 = ___0_tweenCase;
 		if (!L_0)
 		{
-			goto IL_000f;
+			goto IL_0013;
 		}
 	}
 	{
@@ -22702,60 +20379,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_KillActive_m4121CF0DF912
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = TweenCaseCollection_IsComplete_mDD6BA88B3CE79BD4BC4A4CE35BDC353632385BDE(L_1, NULL);
-		G_B3_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-		goto IL_0010;
-	}
-
-IL_000f:
-	{
-		G_B3_0 = 0;
-	}
-
-IL_0010:
-	{
-		V_0 = (bool)G_B3_0;
-		bool L_3 = V_0;
-		if (!L_3)
+		if (L_2)
 		{
-			goto IL_0020;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:62>
-		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_4 = ___0_tweenCase;
-		NullCheck(L_4);
-		TweenCaseCollection_Kill_m056A45CBBB3725A7D8C31BF809E0EF88875F1930(L_4, NULL);
+		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_3 = ___0_tweenCase;
+		NullCheck(L_3);
+		TweenCaseCollection_Kill_m056A45CBBB3725A7D8C31BF809E0EF88875F1930(L_3, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:64>
-		V_1 = (bool)1;
-		goto IL_0024;
+		return (bool)1;
 	}
 
-IL_0020:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:67>
-		V_1 = (bool)0;
-		goto IL_0024;
-	}
-
-IL_0024:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:68>
-		bool L_5 = V_1;
-		return L_5;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 100504
+// Method Definition Index: 121220
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_CompleteActive_mCF8D1A4FF92AAAC9D998566B98F43A8E5EF37587 (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tweenCase, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	bool V_1 = false;
-	int32_t G_B3_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:76>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = ___0_tweenCase;
 		if (!L_0)
 		{
-			goto IL_000f;
+			goto IL_0014;
 		}
 	}
 	{
@@ -22763,150 +20415,108 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TweenExtensions_CompleteActive_mCF8D1A4F
 		NullCheck(L_1);
 		bool L_2;
 		L_2 = TweenCase_get_IsCompleted_mB6C59336109820601B468CCEC713932A6E6C5C35_inline(L_1, NULL);
-		G_B3_0 = ((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-		goto IL_0010;
-	}
-
-IL_000f:
-	{
-		G_B3_0 = 0;
-	}
-
-IL_0010:
-	{
-		V_0 = (bool)G_B3_0;
-		bool L_3 = V_0;
-		if (!L_3)
+		if (L_2)
 		{
-			goto IL_0020;
+			goto IL_0014;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:78>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = ___0_tweenCase;
-		NullCheck(L_4);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5;
-		L_5 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(L_4, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3 = ___0_tweenCase;
+		NullCheck(L_3);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4;
+		L_4 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(L_3, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:80>
-		V_1 = (bool)1;
-		goto IL_0024;
+		return (bool)1;
 	}
 
-IL_0020:
+IL_0014:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:83>
-		V_1 = (bool)0;
-		goto IL_0024;
-	}
-
-IL_0024:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:84>
-		bool L_6 = V_1;
-		return L_6;
+		return (bool)0;
 	}
 }
-// Method Definition Index: 100505
+// Method Definition Index: 121221
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenExtensions_CompleteActive_m916874D3FB6A34BCA2BD1B5E4EF385D64F8CE26E (TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* ___0_tweenCases, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
-	TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* V_1 = NULL;
-	int32_t V_2 = 0;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_3 = NULL;
-	bool V_4 = false;
-	int32_t G_B5_0 = 0;
+	TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* V_0 = NULL;
+	int32_t V_1 = 0;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:89>
 		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_0 = ___0_tweenCases;
-		V_0 = (bool)((!(((RuntimeObject*)(TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if (!L_0)
 		{
-			goto IL_003d;
+			goto IL_0029;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:91>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_2 = ___0_tweenCases;
-		V_1 = L_2;
-		V_2 = 0;
-		goto IL_0036;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_1 = ___0_tweenCases;
+		V_0 = L_1;
+		V_1 = 0;
+		goto IL_0023;
 	}
 
-IL_0011:
+IL_0009:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:91>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_3 = V_1;
-		int32_t L_4 = V_2;
-		NullCheck(L_3);
-		int32_t L_5 = L_4;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
-		V_3 = L_6;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_2 = V_0;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		V_2 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:93>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = V_3;
-		if (!L_7)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_2;
+		if (!L_6)
 		{
-			goto IL_0021;
+			goto IL_001f;
 		}
 	}
 	{
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = V_3;
-		NullCheck(L_8);
-		bool L_9;
-		L_9 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_8, NULL);
-		G_B5_0 = ((int32_t)(L_9));
-		goto IL_0022;
-	}
-
-IL_0021:
-	{
-		G_B5_0 = 0;
-	}
-
-IL_0022:
-	{
-		V_4 = (bool)G_B5_0;
-		bool L_10 = V_4;
-		if (!L_10)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = V_2;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_7, NULL);
+		if (!L_8)
 		{
-			goto IL_0031;
+			goto IL_001f;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:95>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11 = V_3;
-		NullCheck(L_11);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
-		L_12 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(L_11, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = V_2;
+		NullCheck(L_9);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10;
+		L_10 = TweenCase_Complete_mD3558E209E3E113679E58008FB1ADEC7C34C5972(L_9, NULL);
 	}
 
-IL_0031:
+IL_001f:
 	{
-		int32_t L_13 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
-IL_0036:
+IL_0023:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:91>
-		int32_t L_14 = V_2;
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_15 = V_1;
-		NullCheck(L_15);
-		if ((((int32_t)L_14) < ((int32_t)((int32_t)(((RuntimeArray*)L_15)->max_length)))))
+		int32_t L_12 = V_1;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_13 = V_0;
+		NullCheck(L_13);
+		if ((((int32_t)L_12) < ((int32_t)((int32_t)(((RuntimeArray*)L_13)->max_length)))))
 		{
-			goto IL_0011;
+			goto IL_0009;
 		}
 	}
-	{
-	}
 
-IL_003d:
+IL_0029:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 100506
+// Method Definition Index: 121222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenExtensions_DoSnapTargetBottom_mAB91C30AEA36C99DAFA75507396572384366F45C (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_scrollRect, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___1_target, float ___2_duration, float ___3_offsetX, float ___4_offsetY, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22919,7 +20529,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 	memset((&V_0), 0, sizeof(V_0));
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:113>
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ___1_target;
@@ -22931,7 +20540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_3 = ___0_scrollRect;
 		NullCheck(L_3);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4;
-		L_4 = ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9(L_3, NULL);
+		L_4 = ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9_inline(L_3, NULL);
 		NullCheck(L_4);
 		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_5;
 		L_5 = RectTransform_get_rect_mC82A60F8C3805ED9833508CCC233689641207488(L_4, NULL);
@@ -22957,21 +20566,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		float L_16 = ___4_offsetY;
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_17;
 		L_17 = TweenExtensions_SnapToTarget_m63110AE1CA7F9563EE242E2BBB5AEEECD9A25BD7(L_12, L_13, L_14, L_15, L_16, NULL);
-		V_2 = L_17;
-		goto IL_004a;
-	}
-
-IL_004a:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:115>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_18 = V_2;
-		return L_18;
+		return L_17;
 	}
 }
-// Method Definition Index: 100507
+// Method Definition Index: 121223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenExtensions_DoSnapTargetTop_m8B0B044930DEBA2F15BB642873356DA05682DD21 (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_scrollRect, RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___1_target, float ___2_duration, float ___3_offsetX, float ___4_offsetY, const RuntimeMethod* method) 
 {
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:129>
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_0 = ___0_scrollRect;
@@ -22984,37 +20584,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		float L_5 = ___4_offsetY;
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
 		L_6 = TweenExtensions_SnapToTarget_m63110AE1CA7F9563EE242E2BBB5AEEECD9A25BD7(L_0, L_2, L_3, L_4, L_5, NULL);
-		V_0 = L_6;
-		goto IL_0014;
-	}
-
-IL_0014:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:130>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = V_0;
-		return L_7;
+		return L_6;
 	}
 }
-// Method Definition Index: 100508
+// Method Definition Index: 121224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenExtensions_SnapToTarget_m63110AE1CA7F9563EE242E2BBB5AEEECD9A25BD7 (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* ___0_scrollRect, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_target, float ___2_duration, float ___3_offsetX, float ___4_offsetY, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
-	bool V_2 = false;
-	bool V_3 = false;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_4 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:143>
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_0 = ___0_scrollRect;
 		NullCheck(L_0);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1;
-		L_1 = ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9(L_0, NULL);
+		L_1 = ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9_inline(L_0, NULL);
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_2 = ___0_scrollRect;
 		NullCheck(L_2);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_3;
-		L_3 = ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996(L_2, NULL);
+		L_3 = ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996_inline(L_2, NULL);
 		NullCheck(L_3);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
 		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
@@ -23028,7 +20617,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_7 = ___0_scrollRect;
 		NullCheck(L_7);
 		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8;
-		L_8 = ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9(L_7, NULL);
+		L_8 = ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9_inline(L_7, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___1_target;
 		NullCheck(L_8);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
@@ -23048,65 +20637,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_18 = ___0_scrollRect;
 		NullCheck(L_18);
 		bool L_19;
-		L_19 = ScrollRect_get_horizontal_mDA4358EF29CE64E6B346D6CC5D70E08F00D3D05B(L_18, NULL);
-		V_2 = (bool)((((int32_t)L_19) == ((int32_t)0))? 1 : 0);
-		bool L_20 = V_2;
-		if (!L_20)
+		L_19 = ScrollRect_get_horizontal_mDA4358EF29CE64E6B346D6CC5D70E08F00D3D05B_inline(L_18, NULL);
+		if (L_19)
 		{
-			goto IL_0061;
+			goto IL_005b;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:148>
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_21 = V_0;
-		float L_22 = L_21.___x;
-		(&V_1)->___x = L_22;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20 = V_0;
+		float L_21 = L_20.___x;
+		(&V_1)->___x = L_21;
 	}
 
-IL_0061:
+IL_005b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:150>
-		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_23 = ___0_scrollRect;
-		NullCheck(L_23);
-		bool L_24;
-		L_24 = ScrollRect_get_vertical_m43F2C650302CB71D53A0A373934CA9F9921CC38B(L_23, NULL);
-		V_3 = (bool)((((int32_t)L_24) == ((int32_t)0))? 1 : 0);
-		bool L_25 = V_3;
-		if (!L_25)
+		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_22 = ___0_scrollRect;
+		NullCheck(L_22);
+		bool L_23;
+		L_23 = ScrollRect_get_vertical_m43F2C650302CB71D53A0A373934CA9F9921CC38B_inline(L_22, NULL);
+		if (L_23)
 		{
-			goto IL_007b;
+			goto IL_0070;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:151>
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_26 = V_0;
-		float L_27 = L_26.___y;
-		(&V_1)->___y = L_27;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_24 = V_0;
+		float L_25 = L_24.___y;
+		(&V_1)->___y = L_25;
 	}
 
-IL_007b:
+IL_0070:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:153>
-		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_28 = ___0_scrollRect;
-		NullCheck(L_28);
-		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_29;
-		L_29 = ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996(L_28, NULL);
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30 = V_0;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31 = V_1;
-		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_32;
-		L_32 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_30, L_31, NULL);
-		float L_33 = ___2_duration;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_34;
-		L_34 = RectTransformTweenCases_DOAnchoredPosition_m1DDF51E8278545BF6D5118316CCCE1FFEF4F8676(L_29, L_32, L_33, (0.0f), (bool)0, 0, NULL);
-		V_4 = L_34;
-		goto IL_0099;
-	}
-
-IL_0099:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenExtension.cs:154>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_35 = V_4;
-		return L_35;
+		ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* L_26 = ___0_scrollRect;
+		NullCheck(L_26);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_27;
+		L_27 = ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996_inline(L_26, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28 = V_0;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_29 = V_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30;
+		L_30 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_28, L_29, NULL);
+		float L_31 = ___2_duration;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_32;
+		L_32 = RectTransformTweenCases_DOAnchoredPosition_m1DDF51E8278545BF6D5118316CCCE1FFEF4F8676(L_27, L_30, L_31, (0.0f), (bool)0, 0, NULL);
+		return L_32;
 	}
 }
 #ifdef __clang__
@@ -23117,7 +20694,7 @@ IL_0099:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100509
+// Method Definition Index: 121225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TweenInitModule_get_ModuleName_mD1523DD06046515C5C98EE8DC5DB117F68BC628C (TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23131,7 +20708,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TweenInitModule_get_ModuleName_mD15
 		return _stringLiteral2F213E3953F2F49257CF1A829643ECCF2F11FF07;
 	}
 }
-// Method Definition Index: 100510
+// Method Definition Index: 121226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TweenInitModule_InitAsync_m0AECA078621C6A449959A433AD095ED9BE6A012B (TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_owner, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23155,7 +20732,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* TweenInitModule_InitAsync_m0AE
 		return L_2;
 	}
 }
-// Method Definition Index: 100511
+// Method Definition Index: 121227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenInitModule__ctor_m0615C7FAE52908D94FA5027DE15827D3BA9B629F (TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23163,8 +20740,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenInitModule__ctor_m0615C7FAE52908D94
 		__this->___tweensUpdateCount = ((int32_t)300);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenInitModule.cs:32>
 		__this->___tweensFixedUpdateCount = ((int32_t)30);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenInitModule.cs:33>
-		__this->___tweensLateUpdateCount = 0;
 		InitModule__ctor_mB63BC2AB083368E4563EE0132B818D5A85573879(__this, NULL);
 		return;
 	}
@@ -23177,7 +20752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenInitModule__ctor_m0615C7FAE52908D94
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100512
+// Method Definition Index: 121228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__6__ctor_mEA433CEFCFF69C0CD5F4AED6010C4DAB5850FD69 (U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -23187,14 +20762,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__6__ctor_mEA433CEFCFF69
 		return;
 	}
 }
-// Method Definition Index: 100513
+// Method Definition Index: 121229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__6_System_IDisposable_Dispose_m8F7AE7D132F5C360DC5FC9A6E6BD857D64C27530 (U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 100514
+// Method Definition Index: 121230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CInitAsyncU3Ed__6_MoveNext_mF15E610AA2582F765C84FA3CB7FCBD3BBB0AE0AD (U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23205,54 +20780,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CInitAsyncU3Ed__6_MoveNext_mF15E610AA2
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
+	TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* V_1 = NULL;
 	{
 		int32_t L_0 = __this->___U3CU3E1__state;
 		V_0 = L_0;
-		int32_t L_1 = V_0;
-		if (!L_1)
+		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_1 = __this->___U3CU3E4__this;
+		V_1 = L_1;
+		int32_t L_2 = V_0;
+		if (!L_2)
 		{
-			goto IL_000c;
+			goto IL_0013;
 		}
 	}
-	{
-		goto IL_000e;
-	}
-
-IL_000c:
-	{
-		goto IL_0010;
-	}
-
-IL_000e:
 	{
 		return (bool)0;
 	}
 
-IL_0010:
+IL_0013:
 	{
 		__this->___U3CU3E1__state = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenInitModule.cs:41>
-		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___owner;
-		NullCheck(L_2);
-		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_3;
-		L_3 = GameObject_AddComponent_TisTween_t1449A85F50DF719A85877980CC9B70E7971797F8_m9730C678594E8A516AC83E7A58B6A14DF9270A5F(L_2, GameObject_AddComponent_TisTween_t1449A85F50DF719A85877980CC9B70E7971797F8_m9730C678594E8A516AC83E7A58B6A14DF9270A5F_RuntimeMethod_var);
-		__this->___U3CtweenU3E5__1 = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CtweenU3E5__1), (void*)L_3);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___owner;
+		NullCheck(L_3);
+		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_4;
+		L_4 = GameObject_AddComponent_TisTween_t1449A85F50DF719A85877980CC9B70E7971797F8_m9730C678594E8A516AC83E7A58B6A14DF9270A5F(L_3, GameObject_AddComponent_TisTween_t1449A85F50DF719A85877980CC9B70E7971797F8_m9730C678594E8A516AC83E7A58B6A14DF9270A5F_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenInitModule.cs:42>
-		Tween_t1449A85F50DF719A85877980CC9B70E7971797F8* L_4 = __this->___U3CtweenU3E5__1;
-		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_5 = __this->___U3CU3E4__this;
+		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_5 = V_1;
 		NullCheck(L_5);
 		int32_t L_6 = L_5->___tweensUpdateCount;
-		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_7 = __this->___U3CU3E4__this;
+		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_7 = V_1;
 		NullCheck(L_7);
 		int32_t L_8 = L_7->___tweensFixedUpdateCount;
-		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_9 = __this->___U3CU3E4__this;
+		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_9 = V_1;
 		NullCheck(L_9);
 		int32_t L_10 = L_9->___tweensLateUpdateCount;
 		NullCheck(L_4);
 		Tween_Init_mF3F8B3CC4BF1A3F50FC8AA3B306F3E4A7389A40A(L_4, L_6, L_8, L_10, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenInitModule.cs:44>
-		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_11 = __this->___U3CU3E4__this;
+		TweenInitModule_t01B20BEFD2547DADF7A06CC2F4F31C7EB211FB98* L_11 = V_1;
 		NullCheck(L_11);
 		CustomEasingFunctionU5BU5D_t4928E936AE759FCA45ED1D557A0F10D859D99241* L_12 = L_11->___customEasingFunctions;
 		il2cpp_codegen_runtime_class_init_inline(Ease_tE1BDF45FD9D7C794CE2EC9023892D07BA6FE07AE_il2cpp_TypeInfo_var);
@@ -23261,7 +20826,7 @@ IL_0010:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 100515
+// Method Definition Index: 121231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__6_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m9AF42FBB46DB9E22ED9596B0270742D00293D959 (U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23269,7 +20834,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__6_System_Col
 		return L_0;
 	}
 }
-// Method Definition Index: 100516
+// Method Definition Index: 121232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__6_System_Collections_IEnumerator_Reset_mCD58113E64F8064E18B20D5A0BE4F4BE12A5F959 (U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23278,7 +20843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CInitAsyncU3Ed__6_System_Collections_I
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CInitAsyncU3Ed__6_System_Collections_IEnumerator_Reset_mCD58113E64F8064E18B20D5A0BE4F4BE12A5F959_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 100517
+// Method Definition Index: 121233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__6_System_Collections_IEnumerator_get_Current_m44A10B84B902DC6CE07660A82B76F5B769458856 (U3CInitAsyncU3Ed__6_tB758D534FD9FCDC4FC4F270D648022E2951748F1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23294,7 +20859,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CInitAsyncU3Ed__6_System_Col
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100518
+// Method Definition Index: 121234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* TweenManager_get_Holders_mE4098276249ACCA297D735F4D5C7E027BFDB16FC (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23303,7 +20868,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD
 		return L_0;
 	}
 }
-// Method Definition Index: 100519
+// Method Definition Index: 121235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager__ctor_mCAD4DC66DE0A2868EB5E6A98DBDCF3FEA93432BC (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, int32_t ___0_updateCount, int32_t ___1_fixedCount, int32_t ___2_lateCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23350,10 +20915,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager__ctor_mCAD4DC66DE0A2868EB5E
 		return;
 	}
 }
-// Method Definition Index: 100520
+// Method Definition Index: 121236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_AddTween_m5AC48D3C67155620D70C1F0C92B0C995B21B3733 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tween, const RuntimeMethod* method) 
 {
-	bool V_0 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:49>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_0 = __this->___holders;
@@ -23369,28 +20933,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_AddTween_m5AC48D3C67155620D
 		TweensHolder_AddTween_m4E578953A04707876AFE231145CABEB9B53C42E7(L_4, L_5, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:51>
 		bool L_6 = __this->___isCollectionEnabled;
-		V_0 = L_6;
-		bool L_7 = V_0;
-		if (!L_7)
+		if (!L_6)
 		{
-			goto IL_002c;
+			goto IL_0027;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:52>
-		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_8 = __this->___activeCollection;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = ___0_tween;
-		NullCheck(L_8);
-		TweenCaseCollection_AddTween_mBB5CEAA74E3DB744102ED78E78CA551DF30B1A8B(L_8, L_9, NULL);
+		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_7 = __this->___activeCollection;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = ___0_tween;
+		NullCheck(L_7);
+		TweenCaseCollection_AddTween_mBB5CEAA74E3DB744102ED78E78CA551DF30B1A8B(L_7, L_8, NULL);
 	}
 
-IL_002c:
+IL_0027:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 100521
+// Method Definition Index: 121237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_MarkForKilling_m0D6D18C5D8338A057C1AF837D8C6698A3E6FFAE3 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tween, const RuntimeMethod* method) 
 {
 	{
@@ -23410,7 +20972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_MarkForKilling_m0D6D18C5D83
 		return;
 	}
 }
-// Method Definition Index: 100522
+// Method Definition Index: 121238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_Pause_m906EF9275009D31D0EF5F3BACB82BE507234369A (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, int32_t ___0_tweenType, const RuntimeMethod* method) 
 {
 	{
@@ -23425,7 +20987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_Pause_m906EF9275009D31D0EF5
 		return;
 	}
 }
-// Method Definition Index: 100523
+// Method Definition Index: 121239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_Resume_m0695FF404D2F02BFB36875CD6F1D9E6C85E42DC9 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, int32_t ___0_tweenType, const RuntimeMethod* method) 
 {
 	{
@@ -23440,7 +21002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_Resume_m0695FF404D2F02BFB36
 		return;
 	}
 }
-// Method Definition Index: 100524
+// Method Definition Index: 121240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_Remove_m700A0BE1F3CE900455ACBCEB886D44412C691CDB (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, int32_t ___0_tweenType, const RuntimeMethod* method) 
 {
 	{
@@ -23455,21 +21017,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_Remove_m700A0BE1F3CE900455A
 		return;
 	}
 }
-// Method Definition Index: 100525
+// Method Definition Index: 121241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_PauseAll_m81AF50B06EEC53305A28B2232B172E03353064D4 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* V_0 = NULL;
 	int32_t V_1 = 0;
-	TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:78>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_0 = __this->___holders;
 		V_0 = L_0;
 		V_1 = 0;
-		goto IL_001c;
+		goto IL_0017;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:78>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_1 = V_0;
@@ -23477,24 +21038,22 @@ IL_000d:
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		V_2 = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:78>
-		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_5 = V_2;
-		NullCheck(L_5);
-		TweensHolder_Pause_m72411F7982FC9D8B7816C95DA2C054D05B3C1E6E(L_5, NULL);
-		int32_t L_6 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		NullCheck(L_4);
+		TweensHolder_Pause_m72411F7982FC9D8B7816C95DA2C054D05B3C1E6E(L_4, NULL);
+		int32_t L_5 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
-IL_001c:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:78>
-		int32_t L_7 = V_1;
-		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_8 = V_0;
-		NullCheck(L_8);
-		if ((((int32_t)L_7) < ((int32_t)((int32_t)(((RuntimeArray*)L_8)->max_length)))))
+		int32_t L_6 = V_1;
+		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_7 = V_0;
+		NullCheck(L_7);
+		if ((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
 		{
-			goto IL_000d;
+			goto IL_000b;
 		}
 	}
 	{
@@ -23502,21 +21061,20 @@ IL_001c:
 		return;
 	}
 }
-// Method Definition Index: 100526
+// Method Definition Index: 121242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_ResumeAll_mFFE3409823C0DF65F2F91EA27D70CB2279ADC53E (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* V_0 = NULL;
 	int32_t V_1 = 0;
-	TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:81>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_0 = __this->___holders;
 		V_0 = L_0;
 		V_1 = 0;
-		goto IL_001c;
+		goto IL_0017;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:81>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_1 = V_0;
@@ -23524,24 +21082,22 @@ IL_000d:
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		V_2 = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:81>
-		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_5 = V_2;
-		NullCheck(L_5);
-		TweensHolder_Resume_mAF46F1334D7682E890F397E30B3DC3E73300259D(L_5, NULL);
-		int32_t L_6 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		NullCheck(L_4);
+		TweensHolder_Resume_mAF46F1334D7682E890F397E30B3DC3E73300259D(L_4, NULL);
+		int32_t L_5 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
-IL_001c:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:81>
-		int32_t L_7 = V_1;
-		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_8 = V_0;
-		NullCheck(L_8);
-		if ((((int32_t)L_7) < ((int32_t)((int32_t)(((RuntimeArray*)L_8)->max_length)))))
+		int32_t L_6 = V_1;
+		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_7 = V_0;
+		NullCheck(L_7);
+		if ((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
 		{
-			goto IL_000d;
+			goto IL_000b;
 		}
 	}
 	{
@@ -23549,21 +21105,20 @@ IL_001c:
 		return;
 	}
 }
-// Method Definition Index: 100527
+// Method Definition Index: 121243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_RemoveAll_m8D073249F7733A31FCF9397F3FBD2A41D82C0FD1 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* V_0 = NULL;
 	int32_t V_1 = 0;
-	TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:84>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_0 = __this->___holders;
 		V_0 = L_0;
 		V_1 = 0;
-		goto IL_001c;
+		goto IL_0017;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:84>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_1 = V_0;
@@ -23571,24 +21126,22 @@ IL_000d:
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		V_2 = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:84>
-		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_5 = V_2;
-		NullCheck(L_5);
-		TweensHolder_Kill_mBDFE6860FF028BA060FE33AD6B88C81A16FBF60C(L_5, NULL);
-		int32_t L_6 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		NullCheck(L_4);
+		TweensHolder_Kill_mBDFE6860FF028BA060FE33AD6B88C81A16FBF60C(L_4, NULL);
+		int32_t L_5 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
-IL_001c:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:84>
-		int32_t L_7 = V_1;
-		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_8 = V_0;
-		NullCheck(L_8);
-		if ((((int32_t)L_7) < ((int32_t)((int32_t)(((RuntimeArray*)L_8)->max_length)))))
+		int32_t L_6 = V_1;
+		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_7 = V_0;
+		NullCheck(L_7);
+		if ((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
 		{
-			goto IL_000d;
+			goto IL_000b;
 		}
 	}
 	{
@@ -23596,7 +21149,7 @@ IL_001c:
 		return;
 	}
 }
-// Method Definition Index: 100528
+// Method Definition Index: 121244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* TweenManager_BeginCollection_m29467C81F9BE4D20B1C9960BE3A11F236CE81272 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23605,7 +21158,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:97>
 		__this->___isCollectionEnabled = (bool)1;
@@ -23616,18 +21168,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseCollection_t144F7E4C04C66A4FD147025D
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___activeCollection), (void*)L_0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:99>
 		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_1 = __this->___activeCollection;
-		V_0 = L_1;
-		goto IL_001c;
-	}
-
-IL_001c:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:100>
-		TweenCaseCollection_t144F7E4C04C66A4FD147025D00075D653CDC6645* L_2 = V_0;
-		return L_2;
+		return L_1;
 	}
 }
-// Method Definition Index: 100529
+// Method Definition Index: 121245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_EndCollection_m3749039D7D3E417756FC67C573CB81D8C9B311A0 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23640,7 +21184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_EndCollection_m3749039D7D3E
 		return;
 	}
 }
-// Method Definition Index: 100530
+// Method Definition Index: 121246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_UpdateRegular_m2A364F0C3EA749AD8B93E9DFB1946067A656777B (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, float ___0_dt, float ___1_udt, const RuntimeMethod* method) 
 {
 	{
@@ -23656,7 +21200,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_UpdateRegular_m2A364F0C3EA7
 		return;
 	}
 }
-// Method Definition Index: 100531
+// Method Definition Index: 121247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_UpdateFixed_m51A64BC95A0F23D30402B90210A5950C486812E6 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, float ___0_dt, float ___1_udt, const RuntimeMethod* method) 
 {
 	{
@@ -23672,7 +21216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_UpdateFixed_m51A64BC95A0F23
 		return;
 	}
 }
-// Method Definition Index: 100532
+// Method Definition Index: 121248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_UpdateLate_m9B545ECCC1C28A2D4C9B2B54434493F1751486F6 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, float ___0_dt, float ___1_udt, const RuntimeMethod* method) 
 {
 	{
@@ -23688,21 +21232,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_UpdateLate_m9B545ECCC1C28A2
 		return;
 	}
 }
-// Method Definition Index: 100533
+// Method Definition Index: 121249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweenManager_Unload_mE73332B3F174B385321AEE6F2E539945FBE81DA1 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* V_0 = NULL;
 	int32_t V_1 = 0;
-	TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* V_2 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:132>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_0 = __this->___holders;
 		V_0 = L_0;
 		V_1 = 0;
-		goto IL_001c;
+		goto IL_0017;
 	}
 
-IL_000d:
+IL_000b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:132>
 		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_1 = V_0;
@@ -23710,24 +21253,22 @@ IL_000d:
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
-		V_2 = L_4;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:133>
-		TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* L_5 = V_2;
-		NullCheck(L_5);
-		TweensHolder_Unload_m9FC899813A506001255434AF28C8A72F6DF17E1D(L_5, NULL);
-		int32_t L_6 = V_1;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		NullCheck(L_4);
+		TweensHolder_Unload_m9FC899813A506001255434AF28C8A72F6DF17E1D(L_4, NULL);
+		int32_t L_5 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
-IL_001c:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:132>
-		int32_t L_7 = V_1;
-		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_8 = V_0;
-		NullCheck(L_8);
-		if ((((int32_t)L_7) < ((int32_t)((int32_t)(((RuntimeArray*)L_8)->max_length)))))
+		int32_t L_6 = V_1;
+		TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* L_7 = V_0;
+		NullCheck(L_7);
+		if ((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
 		{
-			goto IL_000d;
+			goto IL_000b;
 		}
 	}
 	{
@@ -23740,7 +21281,7 @@ IL_001c:
 		return;
 	}
 }
-// Method Definition Index: 100534
+// Method Definition Index: 121250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenManager_DelayedCall_m622EBB154E62ED4E5F0F181DA7055C88510220B3 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, float ___0_delay, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___1_callback, bool ___2_unscaledTime, int32_t ___3_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23749,45 +21290,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:150>
 		float L_0 = ___0_delay;
-		V_0 = (bool)((((int32_t)((!(((float)L_0) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_0;
-		if (!L_1)
+		if ((!(((float)L_0) <= ((float)(0.0f)))))
 		{
-			goto IL_0021;
+			goto IL_0013;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:152>
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___1_callback;
-		if (L_2)
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_1 = ___1_callback;
+		if (!L_1)
 		{
-			goto IL_0016;
+			goto IL_0011;
 		}
 	}
 	{
-		goto IL_001d;
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_2 = ___1_callback;
+		NullCheck(L_2);
+		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(L_2, NULL);
 	}
 
-IL_0016:
-	{
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_3 = ___1_callback;
-		NullCheck(L_3);
-		SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline(L_3, NULL);
-	}
-
-IL_001d:
+IL_0011:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:153>
-		V_1 = (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
-		goto IL_0047;
+		return (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL;
 	}
 
-IL_0021:
+IL_0013:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:156>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:157>
@@ -23795,39 +21326,31 @@ IL_0021:
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:159>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:160>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:161>
-		Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2* L_4 = (Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2*)il2cpp_codegen_object_new(Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2_il2cpp_TypeInfo_var);
-		Default__ctor_m0D61A22A8ACE41A680208932EA1A1994EC147379(L_4, NULL);
-		float L_5 = ___0_delay;
-		NullCheck(L_4);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
-		L_6 = TweenCase_SetDuration_m2EF8885419F20FFC8C7DF232C4F12E1799154338(L_4, L_5, NULL);
-		bool L_7 = ___2_unscaledTime;
-		NullCheck(L_6);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8;
-		L_8 = TweenCase_SetUnscaledMode_m375E8EC68EE9A6A3E233B481A3B60A75AD4CD084(L_6, L_7, NULL);
-		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_9 = ___1_callback;
-		NullCheck(L_8);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10;
-		L_10 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_8, L_9, NULL);
-		int32_t L_11 = ___3_tweenType;
-		NullCheck(L_10);
+		Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2* L_3 = (Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2*)il2cpp_codegen_object_new(Default_t8B6739ADFD1ED6F922110C9BDDB438E10513D7D2_il2cpp_TypeInfo_var);
+		Default__ctor_m0D61A22A8ACE41A680208932EA1A1994EC147379(L_3, NULL);
+		float L_4 = ___0_delay;
+		NullCheck(L_3);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5;
+		L_5 = TweenCase_SetDuration_m2EF8885419F20FFC8C7DF232C4F12E1799154338(L_3, L_4, NULL);
+		bool L_6 = ___2_unscaledTime;
+		NullCheck(L_5);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7;
+		L_7 = TweenCase_SetUnscaledMode_m375E8EC68EE9A6A3E233B481A3B60A75AD4CD084(L_5, L_6, NULL);
+		SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* L_8 = ___1_callback;
+		NullCheck(L_7);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9;
+		L_9 = TweenCase_OnComplete_m024ABDE49BD6C9F1021B1E8B888D41BE5F64F726(L_7, L_8, NULL);
+		int32_t L_10 = ___3_tweenType;
+		NullCheck(L_9);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11;
+		L_11 = TweenCase_SetUpdateMethod_m91295AA6EF5BD588C7B1C42E2EFF836B59BA421D(L_9, L_10, NULL);
+		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
-		L_12 = TweenCase_SetUpdateMethod_m91295AA6EF5BD588C7B1C42E2EFF836B59BA421D(L_10, L_11, NULL);
-		NullCheck(L_12);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13;
-		L_13 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_12);
-		V_1 = L_13;
-		goto IL_0047;
-	}
-
-IL_0047:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:162>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = V_1;
-		return L_14;
+		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
+		return L_12;
 	}
 }
-// Method Definition Index: 100535
+// Method Definition Index: 121251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenManager_DoColor_m91D35720C453DFC07A1690230199B41D0F68698D (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_startValue, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_resultValue, float ___2_time, TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* ___3_callback, bool ___4_unscaledTime, int32_t ___5_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23836,7 +21359,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ColorCase_t51A5FF8D5226808832A5F8081BEA67736CE49237_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:167>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:168>
@@ -23863,18 +21385,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_9);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10;
 		L_10 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_9);
-		V_0 = L_10;
-		goto IL_0026;
-	}
-
-IL_0026:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:172>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11 = V_0;
-		return L_11;
+		return L_10;
 	}
 }
-// Method Definition Index: 100536
+// Method Definition Index: 121252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenManager_DoFloat_m0D6D3AFAE35BB76F26EBB85A7875F241BAF57A75 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, float ___0_startValue, float ___1_resultValue, float ___2_time, TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* ___3_callback, float ___4_delay, bool ___5_unscaledTime, int32_t ___6_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23883,7 +21397,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Float_tD38D8610E71696A8C2F12350C6A4C1E97EC69100_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:177>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:178>
@@ -23915,18 +21428,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_11);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12;
 		L_12 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_11);
-		V_0 = L_12;
-		goto IL_002d;
-	}
-
-IL_002d:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:183>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_0;
-		return L_13;
+		return L_12;
 	}
 }
-// Method Definition Index: 100537
+// Method Definition Index: 121253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenManager_DoWaitForCondition_m3163720258D59DAE2D47D9CB8842DB4CBD0BE980 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* ___0_callback, bool ___1_unscaledTime, int32_t ___2_tweenType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23935,7 +21440,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Condition_t7677C6C35CE68E7328A69C3493B09F375C546351_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:191>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:192>
@@ -23959,18 +21463,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_6);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7;
 		L_7 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_6);
-		V_0 = L_7;
-		goto IL_0025;
-	}
-
-IL_0025:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:196>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = V_0;
-		return L_8;
+		return L_7;
 	}
 }
-// Method Definition Index: 100538
+// Method Definition Index: 121254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* TweenManager_NextFrame_m3DF4B9A77A6E6B9C5722ABED70E95B3CFAA32E20 (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* ___0_callback, int32_t ___1_framesOffset, bool ___2_unscaledTime, int32_t ___3_updateMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23979,7 +21475,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NextFrame_t02E4BAACE30DF5D9D3A54B11CEEE710F5C944CC1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_0 = NULL;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:204>
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:205>
@@ -24004,15 +21499,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB
 		NullCheck(L_7);
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8;
 		L_8 = VirtualFuncInvoker0< TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* >::Invoke(4, L_7);
-		V_0 = L_8;
-		goto IL_0027;
-	}
-
-IL_0027:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweenManager.cs:209>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = V_0;
-		return L_9;
+		return L_8;
 	}
 }
 #ifdef __clang__
@@ -24023,7 +21510,7 @@ IL_0027:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 100539
+// Method Definition Index: 121255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* TweensHolder_get_Tweens_m99C0B8B6D4781C8C311C8C288D8D02EBE6E6032C (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24032,7 +21519,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BB
 		return L_0;
 	}
 }
-// Method Definition Index: 100540
+// Method Definition Index: 121256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder__ctor_m3350EDA395789A913D98B5D5D131F5E818387CDC (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, int32_t ___0_updateMethod, int32_t ___1_defaultAmount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24044,10 +21531,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder__ctor_m3350EDA395789A913D98
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:33>
-		__this->___hasActiveTweens = (bool)0;
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:35>
-		__this->___requiresActiveReorganization = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:36>
 		__this->___reorganizeFromID = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:37>
@@ -24071,7 +21554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder__ctor_m3350EDA395789A913D98
 		return;
 	}
 }
-// Method Definition Index: 100541
+// Method Definition Index: 121257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_AddTween_m4E578953A04707876AFE231145CABEB9B53C42E7 (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tween, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24085,67 +21568,61 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_AddTween_m4E578953A04707876
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCA3CF4306255C9A224DC49FCDF5F76124E9F4114);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
-	int32_t V_1 = 0;
-	bool V_2 = false;
+	int32_t V_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:66>
 		int32_t L_0 = __this->___tweensCount;
 		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_1 = __this->___tweens;
 		NullCheck(L_1);
-		V_0 = (bool)((((int32_t)((((int32_t)L_0) < ((int32_t)((int32_t)(((RuntimeArray*)L_1)->max_length))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_2 = V_0;
-		if (!L_2)
+		if ((((int32_t)L_0) < ((int32_t)((int32_t)(((RuntimeArray*)L_1)->max_length)))))
 		{
-			goto IL_0081;
+			goto IL_0075;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:68>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B** L_3 = (TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B**)(&__this->___tweens);
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_4 = __this->___tweens;
-		NullCheck(L_4);
-		Array_Resize_TisTweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1_m7A820322BFCF87F47AF39314795A5A7FD323BD03(L_3, ((int32_t)il2cpp_codegen_multiply(((int32_t)(((RuntimeArray*)L_4)->max_length)), 2)), Array_Resize_TisTweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1_m7A820322BFCF87F47AF39314795A5A7FD323BD03_RuntimeMethod_var);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B** L_2 = (TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B**)(&__this->___tweens);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_3 = __this->___tweens;
+		NullCheck(L_3);
+		Array_Resize_TisTweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1_m7A820322BFCF87F47AF39314795A5A7FD323BD03(L_2, ((int32_t)il2cpp_codegen_multiply(((int32_t)(((RuntimeArray*)L_3)->max_length)), 2)), Array_Resize_TisTweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1_m7A820322BFCF87F47AF39314795A5A7FD323BD03_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:70>
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5 = L_4;
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteralCA3CF4306255C9A224DC49FCDF5F76124E9F4114);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_6 = L_5;
+		int32_t* L_7 = (int32_t*)(&__this->___updateMethod);
+		Il2CppFakeBox<int32_t> L_8(UpdateMethod_t9982E41AA04A0C3C2DCD8F40300000EE3FE954AA_il2cpp_TypeInfo_var, L_7);
+		String_t* L_9;
+		L_9 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_8), NULL);
 		NullCheck(L_6);
-		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)_stringLiteralCA3CF4306255C9A224DC49FCDF5F76124E9F4114);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_7 = L_6;
-		int32_t* L_8 = (int32_t*)(&__this->___updateMethod);
-		Il2CppFakeBox<int32_t> L_9(UpdateMethod_t9982E41AA04A0C3C2DCD8F40300000EE3FE954AA_il2cpp_TypeInfo_var, L_8);
-		String_t* L_10;
-		L_10 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_9), NULL);
-		NullCheck(L_7);
-		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_10);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_7;
-		NullCheck(L_11);
-		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral1536B52BEFFFBB95D38CB0A4D9A8B27182001D84);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = L_11;
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_13 = __this->___tweens;
-		NullCheck(L_13);
-		V_1 = ((int32_t)(((RuntimeArray*)L_13)->max_length));
-		String_t* L_14;
-		L_14 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_1), NULL);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_9);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_10 = L_6;
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)_stringLiteral1536B52BEFFFBB95D38CB0A4D9A8B27182001D84);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_11 = L_10;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_12 = __this->___tweens;
 		NullCheck(L_12);
-		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_14);
-		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = L_12;
-		NullCheck(L_15);
-		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)_stringLiteral92A61A50BDB23BF31B8D6BCCA7894AA2018D83C0);
-		String_t* L_16;
-		L_16 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_15, NULL);
-		LogManager_LogWarning_m74B9AA83FBA81D70B4A3AE3F3482A5F496C157FF(L_16, 1, NULL);
+		V_0 = ((int32_t)(((RuntimeArray*)L_12)->max_length));
+		String_t* L_13;
+		L_13 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		NullCheck(L_11);
+		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_13);
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = L_11;
+		NullCheck(L_14);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)_stringLiteral92A61A50BDB23BF31B8D6BCCA7894AA2018D83C0);
+		String_t* L_15;
+		L_15 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_14, NULL);
+		LogManager_LogWarning_m74B9AA83FBA81D70B4A3AE3F3482A5F496C157FF(L_15, 1, NULL);
 	}
 
-IL_0081:
+IL_0075:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:73>
-		bool L_17 = __this->___requiresActiveReorganization;
-		V_2 = L_17;
-		bool L_18 = V_2;
-		if (!L_18)
+		bool L_16 = __this->___requiresActiveReorganization;
+		if (!L_16)
 		{
-			goto IL_0092;
+			goto IL_0083;
 		}
 	}
 	{
@@ -24153,57 +21630,51 @@ IL_0081:
 		TweensHolder_ReorganizeUpdateActiveTweens_mF29E876DF27585BD4944DF0FFB9E36F09D7439D1(__this, NULL);
 	}
 
-IL_0092:
+IL_0083:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:76>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_19 = ___0_tween;
-		NullCheck(L_19);
-		TweenCase_set_IsActive_m3BB65938ABABC9249AA32F0A01501C324317EC53_inline(L_19, (bool)1, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_17 = ___0_tween;
+		NullCheck(L_17);
+		TweenCase_set_IsActive_m3BB65938ABABC9249AA32F0A01501C324317EC53_inline(L_17, (bool)1, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:77>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_20 = ___0_tween;
-		int32_t L_21 = __this->___tweensCount;
-		int32_t L_22 = L_21;
-		V_1 = L_22;
-		__this->___maxActiveLookupID = L_22;
-		int32_t L_23 = V_1;
-		NullCheck(L_20);
-		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_20, L_23, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_18 = ___0_tween;
+		int32_t L_19 = __this->___tweensCount;
+		int32_t L_20 = L_19;
+		V_0 = L_20;
+		__this->___maxActiveLookupID = L_20;
+		int32_t L_21 = V_0;
+		NullCheck(L_18);
+		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_18, L_21, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:79>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_24 = __this->___tweens;
-		int32_t L_25 = __this->___tweensCount;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_26 = ___0_tween;
-		NullCheck(L_24);
-		ArrayElementTypeCheck (L_24, L_26);
-		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_26);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_22 = __this->___tweens;
+		int32_t L_23 = __this->___tweensCount;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_24 = ___0_tween;
+		NullCheck(L_22);
+		ArrayElementTypeCheck (L_22, L_24);
+		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(L_23), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_24);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:80>
-		int32_t L_27 = __this->___tweensCount;
-		__this->___tweensCount = ((int32_t)il2cpp_codegen_add(L_27, 1));
+		int32_t L_25 = __this->___tweensCount;
+		__this->___tweensCount = ((int32_t)il2cpp_codegen_add(L_25, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:82>
 		__this->___hasActiveTweens = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:88>
 		return;
 	}
 }
-// Method Definition Index: 100542
+// Method Definition Index: 121258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_ReorganizeUpdateActiveTweens_mF29E876DF27585BD4944DF0FFB9E36F09D7439D1 (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
-	bool V_2 = false;
-	bool V_3 = false;
+	int32_t V_2 = 0;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_3 = NULL;
 	int32_t V_4 = 0;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_5 = NULL;
-	bool V_6 = false;
-	int32_t V_7 = 0;
-	bool V_8 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:96>
 		int32_t L_0 = __this->___tweensCount;
-		V_2 = (bool)((((int32_t)((((int32_t)L_0) > ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_2;
-		if (!L_1)
+		if ((((int32_t)L_0) > ((int32_t)0)))
 		{
-			goto IL_002c;
+			goto IL_001f;
 		}
 	}
 	{
@@ -24214,119 +21685,113 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_ReorganizeUpdateActiveTween
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:100>
 		__this->___requiresActiveReorganization = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:102>
-		goto IL_00f4;
+		return;
 	}
 
-IL_002c:
+IL_001f:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:105>
-		int32_t L_2 = __this->___reorganizeFromID;
-		int32_t L_3 = __this->___maxActiveLookupID;
-		V_3 = (bool)((((int32_t)L_2) == ((int32_t)L_3))? 1 : 0);
-		bool L_4 = V_3;
-		if (!L_4)
+		int32_t L_1 = __this->___reorganizeFromID;
+		int32_t L_2 = __this->___maxActiveLookupID;
+		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
 		{
-			goto IL_0060;
+			goto IL_004a;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:107>
-		int32_t L_5 = __this->___maxActiveLookupID;
-		__this->___maxActiveLookupID = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
+		int32_t L_3 = __this->___maxActiveLookupID;
+		__this->___maxActiveLookupID = ((int32_t)il2cpp_codegen_subtract(L_3, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:108>
 		__this->___reorganizeFromID = (-1);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:109>
 		__this->___requiresActiveReorganization = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:111>
-		goto IL_00f4;
+		return;
 	}
 
-IL_0060:
+IL_004a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:114>
 		V_0 = 1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:115>
-		int32_t L_6 = __this->___maxActiveLookupID;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		int32_t L_4 = __this->___maxActiveLookupID;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:117>
-		int32_t L_7 = __this->___reorganizeFromID;
-		__this->___maxActiveLookupID = ((int32_t)il2cpp_codegen_subtract(L_7, 1));
+		int32_t L_5 = __this->___reorganizeFromID;
+		__this->___maxActiveLookupID = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:119>
-		int32_t L_8 = __this->___reorganizeFromID;
-		V_4 = ((int32_t)il2cpp_codegen_add(L_8, 1));
-		goto IL_00db;
+		int32_t L_6 = __this->___reorganizeFromID;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		goto IL_00ac;
 	}
 
-IL_0085:
+IL_006e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:121>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_9 = __this->___tweens;
-		int32_t L_10 = V_4;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		V_5 = L_12;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_7 = __this->___tweens;
+		int32_t L_8 = V_2;
+		NullCheck(L_7);
+		int32_t L_9 = L_8;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		V_3 = L_10;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:122>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_5;
-		V_6 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_13) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_14 = V_6;
-		if (!L_14)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11 = V_3;
+		if (!L_11)
 		{
-			goto IL_00ce;
+			goto IL_00a4;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:124>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15 = V_5;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = V_3;
+		int32_t L_13 = V_2;
+		int32_t L_14 = V_0;
+		int32_t L_15 = ((int32_t)il2cpp_codegen_subtract(L_13, L_14));
+		V_4 = L_15;
+		__this->___maxActiveLookupID = L_15;
 		int32_t L_16 = V_4;
-		int32_t L_17 = V_0;
-		int32_t L_18 = ((int32_t)il2cpp_codegen_subtract(L_16, L_17));
-		V_7 = L_18;
-		__this->___maxActiveLookupID = L_18;
-		int32_t L_19 = V_7;
-		NullCheck(L_15);
-		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_15, L_19, NULL);
+		NullCheck(L_12);
+		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_12, L_16, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:126>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_20 = __this->___tweens;
-		int32_t L_21 = V_4;
-		int32_t L_22 = V_0;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_23 = V_5;
-		NullCheck(L_20);
-		ArrayElementTypeCheck (L_20, L_23);
-		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_21, L_22))), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_23);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_17 = __this->___tweens;
+		int32_t L_18 = V_2;
+		int32_t L_19 = V_0;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_20 = V_3;
+		NullCheck(L_17);
+		ArrayElementTypeCheck (L_17, L_20);
+		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_18, L_19))), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_20);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:127>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_24 = __this->___tweens;
-		int32_t L_25 = V_4;
-		NullCheck(L_24);
-		ArrayElementTypeCheck (L_24, NULL);
-		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
-		goto IL_00d4;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_21 = __this->___tweens;
+		int32_t L_22 = V_2;
+		NullCheck(L_21);
+		ArrayElementTypeCheck (L_21, NULL);
+		(L_21)->SetAt(static_cast<il2cpp_array_size_t>(L_22), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
+		goto IL_00a8;
 	}
 
-IL_00ce:
+IL_00a4:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:131>
-		int32_t L_26 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_add(L_26, 1));
+		int32_t L_23 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
-IL_00d4:
+IL_00a8:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:119>
-		int32_t L_27 = V_4;
-		V_4 = ((int32_t)il2cpp_codegen_add(L_27, 1));
+		int32_t L_24 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
-IL_00db:
+IL_00ac:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:119>
-		int32_t L_28 = V_4;
-		int32_t L_29 = V_1;
-		V_8 = (bool)((((int32_t)L_28) < ((int32_t)L_29))? 1 : 0);
-		bool L_30 = V_8;
-		if (L_30)
+		int32_t L_25 = V_2;
+		int32_t L_26 = V_1;
+		if ((((int32_t)L_25) < ((int32_t)L_26)))
 		{
-			goto IL_0085;
+			goto IL_006e;
 		}
 	}
 	{
@@ -24334,15 +21799,11 @@ IL_00db:
 		__this->___requiresActiveReorganization = (bool)0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:136>
 		__this->___reorganizeFromID = (-1);
-	}
-
-IL_00f4:
-	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:137>
 		return;
 	}
 }
-// Method Definition Index: 100543
+// Method Definition Index: 121259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_Update_mE57A4A53E1B8BC5CF110C70BCD65ED30927117F7 (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, float ___0_deltaTime, float ___1_unscaledDeltaTime, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24354,49 +21815,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_Update_mE57A4A53E1B8BC5CF11
 		s_Il2CppMethodInitialized = true;
 	}
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	bool V_2 = false;
+	int32_t V_1 = 0;
+	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_2 = NULL;
 	int32_t V_3 = 0;
-	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_4 = NULL;
-	bool V_5 = false;
-	bool V_6 = false;
-	bool V_7 = false;
-	bool V_8 = false;
-	bool V_9 = false;
-	bool V_10 = false;
-	bool V_11 = false;
-	bool V_12 = false;
-	bool V_13 = false;
-	int32_t V_14 = 0;
-	bool V_15 = false;
-	int32_t G_B11_0 = 0;
-	int32_t G_B18_0 = 0;
-	int32_t G_B25_0 = 0;
-	int32_t G_B32_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:147>
 		bool L_0 = __this->___hasActiveTweens;
-		V_1 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
-		bool L_1 = V_1;
-		if (!L_1)
+		if (L_0)
 		{
-			goto IL_0013;
+			goto IL_0009;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:148>
-		goto IL_01d6;
+		return;
 	}
 
-IL_0013:
+IL_0009:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:150>
-		bool L_2 = __this->___requiresActiveReorganization;
-		V_2 = L_2;
-		bool L_3 = V_2;
-		if (!L_3)
+		bool L_1 = __this->___requiresActiveReorganization;
+		if (!L_1)
 		{
-			goto IL_0024;
+			goto IL_0017;
 		}
 	}
 	{
@@ -24404,394 +21845,293 @@ IL_0013:
 		TweensHolder_ReorganizeUpdateActiveTweens_mF29E876DF27585BD4944DF0FFB9E36F09D7439D1(__this, NULL);
 	}
 
-IL_0024:
+IL_0017:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:153>
-		V_3 = 0;
-		goto IL_0180;
+		V_1 = 0;
+		goto IL_00fb;
 	}
 
-IL_002b:
+IL_001e:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:155>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_4 = __this->___tweens;
-		int32_t L_5 = V_3;
-		NullCheck(L_4);
-		int32_t L_6 = L_5;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
-		V_4 = L_7;
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_2 = __this->___tweens;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		V_2 = L_5;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:156>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_8 = V_4;
-		V_5 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_8) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_9 = V_5;
-		if (!L_9)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_2;
+		if (!L_6)
 		{
-			goto IL_017b;
+			goto IL_00f7;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:158>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10 = V_4;
-		NullCheck(L_10);
-		bool L_11;
-		L_11 = VirtualFuncInvoker0< bool >::Invoke(5, L_10);
-		V_6 = (bool)((((int32_t)L_11) == ((int32_t)0))? 1 : 0);
-		bool L_12 = V_6;
-		if (!L_12)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = V_2;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = VirtualFuncInvoker0< bool >::Invoke(5, L_7);
+		if (L_8)
 		{
-			goto IL_0064;
+			goto IL_0041;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:160>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_4;
-		NullCheck(L_13);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14;
-		L_14 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_13, NULL);
-		goto IL_017a;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_9 = V_2;
+		NullCheck(L_9);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10;
+		L_10 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_9, NULL);
+		goto IL_00f7;
 	}
 
-IL_0064:
+IL_0041:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:164>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15 = V_4;
-		NullCheck(L_15);
-		bool L_16;
-		L_16 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_15, NULL);
-		if (!L_16)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_11 = V_2;
+		NullCheck(L_11);
+		bool L_12;
+		L_12 = TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline(L_11, NULL);
+		if (!L_12)
 		{
-			goto IL_007a;
+			goto IL_00f7;
 		}
 	}
 	{
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_17 = V_4;
-		NullCheck(L_17);
-		bool L_18;
-		L_18 = TweenCase_get_IsPaused_mD5F300771995048E8F4508FBD05EE14F84B4D95A_inline(L_17, NULL);
-		G_B11_0 = ((((int32_t)L_18) == ((int32_t)0))? 1 : 0);
-		goto IL_007b;
-	}
-
-IL_007a:
-	{
-		G_B11_0 = 0;
-	}
-
-IL_007b:
-	{
-		V_7 = (bool)G_B11_0;
-		bool L_19 = V_7;
-		if (!L_19)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_13 = V_2;
+		NullCheck(L_13);
+		bool L_14;
+		L_14 = TweenCase_get_IsPaused_mD5F300771995048E8F4508FBD05EE14F84B4D95A_inline(L_13, NULL);
+		if (L_14)
 		{
-			goto IL_0179;
+			goto IL_00f7;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:166>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_20 = V_4;
-		NullCheck(L_20);
-		bool L_21;
-		L_21 = TweenCase_get_IsUnscaled_mA249459696B7E2D2E49FCE0BA0206F1C971486CD_inline(L_20, NULL);
-		V_8 = (bool)((((int32_t)L_21) == ((int32_t)0))? 1 : 0);
-		bool L_22 = V_8;
-		if (!L_22)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_15 = V_2;
+		NullCheck(L_15);
+		bool L_16;
+		L_16 = TweenCase_get_IsUnscaled_mA249459696B7E2D2E49FCE0BA0206F1C971486CD_inline(L_15, NULL);
+		if (L_16)
 		{
-			goto IL_00f8;
+			goto IL_00a2;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:168>
-		float L_23;
-		L_23 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
-		V_9 = (bool)((((float)L_23) == ((float)(0.0f)))? 1 : 0);
-		bool L_24 = V_9;
-		if (!L_24)
+		float L_17;
+		L_17 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
+		if ((((float)L_17) == ((float)(0.0f))))
 		{
-			goto IL_00ad;
+			goto IL_00f7;
 		}
 	}
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:169>
-		goto IL_017c;
-	}
-
-IL_00ad:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:171>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_25 = V_4;
-		NullCheck(L_25);
-		float L_26;
-		L_26 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_25, NULL);
-		if ((!(((float)L_26) > ((float)(0.0f)))))
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_18 = V_2;
+		NullCheck(L_18);
+		float L_19;
+		L_19 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_18, NULL);
+		if ((!(((float)L_19) > ((float)(0.0f)))))
 		{
-			goto IL_00cd;
+			goto IL_0092;
 		}
 	}
 	{
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_27 = V_4;
-		NullCheck(L_27);
-		float L_28;
-		L_28 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_27, NULL);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_29 = V_4;
-		NullCheck(L_29);
-		float L_30;
-		L_30 = TweenCase_get_CurrentDelay_mC400988D0D93A8A98D319C480A04B44C0D9E83B0_inline(L_29, NULL);
-		G_B18_0 = ((((float)L_28) > ((float)L_30))? 1 : 0);
-		goto IL_00ce;
-	}
-
-IL_00cd:
-	{
-		G_B18_0 = 0;
-	}
-
-IL_00ce:
-	{
-		V_10 = (bool)G_B18_0;
-		bool L_31 = V_10;
-		if (!L_31)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_20 = V_2;
+		NullCheck(L_20);
+		float L_21;
+		L_21 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_20, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_22 = V_2;
+		NullCheck(L_22);
+		float L_23;
+		L_23 = TweenCase_get_CurrentDelay_mC400988D0D93A8A98D319C480A04B44C0D9E83B0_inline(L_22, NULL);
+		if ((!(((float)L_21) > ((float)L_23))))
 		{
-			goto IL_00e1;
+			goto IL_0092;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:173>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_32 = V_4;
-		float L_33 = ___0_deltaTime;
-		NullCheck(L_32);
-		TweenCase_UpdateDelay_mC70B6932D39545078AB4E8D961B30BB31D534B32(L_32, L_33, NULL);
-		goto IL_00f5;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_24 = V_2;
+		float L_25 = ___0_deltaTime;
+		NullCheck(L_24);
+		TweenCase_UpdateDelay_mC70B6932D39545078AB4E8D961B30BB31D534B32(L_24, L_25, NULL);
+		goto IL_00d4;
 	}
 
-IL_00e1:
+IL_0092:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:177>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_34 = V_4;
-		float L_35 = ___0_deltaTime;
-		NullCheck(L_34);
-		TweenCase_UpdateState_mBB1B9B677CA7264436385666D490A1FC2DB8D121(L_34, L_35, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_26 = V_2;
+		float L_27 = ___0_deltaTime;
+		NullCheck(L_26);
+		TweenCase_UpdateState_mBB1B9B677CA7264436385666D490A1FC2DB8D121(L_26, L_27, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:179>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_36 = V_4;
-		float L_37 = ___0_deltaTime;
-		NullCheck(L_36);
-		VirtualActionInvoker1< float >::Invoke(6, L_36, L_37);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_28 = V_2;
+		float L_29 = ___0_deltaTime;
+		NullCheck(L_28);
+		VirtualActionInvoker1< float >::Invoke(6, L_28, L_29);
+		goto IL_00d4;
 	}
 
-IL_00f5:
-	{
-		goto IL_0142;
-	}
-
-IL_00f8:
+IL_00a2:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:184>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_38 = V_4;
-		NullCheck(L_38);
-		float L_39;
-		L_39 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_38, NULL);
-		if ((!(((float)L_39) > ((float)(0.0f)))))
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_30 = V_2;
+		NullCheck(L_30);
+		float L_31;
+		L_31 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_30, NULL);
+		if ((!(((float)L_31) > ((float)(0.0f)))))
 		{
-			goto IL_0119;
+			goto IL_00c6;
 		}
 	}
 	{
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_40 = V_4;
-		NullCheck(L_40);
-		float L_41;
-		L_41 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_40, NULL);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_42 = V_4;
-		NullCheck(L_42);
-		float L_43;
-		L_43 = TweenCase_get_CurrentDelay_mC400988D0D93A8A98D319C480A04B44C0D9E83B0_inline(L_42, NULL);
-		G_B25_0 = ((((float)L_41) > ((float)L_43))? 1 : 0);
-		goto IL_011a;
-	}
-
-IL_0119:
-	{
-		G_B25_0 = 0;
-	}
-
-IL_011a:
-	{
-		V_11 = (bool)G_B25_0;
-		bool L_44 = V_11;
-		if (!L_44)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_32 = V_2;
+		NullCheck(L_32);
+		float L_33;
+		L_33 = TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline(L_32, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_34 = V_2;
+		NullCheck(L_34);
+		float L_35;
+		L_35 = TweenCase_get_CurrentDelay_mC400988D0D93A8A98D319C480A04B44C0D9E83B0_inline(L_34, NULL);
+		if ((!(((float)L_33) > ((float)L_35))))
 		{
-			goto IL_012d;
+			goto IL_00c6;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:186>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_45 = V_4;
-		float L_46 = ___1_unscaledDeltaTime;
-		NullCheck(L_45);
-		TweenCase_UpdateDelay_mC70B6932D39545078AB4E8D961B30BB31D534B32(L_45, L_46, NULL);
-		goto IL_0141;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_36 = V_2;
+		float L_37 = ___1_unscaledDeltaTime;
+		NullCheck(L_36);
+		TweenCase_UpdateDelay_mC70B6932D39545078AB4E8D961B30BB31D534B32(L_36, L_37, NULL);
+		goto IL_00d4;
 	}
 
-IL_012d:
+IL_00c6:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:190>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_47 = V_4;
-		float L_48 = ___1_unscaledDeltaTime;
-		NullCheck(L_47);
-		TweenCase_UpdateState_mBB1B9B677CA7264436385666D490A1FC2DB8D121(L_47, L_48, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_38 = V_2;
+		float L_39 = ___1_unscaledDeltaTime;
+		NullCheck(L_38);
+		TweenCase_UpdateState_mBB1B9B677CA7264436385666D490A1FC2DB8D121(L_38, L_39, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:192>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_49 = V_4;
-		float L_50 = ___1_unscaledDeltaTime;
-		NullCheck(L_49);
-		VirtualActionInvoker1< float >::Invoke(6, L_49, L_50);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_40 = V_2;
+		float L_41 = ___1_unscaledDeltaTime;
+		NullCheck(L_40);
+		VirtualActionInvoker1< float >::Invoke(6, L_40, L_41);
 	}
 
-IL_0141:
-	{
-	}
-
-IL_0142:
+IL_00d4:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:197>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_51 = V_4;
-		NullCheck(L_51);
-		bool L_52;
-		L_52 = TweenCase_get_IsCompleted_mB6C59336109820601B468CCEC713932A6E6C5C35_inline(L_51, NULL);
-		if (!L_52)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_42 = V_2;
+		NullCheck(L_42);
+		bool L_43;
+		L_43 = TweenCase_get_IsCompleted_mB6C59336109820601B468CCEC713932A6E6C5C35_inline(L_42, NULL);
+		if (!L_43)
 		{
-			goto IL_0157;
+			goto IL_00f7;
 		}
 	}
 	{
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_53 = V_4;
-		NullCheck(L_53);
-		bool L_54;
-		L_54 = TweenCase_get_IsKilling_mD869074CE0A0A43B8024BC8AA90346E193CE5ED1_inline(L_53, NULL);
-		G_B32_0 = ((((int32_t)L_54) == ((int32_t)0))? 1 : 0);
-		goto IL_0158;
-	}
-
-IL_0157:
-	{
-		G_B32_0 = 0;
-	}
-
-IL_0158:
-	{
-		V_12 = (bool)G_B32_0;
-		bool L_55 = V_12;
-		if (!L_55)
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_44 = V_2;
+		NullCheck(L_44);
+		bool L_45;
+		L_45 = TweenCase_get_IsKilling_mD869074CE0A0A43B8024BC8AA90346E193CE5ED1_inline(L_44, NULL);
+		if (L_45)
 		{
-			goto IL_0178;
+			goto IL_00f7;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:199>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_56 = V_4;
-		NullCheck(L_56);
-		VirtualActionInvoker0::Invoke(7, L_56);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_46 = V_2;
+		NullCheck(L_46);
+		VirtualActionInvoker0::Invoke(7, L_46);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:201>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_57 = V_4;
-		NullCheck(L_57);
-		TweenCase_InvokeCompleteEvent_m6692C0290807578A979BA2B7A60DE458DD75A869(L_57, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_47 = V_2;
+		NullCheck(L_47);
+		TweenCase_InvokeCompleteEvent_m6692C0290807578A979BA2B7A60DE458DD75A869(L_47, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:203>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_58 = V_4;
-		NullCheck(L_58);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_59;
-		L_59 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_58, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_48 = V_2;
+		NullCheck(L_48);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_49;
+		L_49 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_48, NULL);
 	}
 
-IL_0178:
-	{
-	}
-
-IL_0179:
-	{
-	}
-
-IL_017a:
-	{
-	}
-
-IL_017b:
-	{
-	}
-
-IL_017c:
+IL_00f7:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:153>
-		int32_t L_60 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_60, 1));
+		int32_t L_50 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_50, 1));
 	}
 
-IL_0180:
+IL_00fb:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:153>
-		int32_t L_61 = V_3;
-		int32_t L_62 = __this->___tweensCount;
-		V_13 = (bool)((((int32_t)L_61) < ((int32_t)L_62))? 1 : 0);
-		bool L_63 = V_13;
-		if (L_63)
+		int32_t L_51 = V_1;
+		int32_t L_52 = __this->___tweensCount;
+		if ((((int32_t)L_51) < ((int32_t)L_52)))
 		{
-			goto IL_002b;
+			goto IL_001e;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:210>
-		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_64 = __this->___killingTweens;
-		NullCheck(L_64);
-		int32_t L_65;
-		L_65 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_64, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
-		V_0 = L_65;
+		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_53 = __this->___killingTweens;
+		NullCheck(L_53);
+		int32_t L_54;
+		L_54 = List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_inline(L_53, List_1_get_Count_m59121A51D408362C6CE2B53A96918AA32DE3D920_RuntimeMethod_var);
+		V_0 = L_54;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:211>
-		V_14 = 0;
-		goto IL_01bf;
+		V_3 = 0;
+		goto IL_012d;
 	}
 
-IL_01a3:
+IL_0117:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:213>
-		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_66 = __this->___killingTweens;
-		int32_t L_67 = V_14;
-		NullCheck(L_66);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_68;
-		L_68 = List_1_get_Item_m7D60421CCFABF920453D17B4D05B30C3B12115E4(L_66, L_67, List_1_get_Item_m7D60421CCFABF920453D17B4D05B30C3B12115E4_RuntimeMethod_var);
-		TweensHolder_RemoveActiveTween_m2C93567F0C7326049174603B128BD0872934F2CE(__this, L_68, NULL);
+		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_55 = __this->___killingTweens;
+		int32_t L_56 = V_3;
+		NullCheck(L_55);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_57;
+		L_57 = List_1_get_Item_m7D60421CCFABF920453D17B4D05B30C3B12115E4(L_55, L_56, List_1_get_Item_m7D60421CCFABF920453D17B4D05B30C3B12115E4_RuntimeMethod_var);
+		TweensHolder_RemoveActiveTween_m2C93567F0C7326049174603B128BD0872934F2CE(__this, L_57, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:211>
-		int32_t L_69 = V_14;
-		V_14 = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_58 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_58, 1));
 	}
 
-IL_01bf:
+IL_012d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:211>
-		int32_t L_70 = V_14;
-		int32_t L_71 = V_0;
-		V_15 = (bool)((((int32_t)L_70) < ((int32_t)L_71))? 1 : 0);
-		bool L_72 = V_15;
-		if (L_72)
+		int32_t L_59 = V_3;
+		int32_t L_60 = V_0;
+		if ((((int32_t)L_59) < ((int32_t)L_60)))
 		{
-			goto IL_01a3;
+			goto IL_0117;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:215>
-		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_73 = __this->___killingTweens;
-		NullCheck(L_73);
-		List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_inline(L_73, List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_RuntimeMethod_var);
-	}
-
-IL_01d6:
-	{
+		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_61 = __this->___killingTweens;
+		NullCheck(L_61);
+		List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_inline(L_61, List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:216>
 		return;
 	}
 }
-// Method Definition Index: 100544
+// Method Definition Index: 121260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_RemoveActiveTween_m2C93567F0C7326049174603B128BD0872934F2CE (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tween, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
-	bool V_1 = false;
-	bool V_2 = false;
-	int32_t G_B5_0 = 0;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:224>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_0 = ___0_tween;
@@ -24801,100 +22141,81 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_RemoveActiveTween_m2C93567F
 		V_0 = L_1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:225>
 		int32_t L_2 = V_0;
-		V_1 = (bool)((((int32_t)L_2) < ((int32_t)0))? 1 : 0);
-		bool L_3 = V_1;
-		if (!L_3)
+		if ((((int32_t)L_2) >= ((int32_t)0)))
 		{
-			goto IL_0012;
+			goto IL_000c;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:225>
-		goto IL_0070;
+		return;
 	}
 
-IL_0012:
+IL_000c:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:227>
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_3 = ___0_tween;
+		NullCheck(L_3);
+		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_3, (-1), NULL);
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:228>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = ___0_tween;
 		NullCheck(L_4);
-		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_4, (-1), NULL);
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:228>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = ___0_tween;
-		NullCheck(L_5);
-		TweenCase_ResetKillingState_mA374D9A56098006AD2520BB4A079C27DFBDCB9CE(L_5, NULL);
+		TweenCase_ResetKillingState_mA374D9A56098006AD2520BB4A079C27DFBDCB9CE(L_4, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:230>
 		__this->___requiresActiveReorganization = (bool)1;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:232>
+		int32_t L_5 = __this->___reorganizeFromID;
+		if ((((int32_t)L_5) == ((int32_t)(-1))))
+		{
+			goto IL_0032;
+		}
+	}
+	{
 		int32_t L_6 = __this->___reorganizeFromID;
-		if ((((int32_t)L_6) == ((int32_t)(-1))))
+		int32_t L_7 = V_0;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
 		{
-			goto IL_003c;
+			goto IL_0039;
 		}
 	}
-	{
-		int32_t L_7 = __this->___reorganizeFromID;
-		int32_t L_8 = V_0;
-		G_B5_0 = ((((int32_t)L_7) > ((int32_t)L_8))? 1 : 0);
-		goto IL_003d;
-	}
 
-IL_003c:
-	{
-		G_B5_0 = 1;
-	}
-
-IL_003d:
-	{
-		V_2 = (bool)G_B5_0;
-		bool L_9 = V_2;
-		if (!L_9)
-		{
-			goto IL_004a;
-		}
-	}
+IL_0032:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:234>
-		int32_t L_10 = V_0;
-		__this->___reorganizeFromID = L_10;
+		int32_t L_8 = V_0;
+		__this->___reorganizeFromID = L_8;
 	}
 
-IL_004a:
+IL_0039:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:237>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_11 = __this->___tweens;
-		int32_t L_12 = V_0;
-		NullCheck(L_11);
-		ArrayElementTypeCheck (L_11, NULL);
-		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_9 = __this->___tweens;
+		int32_t L_10 = V_0;
+		NullCheck(L_9);
+		ArrayElementTypeCheck (L_9, NULL);
+		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(L_10), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:239>
-		int32_t L_13 = __this->___tweensCount;
-		__this->___tweensCount = ((int32_t)il2cpp_codegen_subtract(L_13, 1));
+		int32_t L_11 = __this->___tweensCount;
+		__this->___tweensCount = ((int32_t)il2cpp_codegen_subtract(L_11, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:240>
-		int32_t L_14 = __this->___tweensCount;
-		__this->___hasActiveTweens = (bool)((((int32_t)L_14) > ((int32_t)0))? 1 : 0);
-	}
-
-IL_0070:
-	{
+		int32_t L_12 = __this->___tweensCount;
+		__this->___hasActiveTweens = (bool)((((int32_t)L_12) > ((int32_t)0))? 1 : 0);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:241>
 		return;
 	}
 }
-// Method Definition Index: 100545
+// Method Definition Index: 121261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_Pause_m72411F7982FC9D8B7816C95DA2C054D05B3C1E6E (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
-	bool V_2 = false;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:246>
 		V_0 = 0;
-		goto IL_0025;
+		goto IL_001b;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:248>
 		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_0 = __this->___tweens;
@@ -24905,38 +22226,34 @@ IL_0005:
 		V_1 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:249>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = V_1;
-		V_2 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_5 = V_2;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_0020;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:251>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_1;
-		NullCheck(L_6);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7;
-		L_7 = TweenCase_Pause_mB6378594BF5A479A3432D4AD1BFA90A4BBA76722(L_6, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = V_1;
+		NullCheck(L_5);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
+		L_6 = TweenCase_Pause_mB6378594BF5A479A3432D4AD1BFA90A4BBA76722(L_5, NULL);
 	}
 
-IL_0020:
+IL_0017:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:246>
+		int32_t L_7 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:246>
 		int32_t L_8 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
-	}
-
-IL_0025:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:246>
-		int32_t L_9 = V_0;
-		int32_t L_10 = __this->___tweensCount;
-		V_3 = (bool)((((int32_t)L_9) < ((int32_t)L_10))? 1 : 0);
-		bool L_11 = V_3;
-		if (L_11)
+		int32_t L_9 = __this->___tweensCount;
+		if ((((int32_t)L_8) < ((int32_t)L_9)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
@@ -24944,20 +22261,18 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 100546
+// Method Definition Index: 121262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_Resume_mAF46F1334D7682E890F397E30B3DC3E73300259D (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
-	bool V_2 = false;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:259>
 		V_0 = 0;
-		goto IL_0025;
+		goto IL_001b;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:261>
 		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_0 = __this->___tweens;
@@ -24968,38 +22283,34 @@ IL_0005:
 		V_1 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:262>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = V_1;
-		V_2 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_5 = V_2;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_0020;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:264>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_1;
-		NullCheck(L_6);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7;
-		L_7 = TweenCase_Resume_m0C0D4E5CC94578C658F42EAC50B96978BD658DE1(L_6, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = V_1;
+		NullCheck(L_5);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
+		L_6 = TweenCase_Resume_m0C0D4E5CC94578C658F42EAC50B96978BD658DE1(L_5, NULL);
 	}
 
-IL_0020:
+IL_0017:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:259>
+		int32_t L_7 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:259>
 		int32_t L_8 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
-	}
-
-IL_0025:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:259>
-		int32_t L_9 = V_0;
-		int32_t L_10 = __this->___tweensCount;
-		V_3 = (bool)((((int32_t)L_9) < ((int32_t)L_10))? 1 : 0);
-		bool L_11 = V_3;
-		if (L_11)
+		int32_t L_9 = __this->___tweensCount;
+		if ((((int32_t)L_8) < ((int32_t)L_9)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
@@ -25007,20 +22318,18 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 100547
+// Method Definition Index: 121263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_Kill_mBDFE6860FF028BA060FE33AD6B88C81A16FBF60C (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* V_1 = NULL;
-	bool V_2 = false;
-	bool V_3 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:272>
 		V_0 = 0;
-		goto IL_0025;
+		goto IL_001b;
 	}
 
-IL_0005:
+IL_0004:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:274>
 		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_0 = __this->___tweens;
@@ -25031,38 +22340,34 @@ IL_0005:
 		V_1 = L_3;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:275>
 		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_4 = V_1;
-		V_2 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_4) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_5 = V_2;
-		if (!L_5)
+		if (!L_4)
 		{
-			goto IL_0020;
+			goto IL_0017;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:277>
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = V_1;
-		NullCheck(L_6);
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7;
-		L_7 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_6, NULL);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_5 = V_1;
+		NullCheck(L_5);
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6;
+		L_6 = TweenCase_Kill_m09A16868DDAB55AC0EBDE3C94D9731D5DE9D2751(L_5, NULL);
 	}
 
-IL_0020:
+IL_0017:
+	{
+		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:272>
+		int32_t L_7 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_001b:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:272>
 		int32_t L_8 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
-	}
-
-IL_0025:
-	{
-		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:272>
-		int32_t L_9 = V_0;
-		int32_t L_10 = __this->___tweensCount;
-		V_3 = (bool)((((int32_t)L_9) < ((int32_t)L_10))? 1 : 0);
-		bool L_11 = V_3;
-		if (L_11)
+		int32_t L_9 = __this->___tweensCount;
+		if ((((int32_t)L_8) < ((int32_t)L_9)))
 		{
-			goto IL_0005;
+			goto IL_0004;
 		}
 	}
 	{
@@ -25070,7 +22375,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 100548
+// Method Definition Index: 121264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_MarkForKilling_m2C04B1DC06BD3B37B3E4C506D3B0CAC35D45EF37 (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* ___0_tween, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25089,7 +22394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_MarkForKilling_m2C04B1DC06B
 		return;
 	}
 }
-// Method Definition Index: 100549
+// Method Definition Index: 121265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_Unload_m9FC899813A506001255434AF28C8A72F6DF17E1D (TweensHolder_t1D299A0CFB891E747667F5130CEB8C5900B63B56* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25099,100 +22404,89 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TweensHolder_Unload_m9FC899813A506001255
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	bool V_0 = false;
+	int32_t V_0 = 0;
 	int32_t V_1 = 0;
-	int32_t V_2 = 0;
-	bool V_3 = false;
-	bool V_4 = false;
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:298>
 		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_0 = __this->___tweens;
 		bool L_1;
 		L_1 = CoreExtensions_IsNullOrEmpty_TisTweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1_mF6EFCA55940923C8C3E2BDAD38C8DDBD24E3B227(L_0, CoreExtensions_IsNullOrEmpty_TisTweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1_mF6EFCA55940923C8C3E2BDAD38C8DDBD24E3B227_RuntimeMethod_var);
-		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
-		bool L_2 = V_0;
-		if (!L_2)
+		if (L_1)
 		{
-			goto IL_006a;
+			goto IL_0051;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:300>
-		int32_t L_3 = __this->___maxActiveLookupID;
-		V_1 = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		int32_t L_2 = __this->___maxActiveLookupID;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_2, 1));
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:301>
-		V_2 = 0;
-		goto IL_005f;
+		V_1 = 0;
+		goto IL_004d;
 	}
 
-IL_0021:
+IL_001a:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:303>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_4 = __this->___tweens;
-		int32_t L_5 = V_2;
-		NullCheck(L_4);
-		int32_t L_6 = L_5;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
-		V_3 = (bool)((!(((RuntimeObject*)(TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)L_7) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		bool L_8 = V_3;
-		if (!L_8)
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_3 = __this->___tweens;
+		int32_t L_4 = V_1;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		if (!L_6)
 		{
-			goto IL_005a;
+			goto IL_0049;
 		}
 	}
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:308>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_9 = __this->___tweens;
-		int32_t L_10 = V_2;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		NullCheck(L_12);
-		TweenCase_set_IsActive_m3BB65938ABABC9249AA32F0A01501C324317EC53_inline(L_12, (bool)0, NULL);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_7 = __this->___tweens;
+		int32_t L_8 = V_1;
+		NullCheck(L_7);
+		int32_t L_9 = L_8;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		NullCheck(L_10);
+		TweenCase_set_IsActive_m3BB65938ABABC9249AA32F0A01501C324317EC53_inline(L_10, (bool)0, NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:309>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_13 = __this->___tweens;
-		int32_t L_14 = V_2;
-		NullCheck(L_13);
-		int32_t L_15 = L_14;
-		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
-		NullCheck(L_16);
-		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_16, (-1), NULL);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_11 = __this->___tweens;
+		int32_t L_12 = V_1;
+		NullCheck(L_11);
+		int32_t L_13 = L_12;
+		TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		NullCheck(L_14);
+		TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline(L_14, (-1), NULL);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:310>
-		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_17 = __this->___tweens;
-		int32_t L_18 = V_2;
-		NullCheck(L_17);
-		ArrayElementTypeCheck (L_17, NULL);
-		(L_17)->SetAt(static_cast<il2cpp_array_size_t>(L_18), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
+		TweenCaseU5BU5D_tC7CBC658703F7239D9A2A76501BBC967A68FEB4B* L_15 = __this->___tweens;
+		int32_t L_16 = V_1;
+		NullCheck(L_15);
+		ArrayElementTypeCheck (L_15, NULL);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1*)NULL);
 	}
 
-IL_005a:
+IL_0049:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:301>
-		int32_t L_19 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		int32_t L_17 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
-IL_005f:
+IL_004d:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:301>
-		int32_t L_20 = V_2;
-		int32_t L_21 = V_1;
-		V_4 = (bool)((((int32_t)L_20) < ((int32_t)L_21))? 1 : 0);
-		bool L_22 = V_4;
-		if (L_22)
+		int32_t L_18 = V_1;
+		int32_t L_19 = V_0;
+		if ((((int32_t)L_18) < ((int32_t)L_19)))
 		{
-			goto IL_0021;
+			goto IL_001a;
 		}
 	}
-	{
-	}
 
-IL_006a:
+IL_0051:
 	{
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:315>
-		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_23 = __this->___killingTweens;
-		NullCheck(L_23);
-		List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_inline(L_23, List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_RuntimeMethod_var);
+		List_1_tB50A86CD944695242632CF22396C9A2A8C9CCCBE* L_20 = __this->___killingTweens;
+		NullCheck(L_20);
+		List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_inline(L_20, List_1_Clear_m0B4DCE9CE8D356EA13DC17C7CDCA846606A485CF_RuntimeMethod_var);
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:317>
 		__this->___tweensCount = 0;
 		//<source_info:/Users/serhiibabchuk/Documents/StaryUpGameDev/GitHub/Survival-Island/Assets/Project Files/Modules/Tween/Scripts/Runtime/TweensHolder.cs:318>
@@ -25242,7 +22536,7 @@ IL_006a:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 62645
+// Method Definition Index: 60709
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -25268,7 +22562,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 62620
+// Method Definition Index: 60684
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25277,7 +22571,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 62647
+// Method Definition Index: 60711
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -25300,7 +22594,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 62635
+// Method Definition Index: 60699
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25314,7 +22608,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 62636
+// Method Definition Index: 60700
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25328,7 +22622,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 100451
+// Method Definition Index: 121167
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsActive_mEE03E129F97BE37B6D06784E68DF3F380CB99ED4_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25337,7 +22631,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsActive_mEE03
 		return L_0;
 	}
 }
-// Method Definition Index: 62608
+// Method Definition Index: 60672
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -25350,7 +22644,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 100455
+// Method Definition Index: 121171
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_State_m6E8C2E97D5AA8C43F7E3943CA7D9464F5272D6E1_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25359,13 +22653,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_State_m6E8C2E
 		return L_0;
 	}
 }
-// Method Definition Index: 101855
+// Method Definition Index: 123533
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SimpleCallback_Invoke_mE8EB4A0730D92C118CF13A297B683176223DB520_inline (SimpleCallback_t329692DD4E1B78E26C713384A1480BC0200DBE8A* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 62644
+// Method Definition Index: 60708
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -25391,7 +22685,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 62472
+// Method Definition Index: 60536
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_op_Subtraction_mF003448D819F2A41405BB6D85F1563CDA900B07F_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -25422,7 +22716,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_16;
 	}
 }
-// Method Definition Index: 62471
+// Method Definition Index: 60535
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_op_Addition_mA7A51CACA49ED8D23D3D9CA3A0092D32F657E053_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -25453,7 +22747,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_16;
 	}
 }
-// Method Definition Index: 62738
+// Method Definition Index: 60802
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_LerpUnclamped_mF35042F9D25A221BDD4B3FD6251224610AFC1F35_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -25472,7 +22766,7 @@ IL_000b:
 		return L_4;
 	}
 }
-// Method Definition Index: 62478
+// Method Definition Index: 60542
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_LerpUnclamped_m91027D026E64424B71959149B942F706FC16B1A2_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -25515,7 +22809,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_28;
 	}
 }
-// Method Definition Index: 62463
+// Method Definition Index: 60527
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -25530,7 +22824,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 62780
+// Method Definition Index: 106752
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Image_get_fillAmount_mDEE52490D07124E21E7CB36718A5E3714D8B9788_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Core/Image.cs:502>
+		float L_0 = __this->___m_FillAmount;
+		return L_0;
+	}
+}
+// Method Definition Index: 60843
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -25549,7 +22852,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_6;
 	}
 }
-// Method Definition Index: 62785
+// Method Definition Index: 60848
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -25566,7 +22869,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 62759
+// Method Definition Index: 60822
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_LerpUnclamped_mB0B50875D4509E21FF43F4D87610333D55E6A44F_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -25593,7 +22896,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_14;
 	}
 }
-// Method Definition Index: 62604
+// Method Definition Index: 60668
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_LerpUnclamped_m4109A459C1DB823310A10B8B1E80CB6877418347_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -25628,7 +22931,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_21;
 	}
 }
-// Method Definition Index: 62757
+// Method Definition Index: 60820
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -25639,7 +22942,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 62775
+// Method Definition Index: 60838
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -25660,25 +22963,34 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 100125
+// Method Definition Index: 120841
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TweenConditionCallback_Invoke_m2734318192A082700EAED73596E99B6500F85F29_inline (TweenConditionCallback_tF2A6BBE9A75B883ED822D0EB435718B0E86E0EA3* __this, Condition_t7677C6C35CE68E7328A69C3493B09F375C546351* ___0_tweenCase, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Condition_t7677C6C35CE68E7328A69C3493B09F375C546351*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_tweenCase, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 100141
+// Method Definition Index: 120857
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TweenFloatCallback_Invoke_m3965999B4AA1D91CAD03BCD50B6462F517D96F21_inline (TweenFloatCallback_t5B545AEE5E610B6A9CCE9630031BCD88D841D6D7* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, float, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 100149
+// Method Definition Index: 120865
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TweenColorCallback_Invoke_m71D825ADECDAA558D578FE6AED75B926E61802CB_inline (TweenColorCallback_t060A8BEDCD8DC1C5928E770FD3A5C42C114F3499* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_color, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 62664
+// Method Definition Index: 91950
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TMP_Text_get_fontSize_m13A8365A56EA2B726EAD826B4A69C8918A528731_inline (TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/TMP/TMP_Text.cs:466>
+		float L_0 = __this->___m_fontSize;
+		return L_0;
+	}
+}
+// Method Definition Index: 60728
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LerpUnclamped_mEACDD86D679680584F09BE2E380B8EA277FA3971_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	{
@@ -25688,7 +23000,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_1;
 	}
 }
-// Method Definition Index: 62637
+// Method Definition Index: 60701
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25702,7 +23014,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 62656
+// Method Definition Index: 60720
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_fromDirection, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_toDirection, const RuntimeMethod* method) 
 {
 	{
@@ -25711,7 +23023,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 62642
+// Method Definition Index: 60706
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25725,7 +23037,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 62639
+// Method Definition Index: 60703
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25739,7 +23051,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 62605
+// Method Definition Index: 60669
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_MoveTowards_m0363264647799F3173AC37F8E819F98298249B08_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_current, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_target, float ___2_maxDistanceDelta, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25871,7 +23183,7 @@ IL_00ad:
 		return L_43;
 	}
 }
-// Method Definition Index: 62629
+// Method Definition Index: 60693
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SqrMagnitude_m5ED73273031577902F1BED4CA9C5A0E786A680D1_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) 
 {
 	{
@@ -25880,7 +23192,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SqrMagnitude_m5ED73
 		return L_0;
 	}
 }
-// Method Definition Index: 100456
+// Method Definition Index: 121172
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_Duration_m8A26C3040790F99D5A0E279E09FF930EB6846ABE_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25889,7 +23201,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_Duration_m8A2
 		return L_0;
 	}
 }
-// Method Definition Index: 62744
+// Method Definition Index: 60807
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_InverseLerp_mBD7EC6A7173CE082226077E1557D5BC2D2AE0D9D_inline (float ___0_a, float ___1_b, float ___2_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -25927,7 +23239,7 @@ IL_0023:
 		return L_8;
 	}
 }
-// Method Definition Index: 62672
+// Method Definition Index: 60736
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mDB2CCA75B8E1AB98104F2A6E1A1EA57D0D1298D7_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -25941,7 +23253,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_1;
 	}
 }
-// Method Definition Index: 62662
+// Method Definition Index: 60726
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	{
@@ -25951,7 +23263,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_1;
 	}
 }
-// Method Definition Index: 62619
+// Method Definition Index: 60683
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -25993,7 +23305,7 @@ IL_0065:
 		return;
 	}
 }
-// Method Definition Index: 62683
+// Method Definition Index: 60747
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -26011,7 +23323,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_3;
 	}
 }
-// Method Definition Index: 100346
+// Method Definition Index: 121062
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* CustomEasingFunction_get_Name_m4443A76B4628B47B5444A3611D25113A542B5C1D_inline (CustomEasingFunction_t5449C7747251FEFFF664896269E40883428798F0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26020,7 +23332,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* CustomEasingFunction_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 100518
+// Method Definition Index: 121234
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TweensHolderU5BU5D_tB472ED8208A2E081390B8CCAD142662D80BB9E40* TweenManager_get_Holders_mE4098276249ACCA297D735F4D5C7E027BFDB16FC_inline (TweenManager_t62A8D5F8CD514513B70953E166CB580C21A638E0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26029,7 +23341,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TweensHolderU5BU5D_tB472ED8208A2E
 		return L_0;
 	}
 }
-// Method Definition Index: 100452
+// Method Definition Index: 121168
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TweenCase_set_IsActive_m3BB65938ABABC9249AA32F0A01501C324317EC53_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26039,7 +23351,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TweenCase_set_IsActive_m3BB6
 		return;
 	}
 }
-// Method Definition Index: 62718
+// Method Definition Index: 60782
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -26076,7 +23388,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 100459
+// Method Definition Index: 121175
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsCompleted_mB6C59336109820601B468CCEC713932A6E6C5C35_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26085,7 +23397,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsCompleted_mB
 		return L_0;
 	}
 }
-// Method Definition Index: 61165
+// Method Definition Index: 107355
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_viewport_m85092216DD476F77E78F5CE50F9C4E70063ECCF9_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Core/ScrollRect.cs:292>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___m_Viewport;
+		return L_0;
+	}
+}
+// Method Definition Index: 59222
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26093,7 +23414,34 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C72
 		return L_0;
 	}
 }
-// Method Definition Index: 62776
+// Method Definition Index: 107339
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ScrollRect_get_content_m7878BCA28A96B7FBA02DC466A1ED2C9E191C6996_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Core/ScrollRect.cs:131>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = __this->___m_Content;
+		return L_0;
+	}
+}
+// Method Definition Index: 107341
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ScrollRect_get_horizontal_mDA4358EF29CE64E6B346D6CC5D70E08F00D3D05B_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Core/ScrollRect.cs:162>
+		bool L_0 = __this->___m_Horizontal;
+		return L_0;
+	}
+}
+// Method Definition Index: 107343
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ScrollRect_get_vertical_m43F2C650302CB71D53A0A373934CA9F9921CC38B_inline (ScrollRect_t17D2F2939CA8953110180DF53164CFC3DC88D70E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@8ccc29d23a79/Runtime/UGUI/UI/Core/ScrollRect.cs:193>
+		bool L_0 = __this->___m_Vertical;
+		return L_0;
+	}
+}
+// Method Definition Index: 60839
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -26114,7 +23462,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 100461
+// Method Definition Index: 121177
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TweenCase_get_UpdateMethodIndex_mB79F60464B703B042DBED8CDD4627F9149EBA136_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26123,7 +23471,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TweenCase_get_UpdateMetho
 		return L_0;
 	}
 }
-// Method Definition Index: 100450
+// Method Definition Index: 121166
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TweenCase_set_ActiveID_mA919DCC09D40AB8F17B8439F607CE7171783F7BB_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -26133,7 +23481,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TweenCase_set_ActiveID_mA919
 		return;
 	}
 }
-// Method Definition Index: 100457
+// Method Definition Index: 121173
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsPaused_mD5F300771995048E8F4508FBD05EE14F84B4D95A_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26142,7 +23490,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsPaused_mD5F3
 		return L_0;
 	}
 }
-// Method Definition Index: 100458
+// Method Definition Index: 121174
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsUnscaled_mA249459696B7E2D2E49FCE0BA0206F1C971486CD_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26151,7 +23499,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsUnscaled_mA2
 		return L_0;
 	}
 }
-// Method Definition Index: 100454
+// Method Definition Index: 121170
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_Delay_m5051E386FCFE194445EF2F47B554AF2037E3D2E8_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26160,7 +23508,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_Delay_m5051E3
 		return L_0;
 	}
 }
-// Method Definition Index: 100453
+// Method Definition Index: 121169
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_CurrentDelay_mC400988D0D93A8A98D319C480A04B44C0D9E83B0_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26169,7 +23517,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TweenCase_get_CurrentDelay_
 		return L_0;
 	}
 }
-// Method Definition Index: 100460
+// Method Definition Index: 121176
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsKilling_mD869074CE0A0A43B8024BC8AA90346E193CE5ED1_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26178,7 +23526,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TweenCase_get_IsKilling_mD86
 		return L_0;
 	}
 }
-// Method Definition Index: 100449
+// Method Definition Index: 121165
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TweenCase_get_ActiveID_m1936400AC52635654C46F03E6B241399093BB4BF_inline (TweenCase_t6AB5E9BB730AE1BD46C4FBF9189067C1AB1390A1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26187,7 +23535,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TweenCase_get_ActiveID_m1
 		return L_0;
 	}
 }
-// Method Definition Index: 11619
+// Method Definition Index: 11883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -26225,7 +23573,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11609
+// Method Definition Index: 11872
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26233,7 +23581,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 11619
+// Method Definition Index: 11883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mE5B97516AC8DD5624C6F74A4CEF835FC955B93AA_gshared_inline (List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* __this, CallbackData_t072E001C747A610B720135962F428ED56536F31D ___0_item, const RuntimeMethod* method) 
 {
 	CallbackDataU5BU5D_t84D95C11411CB862A9DBE9B8AD0551C93D071B14* V_0 = NULL;
@@ -26271,7 +23619,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 11609
+// Method Definition Index: 11872
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m8F3EC2B2B88B467D558133DD2E775A391BF6CCAA_gshared_inline (List_1_t11B604C17CD4038182F4F4BECE73CB96457FF5ED* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26279,7 +23627,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m8F3EC2B
 		return L_0;
 	}
 }
-// Method Definition Index: 11627
+// Method Definition Index: 11891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -26309,7 +23657,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 62618
+// Method Definition Index: 60682
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26373,7 +23721,7 @@ IL_0050:
 		return L_14;
 	}
 }
-// Method Definition Index: 62630
+// Method Definition Index: 60694
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	{
@@ -26386,7 +23734,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m4
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
 	}
 }
-// Method Definition Index: 62736
+// Method Definition Index: 60800
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -26434,7 +23782,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 62628
+// Method Definition Index: 60692
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

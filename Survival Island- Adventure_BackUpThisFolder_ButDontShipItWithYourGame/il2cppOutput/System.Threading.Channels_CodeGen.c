@@ -49,7 +49,7 @@ extern void ChannelUtilities_CreateInvalidCompletionException_mE3F1B5E57E0638EA3
 extern void ChannelUtilities__cctor_m47B4C1C14AEC34EE96FB006C09780178ABF9572B (void);
 extern void TaskCompletionSource__ctor_mB9B991E0B34C13A3FC17E8DD7026EAE4F2FE2EB2 (void);
 extern void TaskCompletionSource_TrySetResult_m2E295F5410F3157E2A175E3EB63068EBF91C61F9 (void);
-static Il2CppMethodPointer s_methodPointers[208] = 
+static Il2CppMethodPointer s_methodPointers[171] = 
 {
 	EmbeddedAttribute__ctor_m769BEB29F268274B88B197E0D72561B13A94F5A0,
 	NullableAttribute__ctor_m7E3BDFC468FBF168A996FEFFC2D276CD61EA0122,
@@ -88,16 +88,6 @@ static Il2CppMethodPointer s_methodPointers[208] =
 	NULL,
 	NULL,
 	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
 	AsyncOperation_AvailableSentinel_mE2E0A7BC6D5108938095C32AEBDAAFF7865A19B7,
 	AsyncOperation_CompletedSentinel_mE3C02694925C7F5EB0E6B99358536BE79D8C9194,
 	AsyncOperation_ThrowIncompleteOperationException_m337A793CC1D884F7B6C053E33A676178AD3B6628,
@@ -105,15 +95,6 @@ static Il2CppMethodPointer s_methodPointers[208] =
 	AsyncOperation_ThrowIncorrectCurrentIdException_m1C46C2CCD024BFB916E83B0A3397CED24198C3CD,
 	AsyncOperation__ctor_mFD773821C3F2EDE023C07BEF1F55821E6782101D,
 	AsyncOperation__cctor_mF208538B5BF3113B46BCD3A31AB78B853BCB05EF,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
 	NULL,
 	NULL,
 	NULL,
@@ -196,23 +177,12 @@ static Il2CppMethodPointer s_methodPointers[208] =
 	NULL,
 	NULL,
 	NULL,
-	NULL,
 	ChannelUtilities_Complete_m02C03F9613079AAEF1744EC05DB019CA126BC3AF,
 	ChannelUtilities_QueueWaiter_m9914225390055F5D70CBFE199081912467ACDE28,
 	ChannelUtilities_WakeUpWaiters_m33DD469D8F230707166DB698DC143DF95FA61939,
 	NULL,
 	ChannelUtilities_CreateInvalidCompletionException_mE3F1B5E57E0638EA397905B3E816070B410F6EB5,
 	ChannelUtilities__cctor_m47B4C1C14AEC34EE96FB006C09780178ABF9572B,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
 	NULL,
 	NULL,
 	NULL,
@@ -252,30 +222,23 @@ static Il2CppMethodPointer s_methodPointers[208] =
 	NULL,
 	NULL,
 	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
-	NULL,
 };
-static const int32_t s_InvokerIndices[208] = 
+static const int32_t s_InvokerIndices[171] = 
 {
-	18650,
-	13990,
-	14213,
-	13990,
-	13990,
-	14132,
-	31320,
-	29366,
-	31381,
-	31381,
-	31381,
-	31381,
-	31381,
-	31485,
+	18878,
+	14261,
+	14491,
+	14261,
+	14261,
+	14408,
+	30870,
+	29173,
+	30932,
+	30932,
+	30932,
+	30932,
+	30932,
+	31037,
 	-1,
 	-1,
 	-1,
@@ -299,6 +262,13 @@ static const int32_t s_InvokerIndices[208] =
 	-1,
 	-1,
 	-1,
+	29711,
+	29711,
+	31037,
+	31037,
+	31037,
+	18878,
+	31037,
 	-1,
 	-1,
 	-1,
@@ -309,13 +279,6 @@ static const int32_t s_InvokerIndices[208] =
 	-1,
 	-1,
 	-1,
-	29824,
-	29824,
-	31485,
-	31485,
-	31485,
-	18650,
-	31485,
 	-1,
 	-1,
 	-1,
@@ -356,6 +319,20 @@ static const int32_t s_InvokerIndices[208] =
 	-1,
 	-1,
 	-1,
+	18878,
+	14491,
+	7624,
+	14261,
+	18379,
+	14261,
+	18379,
+	14261,
+	18878,
+	14408,
+	18531,
+	18531,
+	14408,
+	18878,
 	-1,
 	-1,
 	-1,
@@ -374,21 +351,12 @@ static const int32_t s_InvokerIndices[208] =
 	-1,
 	-1,
 	-1,
+	26630,
+	26413,
+	23839,
 	-1,
-	18650,
-	14213,
-	7425,
-	13990,
-	18183,
-	13990,
-	18183,
-	13990,
-	18650,
-	14132,
-	18326,
-	18326,
-	14132,
-	18650,
+	29173,
+	31037,
 	-1,
 	-1,
 	-1,
@@ -408,56 +376,14 @@ static const int32_t s_InvokerIndices[208] =
 	-1,
 	-1,
 	-1,
-	26529,
-	26313,
-	23785,
 	-1,
-	29366,
-	31485,
 	-1,
 	-1,
 	-1,
 	-1,
 	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	14132,
-	18183,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
-	-1,
+	14408,
+	18379,
 	-1,
 	-1,
 	-1,
@@ -471,52 +397,42 @@ static const int32_t s_InvokerIndices[208] =
 	-1,
 	-1,
 };
-static const Il2CppTokenRangePair s_rgctxIndices[30] = 
+static const Il2CppTokenRangePair s_rgctxIndices[27] = 
 {
-	{ 0x0200000B, { 0, 9 } },
-	{ 0x0200000C, { 9, 4 } },
-	{ 0x0200000D, { 13, 19 } },
-	{ 0x0200000E, { 32, 3 } },
-	{ 0x02000010, { 35, 7 } },
-	{ 0x02000011, { 42, 7 } },
-	{ 0x02000013, { 49, 24 } },
-	{ 0x02000014, { 73, 7 } },
-	{ 0x02000015, { 80, 2 } },
-	{ 0x02000016, { 82, 22 } },
-	{ 0x02000017, { 104, 22 } },
-	{ 0x02000018, { 126, 29 } },
-	{ 0x0200001F, { 170, 4 } },
-	{ 0x02000020, { 174, 11 } },
-	{ 0x02000022, { 191, 9 } },
-	{ 0x02000023, { 200, 7 } },
-	{ 0x02000024, { 207, 2 } },
-	{ 0x02000025, { 209, 3 } },
-	{ 0x02000027, { 212, 11 } },
-	{ 0x02000028, { 223, 17 } },
-	{ 0x02000029, { 240, 14 } },
-	{ 0x0200002A, { 254, 17 } },
-	{ 0x0200002C, { 271, 19 } },
-	{ 0x0200002D, { 290, 17 } },
-	{ 0x0200002E, { 307, 20 } },
-	{ 0x0600006E, { 155, 3 } },
-	{ 0x0600006F, { 158, 5 } },
-	{ 0x06000070, { 163, 3 } },
-	{ 0x06000071, { 166, 4 } },
-	{ 0x06000096, { 185, 6 } },
+	{ 0x0200000B, { 0, 6 } },
+	{ 0x0200000C, { 6, 19 } },
+	{ 0x0200000D, { 25, 3 } },
+	{ 0x02000010, { 28, 7 } },
+	{ 0x02000012, { 35, 24 } },
+	{ 0x02000013, { 59, 7 } },
+	{ 0x02000014, { 66, 2 } },
+	{ 0x02000015, { 68, 19 } },
+	{ 0x02000016, { 87, 19 } },
+	{ 0x02000017, { 106, 27 } },
+	{ 0x0200001E, { 148, 4 } },
+	{ 0x0200001F, { 152, 11 } },
+	{ 0x02000021, { 169, 9 } },
+	{ 0x02000022, { 178, 7 } },
+	{ 0x02000023, { 185, 2 } },
+	{ 0x02000024, { 187, 3 } },
+	{ 0x02000026, { 190, 14 } },
+	{ 0x02000027, { 204, 11 } },
+	{ 0x02000028, { 215, 14 } },
+	{ 0x0200002A, { 229, 16 } },
+	{ 0x0200002B, { 245, 14 } },
+	{ 0x0200002C, { 259, 17 } },
+	{ 0x0600005B, { 133, 3 } },
+	{ 0x0600005C, { 136, 5 } },
+	{ 0x0600005D, { 141, 3 } },
+	{ 0x0600005E, { 144, 4 } },
+	{ 0x06000082, { 163, 6 } },
 };
 extern const uint32_t g_rgctx_Deque_1_t35057C72990C7090ADF8DA8741ADBF3B0BD5559D;
 extern const uint32_t g_rgctx_TU5BU5D_t841D7C921470C5817049B214467D8D24C7E1A659;
 extern const uint32_t g_rgctx_Deque_1_Grow_m1344A41330D299756AED1DF84801921FBECF4210;
 extern const uint32_t g_rgctx_T_t2989C4B0D7AB5AF5FEB4381EE112F8489C6290AF;
-extern const uint32_t g_rgctx_U3CGetEnumeratorU3Ed__13_tCC4ECA2E92B7ED378C4F7A85E0FCBEDECF055FDA;
-extern const uint32_t g_rgctx_U3CGetEnumeratorU3Ed__13__ctor_m599468CDD96F933A5A8B08230A987CA43AC3F581;
-extern const uint32_t g_rgctx_IEnumerator_1_t68EEC4ADFDCAF44B897AEDB4A18143EEC75EFE06;
 extern const uint32_t g_rgctx_TU5BU5D_t841D7C921470C5817049B214467D8D24C7E1A659;
 extern const uint32_t g_rgctx_Array_Empty_TisT_t2989C4B0D7AB5AF5FEB4381EE112F8489C6290AF_mE4BAE57C825C91377728B058C845F30287A6E0EB;
-extern const uint32_t g_rgctx_U3CGetEnumeratorU3Ed__13_tD0555DFBC4833E0D586B4555B77B1E28235DE76D;
-extern const uint32_t g_rgctx_Deque_1_tBCA76B7BC67DCE5D16D46B1344E39941FC6A8FA9;
-extern const uint32_t g_rgctx_TU5BU5D_t512D17A64127A5E4D2CB6180E53B7D8E051F686F;
-extern const uint32_t g_rgctx_T_t9733DA02E8E688B8F3AAA4C4E7547D95E89EC573;
 extern const uint32_t g_rgctx_Segment_tB3EA222818C9D666025187F6A5425E914EE5104B;
 extern const uint32_t g_rgctx_Segment__ctor_m94E21CB424EAE5D18D6FE30BF4ED2880C65FA231;
 extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_t316FF6D1B70691A6BB3C9163DE5CC290C1389583;
@@ -539,13 +455,6 @@ extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_GetEnumerator_
 extern const uint32_t g_rgctx_TU5BU5D_t31F9932D59796A4819ECC7591E717C3A31D948BF;
 extern const uint32_t g_rgctx_Segment_tF475C36B004E3C0ADF7889412451E74D8FC2EA5B;
 extern const uint32_t g_rgctx_TU5BU5D_t31F9932D59796A4819ECC7591E717C3A31D948BF;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_tD732276B4751D9D89F8FEFD7E03CD8F5FB598E96;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_DebugView_tB444F198B0C94C4517D37A2CC4BC1DA08DEA1698;
-extern const uint32_t g_rgctx_List_1_tDA7514A3A1957AF91A3748C836F58FE890E5F1EF;
-extern const uint32_t g_rgctx_List_1__ctor_m352CC97B984AADABBFEBC1525344277ACA75ED4E;
-extern const uint32_t g_rgctx_IEnumerable_1_t3C99BEF43DC1EFA55828124CEFBA0552A9B41666;
-extern const uint32_t g_rgctx_List_1_ToArray_m5F0D2ED18BB74BF9D27623A4AF0AFB1E69340F98;
-extern const uint32_t g_rgctx_TU5BU5D_t5DF19E03DA8943B4545C4B9EB35CC0608D3BDE1B;
 extern const uint32_t g_rgctx_U3CGetEnumeratorU3Ed__15_tA1860CEFA98D0997D8F7E787E565C0D4E57AF766;
 extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_t4F124FA55F9A5F34913D191E8A33314EB6D0401A;
 extern const uint32_t g_rgctx_Segment_t14E91A82417F52CC85A7E3A68DB917D63BC4617A;
@@ -605,9 +514,6 @@ extern const uint32_t g_rgctx_BoundedChannelWriter_t16D77DE28B70505AC09B188BEF1A
 extern const uint32_t g_rgctx_BoundedChannelWriter__ctor_mE666EF02F3EB6F0BB7575462A9AB32D2FF8630C3;
 extern const uint32_t g_rgctx_Channel_2_set_Writer_mF345FF24CCD7511CB577F3DE83C8E226464D1262;
 extern const uint32_t g_rgctx_ChannelWriter_1_tF8ADB08569B2F69B29CF20DD68B9768EF955414D;
-extern const uint32_t g_rgctx_Deque_1_get_Count_m2689713464ECB264CEF9CD9087CC17E2F83678F6;
-extern const uint32_t g_rgctx_Deque_1_GetEnumerator_mB410EF5E1ECF76A2EA9CCCF4EC817E1BAA27436F;
-extern const uint32_t g_rgctx_IEnumerator_1_t9D95755FDA9B79C59AEF954C4430506A88AEB263;
 extern const uint32_t g_rgctx_ChannelReader_1__ctor_mDCBF278415813702A12D1601EE68959E31D9A97F;
 extern const uint32_t g_rgctx_ChannelReader_1_tE202BF0CA9E3400687BDDFD29AB4453B3429C4FA;
 extern const uint32_t g_rgctx_BoundedChannel_1_t9AE5F185F80E07D0F870F9C51CB5CDF0D3573F5B;
@@ -616,7 +522,6 @@ extern const uint32_t g_rgctx_AsyncOperation_1_tC22180869BCB57FCDC67F27A9CB97B4C
 extern const uint32_t g_rgctx_AsyncOperation_1__ctor_m9A6472829D38EC5B8E21EAEC07EBCEB97ABC34FF;
 extern const uint32_t g_rgctx_BoundedChannel_1_get_SyncObj_mBCBE8D8517C28A5CE76E2659250367A51453C8E9;
 extern const uint32_t g_rgctx_Deque_1_tFA1A5AE833F2BC32E4656BD9FBEBED24C6E548B8;
-extern const uint32_t g_rgctx_Deque_1_get_Count_mFCDDC52CABD3A92766A5A86F83AC4E33456523FF;
 extern const uint32_t g_rgctx_Deque_1_get_IsEmpty_m6F4E41F3BED228F77FEE41944AD7713E717560BE;
 extern const uint32_t g_rgctx_TU26_t0C29D7AF74CBDE457F928B136806E75837F73ECE;
 extern const uint32_t g_rgctx_BoundedChannelReader_DequeueItemAndPostProcess_m3818AFE2037F8C8AD1FD8F5296F06855B1753096;
@@ -628,8 +533,6 @@ extern const uint32_t g_rgctx_VoidAsyncOperationWithData_1_tA1B278480110102493A8
 extern const uint32_t g_rgctx_VoidAsyncOperationWithData_1_get_Item_m0146DCCA35F7DB503C469FB45FFC18444BBF5648;
 extern const uint32_t g_rgctx_Deque_1_EnqueueTail_mC0092709625951CEE5B2B822105042200699D2E7;
 extern const uint32_t g_rgctx_Deque_1_get_IsEmpty_mDD58C6574E0E2B638FF7C03A6ADC7B255F5251FF;
-extern const uint32_t g_rgctx_Deque_1_GetEnumerator_m60DFBD82186BA4026FB134D0849A542724723FDB;
-extern const uint32_t g_rgctx_IEnumerator_1_tF214D5175E24C98FB4ABB04215C653398AA9DFA4;
 extern const uint32_t g_rgctx_ChannelWriter_1__ctor_m70BFBEDB93203B5C26D025923F3FADC14A6BAFFC;
 extern const uint32_t g_rgctx_ChannelWriter_1_t2A2027F216173683EAB7FFFFC268A90DB8FD6220;
 extern const uint32_t g_rgctx_BoundedChannel_1_tC7E7DB13830A1F28F7FDAD3E7130ACC8DCC44CC7;
@@ -657,8 +560,6 @@ extern const uint32_t g_rgctx_Deque_1_DequeueTail_m58C8F75FC89FF01A9082C3969F850
 extern const uint32_t g_rgctx_AsyncOperation_1_TrySetResult_m5085EA19E412B2D68BE27541FE203E013161FDFA;
 extern const uint32_t g_rgctx_VoidAsyncOperationWithData_1_set_Item_m238F2CFF33F9B8C044FDAF124096193C8A5FC9A1;
 extern const uint32_t g_rgctx_Deque_1_EnqueueTail_m4C8F194EFE9FCEDD10B9C5C3BE899A08A6B99574;
-extern const uint32_t g_rgctx_Deque_1_GetEnumerator_mE9E2922586C9EFD6880B10EC14A433392005EC88;
-extern const uint32_t g_rgctx_IEnumerator_1_tBA8B055610A441623E5DBB9CAF09007159CBD914;
 extern const uint32_t g_rgctx_UnboundedChannel_1_t79FF360AAE591D4903AD6DBCCDCD1189457E9FFA;
 extern const uint32_t g_rgctx_UnboundedChannel_1__ctor_m8B9A00C35DAA7E306266D419E10B4F59EBFBC65B;
 extern const uint32_t g_rgctx_Channel_1_t11BBAF4BFA488C81548AD59DB73FD4A393109D33;
@@ -716,17 +617,6 @@ extern const uint32_t g_rgctx_Channel_2_tA3FF0CE263343F63430EBA97A5FBE9C12F704A7
 extern const uint32_t g_rgctx_Channel_2_tFA6A34298675D467F52548BDEA5214CB6AEE8E8C;
 extern const uint32_t g_rgctx_ChannelReader_1_tA046538E5B37EA09F73D31701A34CBD33AC3D096;
 extern const uint32_t g_rgctx_ChannelWriter_1_tA904E81EB63FAF419ED5AEB0B73277A1E418024D;
-extern const uint32_t g_rgctx_List_1_t4E031FA9F2EA7ECBACB323875BF8ACC3EFAC65EB;
-extern const uint32_t g_rgctx_List_1__ctor_m31E7F00DE01B92C0354D28AB854BA3E9DEC40081;
-extern const uint32_t g_rgctx_IDebugEnumerable_1_t05D742C2FF3E10ECE3D9787B41FC6E15A1499D7F;
-extern const uint32_t g_rgctx_IDebugEnumerable_1_GetEnumerator_m6727690C649A24FD3BDFCC3808324C2DA8890FFA;
-extern const uint32_t g_rgctx_IEnumerator_1_t29098073E0582E6D2511A20D69DB03AF8513B2BF;
-extern const uint32_t g_rgctx_IEnumerator_1_get_Current_mC7CEE99D8CFF40018E37CA8A85B53214CEC3E234;
-extern const uint32_t g_rgctx_T_tAFEFB579782F7388A94574F2EEE56B84D5B1B769;
-extern const uint32_t g_rgctx_List_1_Add_m59A94E279447475153E3065744392771A6A7EB84;
-extern const uint32_t g_rgctx_List_1_ToArray_m42805B34BE5439744E568F82486B52C0C5D93864;
-extern const uint32_t g_rgctx_TU5BU5D_t3BF5C97054CC867D70A8B59A2B6C2C43CC8FC834;
-extern const uint32_t g_rgctx_DebugEnumeratorDebugView_1_t809B0EE942F52C460BA8AF3FBD38F0CD941AE9F9;
 extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_t29470A5C941733E531B06E8115A5C952D8BD5D8B;
 extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1__ctor_m116658CEB8B5A2A6F78E723079B122AB0AA4FA33;
 extern const uint32_t g_rgctx_SingleConsumerUnboundedChannel_1_t6DF25B4CE369B913B6B831C4192ADD9928B07A4F;
@@ -741,9 +631,6 @@ extern const uint32_t g_rgctx_UnboundedChannelWriter_t7DC749B68F71222DF1975B9834
 extern const uint32_t g_rgctx_UnboundedChannelWriter__ctor_m0DE572CCD863C1BB9AAC5B87F5FA5450B0507161;
 extern const uint32_t g_rgctx_Channel_2_set_Writer_mE8E56D43CD9359D4039DE7B061B39BCC5CBF9C34;
 extern const uint32_t g_rgctx_ChannelWriter_1_t1112F0FB2A86E6DE57F94A6D7F6B2B0698326AE6;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_get_Count_mBDB7C72696FBB1DDA63F5ABBF72B5CCC4234B352;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_GetEnumerator_mCB513459A134BD467FA930C91113F87C56E28C72;
-extern const uint32_t g_rgctx_IEnumerator_1_tBBE3E7D87AD20908A6281C2A9A24C7C97A187593;
 extern const uint32_t g_rgctx_ChannelReader_1__ctor_mB1F96DBA279B2074F93E3829CE880BB054ED34A2;
 extern const uint32_t g_rgctx_ChannelReader_1_t1610B20D4B039454E428987374A9628442E64655;
 extern const uint32_t g_rgctx_SingleConsumerUnboundedChannel_1_t1CC6631C2FCE858185C4880A8A5E7F19C0665382;
@@ -755,9 +642,6 @@ extern const uint32_t g_rgctx_TU26_t73E572F9BA2CE626BA2184EE81D6EEB933A00AFF;
 extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_TryDequeue_mBFD7D706ADA48227B1C7CA753083B501C9C63A75;
 extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_get_IsEmpty_m49BDD4345EA863538C3D3A2B2FE9DE67FCCD85CC;
 extern const uint32_t g_rgctx_SingleConsumerUnboundedChannel_1_get_SyncObj_m4766401C83DC3778AFB6CD15EAE6B56E7390AD3D;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_get_Count_m0722DF32511C41DAE375F323756E15A33D36287D;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_GetEnumerator_m1C95227D4F0569C0821A9CF44C26A169C299685E;
-extern const uint32_t g_rgctx_IEnumerator_1_t7CEF1B79E4F63A4329BBDB4FF675417364E999F9;
 extern const uint32_t g_rgctx_ChannelWriter_1__ctor_m9182BA893730187DEAC9CAF7E5B2D69AD4208E7B;
 extern const uint32_t g_rgctx_ChannelWriter_1_tCD527F0258FA999636BFA9F09894961822AB1724;
 extern const uint32_t g_rgctx_SingleConsumerUnboundedChannel_1_t99C787D3FB52D43084FC593FFA3D8D6B4B4EEEE5;
@@ -772,9 +656,6 @@ extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_Enqueue_mC0942
 extern const uint32_t g_rgctx_AsyncOperation_1_TrySetResult_m61BFB1DC60C3A2FCB795EF73B0FE9BEB08B90C0E;
 extern const uint32_t g_rgctx_ChannelWriter_1_tCD527F0258FA999636BFA9F09894961822AB1724;
 extern const uint32_t g_rgctx_ChannelWriter_1_TryWrite_mCF04657645E00C0C8F026935C2EF40A084F9B9AA;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_get_Count_mDD1C07670C5D3266BEFF5D1CEFC49C4D4B7484B5;
-extern const uint32_t g_rgctx_SingleProducerSingleConsumerQueue_1_GetEnumerator_m6778D90822023DB9E555C6A908C07080707976B8;
-extern const uint32_t g_rgctx_IEnumerator_1_t95C868740D4DE7D4D7253DAFC4B7E4250FB4B8CF;
 extern const uint32_t g_rgctx_ConcurrentQueue_1_tBDCBD3EEF42423D0CDF2B4285241F12B9DEB11E7;
 extern const uint32_t g_rgctx_ConcurrentQueue_1__ctor_mE33A4EA7BA07313E4D967860A692A9CF2E6ED2CB;
 extern const uint32_t g_rgctx_UnboundedChannel_1_tD0C25DCE893EAB84FC1967500F41FEADCBFD37C9;
@@ -791,9 +672,6 @@ extern const uint32_t g_rgctx_UnboundedChannelWriter_t15143B4D6627A7D3CF9A9E6450
 extern const uint32_t g_rgctx_UnboundedChannelWriter__ctor_mCA0710509421CE349DC37EAB3B012D0D5C4299B9;
 extern const uint32_t g_rgctx_Channel_2_set_Writer_m0C12CE08225EC61E7BD259206FF406C05C2B0E26;
 extern const uint32_t g_rgctx_ChannelWriter_1_tF50CE9E76FDC05345E9E71DBD27882DC1304FF22;
-extern const uint32_t g_rgctx_ConcurrentQueue_1_get_Count_m345BD45297E03052554FE8B8EE1137FC8C6F71D6;
-extern const uint32_t g_rgctx_ConcurrentQueue_1_GetEnumerator_mAA7D6C76EB56263EAAD5A2CE02DE716EEA48F1A2;
-extern const uint32_t g_rgctx_IEnumerator_1_t0850C786D7777DDC865600DAB7BC2B63F6F8125A;
 extern const uint32_t g_rgctx_ChannelReader_1__ctor_mB5A41C2F110EDF2CC132480040450E75EF774A1E;
 extern const uint32_t g_rgctx_ChannelReader_1_t86D9E25AA3775EF297B4516BD52954892B22CA64;
 extern const uint32_t g_rgctx_UnboundedChannel_1_tFD92FC43ACF2B423D98900B4B22BD5C5EF8B71BC;
@@ -801,7 +679,6 @@ extern const uint32_t g_rgctx_UnboundedChannelReader_t0C3DA3ADDCCC7213753D41466A
 extern const uint32_t g_rgctx_AsyncOperation_1_t8C06DBA3B8B86A575955199F27A7BF8028452D0D;
 extern const uint32_t g_rgctx_AsyncOperation_1__ctor_m5B5A68644E5FB19D4CE5660D4D7CC51B39C48B91;
 extern const uint32_t g_rgctx_ConcurrentQueue_1_t73C528DEA0A6C1FCF92991A414F834E9552CF2B0;
-extern const uint32_t g_rgctx_ConcurrentQueue_1_get_Count_mD62889DADA58405C16A1DE80D68F0F2653C51223;
 extern const uint32_t g_rgctx_TU26_t9B8E2A9EAB75E8C5A851D26310FE3DDD3E648AB3;
 extern const uint32_t g_rgctx_ConcurrentQueue_1_TryDequeue_mF64DE7D01939444190D65034D12C9A1E1454B70F;
 extern const uint32_t g_rgctx_UnboundedChannelReader_CompleteIfDone_mBCBD2B152E07FEBD32507467CA0FDA7311779015;
@@ -809,8 +686,6 @@ extern const uint32_t g_rgctx_UnboundedChannelReader_t0C3DA3ADDCCC7213753D41466A
 extern const uint32_t g_rgctx_T_tCAB7776AAF011178864C45CFDF6A01A52A1E7AD1;
 extern const uint32_t g_rgctx_ConcurrentQueue_1_get_IsEmpty_m41CD9A8D6A0F0524BAF852AD1CFECCF7854C4D71;
 extern const uint32_t g_rgctx_UnboundedChannel_1_get_SyncObj_mB5E6E8D73BAC45D46D3174471282F2E35941435B;
-extern const uint32_t g_rgctx_ConcurrentQueue_1_GetEnumerator_mE2E3454743475A0FA09D46AB9D0C03435304A98A;
-extern const uint32_t g_rgctx_IEnumerator_1_t9F9E1DC492E618A6DD6169C242146F5BE9F65CC8;
 extern const uint32_t g_rgctx_ChannelWriter_1__ctor_mD28BFF40699F1688C4EBF24694D0D152E9F3CDF0;
 extern const uint32_t g_rgctx_ChannelWriter_1_t44E8705E69D12F64014B5C5FEAA877C5378D8348;
 extern const uint32_t g_rgctx_UnboundedChannel_1_t2DFC323E3A0C626D5C5128783C4C8DE511D371CE;
@@ -828,24 +703,14 @@ extern const uint32_t g_rgctx_AsyncOperation_1_t906AD378CDD4C528D39DDAF114395B8D
 extern const uint32_t g_rgctx_AsyncOperation_1_TrySetResult_m956D6CF890810E936E042104B59FF19D95A4AACD;
 extern const uint32_t g_rgctx_ChannelWriter_1_t44E8705E69D12F64014B5C5FEAA877C5378D8348;
 extern const uint32_t g_rgctx_ChannelWriter_1_TryWrite_m9C07628FC780C7757405BEE2A0692D20CDBEDF1E;
-extern const uint32_t g_rgctx_ConcurrentQueue_1_get_Count_m3F120769DF5ED1FBB4DD4C08D3AC548203E3EA2C;
-extern const uint32_t g_rgctx_ConcurrentQueue_1_GetEnumerator_mBD2F58869975E0007A5A5C838B3C94D42E138EB6;
-extern const uint32_t g_rgctx_IEnumerator_1_t983CB619C8CEBDF2F6486189E92518A30A893946;
-static const Il2CppRGCTXDefinition s_rgctxValues[327] = 
+static const Il2CppRGCTXDefinition s_rgctxValues[276] = 
 {
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Deque_1_t35057C72990C7090ADF8DA8741ADBF3B0BD5559D },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t841D7C921470C5817049B214467D8D24C7E1A659 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_Grow_m1344A41330D299756AED1DF84801921FBECF4210 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_t2989C4B0D7AB5AF5FEB4381EE112F8489C6290AF },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_U3CGetEnumeratorU3Ed__13_tCC4ECA2E92B7ED378C4F7A85E0FCBEDECF055FDA },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_U3CGetEnumeratorU3Ed__13__ctor_m599468CDD96F933A5A8B08230A987CA43AC3F581 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t68EEC4ADFDCAF44B897AEDB4A18143EEC75EFE06 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t841D7C921470C5817049B214467D8D24C7E1A659 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Array_Empty_TisT_t2989C4B0D7AB5AF5FEB4381EE112F8489C6290AF_mE4BAE57C825C91377728B058C845F30287A6E0EB },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_U3CGetEnumeratorU3Ed__13_tD0555DFBC4833E0D586B4555B77B1E28235DE76D },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Deque_1_tBCA76B7BC67DCE5D16D46B1344E39941FC6A8FA9 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t512D17A64127A5E4D2CB6180E53B7D8E051F686F },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_t9733DA02E8E688B8F3AAA4C4E7547D95E89EC573 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Segment_tB3EA222818C9D666025187F6A5425E914EE5104B },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Segment__ctor_m94E21CB424EAE5D18D6FE30BF4ED2880C65FA231 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_t316FF6D1B70691A6BB3C9163DE5CC290C1389583 },
@@ -868,13 +733,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t31F9932D59796A4819ECC7591E717C3A31D948BF },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Segment_tF475C36B004E3C0ADF7889412451E74D8FC2EA5B },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t31F9932D59796A4819ECC7591E717C3A31D948BF },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_tD732276B4751D9D89F8FEFD7E03CD8F5FB598E96 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_DebugView_tB444F198B0C94C4517D37A2CC4BC1DA08DEA1698 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_List_1_tDA7514A3A1957AF91A3748C836F58FE890E5F1EF },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_List_1__ctor_m352CC97B984AADABBFEBC1525344277ACA75ED4E },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerable_1_t3C99BEF43DC1EFA55828124CEFBA0552A9B41666 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_List_1_ToArray_m5F0D2ED18BB74BF9D27623A4AF0AFB1E69340F98 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t5DF19E03DA8943B4545C4B9EB35CC0608D3BDE1B },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_U3CGetEnumeratorU3Ed__15_tA1860CEFA98D0997D8F7E787E565C0D4E57AF766 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_t4F124FA55F9A5F34913D191E8A33314EB6D0401A },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Segment_t14E91A82417F52CC85A7E3A68DB917D63BC4617A },
@@ -934,9 +792,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_BoundedChannelWriter__ctor_mE666EF02F3EB6F0BB7575462A9AB32D2FF8630C3 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Channel_2_set_Writer_mF345FF24CCD7511CB577F3DE83C8E226464D1262 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_tF8ADB08569B2F69B29CF20DD68B9768EF955414D },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_get_Count_m2689713464ECB264CEF9CD9087CC17E2F83678F6 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_GetEnumerator_mB410EF5E1ECF76A2EA9CCCF4EC817E1BAA27436F },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t9D95755FDA9B79C59AEF954C4430506A88AEB263 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelReader_1__ctor_mDCBF278415813702A12D1601EE68959E31D9A97F },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelReader_1_tE202BF0CA9E3400687BDDFD29AB4453B3429C4FA },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_BoundedChannel_1_t9AE5F185F80E07D0F870F9C51CB5CDF0D3573F5B },
@@ -945,7 +800,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_AsyncOperation_1__ctor_m9A6472829D38EC5B8E21EAEC07EBCEB97ABC34FF },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_BoundedChannel_1_get_SyncObj_mBCBE8D8517C28A5CE76E2659250367A51453C8E9 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Deque_1_tFA1A5AE833F2BC32E4656BD9FBEBED24C6E548B8 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_get_Count_mFCDDC52CABD3A92766A5A86F83AC4E33456523FF },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_get_IsEmpty_m6F4E41F3BED228F77FEE41944AD7713E717560BE },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU26_t0C29D7AF74CBDE457F928B136806E75837F73ECE },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_BoundedChannelReader_DequeueItemAndPostProcess_m3818AFE2037F8C8AD1FD8F5296F06855B1753096 },
@@ -957,8 +811,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_VoidAsyncOperationWithData_1_get_Item_m0146DCCA35F7DB503C469FB45FFC18444BBF5648 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_EnqueueTail_mC0092709625951CEE5B2B822105042200699D2E7 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_get_IsEmpty_mDD58C6574E0E2B638FF7C03A6ADC7B255F5251FF },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_GetEnumerator_m60DFBD82186BA4026FB134D0849A542724723FDB },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_tF214D5175E24C98FB4ABB04215C653398AA9DFA4 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelWriter_1__ctor_m70BFBEDB93203B5C26D025923F3FADC14A6BAFFC },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_t2A2027F216173683EAB7FFFFC268A90DB8FD6220 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_BoundedChannel_1_tC7E7DB13830A1F28F7FDAD3E7130ACC8DCC44CC7 },
@@ -986,8 +838,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_AsyncOperation_1_TrySetResult_m5085EA19E412B2D68BE27541FE203E013161FDFA },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_VoidAsyncOperationWithData_1_set_Item_m238F2CFF33F9B8C044FDAF124096193C8A5FC9A1 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_EnqueueTail_m4C8F194EFE9FCEDD10B9C5C3BE899A08A6B99574 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Deque_1_GetEnumerator_mE9E2922586C9EFD6880B10EC14A433392005EC88 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_tBA8B055610A441623E5DBB9CAF09007159CBD914 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_UnboundedChannel_1_t79FF360AAE591D4903AD6DBCCDCD1189457E9FFA },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_UnboundedChannel_1__ctor_m8B9A00C35DAA7E306266D419E10B4F59EBFBC65B },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Channel_1_t11BBAF4BFA488C81548AD59DB73FD4A393109D33 },
@@ -1045,17 +895,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Channel_2_tFA6A34298675D467F52548BDEA5214CB6AEE8E8C },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelReader_1_tA046538E5B37EA09F73D31701A34CBD33AC3D096 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_tA904E81EB63FAF419ED5AEB0B73277A1E418024D },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_List_1_t4E031FA9F2EA7ECBACB323875BF8ACC3EFAC65EB },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_List_1__ctor_m31E7F00DE01B92C0354D28AB854BA3E9DEC40081 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IDebugEnumerable_1_t05D742C2FF3E10ECE3D9787B41FC6E15A1499D7F },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IDebugEnumerable_1_GetEnumerator_m6727690C649A24FD3BDFCC3808324C2DA8890FFA },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t29098073E0582E6D2511A20D69DB03AF8513B2BF },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IEnumerator_1_get_Current_mC7CEE99D8CFF40018E37CA8A85B53214CEC3E234 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_tAFEFB579782F7388A94574F2EEE56B84D5B1B769 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_List_1_Add_m59A94E279447475153E3065744392771A6A7EB84 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_List_1_ToArray_m42805B34BE5439744E568F82486B52C0C5D93864 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU5BU5D_t3BF5C97054CC867D70A8B59A2B6C2C43CC8FC834 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_DebugEnumeratorDebugView_1_t809B0EE942F52C460BA8AF3FBD38F0CD941AE9F9 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_t29470A5C941733E531B06E8115A5C952D8BD5D8B },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1__ctor_m116658CEB8B5A2A6F78E723079B122AB0AA4FA33 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleConsumerUnboundedChannel_1_t6DF25B4CE369B913B6B831C4192ADD9928B07A4F },
@@ -1070,9 +909,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_UnboundedChannelWriter__ctor_m0DE572CCD863C1BB9AAC5B87F5FA5450B0507161 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Channel_2_set_Writer_mE8E56D43CD9359D4039DE7B061B39BCC5CBF9C34 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_t1112F0FB2A86E6DE57F94A6D7F6B2B0698326AE6 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_get_Count_mBDB7C72696FBB1DDA63F5ABBF72B5CCC4234B352 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_GetEnumerator_mCB513459A134BD467FA930C91113F87C56E28C72 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_tBBE3E7D87AD20908A6281C2A9A24C7C97A187593 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelReader_1__ctor_mB1F96DBA279B2074F93E3829CE880BB054ED34A2 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelReader_1_t1610B20D4B039454E428987374A9628442E64655 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleConsumerUnboundedChannel_1_t1CC6631C2FCE858185C4880A8A5E7F19C0665382 },
@@ -1084,9 +920,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_TryDequeue_mBFD7D706ADA48227B1C7CA753083B501C9C63A75 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_get_IsEmpty_m49BDD4345EA863538C3D3A2B2FE9DE67FCCD85CC },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleConsumerUnboundedChannel_1_get_SyncObj_m4766401C83DC3778AFB6CD15EAE6B56E7390AD3D },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_get_Count_m0722DF32511C41DAE375F323756E15A33D36287D },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_GetEnumerator_m1C95227D4F0569C0821A9CF44C26A169C299685E },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t7CEF1B79E4F63A4329BBDB4FF675417364E999F9 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelWriter_1__ctor_m9182BA893730187DEAC9CAF7E5B2D69AD4208E7B },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_tCD527F0258FA999636BFA9F09894961822AB1724 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_SingleConsumerUnboundedChannel_1_t99C787D3FB52D43084FC593FFA3D8D6B4B4EEEE5 },
@@ -1101,9 +934,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_AsyncOperation_1_TrySetResult_m61BFB1DC60C3A2FCB795EF73B0FE9BEB08B90C0E },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_tCD527F0258FA999636BFA9F09894961822AB1724 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelWriter_1_TryWrite_mCF04657645E00C0C8F026935C2EF40A084F9B9AA },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_get_Count_mDD1C07670C5D3266BEFF5D1CEFC49C4D4B7484B5 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_SingleProducerSingleConsumerQueue_1_GetEnumerator_m6778D90822023DB9E555C6A908C07080707976B8 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t95C868740D4DE7D4D7253DAFC4B7E4250FB4B8CF },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ConcurrentQueue_1_tBDCBD3EEF42423D0CDF2B4285241F12B9DEB11E7 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1__ctor_mE33A4EA7BA07313E4D967860A692A9CF2E6ED2CB },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_UnboundedChannel_1_tD0C25DCE893EAB84FC1967500F41FEADCBFD37C9 },
@@ -1120,9 +950,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_UnboundedChannelWriter__ctor_mCA0710509421CE349DC37EAB3B012D0D5C4299B9 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Channel_2_set_Writer_m0C12CE08225EC61E7BD259206FF406C05C2B0E26 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_tF50CE9E76FDC05345E9E71DBD27882DC1304FF22 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_get_Count_m345BD45297E03052554FE8B8EE1137FC8C6F71D6 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_GetEnumerator_mAA7D6C76EB56263EAAD5A2CE02DE716EEA48F1A2 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t0850C786D7777DDC865600DAB7BC2B63F6F8125A },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelReader_1__ctor_mB5A41C2F110EDF2CC132480040450E75EF774A1E },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelReader_1_t86D9E25AA3775EF297B4516BD52954892B22CA64 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_UnboundedChannel_1_tFD92FC43ACF2B423D98900B4B22BD5C5EF8B71BC },
@@ -1130,7 +957,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_AsyncOperation_1_t8C06DBA3B8B86A575955199F27A7BF8028452D0D },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_AsyncOperation_1__ctor_m5B5A68644E5FB19D4CE5660D4D7CC51B39C48B91 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ConcurrentQueue_1_t73C528DEA0A6C1FCF92991A414F834E9552CF2B0 },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_get_Count_mD62889DADA58405C16A1DE80D68F0F2653C51223 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TU26_t9B8E2A9EAB75E8C5A851D26310FE3DDD3E648AB3 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_TryDequeue_mF64DE7D01939444190D65034D12C9A1E1454B70F },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_UnboundedChannelReader_CompleteIfDone_mBCBD2B152E07FEBD32507467CA0FDA7311779015 },
@@ -1138,8 +964,6 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_T_tCAB7776AAF011178864C45CFDF6A01A52A1E7AD1 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_get_IsEmpty_m41CD9A8D6A0F0524BAF852AD1CFECCF7854C4D71 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_UnboundedChannel_1_get_SyncObj_mB5E6E8D73BAC45D46D3174471282F2E35941435B },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_GetEnumerator_mE2E3454743475A0FA09D46AB9D0C03435304A98A },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t9F9E1DC492E618A6DD6169C242146F5BE9F65CC8 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelWriter_1__ctor_mD28BFF40699F1688C4EBF24694D0D152E9F3CDF0 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_t44E8705E69D12F64014B5C5FEAA877C5378D8348 },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_UnboundedChannel_1_t2DFC323E3A0C626D5C5128783C4C8DE511D371CE },
@@ -1157,24 +981,21 @@ static const Il2CppRGCTXDefinition s_rgctxValues[327] =
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_AsyncOperation_1_TrySetResult_m956D6CF890810E936E042104B59FF19D95A4AACD },
 	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_ChannelWriter_1_t44E8705E69D12F64014B5C5FEAA877C5378D8348 },
 	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ChannelWriter_1_TryWrite_m9C07628FC780C7757405BEE2A0692D20CDBEDF1E },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_get_Count_m3F120769DF5ED1FBB4DD4C08D3AC548203E3EA2C },
-	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_ConcurrentQueue_1_GetEnumerator_mBD2F58869975E0007A5A5C838B3C94D42E138EB6 },
-	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IEnumerator_1_t983CB619C8CEBDF2F6486189E92518A30A893946 },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_Threading_Channels_CodeGenModule;
 const Il2CppCodeGenModule g_System_Threading_Channels_CodeGenModule = 
 {
 	"System.Threading.Channels.dll",
-	208,
+	171,
 	s_methodPointers,
 	0,
 	NULL,
 	s_InvokerIndices,
 	0,
 	NULL,
-	30,
+	27,
 	s_rgctxIndices,
-	327,
+	276,
 	s_rgctxValues,
 	NULL,
 	NULL,

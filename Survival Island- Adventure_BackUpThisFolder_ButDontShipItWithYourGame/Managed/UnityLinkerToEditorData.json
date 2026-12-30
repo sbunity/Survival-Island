@@ -9,9 +9,7 @@
             "scenes": [
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -21,8 +19,7 @@
             "scenes": [
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -32,9 +29,7 @@
             "scenes": [
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -48,15 +43,13 @@
           {
             "name": "NavMeshSettings",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -77,9 +70,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -91,9 +82,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -104,9 +93,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -117,9 +104,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -136,9 +121,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -174,13 +157,11 @@
           {
             "name": "AudioBehaviour",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -192,9 +173,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -202,7 +181,7 @@
           {
             "name": "AudioListener",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity"
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -220,9 +199,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -233,9 +210,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -266,7 +241,7 @@
           {
             "name": "Camera",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity"
@@ -289,7 +264,7 @@
           {
             "name": "Cubemap",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity"
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -305,8 +280,7 @@
             "scenes": [
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -320,15 +294,13 @@
           {
             "name": "EditorExtension",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -342,15 +314,13 @@
           {
             "name": "GameObject",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -382,15 +352,13 @@
           {
             "name": "LevelGameManager",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -398,12 +366,10 @@
           {
             "name": "Light",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -429,15 +395,13 @@
           {
             "name": "LightmapSettings",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -448,9 +412,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -464,15 +426,13 @@
           {
             "name": "Material",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -484,9 +444,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -498,9 +456,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -512,9 +468,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -522,15 +476,13 @@
           {
             "name": "MonoBehaviour",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -544,15 +496,13 @@
           {
             "name": "MonoScript",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -560,15 +510,13 @@
           {
             "name": "NamedObject",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -606,15 +554,13 @@
           {
             "name": "RectTransform",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -628,15 +574,13 @@
           {
             "name": "RenderSettings",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -668,15 +612,13 @@
           {
             "name": "Shader",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -693,9 +635,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -715,15 +655,13 @@
           {
             "name": "Sprite",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1257,9 +1195,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1271,9 +1207,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1289,9 +1223,7 @@
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1302,9 +1234,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1318,9 +1248,7 @@
           {
             "name": "MeshCollider",
             "scenes": [
-              "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/First Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1336,9 +1264,7 @@
             "scenes": [
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1349,9 +1275,7 @@
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1774,7 +1698,6 @@
           {
             "name": "Font",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity"
             ],
@@ -1825,15 +1748,13 @@
           {
             "name": "Canvas",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1841,15 +1762,13 @@
           {
             "name": "CanvasGroup",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1857,15 +1776,13 @@
           {
             "name": "CanvasRenderer",
             "scenes": [
-              "Assets/_PirateIsland/IntroComic/Scenes/IntroComic.unity",
+              "Assets/_PirateIsland/Comics/Intro/IntroComic.unity",
               "Assets/Project Files/Game/Scenes/Game.unity",
               "Assets/Project Files/Game/Scenes/Init.unity",
               "Assets/Project Files/Game/Scenes/Menu.unity",
               "Assets/Project Files/Game/Scenes/Worlds/First Island.unity",
               "Assets/Project Files/Game/Scenes/Worlds/Second Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 1 [Full Demo].unity",
-              "Assets/Project Files/Game/Scenes/Worlds/World 2 [Alt Demo].unity"
+              "Assets/Project Files/Game/Scenes/Worlds/Third Island.unity"
             ],
             "dependencyType": 0,
             "icon": null
