@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4b86e224-7de4-4a7c-aa57-a01ae350375a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Survival-Island/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Survival-Island/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mcp.json" beforeDir="false" afterPath="$PROJECT_DIR$/.mcp.json" afterDir="false" />
-    </list>
+    <list default="true" id="4b86e224-7de4-4a7c-aa57-a01ae350375a" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,7 +33,7 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "Add__Appsflyer",
+    "git-widget-placeholder": "merge-branch",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -94,7 +91,7 @@
       <workItem from="1783943407768" duration="5083000" />
       <workItem from="1785136309362" duration="3892000" />
       <workItem from="1794394707202" duration="22621000" />
-      <workItem from="1798107063727" duration="1765000" />
+      <workItem from="1798107063727" duration="10400000" />
     </task>
     <servers />
   </component>
